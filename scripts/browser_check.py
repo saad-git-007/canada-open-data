@@ -58,14 +58,41 @@ async def classify(browser, url: str) -> dict:
 async def run(urls: list[str]) -> dict[str, dict]:
     import nodriver as uc  # imported here so the rest of the pipeline does not need it
 
+    import json
     import os
     import shutil
+    import socket
+    import subprocess
+    import tempfile
+    import urllib.request
 
     chrome = os.environ.get("CHROME_PATH") or next(
         (p for p in map(shutil.which, ("google-chrome", "google-chrome-stable", "chromium", "chromium-browser")) if p), None)
-    # sandbox=False: GitHub's Ubuntu 24.04 runners block Chrome's user-namespace sandbox (AppArmor)
-    browser = await uc.start(headless=False, sandbox=False, browser_executable_path=chrome,
-                             browser_args=["--no-first-run", "--lang=en-CA"])
+    if not chrome:
+        raise RuntimeError("no Chrome/Chromium found; set CHROME_PATH")
+    with socket.socket() as s:
+        s.bind(("127.0.0.1", 0))
+        port = s.getsockname()[1]
+    profile = tempfile.mkdtemp(prefix="cod-chrome-")
+    # Launch Chrome ourselves and wait for its DevTools endpoint: nodriver's own launcher allows
+    # only ~3 s, too short for a cold start on CI. --no-sandbox: Ubuntu 24.04 runners block
+    # Chrome's user-namespace sandbox via AppArmor.
+    proc = subprocess.Popen([chrome, f"--remote-debugging-port={port}", f"--user-data-dir={profile}", "--no-first-run",
+                             "--no-default-browser-check", "--no-sandbox", "--lang=en-CA", "about:blank"],
+                            stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    for _ in range(60):
+        try:
+            with urllib.request.urlopen(f"http://127.0.0.1:{port}/json/version", timeout=2) as r:
+                print("chrome:", json.load(r).get("Browser"))
+            break
+        except OSError:
+            if proc.poll() is not None:
+                raise RuntimeError("Chrome exited: " + proc.stderr.read().decode(errors="replace")[-800:])
+            await asyncio.sleep(0.5)
+    else:
+        proc.kill()
+        raise RuntimeError("Chrome DevTools endpoint did not come up within 30 s")
+    browser = await uc.start(host="127.0.0.1", port=port)
     out = {}
     try:
         for u in urls:
@@ -75,7 +102,10 @@ async def run(urls: list[str]) -> dict[str, dict]:
                 out[u] = {"status": "error", "via": "browser", "note": str(exc)[:160]}
             print(f"  {out[u]['status']:8} {u}  {out[u].get('title', '')}")
     finally:
-        browser.stop()
+        try:
+            browser.stop()
+        finally:
+            proc.kill()
     return out
 
 
