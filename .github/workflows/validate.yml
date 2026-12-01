@@ -1,0 +1,47 @@
+name: Validate pull request
+
+on:
+  pull_request:
+    paths:
+      - "data/**"
+      - "schema/**"
+      - "scripts/**"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Schema, vocabulary and duplicate checks
+        run: python scripts/build.py --check
+
+      - name: Check links of changed entries
+        run: |
+          git diff --unified=0 origin/${{ github.base_ref }} -- data/catalog \
+            | grep -Eo 'https?://[^ "]+' | sort -u > changed-urls.txt || true
+          echo "Changed URLs:"; cat changed-urls.txt
+
+      - name: Independent link check of changed URLs (lychee)
+        if: hashFiles('changed-urls.txt') != ''
+        uses: lycheeverse/lychee-action@v2.9.0
+        with:
+          args: >-
+            --no-progress
+            --user-agent "canada-open-data-catalogue/1.0 (+https://github.com/${{ github.repository }})"
+            --accept 200..=299,401,403,429
+            changed-urls.txt
+          fail: true

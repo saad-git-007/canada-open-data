@@ -1,0 +1,165 @@
+# nb — curated entries. Machine-filled fields are written by scripts/enrich.py and scripts/check_links.py.
+- id: nb-open-data
+  name: Government of New Brunswick open data
+  description: Entry point to New Brunswick open data, including datasets published under the open-by-default directive.
+  url: https://www2.gnb.ca/content/gnb/en/departments/erd/open-data.html
+  type: portal
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - government_and_politics
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - XLSX
+    - SHP
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nb-geonb
+  name: GeoNB data catalogue
+  description: 'Provincial geographic data: property, roads, lidar, orthophotos and regional service commission boundaries.'
+  url: https://www.gnb.ca/en/campaign/geonb.html
+  type: portal
+  publisher: Service New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - nature_and_environment
+  licence: nb-oglnb
+  formats:
+    - SHP
+    - LAS
+    - GeoTIFF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nb-511
+  name: New Brunswick 511 developer API
+  description: Live highway events, road conditions and cameras for New Brunswick.
+  url: https://511.gnb.ca/developers/doc
+  type: api
+  publisher: New Brunswick Transportation and Infrastructure
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Free developer key; terms are presented at key registration.
+  formats:
+    - JSON
+    - XML
+  frequency: realtime
+  auth: free-key
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nb-employee-salaries-2025
+  name: 2025 - Employee Salaries
+  name_fr: Traitements des employés
+  description: Salaries of New Brunswick government employees for 2025 by department and position.
+  url: https://open.canada.ca/data/en/dataset/8c387c19-9411-c58c-89d3-9e222ea3f50a
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - government_and_politics
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - RDF
+    - RSS
+    - XML
+    - PDF
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8c387c19-9411-c58c-89d3-9e222ea3f50a
+  metadata_modified: '2026-04-17'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nb-road-network
+  name: New Brunswick Road Network (NBRN)
+  name_fr: Réseau Routier du Nouveau-Brunswick (RRNB)
+  description: 'New Brunswick Road Network: road centrelines with names, classes and ownership.'
+  url: https://open.canada.ca/data/en/dataset/dee6d758-0297-da7b-8557-15930b67aa9e
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - transport
+    - form_descriptors
+    - nature_and_environment
+    - science_and_technology
+  licence: nb-oglnb
+  formats:
+    - FGDB/GDB
+    - GIF
+    - SHP
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: dee6d758-0297-da7b-8557-15930b67aa9e
+  metadata_modified: '2026-01-28'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nb-medical-practitioner-payments
+  name: 2025 - Payments to Medical Practitioners
+  name_fr: Paiements aux médecins
+  description: Payments by New Brunswick Medicare to each medical practitioner in 2025.
+  url: https://open.canada.ca/data/en/dataset/fa349b87-f7af-1b65-2aa3-f1dffa7b6e3c
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - health_and_safety
+    - government_and_politics
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - RDF
+    - RSS
+    - XML
+    - PDF
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: fa349b87-f7af-1b65-2aa3-f1dffa7b6e3c
+  metadata_modified: '2026-04-17'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

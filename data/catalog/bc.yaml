@@ -1,0 +1,411 @@
+# bc — curated entries. Machine-filled fields are written by scripts/enrich.py and scripts/check_links.py.
+- id: bc-data-catalogue
+  name: BC Data Catalogue
+  description: DataBC's catalogue of provincial data, including the BC Geographic Warehouse, with a public CKAN API.
+  url: https://catalogue.data.gov.bc.ca/
+  type: portal
+  publisher: Government of British Columbia
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - government_and_politics
+  licence: mixed
+  formats:
+    - CKAN API
+    - CSV
+    - SHP
+    - WMS
+    - WFS
+  frequency: continual
+  auth: none
+  harvest:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-openmaps
+  name: BC Geographic Warehouse web services (openmaps)
+  description: OGC WMS/WFS endpoint serving hundreds of provincial spatial layers straight from the BC Geographic Warehouse.
+  url: https://openmaps.gov.bc.ca/geo/pub/ows?service=WFS&request=GetCapabilities
+  type: api
+  publisher: Government of British Columbia
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - WFS
+    - WMS
+    - GeoJSON
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-geocoder
+  name: BC Address Geocoder API
+  description: Free REST geocoder for BC civic addresses and intersections, with batch geocoding and site lookups.
+  url: https://www2.gov.bc.ca/gov/content/data/geographic-data-services/location-services/geocoder
+  type: api
+  publisher: Government of British Columbia
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - information_and_communications
+  licence: bc-oglbc
+  formats:
+    - JSON
+    - GeoJSON
+    - CSV
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-drivebc-open511
+  name: DriveBC Open511 API
+  description: Road events, closures and construction on BC highways using the Open511 standard, no key required.
+  url: https://api.open511.gov.bc.ca/help
+  type: api
+  publisher: BC Ministry of Transportation and Transit
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+  licence: bc-oglbc
+  formats:
+    - JSON
+    - XML
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-stats
+  name: BC Stats
+  description: 'Provincial statistics agency: population projections, labour market, trade and regional socio-economic profiles.'
+  url: https://www2.gov.bc.ca/gov/content/data/statistics
+  type: portal
+  publisher: Government of British Columbia
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-crf-salaries
+  name: CRF Detailed Schedules of Payments - Employees with a gross salary of $75,000 or more
+  description: BC public servants paid $75,000 or more, with remuneration and expenses, from the Public Accounts.
+  url: https://catalogue.data.gov.bc.ca/dataset/crf-detailed-schedules-of-payments-employees-with-a-gross-salary-of-75-000-or-more
+  type: dataset
+  publisher: Financial Reporting and Advisory Services
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - government_and_politics
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/e8a3fc19-6016-4c90-a5c0-eb35233d708e
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: crf-detailed-schedules-of-payments-employees-with-a-gross-salary-of-75-000-or-more
+  metadata_modified: '2026-08-20'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-msp-blue-book
+  name: MSP Blue Book
+  description: Medical Services Plan payments to practitioners and groups each fiscal year (the MSP Blue Book).
+  url: https://catalogue.data.gov.bc.ca/dataset/msp-blue-book
+  type: dataset
+  publisher: Compensation Policy and Programs
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - health_and_safety
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/c7413d9f-112e-4a26-bbd1-ae2711856629
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: msp-blue-book
+  metadata_modified: '2025-09-16'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-wildfire-perimeters-current
+  name: BC Wildfire Fire Perimeters - Current
+  description: Current-season wildfire perimeters from the BC Wildfire Service, updated during fire season.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-wildfire-fire-perimeters-current
+  type: dataset
+  publisher: BC Wildfire Service
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - ARCGIS_REST
+    - SHP
+    - WMS
+    - KML
+    - ORACLE_SDE
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-wildfire-fire-perimeters-current
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-wildfire-perimeters-historical
+  name: BC Wildfire Fire Perimeters - Historical
+  description: Mapped perimeters of BC wildfires since 1917.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-wildfire-fire-perimeters-historical
+  type: dataset
+  publisher: BC Wildfire Service
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - KMZ
+    - WMS
+    - KML
+    - ORACLE_SDE
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-wildfire-fire-perimeters-historical
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-parcelmap
+  name: ParcelMap BC Parcel Fabric
+  description: 'ParcelMap BC: the province-wide cadastral fabric of legal land parcels.'
+  url: https://catalogue.data.gov.bc.ca/dataset/parcelmap-bc-parcel-fabric
+  type: dataset
+  publisher: Data Systems and Services (DataBC)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - FGDB
+    - WMS
+    - KML
+    - ARCGIS_REST
+    - MULTIPLE
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: parcelmap-bc-parcel-fabric
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-vri-forest
+  name: VRI - 2025 - Forest Vegetation Composite Rank 1 Layer (R1)
+  description: 'Vegetation Resources Inventory: forest stand polygons with species, age and height across BC.'
+  url: https://catalogue.data.gov.bc.ca/dataset/vri-2025-forest-vegetation-composite-rank-1-layer-r1-
+  type: dataset
+  publisher: Forest Analysis and Inventory Branch
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - FGDB
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: vri-2025-forest-vegetation-composite-rank-1-layer-r1-
+  metadata_modified: '2026-05-27'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-liquor-prices
+  name: BC Liquor Store Product Price List - Historical Prices
+  description: Historical product price lists for BC Liquor Stores.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-liquor-store-product-price-list-historical-prices
+  type: dataset
+  publisher: Liquor Distribution
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-liquor-store-product-price-list-historical-prices
+  metadata_modified: '2026-11-17'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-school-enrolment
+  name: BC Schools - Student Enrolment and FTE by Grade
+  description: Student headcount and full-time equivalents by grade, school and district.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-schools-student-enrolment-and-fte-by-grade
+  type: dataset
+  publisher: Education Analytics Office
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - education_and_training
+  licence: bc-oglbc
+  formats:
+    - XLSX
+    - CSV
+    - PDF
+  frequency: unknown
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/2c53729a-2453-4633-92f3-6876a45f8bc4
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-schools-student-enrolment-and-fte-by-grade
+  metadata_modified: '2026-03-19'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-bec-map
+  name: BEC Map
+  description: Biogeoclimatic Ecosystem Classification zones, subzones and variants mapped across BC.
+  url: https://catalogue.data.gov.bc.ca/dataset/bec-map
+  type: dataset
+  publisher: Forest Analysis and Inventory Branch
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+    - PDF
+    - XLSX
+  frequency: unknown
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/f358a53b-ffde-4830-a325-a5a03ff672c3
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bec-map
+  metadata_modified: '2026-07-09'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-boundary-terrestrial
+  name: Province of British Columbia - Boundary Terrestrial
+  description: Official terrestrial boundary polygon of British Columbia.
+  url: https://open.canada.ca/data/en/dataset/30aeb5c1-4285-46c8-b60b-15b1a6f4258b
+  type: dataset
+  publisher: Government of British Columbia
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: bc-oglbc
+  formats:
+    - FGDB/GDB
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 30aeb5c1-4285-46c8-b60b-15b1a6f4258b
+  metadata_modified: '2026-01-28'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

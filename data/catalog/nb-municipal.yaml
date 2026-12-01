@@ -1,0 +1,79 @@
+# nb-municipal — curated entries. Machine-filled fields are written by scripts/enrich.py and scripts/check_links.py.
+- id: fredericton-open-data
+  name: Fredericton Open Data
+  description: City of Fredericton open data hub with transit, property and recreation data.
+  url: https://data-fredericton.opendata.arcgis.com/
+  type: portal
+  publisher: City of Fredericton
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Fredericton
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: moncton-open-data
+  name: Moncton Open Data
+  description: City of Moncton open data hub with about 60 datasets.
+  url: https://open.moncton.ca/
+  type: portal
+  publisher: City of Moncton
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Moncton
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://open.moncton.ca
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: saint-john-open-data
+  name: Saint John Open Data
+  description: City of Saint John open data hub, including flood risk and property data.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/
+  type: portal
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://catalogue-saintjohn.opendata.arcgis.com
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

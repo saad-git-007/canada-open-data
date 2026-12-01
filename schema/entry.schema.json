@@ -1,0 +1,279 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/saad-git-007/canada-open-data/schema/entry.schema.json",
+  "title": "Canada open data catalogue entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "description",
+    "url",
+    "type",
+    "publisher",
+    "jurisdiction",
+    "subjects",
+    "licence",
+    "formats",
+    "frequency",
+    "auth"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Stable slug, unique across the catalogue"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 160
+    },
+    "name_fr": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 200
+    },
+    "description": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 200,
+      "description": "One line: what the data is and what it is useful for"
+    },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://"
+    },
+    "docs_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://",
+      "description": "Developer documentation, if separate from url"
+    },
+    "type": {
+      "enum": [
+        "portal",
+        "dataset",
+        "api",
+        "bulk"
+      ]
+    },
+    "publisher": {
+      "type": "string",
+      "minLength": 2
+    },
+    "jurisdiction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "level",
+        "region"
+      ],
+      "properties": {
+        "level": {
+          "enum": [
+            "federal",
+            "provincial",
+            "territorial",
+            "municipal",
+            "regional",
+            "indigenous",
+            "public-institution"
+          ]
+        },
+        "region": {
+          "enum": [
+            "CA",
+            "AB",
+            "BC",
+            "MB",
+            "NB",
+            "NL",
+            "NS",
+            "NT",
+            "NU",
+            "ON",
+            "PE",
+            "QC",
+            "SK",
+            "YT"
+          ]
+        },
+        "place": {
+          "type": "string",
+          "description": "Municipality or region name for municipal/regional entries"
+        }
+      }
+    },
+    "subjects": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "arts_music_literature",
+          "agriculture",
+          "economics_and_industry",
+          "education_and_training",
+          "form_descriptors",
+          "government_and_politics",
+          "health_and_safety",
+          "history_and_archaeology",
+          "information_and_communications",
+          "labour",
+          "language_and_linguistics",
+          "law",
+          "military",
+          "nature_and_environment",
+          "persons",
+          "processes",
+          "society_and_culture",
+          "science_and_technology",
+          "transport"
+        ]
+      },
+      "description": "Government of Canada subject codes; the first is the primary category"
+    },
+    "licence": {
+      "type": "string",
+      "description": "ID from data/vocab/licences.yaml"
+    },
+    "licence_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "Licence text when licence is municipal-ogl or terms-of-use"
+    },
+    "formats": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "frequency": {
+      "type": "string",
+      "description": "Code from data/vocab/frequencies.yaml"
+    },
+    "auth": {
+      "enum": [
+        "none",
+        "free-key",
+        "account",
+        "application"
+      ]
+    },
+    "openness_note": {
+      "type": "string",
+      "description": "Why a public source is not openly licensed, or other reuse caveats"
+    },
+    "also_listed_at": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      },
+      "description": "Harvested copies of this record on other portals (deduplicated)"
+    },
+    "harvest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "platform",
+        "endpoint"
+      ],
+      "properties": {
+        "platform": {
+          "enum": [
+            "ckan",
+            "socrata",
+            "opendatasoft",
+            "arcgis-hub"
+          ]
+        },
+        "endpoint": {
+          "type": "string",
+          "format": "uri"
+        },
+        "fq": {
+          "type": "string",
+          "description": "CKAN filter query that selects data records (e.g. type:opendata)"
+        }
+      },
+      "description": "Portal catalogue API used to count publishers and datasets (portals only)"
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "platform",
+        "endpoint",
+        "id"
+      ],
+      "properties": {
+        "platform": {
+          "enum": [
+            "ckan",
+            "socrata",
+            "opendatasoft"
+          ]
+        },
+        "endpoint": {
+          "type": "string",
+          "format": "uri"
+        },
+        "id": {
+          "type": "string"
+        }
+      },
+      "description": "Catalogue record that scripts/enrich.py reads metadata from"
+    },
+    "metadata_modified": {
+      "type": "string"
+    },
+    "verified": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "date",
+        "status"
+      ],
+      "properties": {
+        "date": {
+          "type": "string",
+          "format": "date"
+        },
+        "status": {
+          "enum": [
+            "ok",
+            "redirected",
+            "blocked",
+            "broken",
+            "timeout",
+            "error"
+          ]
+        },
+        "code": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "final_url": {
+          "type": "string"
+        },
+        "via": {
+          "enum": [
+            "http",
+            "statcan-wds",
+            "browser",
+            "manual"
+          ]
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

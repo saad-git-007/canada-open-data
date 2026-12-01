@@ -1,0 +1,408 @@
+# qc — curated entries. Machine-filled fields are written by scripts/enrich.py and scripts/check_links.py.
+- id: qc-donnees-quebec
+  name: Données Québec
+  description: Shared catalogue for the Québec government and many municipalities (Montréal, Québec, Laval, Gatineau...), CC BY 4.0.
+  url: https://www.donneesquebec.ca/
+  type: portal
+  publisher: Gouvernement du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CKAN API
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  harvest:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-isq
+  name: Institut de la statistique du Québec
+  description: 'Québec''s statistics agency: demography, labour, income, health and regional profiles.'
+  url: https://statistique.quebec.ca/en
+  type: portal
+  publisher: Institut de la statistique du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://statistique.quebec.ca/fr/institut/nous-joindre/droits-auteur-permission-reproduction
+  openness_note: Reproduction beyond personal consultation requires authorization from the Government of Québec.
+  formats:
+    - XLSX
+    - CSV
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-hydro-quebec
+  name: Hydro-Québec open data
+  description: Electricity demand, production, outages and charging stations from Hydro-Québec, with an API.
+  url: https://donnees.hydroquebec.com/
+  type: portal
+  publisher: Hydro-Québec
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - economics_and_industry
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - JSON
+    - API (ODS)
+  frequency: realtime
+  auth: none
+  harvest:
+    platform: opendatasoft
+    endpoint: https://donnees.hydroquebec.com
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://donnees.hydroquebec.com/explore/
+- id: qc-quebec-511
+  name: Québec 511
+  description: Road conditions, closures and construction in Québec; underlying data published on Données Québec.
+  url: https://www.quebec511.info/en/
+  type: dataset
+  publisher: Ministère des Transports et de la Mobilité durable
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - HTML
+    - GeoJSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: blocked
+    code: 403
+    via: http
+- id: qc-land-occupation
+  name: Cartographie de l’occupation des terres du Québec
+  name_fr: Cartographie de l’occupation des terres du Québec
+  description: Land-cover and land-use mapping of Québec's territory (Données Québec's most viewed record).
+  url: https://www.donneesquebec.ca/recherche/dataset/cartographie-de-l-occupation-des-terres-du-quebec
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - GEOTIFF
+    - GEOJSON
+    - CSV
+    - FGDB
+    - PDF
+    - GPKG
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: cartographie-de-l-occupation-des-terres-du-quebec
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-lake-bathymetry
+  name: Géobase des bathymétries de lac du Québec (GBLQ)
+  name_fr: Géobase des bathymétries de lac du Québec (GBLQ)
+  description: Bathymetric surveys of Québec lakes, consolidated in a single geobase.
+  url: https://www.donneesquebec.ca/recherche/dataset/bathymetries-lacs
+  type: dataset
+  publisher: Ministère de l’Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - FGDB
+    - GPKG
+    - GEOJSON
+    - CSV
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: bathymetries-lacs
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-landslide-zones
+  name: Zone potentiellement exposée aux glissements de terrain (ZPEGT) - Carte de contrainte
+  name_fr: Zone potentiellement exposée aux glissements de terrain (ZPEGT) - Carte de contrainte
+  description: Areas potentially exposed to landslides in Québec.
+  url: https://www.donneesquebec.ca/recherche/dataset/zone-potentiellement-exposee-aux-glissements-de-terrain-zpegt
+  type: dataset
+  publisher: Ministère des Transports et de la Mobilité durable
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+    - SHP
+    - GPKG
+    - WMS
+    - WFS
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: zone-potentiellement-exposee-aux-glissements-de-terrain-zpegt
+  metadata_modified: '2026-02-23'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-business-register
+  name: Registre des entreprises
+  name_fr: Registre des entreprises
+  description: 'Québec enterprise register: every registered business with status, address and activity.'
+  url: https://www.donneesquebec.ca/recherche/dataset/registre-des-entreprises
+  type: dataset
+  publisher: Registraire des entreprises
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - ZIP
+    - PDF
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: registre-des-entreprises
+  metadata_modified: '2026-11-16'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-property-assessment
+  name: Rôle d'évaluation foncière du Québec
+  name_fr: Rôle d'évaluation foncière du Québec
+  description: Municipal property assessment rolls for all of Québec.
+  url: https://www.donneesquebec.ca/recherche/dataset/roles-d-evaluation-fonciere-du-quebec
+  type: dataset
+  publisher: Ministère des Affaires municipales et de l'Habitation
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - FGDB
+    - GPKG
+    - CSV
+    - ZIP
+    - GEOJSON
+    - PDF
+    - SHP
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/061c8cb7-ca4e-45be-a990-61fce7e7d2dc
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: roles-d-evaluation-fonciere-du-quebec
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-rbq-licences
+  name: Liste des licences actives de la Régie du bâtiment du Québec
+  name_fr: Liste des licences actives de la Régie du bâtiment du Québec
+  description: Active licences issued by the Régie du bâtiment du Québec to contractors.
+  url: https://www.donneesquebec.ca/recherche/dataset/licencesactives
+  type: dataset
+  publisher: Régie du bâtiment du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - JSON
+    - PDF
+    - CSV
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: licencesactives
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-groundwater-sih
+  name: Système d'information hydrogéologique (SIH)
+  name_fr: Système d'information hydrogéologique (SIH)
+  description: 'Hydrogeological information system: wells and boreholes with groundwater data.'
+  url: https://www.donneesquebec.ca/recherche/dataset/eau-souterraines-sih-index
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Protection de la biodiversité, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - FGDB
+    - PDF
+    - GPKG
+    - WMS
+    - ESRIREST
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: eau-souterraines-sih-index
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-forest-fires
+  name: Feux de forêt
+  name_fr: Feux de forêt
+  description: 'Forest fires in Québec: history and current-season fire locations and perimeters.'
+  url: https://www.donneesquebec.ca/recherche/dataset/feux-de-foret
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - GPKG
+    - FGDB
+    - SHP
+    - WMS
+    - PDF
+    - XLSX
+    - ZIP
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: feux-de-foret
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-municipal-directory
+  name: Répertoire des municipalités du Québec
+  name_fr: Répertoire des municipalités du Québec
+  description: Directory of Québec municipalities with codes, population, area and contacts.
+  url: https://www.donneesquebec.ca/recherche/dataset/repertoire-des-municipalites-du-quebec
+  type: dataset
+  publisher: Ministère des Affaires municipales et de l'Habitation
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XML
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: repertoire-des-municipalites-du-quebec
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-surgery-waitlist
+  name: Chirurgies - Portrait de la liste d'attente
+  name_fr: Chirurgies - Portrait de la liste d'attente
+  description: Surgical waiting lists by hospital, specialty and wait duration.
+  url: https://www.donneesquebec.ca/recherche/dataset/chirurgies-portrait-de-la-liste-d-attente
+  type: dataset
+  publisher: Ministère de la Santé, de la Prévention et des Aînés
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: chirurgies-portrait-de-la-liste-d-attente
+  metadata_modified: '2026-11-13'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

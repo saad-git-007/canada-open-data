@@ -1,0 +1,305 @@
+# ab — curated entries. Machine-filled fields are written by scripts/enrich.py and scripts/check_links.py.
+- id: ab-open-government-portal
+  name: Alberta Open Government Portal
+  description: Alberta's catalogue of about 3,000 datasets (plus 35,000 publications) from all ministries, with a CKAN API.
+  url: https://open.alberta.ca/opendata
+  type: portal
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - government_and_politics
+  licence: ab-ogla
+  formats:
+    - CKAN API
+    - CSV
+    - XLSX
+    - SHP
+  frequency: continual
+  auth: none
+  harvest:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    fq: type:opendata
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-511-api
+  name: 511 Alberta developer API
+  description: Live road events, construction, road conditions, cameras, rest areas and message signs on Alberta highways.
+  url: https://511.alberta.ca/developers/doc
+  type: api
+  publisher: Alberta Transportation and Economic Corridors
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Free developer key; terms are presented at key registration.
+  formats:
+    - JSON
+    - XML
+  frequency: realtime
+  auth: free-key
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-geodiscover
+  name: GeoDiscover Alberta
+  description: 'Provincial geospatial catalogue: base mapping, land use, resources and environmental layers with web services.'
+  url: https://geodiscover.alberta.ca/
+  type: portal
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - SHP
+    - WMS
+    - ESRI REST
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://geodiscover.alberta.ca/geoportal/
+- id: ab-economic-dashboard
+  name: Alberta Economic Dashboard
+  description: Key Alberta economic indicators (employment, oil prices, housing starts, retail) with downloadable series.
+  url: https://economicdashboard.alberta.ca/
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-rivers
+  name: Alberta Rivers – real-time water data
+  description: Real-time river levels, flows, precipitation and snowpack at stations across Alberta, with advisories.
+  url: https://rivers.alberta.ca/
+  type: dataset
+  publisher: Alberta Environment and Protected Areas
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - CSV
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aer-data
+  name: Alberta Energy Regulator data and reports
+  description: Well licences, production, facility and pipeline statistics (ST reports) for Alberta oil, gas and oil sands.
+  url: https://www.aer.ca/data-and-performance-reports
+  type: portal
+  publisher: Alberta Energy Regulator
+  jurisdiction:
+    level: public-institution
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aer.ca/copyright-disclaimer
+  formats:
+    - CSV
+    - XLSX
+    - PDF
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aeso-market
+  name: AESO electricity market data
+  description: Alberta pool price, supply and demand, generation by fuel and interchange, in real time and historically.
+  url: https://www.aeso.ca/market/market-and-system-reporting/
+  type: dataset
+  publisher: Alberta Electric System Operator
+  jurisdiction:
+    level: public-institution
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aeso.ca/legal/
+  formats:
+    - CSV
+    - API
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-salary-disclosure
+  name: Public disclosure of salary and severance
+  description: Names, positions and pay of Alberta public servants and agency employees earning above the disclosure threshold.
+  url: https://open.alberta.ca/opendata/public-disclosure-of-salary-and-severance
+  type: dataset
+  publisher: Service Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - government_and_politics
+  licence: ab-ogla
+  formats:
+    - URI
+    - CSV
+    - SVC
+  frequency: unknown
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/094c9b54-a1ca-4aad-935e-2541e5a23b3f
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: public-disclosure-of-salary-and-severance
+  metadata_modified: '2026-01-19'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-baby-names
+  name: Frequency and ranking of baby names by year and gender
+  description: Every baby name registered in Alberta each year with frequency and rank, by gender.
+  url: https://open.alberta.ca/opendata/frequency-and-ranking-of-baby-names-by-year-and-gender
+  type: dataset
+  publisher: Service Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - persons
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/11245675-b047-49fc-8bd1-cc2ce8314a6d
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: frequency-and-ranking-of-baby-names-by-year-and-gender
+  metadata_modified: '2026-08-11'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-pat-results-school
+  name: Provincial Achievement Test results (school)
+  description: Provincial Achievement Test results for grades 6 and 9 by school, subject and year.
+  url: https://open.alberta.ca/opendata/achievement-exam-results-school
+  type: dataset
+  publisher: Education and Childcare
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - education_and_training
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/e641f7cc-c9bd-46a0-a039-c0a87848ab7a
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: achievement-exam-results-school
+  metadata_modified: '2026-11-10'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-fish-stocking
+  name: Fish stocking report
+  description: Lakes and ponds stocked with fish in Alberta, with species, numbers and dates.
+  url: https://open.alberta.ca/opendata/fish-stocking-list
+  type: dataset
+  publisher: Forestry and Parks
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: fish-stocking-list
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-wildfire-historical
+  name: 'Historical wildfire data : 2006 to 2025'
+  description: Alberta wildfires since 2006 with cause, size, location and response times.
+  url: https://open.alberta.ca/opendata/wildfire-data
+  type: dataset
+  publisher: Forestry and Parks
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - CSV
+    - PDF
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: wildfire-data
+  metadata_modified: '2026-03-19'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

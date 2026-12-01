@@ -1,0 +1,73 @@
+# mb — curated entries. Machine-filled fields are written by scripts/enrich.py and scripts/check_links.py.
+- id: mb-geoportal
+  name: Manitoba GeoPortal
+  description: Manitoba's open data and geospatial hub (ArcGIS Hub) for provincial datasets and maps.
+  url: https://geoportal.gov.mb.ca/
+  type: portal
+  publisher: Government of Manitoba
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - nature_and_environment
+  licence: mb-omb
+  formats:
+    - SHP
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: continual
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://geoportal.gov.mb.ca
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: mb-511
+  name: Manitoba 511 developer API
+  description: Live road conditions, events, cameras and construction on Manitoba highways.
+  url: https://www.manitoba511.ca/developers/doc
+  type: api
+  publisher: Manitoba Transportation and Infrastructure
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Free developer key; terms are presented at key registration.
+  formats:
+    - JSON
+    - XML
+  frequency: realtime
+  auth: free-key
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: mb-bureau-statistics
+  name: Manitoba Bureau of Statistics
+  description: Manitoba population, labour and economic statistics and community profiles.
+  url: https://www.gov.mb.ca/mbs/
+  type: portal
+  publisher: Government of Manitoba
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - economics_and_industry
+  licence: mb-omb
+  formats:
+    - XLSX
+    - CSV
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

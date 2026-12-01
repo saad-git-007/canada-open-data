@@ -1,0 +1,19 @@
+name: Suggest a data source
+description: Propose a Canadian public data portal, API or dataset
+labels: [new-source]
+body:
+  - type: input
+    id: url
+    attributes: {label: URL of the source, placeholder: "https://..."}
+    validations: {required: true}
+  - type: input
+    id: publisher
+    attributes: {label: Publisher, placeholder: "e.g. City of Halifax"}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: What is the data and why is it widely useful?, description: "Download or view counts from the portal help."}
+    validations: {required: true}
+  - type: input
+    id: licence
+    attributes: {label: Licence or terms, placeholder: "e.g. Open Government Licence - Nova Scotia"}

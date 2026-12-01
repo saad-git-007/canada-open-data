@@ -1,0 +1,95 @@
+# sk — curated entries. Machine-filled fields are written by scripts/enrich.py and scripts/check_links.py.
+- id: sk-geohub
+  name: Saskatchewan GeoHub
+  description: The province's open data and geospatial hub, with layers from ministries and partners.
+  url: https://geohub.saskatchewan.ca/
+  type: portal
+  publisher: Government of Saskatchewan
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - nature_and_environment
+  licence: sk-suudl
+  formats:
+    - SHP
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: continual
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://geohub.saskatchewan.ca
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: sk-dashboard
+  name: Saskatchewan Dashboard
+  description: Key provincial indicators (economy, health, education, environment) with downloadable data.
+  url: https://dashboard.saskatchewan.ca/
+  type: dataset
+  publisher: Government of Saskatchewan
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - economics_and_industry
+  licence: sk-suudl
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://dashboard.saskatchewan.ca/business-economy
+- id: sk-highway-hotline
+  name: Saskatchewan Highway Hotline
+  description: Road conditions, closures and construction on Saskatchewan highways.
+  url: https://hotline.gov.sk.ca/
+  type: dataset
+  publisher: Saskatchewan Ministry of Highways
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: No reuse licence is published for the hotline data.
+  formats:
+    - HTML
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: sk-geoatlas
+  name: Saskatchewan Mining and Petroleum GeoAtlas
+  description: Mineral dispositions, wells, geology and pipelines for Saskatchewan, with layer downloads.
+  url: https://gisappl.saskatchewan.ca/Html5Ext/?viewer=GeoAtlas
+  type: dataset
+  publisher: Saskatchewan Ministry of Energy and Resources
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - economics_and_industry
+  licence: sk-suudl
+  formats:
+    - SHP
+    - KML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

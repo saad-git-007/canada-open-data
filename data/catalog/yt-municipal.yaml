@@ -1,0 +1,25 @@
+# yt-municipal — curated entries. Machine-filled fields are written by scripts/enrich.py and scripts/check_links.py.
+- id: whitehorse-open-data
+  name: Whitehorse Open Data
+  description: City of Whitehorse open data catalogue.
+  url: https://data.whitehorse.ca/
+  type: portal
+  publisher: City of Whitehorse
+  jurisdiction:
+    level: municipal
+    region: YT
+    place: Whitehorse
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - SHP
+    - KML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

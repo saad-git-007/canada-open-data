@@ -1,0 +1,46 @@
+# pe — curated entries. Machine-filled fields are written by scripts/enrich.py and scripts/check_links.py.
+- id: pe-open-data
+  name: Prince Edward Island Open Data
+  description: PEI government open data catalogue covering health, environment, transport and finance.
+  url: https://data.princeedwardisland.ca/
+  type: portal
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - government_and_politics
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - JSON
+    - SHP
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: pe-statistics
+  name: PEI Statistics Bureau
+  description: Population, economic and annual statistical review tables for Prince Edward Island.
+  url: https://www.princeedwardisland.ca/en/topic/statistics
+  type: portal
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - economics_and_industry
+  licence: pei-oglpei
+  formats:
+    - XLSX
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: blocked
+    code: 200
+    via: http

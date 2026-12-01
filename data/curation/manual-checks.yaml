@@ -1,0 +1,24 @@
+# Links confirmed by a person in a real, non-automated-looking browser session (the stealth Firefox
+# browser-use MCP), for sites that refuse automated clients. scripts/check_links.py applies a manual
+# "ok" only while it is less than 90 days old and only when the automated checks could not confirm the link.
+# Never record a pass for a page that still showed a verification challenge.
+- url: https://donnees-data.asc-csa.gc.ca/
+  date: 2026-12-01
+  result: ok
+  method: stealth Firefox (browser-use MCP)
+  note: Renders "Open data and information Portal"; strict TLS clients reject the server's incomplete certificate chain, Firefox completes it.
+- url: https://ottawa.ca/en/city-hall/open-transparent-and-accountable-government/open-data
+  date: 2026-12-01
+  result: ok
+  method: stealth Firefox (browser-use MCP)
+  note: Redirects to "About Open Data - Open Data | City of Ottawa".
+- url: https://www.statsnwt.ca/
+  date: 2026-12-01
+  result: ok
+  method: stealth Firefox (browser-use MCP)
+  note: Renders "NWT Bureau of Statistics"; the earlier 504 was transient.
+- url: https://fnigc.ca/
+  date: 2026-12-01
+  result: ok
+  method: stealth Firefox (browser-use MCP)
+  note: Renders "Home - The First Nations Information Governance Centre".

@@ -1,0 +1,313 @@
+# ns — curated entries. Machine-filled fields are written by scripts/enrich.py and scripts/check_links.py.
+- id: ns-open-data
+  name: Nova Scotia Open Data Portal
+  description: Nova Scotia's Socrata portal of about 700 datasets, each with a live SODA API.
+  url: https://data.novascotia.ca/
+  type: portal
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - GeoJSON
+    - API (SODA)
+  frequency: continual
+  auth: none
+  harvest:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ns-511
+  name: 511 Nova Scotia
+  description: Live highway events, road conditions, cameras and ferry status for Nova Scotia; no public developer API is documented.
+  url: https://511.novascotia.ca/
+  type: dataset
+  publisher: Nova Scotia Public Works
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Public website; Nova Scotia does not document a developer API like other 511 systems.
+  formats:
+    - HTML
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ns-crown-land
+  name: Crown Land
+  description: Crown land parcels in Nova Scotia (the portal's most viewed dataset).
+  url: https://data.novascotia.ca/d/3nka-59nz
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 3nka-59nz
+  metadata_modified: '2026-11-05'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Lands-Forests-and-Wildlife/Crown-Land/3nka-59nz
+- id: ns-municipal-tax-rates
+  name: Municipal Property Tax Rates
+  description: Residential and commercial property tax rates for every Nova Scotia municipality by year.
+  url: https://data.novascotia.ca/d/ure8-3w7m
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: ure8-3w7m
+  metadata_modified: '2026-02-24'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Municipalities/Municipal-Property-Tax-Rates/ure8-3w7m
+- id: ns-crime-severity
+  name: Crime Statistics - Crime Severity Index
+  description: Crime Severity Index for Nova Scotia police jurisdictions.
+  url: https://data.novascotia.ca/d/w64p-5ue3
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - law
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: w64p-5ue3
+  metadata_modified: '2025-08-05'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Crime-and-Justice/Crime-Statistics-Crime-Severity-Index/w64p-5ue3
+- id: ns-awarded-tenders
+  name: Awarded Public Tenders
+  description: Public tenders awarded by Nova Scotia public sector entities, with vendor and amount.
+  url: https://data.novascotia.ca/d/m6ps-8j6u
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: m6ps-8j6u
+  metadata_modified: '2026-11-19'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Procurement-and-Contracts/Awarded-Public-Tenders/m6ps-8j6u
+- id: ns-ferry-schedules
+  name: Ferry Schedules
+  description: Schedules for provincial ferries in Nova Scotia.
+  url: https://data.novascotia.ca/d/7izn-s679
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - transport
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 7izn-s679
+  metadata_modified: '2023-09-26'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Roads-Driving-and-Transport/Ferry-Schedules/7izn-s679
+- id: ns-traffic-volumes
+  name: Traffic Volumes - Provincial Highway System
+  description: Annual average daily traffic counts on the provincial highway system.
+  url: https://data.novascotia.ca/d/8524-ec3n
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - transport
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 8524-ec3n
+  metadata_modified: '2026-06-05'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Roads-Driving-and-Transport/Traffic-Volumes-Provincial-Highway-System/8524-ec3n
+- id: ns-unclaimed-estates
+  name: Unclaimed Estate or Trust Funds Database
+  description: Unclaimed estate and trust funds held by the Public Trustee of Nova Scotia.
+  url: https://data.novascotia.ca/d/367t-nqiz
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: unknown
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/4dab5b98-b97b-7ba7-9c23-b3eaf8e8d762
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 367t-nqiz
+  metadata_modified: '2025-09-05'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Financial-Services/Unclaimed-Estate-or-Trust-Funds-Database/367t-nqiz
+- id: ns-births-deaths
+  name: NS Births and Deaths with Rates and Natural Increase
+  description: Nova Scotia births, deaths, rates and natural increase by year.
+  url: https://data.novascotia.ca/d/r794-fttm
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: r794-fttm
+  metadata_modified: '2026-02-23'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Population-and-Demographics/NS-Births-and-Deaths-with-Rates-and-Natural-Increa/r794-fttm
+- id: ns-road-network
+  name: Nova Scotia Road Network (NSRN)
+  description: 'Nova Scotia Road Network: provincial road centrelines with attributes.'
+  url: https://data.novascotia.ca/d/484g-adjn
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - transport
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 484g-adjn
+  metadata_modified: '2026-11-05'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Roads-Driving-and-Transport/Nova-Scotia-Road-Network-NSRN-/484g-adjn

@@ -1,0 +1,50 @@
+# sk-municipal — curated entries. Machine-filled fields are written by scripts/enrich.py and scripts/check_links.py.
+- id: regina-open-data
+  name: City of Regina Open Data
+  description: 'Saskatchewan''s first municipal open data program (2012): property, transit, elections, budget. The open.regina.ca catalogue address no longer resolves.'
+  url: https://www.regina.ca/city-government/open-data/
+  type: portal
+  publisher: City of Regina
+  jurisdiction:
+    level: municipal
+    region: SK
+    place: Regina
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://www.regina.ca/city-government/open-data/open-government-licence/
+  formats:
+    - CSV
+    - SHP
+    - KML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: saskatoon-open-data
+  name: City of Saskatoon Open Data
+  description: City of Saskatoon open data catalogue, including Saskatoon Transit GTFS and permit data.
+  url: https://www.saskatoon.ca/services-residents/connect-your-city/open-data
+  type: portal
+  publisher: City of Saskatoon
+  jurisdiction:
+    level: municipal
+    region: SK
+    place: Saskatoon
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - KML
+    - GTFS
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

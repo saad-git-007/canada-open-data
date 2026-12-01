@@ -1,0 +1,348 @@
+# on — curated entries. Machine-filled fields are written by scripts/enrich.py and scripts/check_links.py.
+- id: on-data-catalogue
+  name: Ontario Data Catalogue
+  description: 'Ontario''s inventory of about 3,000 records: roughly 1,150 open, the rest listed as restricted or under review, via CKAN.'
+  url: https://data.ontario.ca/
+  type: portal
+  publisher: Government of Ontario
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - government_and_politics
+  licence: on-oglo
+  formats:
+    - CKAN API
+    - CSV
+    - XLSX
+  frequency: continual
+  auth: none
+  harvest:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    fq: access_level:open
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-geohub
+  name: Ontario GeoHub (Land Information Ontario)
+  description: 'Provincial geospatial data: hydrology, roads, protected areas, wetlands and imagery.'
+  url: https://geohub.lio.gov.on.ca/
+  type: portal
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - SHP
+    - GeoJSON
+    - ESRI REST
+  frequency: continual
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://geohub.lio.gov.on.ca
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-511
+  name: Ontario 511 developer API
+  description: Live incidents, closures, construction, cameras and winter road conditions on Ontario highways.
+  url: https://511on.ca/developers/doc
+  type: api
+  publisher: Ontario Ministry of Transportation
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Free developer key; terms are presented at key registration.
+  formats:
+    - JSON
+    - XML
+  frequency: realtime
+  auth: free-key
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-ieso-reports
+  name: IESO public reports
+  description: Ontario electricity demand, prices, generator output by fuel and intertie flows, hourly and real time.
+  url: https://reports-public.ieso.ca/public/
+  type: bulk
+  publisher: Independent Electricity System Operator
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.ieso.ca/en/Terms-of-Use
+  formats:
+    - XML
+    - CSV
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-well-records
+  name: Well Records
+  name_fr: Registres de puits
+  description: 'Water well records for Ontario: location, depth, construction and geology for every reported well.'
+  url: https://data.ontario.ca/dataset/well-records
+  type: dataset
+  publisher: Environment, Conservation and Parks
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - ZIP
+    - SHP
+    - PDF
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: well-records
+  metadata_modified: '2026-08-13'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-income-tax-rates
+  name: Personal income tax rates and credits
+  name_fr: Taux et crédits d’impôt sur le revenu des particuliers
+  description: Ontario personal income tax rates, brackets and credit amounts by year.
+  url: https://data.ontario.ca/dataset/personal-income-tax-rates-and-credits
+  type: dataset
+  publisher: Finance
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: personal-income-tax-rates-and-credits
+  metadata_modified: '2025-12-12'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-incidents-closures
+  name: Incidents and closures
+  name_fr: Incidents et fermetures de route
+  description: Road incidents and closures on Ontario provincial highways.
+  url: https://data.ontario.ca/dataset/incidents-and-closures
+  type: dataset
+  publisher: Transportation
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - transport
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: incidents-and-closures
+  metadata_modified: '2025-01-08'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-baby-names-female
+  name: Ontario top baby names (female)
+  name_fr: Noms de nouveau-né les plus répandus en Ontario (Femme)
+  description: Top female baby names registered in Ontario by year since 1917 (male list published separately).
+  url: https://data.ontario.ca/dataset/ontario-top-baby-names-female
+  type: dataset
+  publisher: Government and Consumer Services
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - persons
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: ontario-top-baby-names-female
+  metadata_modified: '2026-03-03'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-school-information
+  name: School information and student demographics
+  name_fr: Renseignements sur les écoles et données démographiques sur les élèves
+  description: Every Ontario school with board, address, enrolment and student demographic and achievement indicators.
+  url: https://data.ontario.ca/dataset/school-information-and-student-demographics
+  type: dataset
+  publisher: Education
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - education_and_training
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: school-information-and-student-demographics
+  metadata_modified: '2026-11-04'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-sunshine-list
+  name: Public sector salary disclosure (sunshine list)
+  description: Ontario public sector employees paid $100,000 or more, by employer and year (the sunshine list); 1996–2018 also on the catalogue.
+  url: https://www.ontario.ca/page/public-sector-salary-disclosure
+  type: dataset
+  publisher: Government of Ontario
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - government_and_politics
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-serviceontario-wait-times
+  name: ServiceOntario wait times (in-person)
+  name_fr: Temps d’attente à ServiceOntario (en personne)
+  description: Wait times at ServiceOntario in-person centres.
+  url: https://data.ontario.ca/dataset/serviceontario-wait-times-in-person
+  type: dataset
+  publisher: Government and Consumer Services
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - government_and_politics
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P3M
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/809e4442-983a-4943-a2a0-382ba39c227a
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: serviceontario-wait-times-in-person
+  metadata_modified: '2022-07-27'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-death-registrations
+  name: Death registrations in Ontario (by location)
+  name_fr: Enregistrement des décès en Ontario (par lieu)
+  description: Death registrations in Ontario by place of death and year.
+  url: https://data.ontario.ca/dataset/death-registrations-in-ontario-by-location
+  type: dataset
+  publisher: Government and Consumer Services
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P3M
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/f2d9985b-7195-4a12-8f6c-4efc9adca8d1
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: death-registrations-in-ontario-by-location
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-marriage-officiants
+  name: Registered marriage officiants
+  name_fr: Célébrants de mariage autorisés
+  description: Registered marriage officiants in Ontario (the catalogue's most viewed record).
+  url: https://data.ontario.ca/dataset/registered-marriage-officiants
+  type: dataset
+  publisher: Government and Consumer Services
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLS
+  frequency: P1W
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/38ddc983-1bf0-4bee-ad18-07dac8cfe884
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: registered-marriage-officiants
+  metadata_modified: '2026-11-27'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

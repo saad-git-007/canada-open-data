@@ -1,0 +1,671 @@
+# on-municipal — curated entries. Machine-filled fields are written by scripts/enrich.py and scripts/check_links.py.
+- id: toronto-open-data
+  name: City of Toronto Open Data
+  description: City of Toronto catalogue of about 550 datasets with a CKAN API and data-quality scores.
+  url: https://open.toronto.ca/
+  type: portal
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CKAN API
+    - CSV
+    - JSON
+    - GeoJSON
+  frequency: continual
+  auth: none
+  harvest:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-building-permits
+  name: Building Permits - Active Permits
+  description: Active building permits in Toronto with work type, value and address.
+  url: https://open.toronto.ca/dataset/building-permits-active-permits/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: building-permits-active-permits
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-ttc-gtfs
+  name: TTC Routes and Schedules
+  description: TTC routes, stops and schedules in GTFS.
+  url: https://open.toronto.ca/dataset/ttc-routes-and-schedules/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - ZIP
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: ttc-routes-and-schedules
+  metadata_modified: '2026-11-05'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-311-requests
+  name: 311 Service Requests - Customer Initiated
+  description: Customer-initiated 311 service requests by type, ward and status.
+  url: https://open.toronto.ca/dataset/311-service-requests-customer-initiated/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - ZIP
+    - XLSX
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 311-service-requests-customer-initiated
+  metadata_modified: '2026-11-09'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-neighbourhood-profiles
+  name: Neighbourhood Profiles
+  description: Census-based demographic profiles for Toronto's 158 neighbourhoods.
+  url: https://open.toronto.ca/dataset/neighbourhood-profiles/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+    - CSV
+    - XML
+    - JSON
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: neighbourhood-profiles
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-bike-share
+  name: Bike Share Toronto Ridership Data
+  description: Trip-level ridership data for Bike Share Toronto.
+  url: https://open.toronto.ca/dataset/bike-share-toronto-ridership-data/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+    - ZIP
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: bike-share-toronto-ridership-data
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-dinesafe
+  name: Dinesafe™
+  description: DineSafe food premises inspections with infractions and outcomes.
+  url: https://open.toronto.ca/dataset/dinesafe/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XML
+    - JSON
+    - ZIP
+    - CSV
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: dinesafe
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-shelter-occupancy
+  name: Daily Shelter & Overnight Service Occupancy & Capacity
+  description: Daily occupancy and capacity of Toronto shelters and overnight services.
+  url: https://open.toronto.ca/dataset/daily-shelter-overnight-service-occupancy-capacity/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: daily-shelter-overnight-service-occupancy-capacity
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-address-points
+  name: Address Points (Municipal) - Toronto One Address Repository
+  description: Toronto's authoritative address points with coordinates.
+  url: https://open.toronto.ca/dataset/address-points-municipal-toronto-one-address-repository/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - information_and_communications
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+    - TXT
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: address-points-municipal-toronto-one-address-repository
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-police-open-data
+  name: Toronto Police Service Public Safety Data Portal
+  description: Major crime indicators, shootings, traffic collisions and calls for service at neighbourhood level.
+  url: https://data.tps.ca/
+  type: portal
+  publisher: Toronto Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - law
+  licence: municipal-ogl
+  licence_url: https://data.tps.ca/pages/licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P3M
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://data.tps.ca
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-open-data
+  name: Open Ottawa
+  description: 'City of Ottawa ArcGIS Hub of about 300 datasets: 311, permits, transit, elections, parks.'
+  url: https://open.ottawa.ca/
+  type: portal
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/open-transparent-and-accountable-government/open-data
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://open.ottawa.ca
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: oc-transpo-developers
+  name: OC Transpo developer resources
+  description: GTFS schedules and real-time GTFS feeds for Ottawa buses and O-Train.
+  url: https://www.octranspo.com/en/plan-your-trip/travel-tools/developers/
+  type: api
+  publisher: OC Transpo
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - transport
+  licence: terms-of-use
+  licence_url: https://www.octranspo.com/en/plan-your-trip/travel-tools/developers/
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: realtime
+  auth: free-key
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: metrolinx-go-gtfs
+  name: GO Transit and UP Express GTFS
+  description: GO Transit and UP Express schedules plus a real-time API for trains and buses.
+  url: https://www.gotransit.com/en/partner-with-us/software-developers
+  type: api
+  publisher: Metrolinx
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Greater Toronto and Hamilton Area
+  subjects:
+    - transport
+  licence: terms-of-use
+  licence_url: https://www.gotransit.com/en/partner-with-us/software-developers
+  formats:
+    - GTFS
+    - GTFS-RT
+    - JSON
+  frequency: realtime
+  auth: free-key
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: mississauga-open-data
+  name: Mississauga Open Data
+  description: City of Mississauga hub of about 240 datasets including MiWay transit GTFS.
+  url: https://data.mississauga.ca/
+  type: portal
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - GTFS
+  frequency: continual
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://data.mississauga.ca
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: brampton-geohub
+  name: Brampton GeoHub
+  description: City of Brampton open data hub with planning, transit and recreation layers.
+  url: https://geohub.brampton.ca/
+  type: portal
+  publisher: City of Brampton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Brampton
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: hamilton-open-data
+  name: Open Hamilton
+  description: City of Hamilton open data hub covering property, transit, parks and public works.
+  url: https://open.hamilton.ca/
+  type: portal
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: london-open-data
+  name: London Open Data
+  description: City of London (Ontario) hub of about 130 datasets.
+  url: https://opendata.london.ca/
+  type: portal
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://opendata.london.ca
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: waterloo-region-open-data
+  name: Region of Waterloo Open Data
+  description: Regional data for Kitchener, Waterloo and Cambridge, including Grand River Transit GTFS.
+  url: https://rowopendata-rmw.opendata.arcgis.com/
+  type: portal
+  publisher: Region of Waterloo
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Region of Waterloo
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - GTFS
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: kitchener-open-data
+  name: Kitchener Open Data
+  description: City of Kitchener open data hub with property, parks and infrastructure layers.
+  url: https://open-kitchenergis.opendata.arcgis.com/
+  type: portal
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: guelph-open-data
+  name: Guelph Open Data
+  description: City of Guelph open data and maps hub.
+  url: https://explore.guelph.ca/
+  type: portal
+  publisher: City of Guelph
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Guelph
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: york-region-open-data
+  name: York Region Open Data
+  description: 'York Region open data: roads, transit, water, planning and community services.'
+  url: https://insights-york.opendata.arcgis.com/
+  type: portal
+  publisher: Regional Municipality of York
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: durham-open-data
+  name: Durham Region Open Data
+  description: Durham Region open data hub with regional infrastructure and planning data.
+  url: https://opendata.durham.ca/
+  type: portal
+  publisher: Regional Municipality of Durham
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Durham Region
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: peel-open-data
+  name: Peel Region Open Data
+  description: Peel Region open data hub covering health, housing, waste and planning.
+  url: https://data.peelregion.ca/
+  type: portal
+  publisher: Regional Municipality of Peel
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Peel Region
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: oakville-open-data
+  name: Explore Oakville
+  description: Town of Oakville open data hub.
+  url: https://portal-exploreoakville.opendata.arcgis.com/
+  type: portal
+  publisher: Town of Oakville
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Oakville
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: burlington-open-data
+  name: Burlington Open Data
+  description: City of Burlington open data hub.
+  url: https://navburl-burlington.opendata.arcgis.com/
+  type: portal
+  publisher: City of Burlington
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Burlington
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

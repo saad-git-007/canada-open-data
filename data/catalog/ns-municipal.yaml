@@ -1,0 +1,30 @@
+# ns-municipal — curated entries. Machine-filled fields are written by scripts/enrich.py and scripts/check_links.py.
+- id: halifax-open-data
+  name: Halifax Open Data
+  description: 'Halifax Regional Municipality hub: civic addresses, crime, transit GTFS, trees and more.'
+  url: https://data-hrm.hub.arcgis.com/
+  type: portal
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - GTFS
+  frequency: continual
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://data-hrm.hub.arcgis.com
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

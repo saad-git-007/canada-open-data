@@ -1,0 +1,73 @@
+# nt — curated entries. Machine-filled fields are written by scripts/enrich.py and scripts/check_links.py.
+- id: nt-open-data
+  name: GNWT Open Data Portal
+  description: Northwest Territories catalogue of territorial government datasets, with a CKAN API.
+  url: https://opendata.gov.nt.ca/
+  type: portal
+  publisher: Government of the Northwest Territories
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - government_and_politics
+  licence: nwt-tno
+  formats:
+    - CKAN API
+    - CSV
+    - XLSX
+  frequency: continual
+  auth: none
+  harvest:
+    platform: ckan
+    endpoint: https://opendata.gov.nt.ca/api/3/action
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nt-bureau-statistics
+  name: NWT Bureau of Statistics
+  description: Population, labour, prices, health and community statistics for the Northwest Territories.
+  url: https://www.statsnwt.ca/
+  type: portal
+  publisher: Government of the Northwest Territories
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - society_and_culture
+  licence: nwt-tno
+  formats:
+    - XLSX
+    - CSV
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 504
+    via: manual
+- id: nt-geomatics
+  name: NWT Centre for Geomatics
+  description: 'Territorial spatial data and imagery: base maps, permafrost, fire history and land administration.'
+  url: https://www.geomatics.gov.nt.ca/
+  type: portal
+  publisher: Government of the Northwest Territories
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - nature_and_environment
+  licence: nwt-tno
+  formats:
+    - SHP
+    - WMS
+    - GeoTIFF
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://www.geomatics.gov.nt.ca/en

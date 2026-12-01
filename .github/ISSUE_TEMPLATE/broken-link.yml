@@ -1,0 +1,11 @@
+name: Report a broken or moved link
+description: An entry points to a page that no longer works
+labels: [broken-link]
+body:
+  - type: input
+    id: entry
+    attributes: {label: Entry id or name}
+    validations: {required: true}
+  - type: input
+    id: new
+    attributes: {label: New URL (if you know it)}

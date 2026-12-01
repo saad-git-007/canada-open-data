@@ -1,0 +1,1323 @@
+{
+ "generated": "2026-12-01",
+ "portals": [
+  {
+   "id": "calgary-open-data",
+   "name": "Open Calgary",
+   "region": "AB",
+   "level": "municipal",
+   "platform": "socrata",
+   "api": "https://data.calgary.ca",
+   "filter": "",
+   "featured": 7,
+   "datasets": 414,
+   "publishers": null
+  },
+  {
+   "id": "edmonton-open-data",
+   "name": "Edmonton Open Data Portal",
+   "region": "AB",
+   "level": "municipal",
+   "platform": "socrata",
+   "api": "https://data.edmonton.ca",
+   "filter": "",
+   "featured": 7,
+   "datasets": 1426,
+   "publishers": null
+  },
+  {
+   "id": "ab-open-government-portal",
+   "name": "Alberta Open Government Portal",
+   "region": "AB",
+   "level": "provincial",
+   "platform": "ckan",
+   "api": "https://open.alberta.ca/api/3/action",
+   "filter": "type:opendata",
+   "featured": 5,
+   "datasets": 3021,
+   "publishers": 51
+  },
+  {
+   "id": "vancouver-open-data",
+   "name": "City of Vancouver Open Data Portal",
+   "region": "BC",
+   "level": "municipal",
+   "platform": "opendatasoft",
+   "api": "https://opendata.vancouver.ca",
+   "filter": "",
+   "featured": 7,
+   "datasets": 200,
+   "publishers": 2
+  },
+  {
+   "id": "bc-data-catalogue",
+   "name": "BC Data Catalogue",
+   "region": "BC",
+   "level": "provincial",
+   "platform": "ckan",
+   "api": "https://catalogue.data.gov.bc.ca/api/3/action",
+   "filter": "",
+   "featured": 9,
+   "datasets": 3373,
+   "publishers": 164
+  },
+  {
+   "id": "open-government-portal",
+   "name": "Open Government Portal (open.canada.ca)",
+   "region": "CA",
+   "level": "federal",
+   "platform": "ckan",
+   "api": "https://open.canada.ca/data/api/action",
+   "filter": "",
+   "featured": 109,
+   "datasets": 48379,
+   "publishers": 133
+  },
+  {
+   "id": "winnipeg-open-data",
+   "name": "Winnipeg Open Data",
+   "region": "MB",
+   "level": "municipal",
+   "platform": "socrata",
+   "api": "https://data.winnipeg.ca",
+   "filter": "",
+   "featured": 6,
+   "datasets": 237,
+   "publishers": null
+  },
+  {
+   "id": "mb-geoportal",
+   "name": "Manitoba GeoPortal",
+   "region": "MB",
+   "level": "provincial",
+   "platform": "arcgis-hub",
+   "api": "https://geoportal.gov.mb.ca",
+   "filter": "",
+   "featured": 0,
+   "datasets": 122,
+   "publishers": 26
+  },
+  {
+   "id": "moncton-open-data",
+   "name": "Moncton Open Data",
+   "region": "NB",
+   "level": "municipal",
+   "platform": "arcgis-hub",
+   "api": "https://open.moncton.ca",
+   "filter": "",
+   "featured": 0,
+   "datasets": 56,
+   "publishers": 1
+  },
+  {
+   "id": "saint-john-open-data",
+   "name": "Saint John Open Data",
+   "region": "NB",
+   "level": "municipal",
+   "platform": "arcgis-hub",
+   "api": "https://catalogue-saintjohn.opendata.arcgis.com",
+   "filter": "",
+   "featured": 0,
+   "datasets": 231,
+   "publishers": 1
+  },
+  {
+   "id": "halifax-open-data",
+   "name": "Halifax Open Data",
+   "region": "NS",
+   "level": "municipal",
+   "platform": "arcgis-hub",
+   "api": "https://data-hrm.hub.arcgis.com",
+   "filter": "",
+   "featured": 0,
+   "datasets": 248,
+   "publishers": 2
+  },
+  {
+   "id": "ns-open-data",
+   "name": "Nova Scotia Open Data Portal",
+   "region": "NS",
+   "level": "provincial",
+   "platform": "socrata",
+   "api": "https://data.novascotia.ca",
+   "filter": "",
+   "featured": 9,
+   "datasets": 712,
+   "publishers": null
+  },
+  {
+   "id": "nt-open-data",
+   "name": "GNWT Open Data Portal",
+   "region": "NT",
+   "level": "territorial",
+   "platform": "ckan",
+   "api": "https://opendata.gov.nt.ca/api/3/action",
+   "filter": "",
+   "featured": 0,
+   "datasets": 341,
+   "publishers": 10
+  },
+  {
+   "id": "toronto-open-data",
+   "name": "City of Toronto Open Data",
+   "region": "ON",
+   "level": "municipal",
+   "platform": "ckan",
+   "api": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action",
+   "filter": "",
+   "featured": 8,
+   "datasets": 557,
+   "publishers": 1
+  },
+  {
+   "id": "toronto-police-open-data",
+   "name": "Toronto Police Service Public Safety Data Portal",
+   "region": "ON",
+   "level": "municipal",
+   "platform": "arcgis-hub",
+   "api": "https://data.tps.ca",
+   "filter": "",
+   "featured": 0,
+   "datasets": 71,
+   "publishers": 1
+  },
+  {
+   "id": "ottawa-open-data",
+   "name": "Open Ottawa",
+   "region": "ON",
+   "level": "municipal",
+   "platform": "arcgis-hub",
+   "api": "https://open.ottawa.ca",
+   "filter": "",
+   "featured": 0,
+   "datasets": 302,
+   "publishers": 1
+  },
+  {
+   "id": "mississauga-open-data",
+   "name": "Mississauga Open Data",
+   "region": "ON",
+   "level": "municipal",
+   "platform": "arcgis-hub",
+   "api": "https://data.mississauga.ca",
+   "filter": "",
+   "featured": 0,
+   "datasets": 241,
+   "publishers": 1
+  },
+  {
+   "id": "london-open-data",
+   "name": "London Open Data",
+   "region": "ON",
+   "level": "municipal",
+   "platform": "arcgis-hub",
+   "api": "https://opendata.london.ca",
+   "filter": "",
+   "featured": 0,
+   "datasets": 131,
+   "publishers": 2
+  },
+  {
+   "id": "on-data-catalogue",
+   "name": "Ontario Data Catalogue",
+   "region": "ON",
+   "level": "provincial",
+   "platform": "ckan",
+   "api": "https://data.ontario.ca/api/3/action",
+   "filter": "access_level:open",
+   "featured": 8,
+   "datasets": 1148,
+   "publishers": 28
+  },
+  {
+   "id": "on-geohub",
+   "name": "Ontario GeoHub (Land Information Ontario)",
+   "region": "ON",
+   "level": "provincial",
+   "platform": "arcgis-hub",
+   "api": "https://geohub.lio.gov.on.ca",
+   "filter": "",
+   "featured": 0,
+   "datasets": 246,
+   "publishers": 17
+  },
+  {
+   "id": "montreal-open-data",
+   "name": "Portail données ouvertes de Montréal",
+   "region": "QC",
+   "level": "municipal",
+   "platform": "ckan",
+   "api": "https://donnees.montreal.ca/api/3/action",
+   "filter": "",
+   "featured": 6,
+   "datasets": 405,
+   "publishers": null
+  },
+  {
+   "id": "qc-donnees-quebec",
+   "name": "Données Québec",
+   "region": "QC",
+   "level": "provincial",
+   "platform": "ckan",
+   "api": "https://www.donneesquebec.ca/recherche/api/3/action",
+   "filter": "",
+   "featured": 10,
+   "datasets": 1621,
+   "publishers": 121
+  },
+  {
+   "id": "qc-hydro-quebec",
+   "name": "Hydro-Québec open data",
+   "region": "QC",
+   "level": "public-institution",
+   "platform": "opendatasoft",
+   "api": "https://donnees.hydroquebec.com",
+   "filter": "",
+   "featured": 0,
+   "datasets": 26,
+   "publishers": 1
+  },
+  {
+   "id": "sk-geohub",
+   "name": "Saskatchewan GeoHub",
+   "region": "SK",
+   "level": "provincial",
+   "platform": "arcgis-hub",
+   "api": "https://geohub.saskatchewan.ca",
+   "filter": "",
+   "featured": 0,
+   "datasets": 128,
+   "publishers": 6
+  }
+ ],
+ "errors": [],
+ "ogp_jurisdictions": {
+  "provincial": 11762,
+  "municipal": 286,
+  "federal": 36331
+ },
+ "ogp_top_publishers": [
+  {
+   "org": "Statistics Canada",
+   "records": 10273,
+   "catalog_entries": 24
+  },
+  {
+   "org": "Natural Resources Canada",
+   "records": 10257,
+   "catalog_entries": 18
+  },
+  {
+   "org": "Health Canada",
+   "records": 2987,
+   "catalog_entries": 6
+  },
+  {
+   "org": "Government of Yukon",
+   "records": 2965,
+   "catalog_entries": 3
+  },
+  {
+   "org": "Government of Alberta",
+   "records": 2901,
+   "catalog_entries": 3
+  },
+  {
+   "org": "Global Affairs Canada",
+   "records": 2316,
+   "catalog_entries": 0
+  },
+  {
+   "org": "Government of British Columbia",
+   "records": 1685,
+   "catalog_entries": 5
+  },
+  {
+   "org": "Government and Municipalities of Québec",
+   "records": 1529,
+   "catalog_entries": 0
+  },
+  {
+   "org": "Environment and Climate Change Canada",
+   "records": 1224,
+   "catalog_entries": 11
+  },
+  {
+   "org": "Government of Ontario",
+   "records": 993,
+   "catalog_entries": 2
+  },
+  {
+   "org": "Fisheries and Oceans Canada",
+   "records": 938,
+   "catalog_entries": 6
+  },
+  {
+   "org": "Public Health Agency of Canada",
+   "records": 761,
+   "catalog_entries": 1
+  },
+  {
+   "org": "Government of Nova Scotia",
+   "records": 751,
+   "catalog_entries": 10
+  },
+  {
+   "org": "Parks Canada",
+   "records": 599,
+   "catalog_entries": 0
+  },
+  {
+   "org": "Department of Justice Canada",
+   "records": 551,
+   "catalog_entries": 2
+  },
+  {
+   "org": "Transportation Safety Board of Canada",
+   "records": 451,
+   "catalog_entries": 1
+  },
+  {
+   "org": "Government of Saskatchewan",
+   "records": 413,
+   "catalog_entries": 2
+  },
+  {
+   "org": "Agriculture and Agri-Food Canada",
+   "records": 401,
+   "catalog_entries": 1
+  },
+  {
+   "org": "Office of the Auditor General of Canada",
+   "records": 382,
+   "catalog_entries": 0
+  },
+  {
+   "org": "Canada Revenue Agency",
+   "records": 349,
+   "catalog_entries": 2
+  },
+  {
+   "org": "Communications Security Establishment Canada",
+   "records": 341,
+   "catalog_entries": 0
+  },
+  {
+   "org": "Treasury Board of Canada Secretariat",
+   "records": 316,
+   "catalog_entries": 9
+  },
+  {
+   "org": "Canadian Food Inspection Agency",
+   "records": 292,
+   "catalog_entries": 0
+  },
+  {
+   "org": "Correctional Service of Canada",
+   "records": 285,
+   "catalog_entries": 0
+  },
+  {
+   "org": "Employment and Social Development Canada",
+   "records": 269,
+   "catalog_entries": 9
+  },
+  {
+   "org": "Government of Manitoba",
+   "records": 264,
+   "catalog_entries": 2
+  },
+  {
+   "org": "Public Services and Procurement Canada",
+   "records": 242,
+   "catalog_entries": 1
+  },
+  {
+   "org": "Government of New Brunswick",
+   "records": 234,
+   "catalog_entries": 4
+  },
+  {
+   "org": "Canadian Nuclear Safety Commission",
+   "records": 204,
+   "catalog_entries": 0
+  },
+  {
+   "org": "National Defence",
+   "records": 176,
+   "catalog_entries": 1
+  },
+  {
+   "org": "Government of Northwest Territories",
+   "records": 168,
+   "catalog_entries": 0
+  },
+  {
+   "org": "Canadian Heritage",
+   "records": 137,
+   "catalog_entries": 1
+  },
+  {
+   "org": "Public Service Commission of Canada",
+   "records": 134,
+   "catalog_entries": 0
+  },
+  {
+   "org": "Canadian Space Agency",
+   "records": 134,
+   "catalog_entries": 1
+  },
+  {
+   "org": "Impact Assessment Agency of Canada",
+   "records": 132,
+   "catalog_entries": 0
+  },
+  {
+   "org": "Veterans Affairs Canada",
+   "records": 126,
+   "catalog_entries": 0
+  },
+  {
+   "org": "Shared Services Canada",
+   "records": 117,
+   "catalog_entries": 1
+  },
+  {
+   "org": "Department of Finance Canada",
+   "records": 109,
+   "catalog_entries": 2
+  },
+  {
+   "org": "Royal Canadian Mounted Police",
+   "records": 104,
+   "catalog_entries": 0
+  },
+  {
+   "org": "Innovation, Science and Economic Development Canada",
+   "records": 98,
+   "catalog_entries": 0
+  }
+ ],
+ "ogp_top_downloads": {
+  "months": [
+   "2025-12",
+   "2026-01",
+   "2026-02",
+   "2026-03",
+   "2026-04",
+   "2026-05",
+   "2026-06",
+   "2026-07",
+   "2026-08",
+   "2026-09",
+   "2026-10",
+   "2026-11"
+  ],
+  "datasets": [
+   {
+    "rank": 1,
+    "id": "90fed587-1364-4f33-a9ee-208181dc0b97",
+    "title": "Temporary Foreign Worker Program (TFWP): Positive Labour Market Impact Assessment (LMIA) Employers List",
+    "downloads": 68989,
+    "entry": "ogp-lmia-positive",
+    "excluded": null
+   },
+   {
+    "rank": 2,
+    "id": "dfa4daf1-669e-4514-82cd-982f27707ed0",
+    "title": "Old Age Security (OAS) - Table of Benefit Amounts by marital status and income level",
+    "downloads": 43926,
+    "entry": "ogp-oas-benefit-amounts",
+    "excluded": null
+   },
+   {
+    "rank": 3,
+    "id": "f7e5498e-0ad8-4417-85c9-9b8aff9b9eda",
+    "title": "Permanent Residents – Monthly IRCC Updates",
+    "downloads": 18091,
+    "entry": "ogp-permanent-residents",
+    "excluded": null
+   },
+   {
+    "rank": 4,
+    "id": "b27ec3ef-7338-4e76-a6fd-128339a92df5",
+    "title": "Who we regulate",
+    "downloads": 14884,
+    "entry": "ogp-osfi-regulated",
+    "excluded": null
+   },
+   {
+    "rank": 5,
+    "id": "90115b00-f9b8-49e8-afa3-b4cff8facaee",
+    "title": "Temporary Residents: Study Permit Holders – Monthly IRCC Updates",
+    "downloads": 11784,
+    "entry": "ogp-study-permits",
+    "excluded": null
+   },
+   {
+    "rank": 6,
+    "id": "360024f2-17e9-4558-bfc1-3616485d65b9",
+    "title": "Temporary Residents: Temporary Foreign Worker Program (TFWP) and International Mobility Program (IMP) Work Permit Holders – Monthly IRCC Updates",
+    "downloads": 9324,
+    "entry": "ogp-work-permits",
+    "excluded": null
+   },
+   {
+    "rank": 7,
+    "id": "791de1ec-7fc8-48f1-a4e4-8bbaebc67080",
+    "title": "Single Window Initiative, Integrated Import Declaration (IID) - Regulated Commodities - Data Element Matching Criteria Table",
+    "downloads": 7968,
+    "entry": "ogp-cbsa-iid-commodities",
+    "excluded": null
+   },
+   {
+    "rank": 8,
+    "id": "6abd20d4-7a1c-4b38-baa2-9525d0bb2fd2",
+    "title": "CanadaBuys tender notices",
+    "downloads": 7732,
+    "entry": "ogp-canadabuys-tenders",
+    "excluded": null
+   },
+   {
+    "rank": 9,
+    "id": "e8a3fc19-6016-4c90-a5c0-eb35233d708e",
+    "title": "CRF Detailed Schedules of Payments - Employees with a gross salary of $75,000 or more",
+    "downloads": 7624,
+    "entry": "bc-crf-salaries",
+    "excluded": null
+   },
+   {
+    "rank": 10,
+    "id": "f5c8a5a0-354d-455a-99ab-8276aa38032e",
+    "title": "Standing Offers and Supply Arrangements",
+    "downloads": 7509,
+    "entry": "ogp-standing-offers",
+    "excluded": null
+   },
+   {
+    "rank": 11,
+    "id": "adad580f-76b0-4502-bd05-20c125de9116",
+    "title": "Wages",
+    "downloads": 6879,
+    "entry": "ogp-jobbank-wages",
+    "excluded": null
+   },
+   {
+    "rank": 12,
+    "id": "ceb1ab5a-7d7c-4491-a2f7-560c47c4e22f",
+    "title": "Historical and current Canadian Armed Forces  pay scale adjustments for Regular Force and Class C Non-Commissioned Members (NCMs)",
+    "downloads": 6603,
+    "entry": "ogp-caf-pay",
+    "excluded": null
+   },
+   {
+    "rank": 13,
+    "id": "dc343c43-a592-4a27-8ee7-c77df56afb34",
+    "title": "Pipeline Throughput and Capacity Data",
+    "downloads": 6349,
+    "entry": "ogp-pipeline-throughput",
+    "excluded": null
+   },
+   {
+    "rank": 14,
+    "id": "91ed76b4-a1a2-4f87-9c4c-59cd64f7a9de",
+    "title": "Banks",
+    "downloads": 6064,
+    "entry": null,
+    "excluded": "Subset of OSFI 'Who we regulate' (ogp-osfi-regulated)"
+   },
+   {
+    "rank": 15,
+    "id": "957782bf-847c-4644-a757-e383c0057995",
+    "title": "High Resolution Digital Elevation Model (HRDEM) - CanElevation Series",
+    "downloads": 5599,
+    "entry": "ogp-hrdem",
+    "excluded": null
+   },
+   {
+    "rank": 16,
+    "id": "9b34e712-513f-44e9-babf-9df4f7256550",
+    "title": "Operational Processing – Monthly IRCC Updates",
+    "downloads": 5548,
+    "entry": "ogp-ircc-processing",
+    "excluded": null
+   },
+   {
+    "rank": 17,
+    "id": "1b6139bd-ed7e-4043-bc28-ff00e10f3109",
+    "title": "Canadian Nutrient File, 2026",
+    "downloads": 4771,
+    "entry": "ogp-nutrient-file",
+    "excluded": null
+   },
+   {
+    "rank": 18,
+    "id": "98f1a129-f628-4ce4-b24d-6f16bf24dd64",
+    "title": "Fuel consumption ratings",
+    "downloads": 4237,
+    "entry": "ogp-fuel-consumption",
+    "excluded": null
+   },
+   {
+    "rank": 19,
+    "id": "b6cbcf4d-f763-4924-a2fb-8cc4a06e3de4",
+    "title": "Asylum Claimants – Monthly IRCC Updates",
+    "downloads": 4133,
+    "entry": "ogp-asylum-claimants",
+    "excluded": null
+   },
+   {
+    "rank": 20,
+    "id": "c7413d9f-112e-4a26-bbd1-ae2711856629",
+    "title": "MSP Blue Book",
+    "downloads": 3495,
+    "entry": "bc-msp-blue-book",
+    "excluded": null
+   },
+   {
+    "rank": 21,
+    "id": "f82f66f2-a22b-4511-bccf-e1d74db39ae5",
+    "title": "Temporary Foreign Worker Program (TFWP): Negative Labour Market Impact Assessment (LMIA) Employers List",
+    "downloads": 3362,
+    "entry": "ogp-lmia-negative",
+    "excluded": null
+   },
+   {
+    "rank": 22,
+    "id": "a883eb14-0c0e-45c4-b8c4-b54c4a819edb",
+    "title": "Provinces/Territories, Cartographic Boundary File - 2016 Census",
+    "downloads": 3321,
+    "entry": null,
+    "excluded": "2016 Census boundaries; superseded by the 2021 boundary files (census-2021-boundary-files)"
+   },
+   {
+    "rank": 23,
+    "id": "c1b0f627-8c29-427c-ab73-33968ad9176e",
+    "title": "NSERC's Awards Data",
+    "downloads": 3317,
+    "entry": "ogp-nserc-awards",
+    "excluded": null
+   },
+   {
+    "rank": 24,
+    "id": "8c387c19-9411-c58c-89d3-9e222ea3f50a",
+    "title": "2025 - Employee Salaries",
+    "downloads": 3204,
+    "entry": "nb-employee-salaries-2025",
+    "excluded": null
+   },
+   {
+    "rank": 25,
+    "id": "b6567c5c-8339-4055-99fa-63f92114d9e4",
+    "title": "First Nations Location",
+    "downloads": 3128,
+    "entry": "ogp-first-nations-location",
+    "excluded": null
+   },
+   {
+    "rank": 26,
+    "id": "e8745429-21e7-4a73-b3f5-90a779b78d1e",
+    "title": "Temporary Foreign Worker Program Labour Market Impact Assessment Statistics 2024Q1-2025Q2",
+    "downloads": 3120,
+    "entry": null,
+    "excluded": "Period subset of LMIA statistics 2018-2025 (ogp-lmia-statistics)"
+   },
+   {
+    "rank": 27,
+    "id": "1358284b-26e7-4c69-abd8-398d3da2c270",
+    "title": "Life insurance companies",
+    "downloads": 3078,
+    "entry": null,
+    "excluded": "Subset of OSFI 'Who we regulate' (ogp-osfi-regulated)"
+   },
+   {
+    "rank": 28,
+    "id": "4c6c515f-7c44-4bb6-ab56-c5f79f75f705",
+    "title": "Property and casualty companies",
+    "downloads": 3052,
+    "entry": null,
+    "excluded": "Subset of OSFI 'Who we regulate' (ogp-osfi-regulated)"
+   },
+   {
+    "rank": 29,
+    "id": "4fe645a1-ffcd-40c1-9385-2c771be956a4",
+    "title": "CanadaBuys contract history",
+    "downloads": 2977,
+    "entry": "ogp-canadabuys-contract-history",
+    "excluded": null
+   },
+   {
+    "rank": 30,
+    "id": "3d282116-e556-400c-9306-ca1a3cada77f",
+    "title": "National Road Network - NRN - GeoBase Series",
+    "downloads": 2889,
+    "entry": "ogp-national-road-network",
+    "excluded": null
+   },
+   {
+    "rank": 31,
+    "id": "80c00cdb-1358-415c-bb8b-0de7f12675b8",
+    "title": "2024 List of charities",
+    "downloads": 2703,
+    "entry": null,
+    "excluded": "Superseded edition (2024); the 2025 List of charities is listed"
+   },
+   {
+    "rank": 32,
+    "id": "4dab5b98-b97b-7ba7-9c23-b3eaf8e8d762",
+    "title": "Unclaimed Estate or Trust Funds Database",
+    "downloads": 2678,
+    "entry": "ns-unclaimed-estates",
+    "excluded": null
+   },
+   {
+    "rank": 33,
+    "id": "094c9b54-a1ca-4aad-935e-2541e5a23b3f",
+    "title": "Public disclosure of salary and severance",
+    "downloads": 2658,
+    "entry": "ab-salary-disclosure",
+    "excluded": null
+   },
+   {
+    "rank": 34,
+    "id": "06d31e10-a2a8-4d53-9ff3-567714a0a9f3",
+    "title": "Canadian Charter of Rights and Freedoms in various languages",
+    "downloads": 2499,
+    "entry": "ogp-charter-languages",
+    "excluded": null
+   },
+   {
+    "rank": 35,
+    "id": "742b4dcb-b834-46c9-93b7-6878bb0ae295",
+    "title": "Historical and current Canadian Armed Forces pay scales for Regular Force and Class C Officers",
+    "downloads": 2466,
+    "entry": null,
+    "excluded": "Variant of Canadian Armed Forces pay scales (ogp-caf-pay)"
+   },
+   {
+    "rank": 36,
+    "id": "05b3abd0-e70f-4b3b-a9c5-acc436bd15b6",
+    "title": "2023 List of charities",
+    "downloads": 2460,
+    "entry": null,
+    "excluded": "Superseded edition (2023); the 2025 List of charities is listed"
+   },
+   {
+    "rank": 37,
+    "id": "2909a648-5753-4924-878a-b069392d9cde",
+    "title": "Canadian International Merchandise Trade Web Application (CIMT), 2023 - 2025",
+    "downloads": 2458,
+    "entry": "ogp-cimt",
+    "excluded": null
+   },
+   {
+    "rank": 38,
+    "id": "fcbc0200-79ba-4fa4-94a6-00e32facea6b",
+    "title": "Government of Canada AI Register (Minimum Viable Product)",
+    "downloads": 2334,
+    "entry": "ogp-ai-register",
+    "excluded": null
+   },
+   {
+    "rank": 39,
+    "id": "ea639e28-c0fc-48bf-b5dd-b8899bd43072",
+    "title": "Job Postings Advertised on Canada's National Job Bank Website",
+    "downloads": 2333,
+    "entry": "ogp-jobbank-postings",
+    "excluded": null
+   },
+   {
+    "rank": 40,
+    "id": "809e4442-983a-4943-a2a0-382ba39c227a",
+    "title": "ServiceOntario wait times (in-person)",
+    "downloads": 2279,
+    "entry": "on-serviceontario-wait-times",
+    "excluded": null
+   },
+   {
+    "rank": 41,
+    "id": "10ce43bd-fb58-4969-806b-4bffebc87bec",
+    "title": "Occupational and Skills Information System (OaSIS) - 2025 Version 1.0",
+    "downloads": 2273,
+    "entry": "ogp-oasis",
+    "excluded": null
+   },
+   {
+    "rank": 42,
+    "id": "7f5b2c8f-f3e8-47b2-a5b6-0f736f3613eb",
+    "title": "City rate limits for accommodation of federal public servants",
+    "downloads": 2257,
+    "entry": "ogp-travel-rate-limits",
+    "excluded": null
+   },
+   {
+    "rank": 43,
+    "id": "593e9165-c6ce-4f9b-b519-03d315f92cd4",
+    "title": "Express Entry-Invited Candidates – Monthly IRCC Updates",
+    "downloads": 2146,
+    "entry": "ogp-express-entry-invitations",
+    "excluded": null
+   },
+   {
+    "rank": 44,
+    "id": "a1acb126-9ce8-40a9-b889-5da2b1dd20cb",
+    "title": "CanadaBuys award notices",
+    "downloads": 2126,
+    "entry": "ogp-canadabuys-awards",
+    "excluded": null
+   },
+   {
+    "rank": 45,
+    "id": "ee1580ab-a23d-4f86-a09b-79763677eb47",
+    "title": "2020 Land Cover of Canada",
+    "downloads": 2113,
+    "entry": "ogp-land-cover-2020",
+    "excluded": null
+   },
+   {
+    "rank": 46,
+    "id": "07c42deb-9435-43b9-a416-7ce316f3893d",
+    "title": "Canada’s Energy Future 2026: Energy Supply and Demand Projections to 2050",
+    "downloads": 2087,
+    "entry": "ogp-energy-futures-2026",
+    "excluded": null
+   },
+   {
+    "rank": 47,
+    "id": "79fdad93-9025-49ad-ba16-c26d718cc070",
+    "title": "Canadian Wind Turbine Database",
+    "downloads": 2081,
+    "entry": "ogp-wind-turbines",
+    "excluded": null
+   },
+   {
+    "rank": 48,
+    "id": "d9391250-c2fa-47ed-9216-aa38eb449aaf",
+    "title": "Air Cargo Security (ACS) Program - Members List",
+    "downloads": 2052,
+    "entry": null,
+    "excluded": "Narrow administrative membership list"
+   },
+   {
+    "rank": 49,
+    "id": "b0e112e9-cf53-4e79-8838-23cd98debe5b",
+    "title": "3-Year Employment Outlooks",
+    "downloads": 2005,
+    "entry": "ogp-employment-outlooks",
+    "excluded": null
+   },
+   {
+    "rank": 50,
+    "id": "0032ce54-c5dd-4b66-99a0-320a7b5e99f2",
+    "title": "Federal Corporations",
+    "downloads": 1972,
+    "entry": "ogp-federal-corporations",
+    "excluded": null
+   },
+   {
+    "rank": 51,
+    "id": "00a331db-121b-445d-b119-35dbbe3eedd9",
+    "title": "National Broadband Data",
+    "downloads": 1948,
+    "entry": "ogp-broadband",
+    "excluded": null
+   },
+   {
+    "rank": 52,
+    "id": "ac988c2a-ce33-4e8e-bf64-2c052c50892f",
+    "title": "Radionuclide Information Booklet",
+    "downloads": 1920,
+    "entry": null,
+    "excluded": "Reference booklet (publication), not a dataset"
+   },
+   {
+    "rank": 53,
+    "id": "8ec4a9df-b76b-4a67-8f93-cdbc2e040098",
+    "title": "Government of Canada Employee Contact Information",
+    "downloads": 1864,
+    "entry": "ogp-geds",
+    "excluded": null
+   },
+   {
+    "rank": 54,
+    "id": "69c68f22-8a2a-43d1-8f4e-4017e3ffebba",
+    "title": "Canadian Anti-Fraud Centre's Annual Reports",
+    "downloads": 1828,
+    "entry": null,
+    "excluded": "Annual reports (publications), not a dataset"
+   },
+   {
+    "rank": 55,
+    "id": "c4c5c7f1-bfa6-4ff6-b4a0-c164cb2060f7",
+    "title": "Open Data Portal Catalogue",
+    "downloads": 1740,
+    "entry": "ogp-open-data-catalogue",
+    "excluded": null
+   },
+   {
+    "rank": 56,
+    "id": "4444b25a-cd38-46b8-bfb8-15e5d28ba4e7",
+    "title": "Insolvency Statistics in Canada",
+    "downloads": 1695,
+    "entry": "ogp-insolvency-statistics",
+    "excluded": null
+   },
+   {
+    "rank": 57,
+    "id": "1eb9eba7-71d1-4b30-9fb1-30cbdab7e63a",
+    "title": "National Collision Database",
+    "downloads": 1689,
+    "entry": "ogp-collision-database",
+    "excluded": null
+   },
+   {
+    "rank": 58,
+    "id": "4eee1558-45b7-4484-9336-e692897d393f",
+    "title": "Historical Transfer Tables: 1980 to present",
+    "downloads": 1660,
+    "entry": "ogp-transfer-tables",
+    "excluded": null
+   },
+   {
+    "rank": 59,
+    "id": "873cfcb0-1c9b-4a48-a366-076697069bb9",
+    "title": "Canadian Importers Database (2023)",
+    "downloads": 1635,
+    "entry": null,
+    "excluded": "Superseded edition (2023); the 2024 Canadian Importers Database is listed"
+   },
+   {
+    "rank": 60,
+    "id": "3b070a33-c13e-4a1f-a5ce-63e3a4d616bc",
+    "title": "Historical and current Canadian Armed Forces pay scale adjustments for Class A & Class B Non-Commissioned Members",
+    "downloads": 1597,
+    "entry": null,
+    "excluded": "Variant of Canadian Armed Forces pay scales (ogp-caf-pay)"
+   },
+   {
+    "rank": 61,
+    "id": "061c8cb7-ca4e-45be-a990-61fce7e7d2dc",
+    "title": "Quebec property assessment rolls",
+    "downloads": 1586,
+    "entry": "qc-property-assessment",
+    "excluded": null
+   },
+   {
+    "rank": 62,
+    "id": "29122e72-5762-25f0-732f-c6377f11763f",
+    "title": "2024 - Employee Salaries",
+    "downloads": 1542,
+    "entry": null,
+    "excluded": "Superseded edition (2024); New Brunswick 2025 employee salaries are listed"
+   },
+   {
+    "rank": 63,
+    "id": "522d1b67-30d8-4a34-9b62-5da99b1035e6",
+    "title": "Current valid British Columbia aquaculture licence holders",
+    "downloads": 1523,
+    "entry": "ogp-bc-aquaculture-licences",
+    "excluded": null
+   },
+   {
+    "rank": 64,
+    "id": "30aeb5c1-4285-46c8-b60b-15b1a6f4258b",
+    "title": "Province of British Columbia - Boundary Terrestrial",
+    "downloads": 1446,
+    "entry": "bc-boundary-terrestrial",
+    "excluded": null
+   },
+   {
+    "rank": 65,
+    "id": "1feee3b5-8068-4dbb-b361-180875837593",
+    "title": "National Occupational Classification (NOC) 2021 Version 1.0",
+    "downloads": 1414,
+    "entry": "ogp-noc-2021",
+    "excluded": null
+   },
+   {
+    "rank": 66,
+    "id": "2ce347e5-02fd-4487-975d-67a435efdf9b",
+    "title": "Goods and Services Identification Number",
+    "downloads": 1409,
+    "entry": "ogp-gsin",
+    "excluded": null
+   },
+   {
+    "rank": 67,
+    "id": "c48669a3-045b-400d-b730-48aafe8c5ee6",
+    "title": "NuSEDS-New Salmon Escapement Database System",
+    "downloads": 1372,
+    "entry": "ogp-nuseds",
+    "excluded": null
+   },
+   {
+    "rank": 68,
+    "id": "18752265-bda3-498c-a4ba-9dfe68cb98da",
+    "title": "Medium Resolution Digital Elevation Model (MRDEM) - CanElevation Series",
+    "downloads": 1348,
+    "entry": "ogp-mrdem",
+    "excluded": null
+   },
+   {
+    "rank": 69,
+    "id": "52e4b14b-597a-4ecf-a184-23a6e69b0d57",
+    "title": "Express Entry Permanent Residents – Monthly IRCC Updates",
+    "downloads": 1339,
+    "entry": "ogp-express-entry-prs",
+    "excluded": null
+   },
+   {
+    "rank": 70,
+    "id": "7f625e97-9d02-4c12-a756-1ddebb50e69f",
+    "title": "2024 Public Service Employee Survey Results",
+    "downloads": 1291,
+    "entry": "ogp-pses-2024",
+    "excluded": null
+   },
+   {
+    "rank": 71,
+    "id": "1c3d15f9-9cfa-4010-8462-0d67e493d9b9",
+    "title": "Canadian Disaster Database",
+    "downloads": 1265,
+    "entry": "ogp-disaster-database",
+    "excluded": null
+   },
+   {
+    "rank": 72,
+    "id": "94fc74d6-9b9a-4c2e-9c6c-45a5092453aa",
+    "title": "TERMIUM Plus®, the Government of Canada's terminology and linguistic data bank",
+    "downloads": 1256,
+    "entry": "ogp-termium",
+    "excluded": null
+   },
+   {
+    "rank": 73,
+    "id": "49edb1d7-5cb4-4fa7-897c-515d1aad5da3",
+    "title": "CIHR Grants and Awards",
+    "downloads": 1252,
+    "entry": "ogp-cihr-grants",
+    "excluded": null
+   },
+   {
+    "rank": 74,
+    "id": "2916fad5-ebcc-4c86-b0f3-4f619b29f412",
+    "title": "Open Government Analytics",
+    "downloads": 1248,
+    "entry": "ogp-open-government-analytics",
+    "excluded": null
+   },
+   {
+    "rank": 75,
+    "id": "976bb4f8-2b63-4150-910c-1f8e094cc83a",
+    "title": "National Defence and the Canadian Armed Forces Manual of Abbreviations",
+    "downloads": 1181,
+    "entry": null,
+    "excluded": "Internal abbreviations manual"
+   },
+   {
+    "rank": 76,
+    "id": "3f9e1080-4a08-4c0f-ace7-1b94a1afd61d",
+    "title": "Financial Performance Data (2024)",
+    "downloads": 1147,
+    "entry": "ogp-financial-performance",
+    "excluded": null
+   },
+   {
+    "rank": 77,
+    "id": "1b026aab-edb3-4d5d-8231-270a09ed4e82",
+    "title": "Transition from Temporary Resident to Permanent Resident Status – Monthly IRCC Updates",
+    "downloads": 1037,
+    "entry": "ogp-tr-to-pr-transitions",
+    "excluded": null
+   },
+   {
+    "rank": 78,
+    "id": "800106c1-0b08-401e-8be2-ac45d62e662e",
+    "title": "Television program logs",
+    "downloads": 1034,
+    "entry": "ogp-tv-program-logs",
+    "excluded": null
+   },
+   {
+    "rank": 79,
+    "id": "d0f54727-6c0b-4e5a-aa04-ea1463cf9f4c",
+    "title": "Grade Crossings Inventory",
+    "downloads": 1012,
+    "entry": "ogp-grade-crossings",
+    "excluded": null
+   },
+   {
+    "rank": 80,
+    "id": "a35cf382-690c-4221-a971-cf0fd189a46f",
+    "title": "GC InfoBase - Open Datasets",
+    "downloads": 1010,
+    "entry": "ogp-gc-infobase",
+    "excluded": null
+   },
+   {
+    "rank": 81,
+    "id": "055919c2-101e-4329-bfd7-1d0c333c0e62",
+    "title": "Indexes of the National Topographic System of Canada",
+    "downloads": 1007,
+    "entry": "ogp-nts-indexes",
+    "excluded": null
+   },
+   {
+    "rank": 82,
+    "id": "0a7619fd-2ffe-44b5-9027-3dfcec0866fd",
+    "title": "EnerGuide Rating System Open Data",
+    "downloads": 961,
+    "entry": "ogp-energuide-homes",
+    "excluded": null
+   },
+   {
+    "rank": 83,
+    "id": "913f8940-036a-45f2-a5f2-19bde76c1252",
+    "title": "Canadian Vehicle Specifications (CVS)",
+    "downloads": 954,
+    "entry": "ogp-vehicle-specifications",
+    "excluded": null
+   },
+   {
+    "rank": 84,
+    "id": "d0cdef71-9343-46c3-b2e7-c1ded5907686",
+    "title": "Lakes and Rivers (polygons), Boundary files - 2016 Census",
+    "downloads": 942,
+    "entry": null,
+    "excluded": "2016 Census boundary layer; superseded by 2021 boundary files and the National Hydro Network"
+   },
+   {
+    "rank": 85,
+    "id": "ba2645d5-4458-414d-b196-6303ac06c1c9",
+    "title": "Annual Crop Inventory",
+    "downloads": 858,
+    "entry": "ogp-annual-crop-inventory",
+    "excluded": null
+   },
+   {
+    "rank": 86,
+    "id": "df68c04c-c156-44b1-8cf7-cdf532a2ce9b",
+    "title": "ISED AI Engagement task force reports",
+    "downloads": 826,
+    "entry": null,
+    "excluded": "Consultation reports (publications), not a dataset"
+   },
+   {
+    "rank": 87,
+    "id": "76defa14-473e-41e2-abfa-60021c4d934b",
+    "title": "Temporary Foreign Worker Program Labour Market Impact Assessment Statistics 2018-2025",
+    "downloads": 775,
+    "entry": "ogp-lmia-statistics",
+    "excluded": null
+   },
+   {
+    "rank": 88,
+    "id": "0fe65119-e96e-4a57-8bfe-9d9245fba06b",
+    "title": "High Resolution Digital Elevation Model Mosaic (HRDEM Mosaic) - CanElevation Series",
+    "downloads": 772,
+    "entry": null,
+    "excluded": "Mosaic product of HRDEM (ogp-hrdem)"
+   },
+   {
+    "rank": 89,
+    "id": "7069387e-9986-4297-9f55-0288e9676947",
+    "title": "LiDAR Point Clouds - CanElevation Series",
+    "downloads": 754,
+    "entry": "ogp-lidar-point-clouds",
+    "excluded": null
+   },
+   {
+    "rank": 90,
+    "id": "ededff77-a021-48d6-89a5-cdbcd75fb4ff",
+    "title": "Pest Management Regulatory Agency (PMRA) List of Formulants",
+    "downloads": 725,
+    "entry": "ogp-pmra-formulants",
+    "excluded": null
+   },
+   {
+    "rank": 91,
+    "id": "b4e2b302-9bc6-4b33-b880-6496f8cef0f1",
+    "title": "SSHRC’s Expenditures File",
+    "downloads": 693,
+    "entry": "ogp-sshrc-expenditures",
+    "excluded": null
+   },
+   {
+    "rank": 92,
+    "id": "91128b7e-bae0-4659-929e-6fb4bbe8a12a",
+    "title": "Production and disposition of eggs, monthly",
+    "downloads": 664,
+    "entry": null,
+    "excluded": "Single Statistics Canada table; every table is reachable through statcan-wds"
+   },
+   {
+    "rank": 93,
+    "id": "38ddc983-1bf0-4bee-ad18-07dac8cfe884",
+    "title": "Registered marriage officiants",
+    "downloads": 596,
+    "entry": "on-marriage-officiants",
+    "excluded": null
+   },
+   {
+    "rank": 94,
+    "id": "d9dbefff-89d7-4618-a824-8884e52f26cb",
+    "title": "Report on the Royal Canadian Mounted Police Pension Plan",
+    "downloads": 576,
+    "entry": null,
+    "excluded": "Annual pension plan report (publication), not a dataset"
+   },
+   {
+    "rank": 95,
+    "id": "fa349b87-f7af-1b65-2aa3-f1dffa7b6e3c",
+    "title": "2025 - Payments to Medical Practitioners",
+    "downloads": 575,
+    "entry": "nb-medical-practitioner-payments",
+    "excluded": null
+   },
+   {
+    "rank": 96,
+    "id": "d8f85d91-7dec-4fd1-8055-483b77225d8b",
+    "title": "Proactive Publication - Contracts",
+    "downloads": 562,
+    "entry": "ogp-proactive-contracts",
+    "excluded": null
+   },
+   {
+    "rank": 97,
+    "id": "432527ab-7aac-45b5-81d6-7597107a7013",
+    "title": "Proactive Disclosure - Grants and Contributions",
+    "downloads": 553,
+    "entry": "ogp-proactive-grants",
+    "excluded": null
+   },
+   {
+    "rank": 98,
+    "id": "588eab5b-7b16-4a26-b996-23b955965ffa",
+    "title": "Mapping of Goods and Services Identification Number to United Nations Standard Products and Services Code",
+    "downloads": 545,
+    "entry": null,
+    "excluded": "Crosswalk companion to GSIN (ogp-gsin)"
+   },
+   {
+    "rank": 99,
+    "id": "203bb08d-fdff-46f6-93ec-00e5d1d76a81",
+    "title": "Trust companies",
+    "downloads": 537,
+    "entry": null,
+    "excluded": "Subset of OSFI 'Who we regulate' (ogp-osfi-regulated)"
+   },
+   {
+    "rank": 100,
+    "id": "fc78a825-3386-487a-8d9a-984bf17a4dba",
+    "title": "Revenues from domestic sales of environmental and clean technology goods and services, by type of good and service, Canada and regions",
+    "downloads": 529,
+    "entry": null,
+    "excluded": "Single Statistics Canada table; every table is reachable through statcan-wds"
+   }
+  ],
+  "covered_top50": 41,
+  "covered_top100": 77,
+  "excluded_top100": 23,
+  "missing_top100": 0
+ }
+}

@@ -1,0 +1,25 @@
+# nt-municipal — curated entries. Machine-filled fields are written by scripts/enrich.py and scripts/check_links.py.
+- id: yellowknife-open-data
+  name: Yellowknife Open Data
+  description: City of Yellowknife open data hub with property, zoning and infrastructure layers.
+  url: https://opendata.yellowknife.ca/
+  type: portal
+  publisher: City of Yellowknife
+  jurisdiction:
+    level: municipal
+    region: NT
+    place: Yellowknife
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

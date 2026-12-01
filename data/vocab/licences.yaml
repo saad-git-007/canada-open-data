@@ -1,0 +1,99 @@
+# Licence vocabulary.
+# Federal, provincial and territorial IDs and URLs come from the Open Government
+# Portal licence registry (https://open.canada.ca/data/api/action/license_list).
+# Municipal and other IDs are added by this project; each URL is link-checked.
+#
+# open: true  = an open licence (free reuse, including commercial, with attribution at most)
+# open: false = publicly accessible, but reuse is governed by terms that are not an open licence
+- id: ca-ogl-lgo
+  name: Open Government Licence – Canada
+  url: https://open.canada.ca/en/open-government-licence-canada
+  open: true
+- id: ca-cihi-icis
+  name: Open Government Licence – Canadian Institute for Health Information
+  url: https://www.cihi.ca/en/terms-of-use  # registry link (OPEN_GOV_LICENCE_CIHI_EN) returns 404
+  open: true
+- id: ca-odla-aldg
+  name: Open Data Licence Agreement – Office of the Commissioner of Lobbying
+  url: https://lobbycanada.gc.ca/en/open-data/open-data-licence-agreement/
+  open: true
+- id: ca-rflo-drlf
+  name: Reproduction of Federal Laws Order
+  url: https://laws-lois.justice.gc.ca/eng/regulations/SI-97-5/FullText.html
+  open: true
+- id: ab-ogla
+  name: Open Government Licence – Alberta
+  url: https://open.alberta.ca/licence
+  open: true
+- id: bc-oglbc
+  name: Open Government Licence – British Columbia
+  url: https://www2.gov.bc.ca/gov/content/data/open-data/open-government-licence-bc
+  open: true
+- id: mb-omb
+  name: OpenMB Information and Data Use Licence
+  url: https://manitoba.ca/asset_library/en/legal/OpenMB-Information-Data-Use-Licence.pdf
+  open: true
+- id: nb-oglnb
+  name: Open Government Licence – New Brunswick
+  url: http://www.snb.ca/e/2000/data-E.html
+  open: true
+- id: nl-oglnl
+  name: Open Government Licence – Newfoundland and Labrador
+  url: https://opendata.gov.nl.ca/public/opendata/page/?page-id=licence
+  open: true
+- id: ns-oglns
+  name: Open Government Licence – Nova Scotia
+  url: https://novascotia.ca/opendata/licence.asp
+  open: true
+- id: nwt-tno
+  name: Open Government Licence – Northwest Territories
+  url: https://www.gov.nt.ca/en/open-government-licence-northwest-territories
+  open: true
+- id: on-oglo
+  name: Open Government Licence – Ontario
+  url: https://www.ontario.ca/page/open-government-licence-ontario
+  open: true
+- id: pei-oglpei
+  name: Open Government Licence – Prince Edward Island
+  url: https://www.princeedwardisland.ca/en/information/finance/open-government-licence-prince-edward-island
+  open: true
+- id: qc-cc-by
+  name: Creative Commons Attribution 4.0 (CC BY 4.0) – Québec
+  url: https://www.donneesquebec.ca/fr/licence/
+  open: true
+- id: sk-suudl
+  name: Government of Saskatchewan Standard Unrestricted Use Data Licence v2.0
+  url: https://gisappl.saskatchewan.ca/Html5Ext/Resources/GOS_Standard_Unrestricted_Use_Data_Licence_v2.0.pdf
+  open: true
+- id: yk-oglyk
+  name: Open Government Licence – Yukon
+  url: https://open.yukon.ca/open-government-licence-yukon
+  open: true
+- id: cc-by-4.0
+  name: Creative Commons Attribution 4.0 International
+  url: https://creativecommons.org/licenses/by/4.0/
+  open: true
+- id: municipal-ogl
+  name: Municipal Open Government Licence (city-specific; see licence_url on the entry)
+  url: https://open.canada.ca/en/open-government-licence-canada
+  open: true
+- id: odbl-1.0
+  name: Open Database License 1.0
+  url: https://opendatacommons.org/licenses/odbl/1-0/
+  open: true
+- id: terms-of-use
+  name: Publisher terms of use (public access; not an open licence)
+  url: https://open.canada.ca/en/open-government-licence-canada
+  open: false
+- id: restricted
+  name: Restricted access (application or agreement required)
+  url: https://fnigc.ca/ocap-training/
+  open: false
+- id: mixed
+  name: Varies by dataset (portal hosts several licences)
+  url: https://open.canada.ca/en/open-government-licence-canada
+  open: true
+- id: statcan-ol
+  name: Statistics Canada Open Licence
+  url: https://www.statcan.gc.ca/en/terms-conditions/open-licence
+  open: true

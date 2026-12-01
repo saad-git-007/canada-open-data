@@ -1,0 +1,91 @@
+# yt — curated entries. Machine-filled fields are written by scripts/enrich.py and scripts/check_links.py.
+- id: yt-open-data
+  name: Yukon Open Government
+  description: Yukon's catalogue of datasets and publications; about 3,000 records are also harvested to open.canada.ca.
+  url: https://open.yukon.ca/data
+  type: portal
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - government_and_politics
+  licence: yk-oglyk
+  formats:
+    - CSV
+    - XLSX
+    - SHP
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: blocked
+    code: 403
+    via: http
+- id: yt-511
+  name: 511 Yukon developer API
+  description: Live road conditions, events and cameras on Yukon highways.
+  url: https://511yukon.ca/developers/doc
+  type: api
+  publisher: Yukon Highways and Public Works
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Free developer key; terms are presented at key registration.
+  formats:
+    - JSON
+    - XML
+  frequency: realtime
+  auth: free-key
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: yt-statistics
+  name: Yukon Bureau of Statistics
+  description: Population, labour, prices and business statistics for Yukon.
+  url: https://yukon.ca/en/statistics-and-data
+  type: portal
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - society_and_culture
+  licence: yk-oglyk
+  formats:
+    - XLSX
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: blocked
+    code: 403
+    via: http
+- id: yt-geoyukon
+  name: GeoYukon
+  description: 'Yukon spatial data viewer with downloadable layers: land, mining claims, environment and infrastructure.'
+  url: https://mapservices.gov.yk.ca/GeoYukon/
+  type: dataset
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - nature_and_environment
+  licence: yk-oglyk
+  formats:
+    - SHP
+    - KML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

@@ -1,0 +1,38 @@
+# Datasets from the Open Government Portal "top 100 downloads" that are deliberately NOT listed,
+# with the reason. scripts/harvest.py reads this so coverage separates "excluded on purpose" from "missing".
+- {id: 91ed76b4-a1a2-4f87-9c4c-59cd64f7a9de, reason: "Subset of OSFI 'Who we regulate' (ogp-osfi-regulated)"}
+- {id: 1358284b-26e7-4c69-abd8-398d3da2c270, reason: "Subset of OSFI 'Who we regulate' (ogp-osfi-regulated)"}
+- {id: 4c6c515f-7c44-4bb6-ab56-c5f79f75f705, reason: "Subset of OSFI 'Who we regulate' (ogp-osfi-regulated)"}
+- {id: 203bb08d-fdff-46f6-93ec-00e5d1d76a81, reason: "Subset of OSFI 'Who we regulate' (ogp-osfi-regulated)"}
+- {id: c6879faf-2bc7-4c84-999c-0626ae33ec84, reason: "Subset of OSFI 'Who we regulate' (ogp-osfi-regulated)"}
+- {id: 80c00cdb-1358-415c-bb8b-0de7f12675b8, reason: "Superseded edition (2024); the 2025 List of charities is listed"}
+- {id: 05b3abd0-e70f-4b3b-a9c5-acc436bd15b6, reason: "Superseded edition (2023); the 2025 List of charities is listed"}
+- {id: 873cfcb0-1c9b-4a48-a366-076697069bb9, reason: "Superseded edition (2023); the 2024 Canadian Importers Database is listed"}
+- {id: 29122e72-5762-25f0-732f-c6377f11763f, reason: "Superseded edition (2024); New Brunswick 2025 employee salaries are listed"}
+- {id: a883eb14-0c0e-45c4-b8c4-b54c4a819edb, reason: "2016 Census boundaries; superseded by the 2021 boundary files (census-2021-boundary-files)"}
+- {id: d0cdef71-9343-46c3-b2e7-c1ded5907686, reason: "2016 Census boundary layer; superseded by 2021 boundary files and the National Hydro Network"}
+- {id: e8745429-21e7-4a73-b3f5-90a779b78d1e, reason: "Period subset of LMIA statistics 2018-2025 (ogp-lmia-statistics)"}
+- {id: 742b4dcb-b834-46c9-93b7-6878bb0ae295, reason: "Variant of Canadian Armed Forces pay scales (ogp-caf-pay)"}
+- {id: 3b070a33-c13e-4a1f-a5ce-63e3a4d616bc, reason: "Variant of Canadian Armed Forces pay scales (ogp-caf-pay)"}
+- {id: 98e56d84-011b-484c-8cb4-23c8c3db6ba1, reason: "Variant of Canadian Armed Forces pay scales (ogp-caf-pay)"}
+- {id: 0fe65119-e96e-4a57-8bfe-9d9245fba06b, reason: "Mosaic product of HRDEM (ogp-hrdem)"}
+- {id: 588eab5b-7b16-4a26-b996-23b955965ffa, reason: "Crosswalk companion to GSIN (ogp-gsin)"}
+- {id: d9391250-c2fa-47ed-9216-aa38eb449aaf, reason: "Narrow administrative membership list"}
+- {id: ac988c2a-ce33-4e8e-bf64-2c052c50892f, reason: "Reference booklet (publication), not a dataset"}
+- {id: 69c68f22-8a2a-43d1-8f4e-4017e3ffebba, reason: "Annual reports (publications), not a dataset"}
+- {id: df68c04c-c156-44b1-8cf7-cdf532a2ce9b, reason: "Consultation reports (publications), not a dataset"}
+- {id: bc8cdd54-19cf-4f62-a3d3-fa4b7371d49a, reason: "One-off consultation responses"}
+- {id: d9dbefff-89d7-4618-a824-8884e52f26cb, reason: "Annual pension plan report (publication), not a dataset"}
+- {id: 976bb4f8-2b63-4150-910c-1f8e094cc83a, reason: "Internal abbreviations manual"}
+- {id: 91128b7e-bae0-4659-929e-6fb4bbe8a12a, reason: "Single Statistics Canada table; every table is reachable through statcan-wds"}
+- {id: fc78a825-3386-487a-8d9a-984bf17a4dba, reason: "Single Statistics Canada table; every table is reachable through statcan-wds"}
+- {id: 3dea01f1-0161-412a-93b6-76b4bfab17d6, reason: "Single Statistics Canada table; every table is reachable through statcan-wds"}
+- {id: 509639eb-9512-4e79-8896-1c94615aaad4, reason: "Single Statistics Canada table; every table is reachable through statcan-wds"}
+- {id: 4be5f92b-8546-4e76-ad98-bcf9d4b8aeed, reason: "Annual-average CPI; the monthly CPI table (statcan-cpi-monthly) is listed"}
+- {id: bdc6f465-86c9-4158-9b31-d84924a978c4, reason: "Single Statistics Canada table; every table is reachable through statcan-wds"}
+- {id: d1001849-1f9f-4d1f-af2e-9ac8ff3ca5ba, reason: "Regulatory consultation draft (publication)"}
+- {id: c21d6f1d-14e5-46f6-9885-8c7baabcdaa1, reason: "Regulatory consultation draft (publication)"}
+- {id: 9df0f5ac-f66d-4d05-a247-027608e6fd78, reason: "Internal committee records"}
+- {id: 00df4861-94fc-4d78-8ad4-0aa8cc8bb46e, reason: "Internal committee records"}
+- {id: ce5d7832-7132-4a45-bb56-253e86bca26b, reason: "Internal committee records"}
+- {id: e23241b9-36fa-4b02-968c-af7fed60ec03, reason: "Internal committee records"}

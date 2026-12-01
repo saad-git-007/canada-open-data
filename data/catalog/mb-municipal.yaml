@@ -1,0 +1,241 @@
+# mb-municipal — curated entries. Machine-filled fields are written by scripts/enrich.py and scripts/check_links.py.
+- id: winnipeg-open-data
+  name: Winnipeg Open Data
+  description: City of Winnipeg Socrata portal of about 240 datasets with live APIs.
+  url: https://data.winnipeg.ca/
+  type: portal
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - GeoJSON
+    - API (SODA)
+  frequency: continual
+  auth: none
+  harvest:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: winnipeg-assessment-parcels
+  name: Assessment Parcels
+  description: Assessment parcels with assessed values and property characteristics (portal's most viewed).
+  url: https://data.winnipeg.ca/d/d4mq-wa44
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: d4mq-wa44
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Assessment-Taxation-Corporate/Assessment-Parcels/d4mq-wa44
+- id: winnipeg-collection-days
+  name: Recycling, Garbage and Yard Waste Collection Days
+  description: Garbage, recycling and yard waste collection days by address area.
+  url: https://data.winnipeg.ca/d/6rcy-9uik
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: 6rcy-9uik
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Water-and-Waste/Recycling-Garbage-and-Yard-Waste-Collection-Days/6rcy-9uik
+- id: winnipeg-fire-call-logs
+  name: WFPS Call Logs
+  description: Winnipeg Fire Paramedic Service call logs with incident type and time.
+  url: https://data.winnipeg.ca/d/yg42-q284
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: realtime
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: yg42-q284
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Fire-and-Rescue-Response/WFPS-Call-Logs/yg42-q284
+- id: winnipeg-building-permits
+  name: Detailed Building Permit Data
+  description: Detailed building permit data for Winnipeg.
+  url: https://data.winnipeg.ca/d/it4w-cpf4
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: it4w-cpf4
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Development-Approvals-Building-Permits-Inspections/Detailed-Building-Permit-Data/it4w-cpf4
+- id: winnipeg-tree-inventory
+  name: Tree Inventory
+  description: City-owned trees with species, size and location.
+  url: https://data.winnipeg.ca/d/hfwk-jp4h
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: hfwk-jp4h
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Parks/Tree-Inventory/hfwk-jp4h
+- id: winnipeg-311-wait-times
+  name: 311 Call Wait Times
+  description: Wait times for calls to Winnipeg's 311 contact centre.
+  url: https://data.winnipeg.ca/d/vrzk-mj7v
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: realtime
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: vrzk-mj7v
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Contact-Centre-311/311-Call-Wait-Times/vrzk-mj7v
+- id: winnipeg-transit-api
+  name: Winnipeg Transit Open Data Web Service
+  description: Real-time bus arrival estimates, stops, routes and trip planning for Winnipeg Transit.
+  url: https://api.winnipegtransit.com/
+  type: api
+  publisher: Winnipeg Transit
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+  licence: terms-of-use
+  licence_url: https://api.winnipegtransit.com/home/api/v3
+  formats:
+    - JSON
+    - XML
+    - GTFS
+  frequency: realtime
+  auth: free-key
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

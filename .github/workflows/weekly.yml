@@ -1,0 +1,93 @@
+name: Weekly verification
+
+# Re-checks every link, refreshes metadata from the publishers' catalogues,
+# re-measures coverage, validates every record and regenerates the README.
+on:
+  schedule:
+    - cron: "17 9 * * 1"   # Mondays 09:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-verification
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7.0.1
+
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Refresh metadata from source catalogues
+        run: python scripts/enrich.py
+        continue-on-error: true   # a publisher API outage should not stop the link check
+
+      - name: Check every link
+        run: python scripts/check_links.py --workers 12
+
+      - name: Re-check unconfirmed links in a real Chromium (nodriver, no WebDriver)
+        run: |
+          pip install -r requirements-browser.txt
+          xvfb-run -a python scripts/browser_check.py
+        continue-on-error: true
+
+      - name: Measure coverage against portal APIs
+        run: python scripts/harvest.py
+        continue-on-error: true
+
+      - name: Validate records and build README
+        run: python scripts/build.py
+
+      - name: Independent link check (lychee)
+        id: lychee
+        uses: lycheeverse/lychee-action@v2.9.0
+        with:
+          args: >-
+            --no-progress
+            --user-agent "canada-open-data-catalogue/1.0 (+https://github.com/${{ github.repository }})"
+            --accept 200..=299,401,403,429
+            --max-concurrency 8
+            --timeout 30
+            --exclude-path data/generated
+            README.md docs/by-province.md
+          output: lychee-report.md
+          fail: false
+
+      - name: Publish lychee report to the job summary
+        if: always()
+        run: |
+          {
+            echo "## lychee (independent check)"
+            cat lychee-report.md 2>/dev/null || echo "no report"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v7.0.2
+        if: always()
+        with:
+          name: verification-reports
+          path: |
+            data/generated/link-report.json
+            data/generated/coverage.json
+            lychee-report.md
+
+      - name: Commit refreshed catalogue
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data README.md docs site
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Weekly verification $(date -u +%F)"
+            git push
+          fi

@@ -1,0 +1,25 @@
+# pe-municipal — curated entries. Machine-filled fields are written by scripts/enrich.py and scripts/check_links.py.
+- id: charlottetown-open-data
+  name: Charlottetown Open Data
+  description: City of Charlottetown open data hub.
+  url: https://data-charlottetown.opendata.arcgis.com/
+  type: portal
+  publisher: City of Charlottetown
+  jurisdiction:
+    level: municipal
+    region: PE
+    place: Charlottetown
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

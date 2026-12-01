@@ -1,0 +1,306 @@
+# qc-municipal — curated entries. Machine-filled fields are written by scripts/enrich.py and scripts/check_links.py.
+- id: montreal-open-data
+  name: Portail données ouvertes de Montréal
+  description: City of Montréal catalogue of about 400 datasets (CC BY 4.0) with a CKAN API.
+  url: https://donnees.montreal.ca/
+  type: portal
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - government_and_politics
+  licence: cc-by-4.0
+  formats:
+    - CKAN API
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  harvest:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-crimes
+  name: Actes criminels
+  name_fr: Actes criminels
+  description: Criminal acts reported by the SPVM by category, date, time of day and approximate location.
+  url: https://donnees.montreal.ca/dataset/actes-criminels
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - law
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - GEOJSON
+    - ZIP
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: actes-criminels
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-311
+  name: Demandes de services citoyennes (Requêtes 311)
+  name_fr: Demandes de services citoyennes (Requêtes 311)
+  description: Requests and complaints made to Montréal's 311 service.
+  url: https://donnees.montreal.ca/dataset/requete-311
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - government_and_politics
+  licence: cc-by-4.0
+  formats:
+    - WEB
+    - CSV
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: requete-311
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-building-permits
+  name: Permis de construction, transformation et démolition
+  name_fr: Permis de construction, transformation et démolition
+  description: Construction, transformation and demolition permits issued in Montréal.
+  url: https://donnees.montreal.ca/dataset/permis-construction
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - economics_and_industry
+  licence: cc-by-4.0
+  formats:
+    - WEB
+    - CSV
+    - GEOJSON
+    - SHP
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: permis-construction
+  metadata_modified: '2026-11-26'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-trees
+  name: Arbres publics sur le territoire de la Ville
+  name_fr: Arbres publics sur le territoire de la Ville
+  description: Public trees on Montréal streets and in parks with species and diameter.
+  url: https://donnees.montreal.ca/dataset/arbres
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: arbres
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-collisions
+  name: Collisions routières
+  name_fr: Collisions routières
+  description: Road collisions reported by the SPVM since 2012 with severity and location.
+  url: https://donnees.montreal.ca/dataset/collisions-routieres
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  formats:
+    - WEB
+    - CSV
+    - GEOJSON
+    - SHP
+    - PDF
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: collisions-routieres
+  metadata_modified: '2026-08-27'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-bike-counts
+  name: Compteurs cyclistes permanents
+  name_fr: Compteurs cyclistes permanents
+  description: Counts from permanent automatic bicycle counters on Montréal's cycling network.
+  url: https://donnees.montreal.ca/dataset/cyclistes
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  formats:
+    - CSV
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: cyclistes
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: stm-developers
+  name: STM developer area (GTFS and real time)
+  description: Montréal bus and metro schedules (GTFS) and real-time vehicle positions and trip updates.
+  url: https://www.stm.info/en/about/developers
+  type: api
+  publisher: Société de transport de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: terms-of-use
+  licence_url: https://www.stm.info/en/about/developers
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: realtime
+  auth: free-key
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://www.stm.info/en/english-unavailable
+- id: quebec-city-open-data
+  name: Ville de Québec open data
+  description: Québec City's datasets, published through the shared Données Québec catalogue.
+  url: https://www.donneesquebec.ca/organisation/ville-de-quebec/
+  type: portal
+  publisher: Ville de Québec
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Québec City
+  subjects:
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: laval-open-data
+  name: Ville de Laval open data
+  description: Laval's datasets, published through the shared Données Québec catalogue.
+  url: https://www.donneesquebec.ca/organisation/ville-de-laval/
+  type: portal
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: gatineau-open-data
+  name: Ville de Gatineau données ouvertes
+  description: City of Gatineau open data page linking its datasets on Données Québec.
+  url: https://www.gatineau.ca/donneesouvertes
+  type: portal
+  publisher: Ville de Gatineau
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Gatineau
+  subjects:
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - SHP
+    - KML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://www.gatineau.ca/portail/default.aspx?p=publications_cartes_statistiques_donnees_ouvertes/donnees_ouvertes
