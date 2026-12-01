@@ -58,7 +58,14 @@ async def classify(browser, url: str) -> dict:
 async def run(urls: list[str]) -> dict[str, dict]:
     import nodriver as uc  # imported here so the rest of the pipeline does not need it
 
-    browser = await uc.start(headless=False, browser_args=["--no-first-run", "--lang=en-CA"])
+    import os
+    import shutil
+
+    chrome = os.environ.get("CHROME_PATH") or next(
+        (p for p in map(shutil.which, ("google-chrome", "google-chrome-stable", "chromium", "chromium-browser")) if p), None)
+    # sandbox=False: GitHub's Ubuntu 24.04 runners block Chrome's user-namespace sandbox (AppArmor)
+    browser = await uc.start(headless=False, sandbox=False, browser_executable_path=chrome,
+                             browser_args=["--no-first-run", "--lang=en-CA"])
     out = {}
     try:
         for u in urls:
