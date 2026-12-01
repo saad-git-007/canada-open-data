@@ -394,7 +394,7 @@
     "filter": "",
     "featured": 0,
     "datasets": 122,
-    "publishers": 26
+    "publishers": 27
    },
    {
     "id": "moncton-open-data",
@@ -538,7 +538,7 @@
     "filter": "",
     "featured": 0,
     "datasets": 246,
-    "publishers": 16
+    "publishers": 19
    },
    {
     "id": "montreal-open-data",
@@ -1685,7 +1685,8 @@
     "date": "2026-12-01",
     "status": "blocked",
     "code": 403,
-    "via": "http"
+    "via": "browser",
+    "note": "human verification required"
    },
    "primary_subject": "society_and_culture",
    "open_licence": true,
@@ -4999,10 +5000,10 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-01",
-    "status": "ok",
-    "code": 200,
-    "via": "http",
-    "final_url": "https://www.canada.ca/errors/404.html"
+    "status": "error",
+    "code": 404,
+    "via": "browser",
+    "note": "page rendered without content"
    },
    "primary_subject": "nature_and_environment",
    "open_licence": true,
@@ -5363,9 +5364,10 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-01",
-    "status": "timeout",
-    "code": null,
-    "via": "http"
+    "status": "ok",
+    "code": 200,
+    "via": "http",
+    "final_url": "https://search.open.canada.ca/opendata/?page=1&sort=metadata_modified+desc&collection=fgp"
    },
    "primary_subject": "nature_and_environment",
    "open_licence": true,
@@ -5928,7 +5930,8 @@
     "date": "2026-12-01",
     "status": "blocked",
     "code": 403,
-    "via": "http"
+    "via": "browser",
+    "note": "human verification required"
    },
    "primary_subject": "economics_and_industry",
    "open_licence": true,
@@ -7301,8 +7304,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-01",
-    "status": "error",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "via": "http"
    },
    "primary_subject": "information_and_communications",
@@ -7475,8 +7478,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-01",
-    "status": "error",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "via": "http"
    },
    "primary_subject": "economics_and_industry",
@@ -9075,7 +9078,8 @@
     "date": "2026-12-01",
     "status": "blocked",
     "code": 200,
-    "via": "http"
+    "via": "browser",
+    "note": "human verification required"
    },
    "primary_subject": "economics_and_industry",
    "open_licence": true,
@@ -9398,9 +9402,9 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-01",
-    "status": "blocked",
+    "status": "ok",
     "code": 403,
-    "via": "http"
+    "via": "browser"
    },
    "primary_subject": "transport",
    "open_licence": true,
@@ -9863,7 +9867,8 @@
     "date": "2026-12-01",
     "status": "blocked",
     "code": 403,
-    "via": "http"
+    "via": "browser",
+    "note": "human verification required"
    },
    "primary_subject": "society_and_culture",
    "open_licence": false,
@@ -9963,7 +9968,8 @@
     "date": "2026-12-01",
     "status": "blocked",
     "code": 403,
-    "via": "http"
+    "via": "browser",
+    "note": "human verification required"
    },
    "primary_subject": "society_and_culture",
    "open_licence": true,
@@ -9997,7 +10003,8 @@
     "date": "2026-12-01",
     "status": "blocked",
     "code": 403,
-    "via": "http"
+    "via": "browser",
+    "note": "human verification required"
    },
    "primary_subject": "government_and_politics",
    "open_licence": true,
@@ -10919,10 +10926,10 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-01",
-    "status": "ok",
-    "code": 200,
-    "via": "http",
-    "final_url": "https://data.reddeer.ca/datasets"
+    "status": "error",
+    "code": null,
+    "via": "browser",
+    "note": "page rendered without content"
    },
    "primary_subject": "government_and_politics",
    "open_licence": true,

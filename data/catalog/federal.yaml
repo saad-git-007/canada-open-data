@@ -51,9 +51,10 @@
   auth: none
   verified:
     date: '2026-12-01'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
+    final_url: https://search.open.canada.ca/opendata/?page=1&sort=metadata_modified+desc&collection=fgp
 - id: geo-ca
   name: GEO.ca (Canadian Geospatial Data Infrastructure)
   description: Single search across federal, provincial and territorial geospatial collections of the Canadian Geospatial Data Infrastructure.
@@ -100,7 +101,8 @@
     date: '2026-12-01'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: statcan-wds
   name: Statistics Canada Web Data Service (WDS)
   description: 'REST API for every Statistics Canada table: metadata, series by vector or coordinate, and full-table CSV downloads.'
@@ -170,7 +172,8 @@
     date: '2026-12-01'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: health-infobase
   name: Health Infobase
   description: Interactive public-health data tools (chronic disease, opioids, respiratory virus surveillance) with downloadable tables.
@@ -375,10 +378,10 @@
   auth: none
   verified:
     date: '2026-12-01'
-    status: ok
-    code: 200
-    via: http
-    final_url: https://www.canada.ca/errors/404.html
+    status: error
+    code: 404
+    via: browser
+    note: page rendered without content
 - id: wateroffice-realtime
   name: Real-time hydrometric data
   description: Provisional water level and discharge readings, updated every few minutes, from the national hydrometric network.

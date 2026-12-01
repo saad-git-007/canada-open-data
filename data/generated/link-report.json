@@ -669,9 +669,15 @@
    "used_by": [
     "reddeer-open-data:url"
    ],
-   "status": "ok",
-   "code": 200,
-   "final_url": "https://data.reddeer.ca/datasets"
+   "status": "error",
+   "code": null,
+   "final_url": "https://data.reddeer.ca/",
+   "detail": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+   "http_status": "error",
+   "via": "browser",
+   "note": "page rendered without content",
+   "title": "data.reddeer.ca",
+   "browser_checked": "2026-12-01"
   },
   {
    "url": "https://data.tps.ca/",
@@ -1085,7 +1091,12 @@
    ],
    "status": "blocked",
    "code": 403,
-   "final_url": "https://lobbycanada.gc.ca/en/open-data/open-data-licence-agreement/"
+   "final_url": "https://lobbycanada.gc.ca/en/open-data/open-data-licence-agreement/",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-01"
   },
   {
    "url": "https://lupit.nunavut.ca/portal/registry.php",
@@ -2338,9 +2349,9 @@
    "used_by": [
     "open-maps:url"
    ],
-   "status": "timeout",
-   "code": null,
-   "final_url": "https://open.canada.ca/en/open-maps"
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://search.open.canada.ca/opendata/?page=1&sort=metadata_modified+desc&collection=fgp"
   },
   {
    "url": "https://open.hamilton.ca/",
@@ -2474,16 +2485,25 @@
    ],
    "status": "blocked",
    "code": 403,
-   "final_url": "https://open.yukon.ca/data"
+   "final_url": "https://open.yukon.ca/data",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-01"
   },
   {
    "url": "https://open.yukon.ca/open-government-licence-yukon",
    "used_by": [
     "licence:yk-oglyk"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 403,
-   "final_url": "https://open.yukon.ca/open-government-licence-yukon"
+   "final_url": "https://open.yukon.ca/open-government-licence-yukon",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Open Government Licence – Yukon | Yukon.ca",
+   "browser_checked": "2026-12-01"
   },
   {
    "url": "https://opendata-strathconacounty.hub.arcgis.com/",
@@ -2842,9 +2862,14 @@
    "used_by": [
     "hydat:url"
    ],
-   "status": "ok",
-   "code": 200,
-   "final_url": "https://www.canada.ca/errors/404.html"
+   "status": "error",
+   "code": 404,
+   "final_url": "https://www.canada.ca/en/environment-climate-change/services/water-overview/quantity/monitoring/survey/data-products-services/national-archive-hydat.html",
+   "http_status": "broken",
+   "via": "browser",
+   "note": "page rendered without content",
+   "title": "504 Gateway Time-out",
+   "browser_checked": "2026-12-01"
   },
   {
    "url": "https://www.cihi.ca/en/access-data-and-reports",
@@ -3071,7 +3096,12 @@
    ],
    "status": "blocked",
    "code": 403,
-   "final_url": "https://www.gov.nu.ca/copyright"
+   "final_url": "https://www.gov.nu.ca/copyright",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-01"
   },
   {
    "url": "https://www.gov.nu.ca/en/nunavummit-kiglisiniartiit-nunavut-bureau-statistics",
@@ -3080,7 +3110,12 @@
    ],
    "status": "blocked",
    "code": 403,
-   "final_url": "https://www.gov.nu.ca/en/nunavummit-kiglisiniartiit-nunavut-bureau-statistics"
+   "final_url": "https://www.gov.nu.ca/en/nunavummit-kiglisiniartiit-nunavut-bureau-statistics",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-01"
   },
   {
    "url": "https://www.ieso.ca/en/Terms-of-Use",
@@ -3198,16 +3233,25 @@
    ],
    "status": "blocked",
    "code": 200,
-   "final_url": "https://validate.perfdrive.com/?ssa=4a68e56b-b3c6-4f67-b0e4-1d224636edb6&ssb=77470237891&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Ftopic%2Fstatistics&ssi=e342e7a8-cbnf-49c8-838a-84394b4d7237&ssk=botmanager_support@radware.com&ssm=44552533999496763108280246929040&ssn=58cc6ed1542dc80474b5445f0aae5750abce3c801c68-1d4e-46fc-8dfd8a&sso=9258178e-2c988a18d465f185690f04c9c9e03c42c309d6cd416c176a&ssp=95738568141796137880179610063775499&ssq=02382986494930092341364949547246347557184&ssr=MjAuMTY4LjExNy4xNDg=&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsIl9fdXptZiI6IjdmOTAwMDNjODAxYzY4LTFkNGUtNDZmYy04NzhlLTJjOTg4YTE4ZDQ2NTEtMTc5NjE2NDk0OTAxMjAtMDA1MDMyNTUzYWI4MDMwZTliZTEwIiwidXpteCI6IjdmYzAwMDI0OWIwNGRlLWJjNDktNGY0NS1hYzFjLWYxNzI2NzlhMmFmMDEtMTc5NjE2NDk0OTAxMjAtMDEwNjYxMDg1NGRjYmNhM2Q1ZDEwIn0="
+   "final_url": "https://validate.perfdrive.com/?ssa=e082e525-2efe-4f8e-9bcd-2ef12113fb36&ssb=02306294158&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Ftopic%2Fstatistics&ssi=ff18bfde-cbnf-41ea-99ed-3923b18f281b&ssk=botmanager_support@radware.com&ssm=85794368312190187109865835414036&ssn=41fa62e2aac1d9de9efd08ea9ab565e107d55578177f-7e30-41ef-921155&sso=793c7fab-58f05db7d4fc42a439bd6765336bb88b4662888d2d3caecf&ssp=17080368681796159021179611545720623&ssq=27549746549080997524965490276678927797036&ssr=NTEuNTcuODMuMTk2&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA1NTc4MTc3Zi03ZTMwLTQxZWYtOWZhYi01OGYwNWRiN2Q0ZmMxLTE3OTYxNjU0OTAxNTgwLTAwNWU1YzIwM2RlMjNiM2Q5YzExMCIsInJkIjoicHJpbmNlZWR3YXJkaXNsYW5kLmNhIiwidXpteCI6IjdmYzAwMDhmMzFhMThjLTA5MjktNGY0Ni1iNmRhLTZlYmQ5OGMyMzRlYTEtMTc5NjE2NTQ5MDE1ODAtMDEwM2M2MTNlZGI0YTA4YmZlMTEwIn0=",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Radware Captcha Page",
+   "browser_checked": "2026-12-01"
   },
   {
    "url": "https://www.quebec511.info/en/",
    "used_by": [
     "qc-quebec-511:url"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 403,
-   "final_url": "https://www.quebec511.info/en/"
+   "final_url": "https://www.quebec511.info/en/",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Home | Québec 511",
+   "browser_checked": "2026-12-01"
   },
   {
    "url": "https://www.regina.ca/city-government/open-data/",
@@ -3316,7 +3360,12 @@
    ],
    "status": "blocked",
    "code": 403,
-   "final_url": "https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/index2021-eng.cfm"
+   "final_url": "https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/index2021-eng.cfm",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-01"
   },
   {
    "url": "https://www150.statcan.gc.ca/n1/en/type/data",
@@ -3325,7 +3374,12 @@
    ],
    "status": "blocked",
    "code": 403,
-   "final_url": "https://www150.statcan.gc.ca/n1/en/type/data"
+   "final_url": "https://www150.statcan.gc.ca/n1/en/type/data",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-01"
   },
   {
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210001101",
@@ -3451,30 +3505,27 @@
    "used_by": [
     "bc-geocoder:url"
    ],
-   "status": "error",
-   "code": null,
-   "final_url": "https://www2.gov.bc.ca/gov/content/data/geographic-data-services/location-services/geocoder",
-   "detail": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www2.gov.bc.ca/gov/content/data/geographic-data-services/location-services/geocoder"
   },
   {
    "url": "https://www2.gov.bc.ca/gov/content/data/open-data/open-government-licence-bc",
    "used_by": [
     "licence:bc-oglbc"
    ],
-   "status": "error",
-   "code": null,
-   "final_url": "https://www2.gov.bc.ca/gov/content/data/open-data/open-government-licence-bc",
-   "detail": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www2.gov.bc.ca/gov/content/data/policy-standards/data-policies/open-data/open-government-licence-bc"
   },
   {
    "url": "https://www2.gov.bc.ca/gov/content/data/statistics",
    "used_by": [
     "bc-stats:url"
    ],
-   "status": "error",
-   "code": null,
-   "final_url": "https://www2.gov.bc.ca/gov/content/data/statistics",
-   "detail": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www2.gov.bc.ca/gov/content/data/statistics"
   },
   {
    "url": "https://yukon.ca/en/statistics-and-data",
@@ -3483,7 +3534,12 @@
    ],
    "status": "blocked",
    "code": 403,
-   "final_url": "https://yukon.ca/en/statistics-and-data"
+   "final_url": "https://yukon.ca/en/statistics-and-data",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-01"
   }
  ]
 }
