@@ -628,8 +628,8 @@
   verified:
     date: '2026-12-01'
     status: ok
-    code: 403
-    via: manual
+    code: 200
+    via: http
 - id: first-nation-profiles
   name: First Nation Profiles
   description: 'Per-First Nation profiles: reserves, registered population, governance, and federal funding.'

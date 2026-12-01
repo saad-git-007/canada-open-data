@@ -115,7 +115,7 @@ Start here to search beyond this list. Each portal links to thousands of further
 | **[Open Maps](https://open.canada.ca/en/open-maps)** | Geospatial subset of the Open Government Portal with map previews and OGC web services for federal layers. | Canada | Portal | [OGL-Canada](https://open.canada.ca/en/open-government-licence-canada) | WMS, WFS, ESRI REST, SHP · Continual | ✓ |
 | **[Statistics Canada data tables](https://www150.statcan.gc.ca/n1/en/type/data)** | Thousands of official statistical tables (population, prices, labour, trade, health, justice) downloadable in full. | Canada | Portal | [StatCan Open](https://www.statcan.gc.ca/en/terms-conditions/open-licence) | CSV, SDMX, XML · Continual | ⊘ |
 | **[CIHI data and reports](https://www.cihi.ca/en/access-data-and-reports)** | Health-system statistics (wait times, spending, workforce, hospital stays); aggregate tables are open, record-level data needs an application. | Canada | Portal | [OGL-CIHI](https://www.cihi.ca/en/terms-of-use) | XLSX, CSV · Annually | ✓ |
-| **[First Nations Information Governance Centre](https://fnigc.ca/)** | Regional Health Survey and other First Nations-governed data; access is by request under the First Nations principles of OCAP®. | Canada | Portal | [Restricted ⚠](https://fnigc.ca/ocap-training/) | Tables, microdata on request · Irregular · application | ✓ (manual 2026-12-01) |
+| **[First Nations Information Governance Centre](https://fnigc.ca/)** | Regional Health Survey and other First Nations-governed data; access is by request under the First Nations principles of OCAP®. | Canada | Portal | [Restricted ⚠](https://fnigc.ca/ocap-training/) | Tables, microdata on request · Irregular · application | ✓ |
 
 </details>
 

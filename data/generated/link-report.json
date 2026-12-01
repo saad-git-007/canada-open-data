@@ -931,19 +931,16 @@
     "fnigc-data:url"
    ],
    "status": "ok",
-   "code": 403,
-   "final_url": "https://fnigc.ca/",
-   "http_status": "blocked",
-   "via": "manual",
-   "detail": "stealth Firefox (browser-use MCP) on 2026-12-01: Renders \"Home - The First Nations Information Governance Centre\"."
+   "code": 200,
+   "final_url": "https://fnigc.ca/"
   },
   {
    "url": "https://fnigc.ca/ocap-training/",
    "used_by": [
     "licence:restricted"
    ],
-   "status": "blocked",
-   "code": 403,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://fnigc.ca/ocap-training/"
   },
   {
@@ -3190,9 +3187,9 @@
    "used_by": [
     "licence:pei-oglpei"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 200,
-   "final_url": "https://validate.perfdrive.com/?ssa=b9f9bb95-10c1-49af-ac04-7e5a74d2f9d4&ssb=92020229131&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Finformation%2Ffinance%2Fopen-government-licence-prince-edward-island&ssi=b16bf858-cbnf-4599-9f0b-49058813bf6e&ssk=botmanager_support@radware.com&ssm=38472929042486967104633870983972&ssn=edc9473eaee89f4385fd24d4b61de3f1c4c2ce78b34c-aad3-4dc7-9468d1&sso=b9fecfc0-400c8ff186d894cf67339d0aeb094e7f3c943090d1fc551f&ssp=65696683931796148879179618690292782&ssq=31672336105176403890261051558918267469044&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsIl9fdXptZiI6IjdmOTAwMGNlNzhiMzRjLWFhZDMtNGRjNy05ZmMwLTQwMGM4ZmYxODZkODEtMTc5NjE2MTA1MTc2MDAtMDA1OWRhNzY0NjIwZjdmODA0MDEwIiwidXpteCI6IjdmYzAwMDZiZWI3YjI0LTI3MTItNDkyZS04Nzc2LWZlZDIxYWU3ZTdkNzEtMTc5NjE2MTA1MTc2MDAtMDEwMTNlMzc1ZGRkN2E2MTA1ZjEwIn0="
+   "final_url": "https://www.princeedwardisland.ca/en/information/finance/open-government-licence-prince-edward-island"
   },
   {
    "url": "https://www.princeedwardisland.ca/en/topic/statistics",
@@ -3201,7 +3198,7 @@
    ],
    "status": "blocked",
    "code": 200,
-   "final_url": "https://validate.perfdrive.com/?ssa=f48f1591-1510-4d88-9aba-87399764e898&ssb=98846227123&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Ftopic%2Fstatistics&ssi=3e67dcda-cbnf-4826-bb36-1d4701b171e2&ssk=botmanager_support@radware.com&ssm=99254893834456083101637428771523&ssn=404a543d3d87d94c16da23f40b59ddc384fe260881f5-4648-47c2-bfc22b&sso=09914154-4cabebddbc2a7fa6f0c1a2a879dbf9127b587ab508e2ffa7&ssp=97091583861796124610179619616739861&ssq=19237886105266448361561052650003295973334&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsInV6bXgiOiI3ZmMwMDA4MDE2YmQ5NC05YThkLTQ3ZjctOTcwZC01NzEwOTg0MWFiNjgxLTE3OTYxNjEwNTI3OTAwLTAxMDY4NTNmNjQ5MDBiOTgzYjkxMCIsIl9fdXptZiI6IjdmOTAwMDI2MDg4MWY1LTQ2NDgtNDdjMi1iMTU0LTRjYWJlYmRkYmMyYTEtMTc5NjE2MTA1Mjc5MDAtMDA1ZTg0ZjBmNWE2NWNhYzQyNTEwIn0="
+   "final_url": "https://validate.perfdrive.com/?ssa=5f85c0f3-c5da-4571-a941-c8025b2e94bc&ssb=85915280447&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Ftopic%2Fstatistics&ssi=e64dd2ff-cbnf-4477-9e0d-21d0199e1876&ssk=botmanager_support@radware.com&ssm=31151886598298836105676007675652&ssn=330cded7fdc6ecf1d822794e2e25c912516802817f3c-670e-4981-981c4c&sso=622a1099-e25a4c8b30b50ba9cc1ea5e2b4d76b720385f898b8a1bf0d&ssp=84114683761796182252179617545408638&ssq=73625896449175253697964491998205349839004&ssr=My40Mi4xNTcuMTM0&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAwMjgxN2YzYy02NzBlLTQ5ODEtOTA5OS1lMjVhNGM4YjMwYjUxLTE3OTYxNjQ0OTEzNDMwLTAwNTNkN2I2NDcxMDMyNjJiY2MxMCIsInJkIjoicHJpbmNlZWR3YXJkaXNsYW5kLmNhIiwidXpteCI6IjdmYzAwMDhkZDAyYjg4LTkyMTUtNDk5Yi1iNTRmLWQ3ZGM1MjMyYzA0ODEtMTc5NjE2NDQ5MTM0MzAtMDEwYmZjNTYxYTkwMjk2N2NjZjEwIn0="
   },
   {
    "url": "https://www.quebec511.info/en/",
