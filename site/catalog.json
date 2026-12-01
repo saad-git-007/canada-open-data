@@ -394,7 +394,7 @@
     "filter": "",
     "featured": 0,
     "datasets": 122,
-    "publishers": 27
+    "publishers": 26
    },
    {
     "id": "moncton-open-data",
@@ -538,7 +538,7 @@
     "filter": "",
     "featured": 0,
     "datasets": 246,
-    "publishers": 19
+    "publishers": 16
    },
    {
     "id": "montreal-open-data",
@@ -5363,10 +5363,9 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-01",
-    "status": "ok",
-    "code": 200,
-    "via": "http",
-    "final_url": "https://search.open.canada.ca/opendata/?page=1&sort=metadata_modified+desc&collection=fgp"
+    "status": "timeout",
+    "code": null,
+    "via": "http"
    },
    "primary_subject": "nature_and_environment",
    "open_licence": true,
@@ -7302,8 +7301,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-01",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": null,
     "via": "http"
    },
    "primary_subject": "information_and_communications",
@@ -7476,8 +7475,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-01",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": null,
     "via": "http"
    },
    "primary_subject": "economics_and_industry",
@@ -9792,8 +9791,9 @@
    "verified": {
     "date": "2026-12-01",
     "status": "ok",
-    "code": 504,
-    "via": "manual"
+    "code": 200,
+    "via": "http",
+    "final_url": "https://www.statsnwt.ca/en"
    },
    "primary_subject": "society_and_culture",
    "open_licence": true,

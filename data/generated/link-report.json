@@ -2338,9 +2338,9 @@
    "used_by": [
     "open-maps:url"
    ],
-   "status": "ok",
-   "code": 200,
-   "final_url": "https://search.open.canada.ca/opendata/?page=1&sort=metadata_modified+desc&collection=fgp"
+   "status": "timeout",
+   "code": null,
+   "final_url": "https://open.canada.ca/en/open-maps"
   },
   {
    "url": "https://open.hamilton.ca/",
@@ -3198,7 +3198,7 @@
    ],
    "status": "blocked",
    "code": 200,
-   "final_url": "https://validate.perfdrive.com/?ssa=5f85c0f3-c5da-4571-a941-c8025b2e94bc&ssb=85915280447&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Ftopic%2Fstatistics&ssi=e64dd2ff-cbnf-4477-9e0d-21d0199e1876&ssk=botmanager_support@radware.com&ssm=31151886598298836105676007675652&ssn=330cded7fdc6ecf1d822794e2e25c912516802817f3c-670e-4981-981c4c&sso=622a1099-e25a4c8b30b50ba9cc1ea5e2b4d76b720385f898b8a1bf0d&ssp=84114683761796182252179617545408638&ssq=73625896449175253697964491998205349839004&ssr=My40Mi4xNTcuMTM0&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAwMjgxN2YzYy02NzBlLTQ5ODEtOTA5OS1lMjVhNGM4YjMwYjUxLTE3OTYxNjQ0OTEzNDMwLTAwNTNkN2I2NDcxMDMyNjJiY2MxMCIsInJkIjoicHJpbmNlZWR3YXJkaXNsYW5kLmNhIiwidXpteCI6IjdmYzAwMDhkZDAyYjg4LTkyMTUtNDk5Yi1iNTRmLWQ3ZGM1MjMyYzA0ODEtMTc5NjE2NDQ5MTM0MzAtMDEwYmZjNTYxYTkwMjk2N2NjZjEwIn0="
+   "final_url": "https://validate.perfdrive.com/?ssa=4a68e56b-b3c6-4f67-b0e4-1d224636edb6&ssb=77470237891&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Ftopic%2Fstatistics&ssi=e342e7a8-cbnf-49c8-838a-84394b4d7237&ssk=botmanager_support@radware.com&ssm=44552533999496763108280246929040&ssn=58cc6ed1542dc80474b5445f0aae5750abce3c801c68-1d4e-46fc-8dfd8a&sso=9258178e-2c988a18d465f185690f04c9c9e03c42c309d6cd416c176a&ssp=95738568141796137880179610063775499&ssq=02382986494930092341364949547246347557184&ssr=MjAuMTY4LjExNy4xNDg=&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsIl9fdXptZiI6IjdmOTAwMDNjODAxYzY4LTFkNGUtNDZmYy04NzhlLTJjOTg4YTE4ZDQ2NTEtMTc5NjE2NDk0OTAxMjAtMDA1MDMyNTUzYWI4MDMwZTliZTEwIiwidXpteCI6IjdmYzAwMDI0OWIwNGRlLWJjNDktNGY0NS1hYzFjLWYxNzI2NzlhMmFmMDEtMTc5NjE2NDk0OTAxMjAtMDEwNjYxMDg1NGRjYmNhM2Q1ZDEwIn0="
   },
   {
    "url": "https://www.quebec511.info/en/",
@@ -3278,11 +3278,8 @@
     "nt-bureau-statistics:url"
    ],
    "status": "ok",
-   "code": 504,
-   "final_url": "https://www.statsnwt.ca/",
-   "http_status": "broken",
-   "via": "manual",
-   "detail": "stealth Firefox (browser-use MCP) on 2026-12-01: Renders \"NWT Bureau of Statistics\"; the earlier 504 was transient."
+   "code": 200,
+   "final_url": "https://www.statsnwt.ca/en"
   },
   {
    "url": "https://www.stm.info/en/about/developers",
@@ -3454,27 +3451,30 @@
    "used_by": [
     "bc-geocoder:url"
    ],
-   "status": "ok",
-   "code": 200,
-   "final_url": "https://www2.gov.bc.ca/gov/content/data/geographic-data-services/location-services/geocoder"
+   "status": "error",
+   "code": null,
+   "final_url": "https://www2.gov.bc.ca/gov/content/data/geographic-data-services/location-services/geocoder",
+   "detail": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   {
    "url": "https://www2.gov.bc.ca/gov/content/data/open-data/open-government-licence-bc",
    "used_by": [
     "licence:bc-oglbc"
    ],
-   "status": "ok",
-   "code": 200,
-   "final_url": "https://www2.gov.bc.ca/gov/content/data/policy-standards/data-policies/open-data/open-government-licence-bc"
+   "status": "error",
+   "code": null,
+   "final_url": "https://www2.gov.bc.ca/gov/content/data/open-data/open-government-licence-bc",
+   "detail": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   {
    "url": "https://www2.gov.bc.ca/gov/content/data/statistics",
    "used_by": [
     "bc-stats:url"
    ],
-   "status": "ok",
-   "code": 200,
-   "final_url": "https://www2.gov.bc.ca/gov/content/data/statistics"
+   "status": "error",
+   "code": null,
+   "final_url": "https://www2.gov.bc.ca/gov/content/data/statistics",
+   "detail": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   {
    "url": "https://yukon.ca/en/statistics-and-data",

@@ -51,10 +51,9 @@
   auth: none
   verified:
     date: '2026-12-01'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
-    final_url: https://search.open.canada.ca/opendata/?page=1&sort=metadata_modified+desc&collection=fgp
 - id: geo-ca
   name: GEO.ca (Canadian Geospatial Data Infrastructure)
   description: Single search across federal, provincial and territorial geospatial collections of the Canadian Geospatial Data Infrastructure.

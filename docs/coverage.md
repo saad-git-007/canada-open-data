@@ -19,14 +19,14 @@ Measured 2026-12-01 by `scripts/harvest.py` against the portals' own catalogue A
 | GNWT Open Data Portal | Northwest Territories | ckan | 341 | 10 | 0 |  |
 | Open Ottawa | Ontario | arcgis-hub | 302 | 1 | 0 |  |
 | Halifax Open Data | Nova Scotia | arcgis-hub | 248 | 2 | 0 |  |
-| Ontario GeoHub (Land Information Ontario) | Ontario | arcgis-hub | 246 | 19 | 0 |  |
+| Ontario GeoHub (Land Information Ontario) | Ontario | arcgis-hub | 246 | 16 | 0 |  |
 | Mississauga Open Data | Ontario | arcgis-hub | 241 | 1 | 0 |  |
 | Winnipeg Open Data | Manitoba | socrata | 237 | – | 6 |  |
 | Saint John Open Data | New Brunswick | arcgis-hub | 231 | 1 | 0 |  |
 | City of Vancouver Open Data Portal | British Columbia | opendatasoft | 200 | 2 | 7 |  |
 | London Open Data | Ontario | arcgis-hub | 131 | 2 | 0 |  |
 | Saskatchewan GeoHub | Saskatchewan | arcgis-hub | 128 | 6 | 0 |  |
-| Manitoba GeoPortal | Manitoba | arcgis-hub | 122 | 27 | 0 |  |
+| Manitoba GeoPortal | Manitoba | arcgis-hub | 122 | 26 | 0 |  |
 | Toronto Police Service Public Safety Data Portal | Ontario | arcgis-hub | 71 | 1 | 0 |  |
 | Moncton Open Data | New Brunswick | arcgis-hub | 56 | 1 | 0 |  |
 | Hydro-Québec open data | Quebec | opendatasoft | 26 | 1 | 0 |  |

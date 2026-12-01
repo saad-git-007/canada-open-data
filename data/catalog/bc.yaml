@@ -70,8 +70,8 @@
   auth: none
   verified:
     date: '2026-12-01'
-    status: ok
-    code: 200
+    status: error
+    code: null
     via: http
 - id: bc-drivebc-open511
   name: DriveBC Open511 API
@@ -114,8 +114,8 @@
   auth: none
   verified:
     date: '2026-12-01'
-    status: ok
-    code: 200
+    status: error
+    code: null
     via: http
 - id: bc-crf-salaries
   name: CRF Detailed Schedules of Payments - Employees with a gross salary of $75,000 or more

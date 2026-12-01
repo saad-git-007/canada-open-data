@@ -45,8 +45,9 @@
   verified:
     date: '2026-12-01'
     status: ok
-    code: 504
-    via: manual
+    code: 200
+    via: http
+    final_url: https://www.statsnwt.ca/en
 - id: nt-geomatics
   name: NWT Centre for Geomatics
   description: 'Territorial spatial data and imagery: base maps, permafrost, fire history and land administration.'
