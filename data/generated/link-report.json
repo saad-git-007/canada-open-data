@@ -219,6 +219,24 @@
    "final_url": "https://alerts.pelmorex.com/"
   },
   {
+   "url": "https://api-docs.native-land.ca/",
+   "used_by": [
+    "native-land-digital-api:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://api-docs.native-land.ca/"
+  },
+  {
+   "url": "https://api-docs.native-land.ca/data-sovereignty-treaty",
+   "used_by": [
+    "native-land-digital-api:licence_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://api-docs.native-land.ca/data-sovereignty-treaty"
+  },
+  {
    "url": "https://api-iwls.dfo-mpo.gc.ca/swagger-ui/index.html",
    "used_by": [
     "dfo-iwls-api:url"
@@ -1003,6 +1021,15 @@
    "final_url": "https://avalanche.ca/api-docs"
   },
   {
+   "url": "https://bcparks.ca/about/reports-surveys/",
+   "used_by": [
+    "bc-parks-attendance-reports:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://bcparks.ca/about/reports-surveys/"
+  },
+  {
    "url": "https://birdscanada.github.io/naturecounts/",
    "used_by": [
     "naturecounts:docs_url"
@@ -1293,6 +1320,15 @@
    "final_url": "https://catalogue.data.gov.bc.ca/dataset/bc-airports"
   },
   {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/bc-emergency-alert-archive",
+   "used_by": [
+    "bc-emergency-alert-archive:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/bc-emergency-alert-archive"
+  },
+  {
    "url": "https://catalogue.data.gov.bc.ca/dataset/bc-employment-and-assistance-program",
    "used_by": [
     "bc-employment-assistance-caseload:url"
@@ -1309,6 +1345,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://catalogue.data.gov.bc.ca/dataset/bc-environmental-monitoring-data-system-results"
+  },
+  {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/bc-geographical-names-indigenous-tag",
+   "used_by": [
+    "bc-geographical-names-indigenous-tag:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/bc-geographical-names-indigenous-tag"
   },
   {
    "url": "https://catalogue.data.gov.bc.ca/dataset/bc-highwaycams",
@@ -1363,6 +1408,24 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://catalogue.data.gov.bc.ca/dataset/bc-network-connectivity"
+  },
+  {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/bc-outdoor-recreation-satellite-account-orsa-",
+   "used_by": [
+    "bc-outdoor-recreation-satellite-account:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/bc-outdoor-recreation-satellite-account-orsa-"
+  },
+  {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/bc-parks-data-api-access",
+   "used_by": [
+    "bc-parks-api:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/bc-parks-data-api-access"
   },
   {
    "url": "https://catalogue.data.gov.bc.ca/dataset/bc-parks-ecological-reserves-and-protected-areas",
@@ -1743,6 +1806,15 @@
    "final_url": "https://catalogue.data.gov.bc.ca/dataset/custody-centre-inmate-count-demographics"
   },
   {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/emergency-social-services-facilities",
+   "used_by": [
+    "bc-emergency-social-services-facilities:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/emergency-social-services-facilities"
+  },
+  {
    "url": "https://catalogue.data.gov.bc.ca/dataset/enrolments-in-student-programs",
    "used_by": [
     "bc-enrolment-student-programs:url"
@@ -1761,6 +1833,15 @@
    "final_url": "https://catalogue.data.gov.bc.ca/dataset/environmental-remediation-sites"
   },
   {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/evacuation-orders-and-alerts",
+   "used_by": [
+    "bc-evacuation-orders-alerts:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/evacuation-orders-and-alerts"
+  },
+  {
    "url": "https://catalogue.data.gov.bc.ca/dataset/fire-burn-severity-same-year",
    "used_by": [
     "bc-burn-severity-same-year:url"
@@ -1768,6 +1849,60 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://catalogue.data.gov.bc.ca/dataset/fire-burn-severity-same-year"
+  },
+  {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/first-nation-community-locations",
+   "used_by": [
+    "bc-first-nation-community-locations:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/first-nation-community-locations"
+  },
+  {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/first-nation-statement-of-intent-boundaries-bc",
+   "used_by": [
+    "bc-first-nation-statement-of-intent-boundaries:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/first-nation-statement-of-intent-boundaries-bc"
+  },
+  {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/first-nations-treaty-areas",
+   "used_by": [
+    "bc-first-nations-treaty-areas:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/first-nations-treaty-areas"
+  },
+  {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/first-nations-treaty-lands",
+   "used_by": [
+    "bc-first-nations-treaty-lands:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/first-nations-treaty-lands"
+  },
+  {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/first-nations-treaty-related-lands",
+   "used_by": [
+    "bc-first-nations-treaty-related-lands:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/first-nations-treaty-related-lands"
+  },
+  {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/first-responders",
+   "used_by": [
+    "bc-first-responders:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/first-responders"
   },
   {
    "url": "https://catalogue.data.gov.bc.ca/dataset/freshwater-atlas-stream-network",
@@ -1833,6 +1968,33 @@
    "final_url": "https://catalogue.data.gov.bc.ca/dataset/health-authority-boundaries"
   },
   {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/hellobc-accommodations-listing",
+   "used_by": [
+    "bc-hellobc-accommodations:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/hellobc-accommodations-listing"
+  },
+  {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/hellobc-activities-and-attractions-listing",
+   "used_by": [
+    "bc-hellobc-activities-attractions:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/hellobc-activities-and-attractions-listing"
+  },
+  {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/hellobc-visitor-centres-listing",
+   "used_by": [
+    "bc-hellobc-visitor-centres:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/hellobc-visitor-centres-listing"
+  },
+  {
    "url": "https://catalogue.data.gov.bc.ca/dataset/heritage-conservation-areas-of-bc",
    "used_by": [
     "bc-heritage-conservation-areas:url"
@@ -1842,6 +2004,15 @@
    "final_url": "https://catalogue.data.gov.bc.ca/dataset/heritage-conservation-areas-of-bc"
   },
   {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/historic-trails-of-british-columbia",
+   "used_by": [
+    "bc-historic-trails:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/historic-trails-of-british-columbia"
+  },
+  {
    "url": "https://catalogue.data.gov.bc.ca/dataset/historic_places_public_view",
    "used_by": [
     "bc-historic-places-spatial-layer:url"
@@ -1849,6 +2020,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://catalogue.data.gov.bc.ca/dataset/historic_places_public_view"
+  },
+  {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/historical-orders-and-alerts",
+   "used_by": [
+    "bc-historical-evacuation-orders-alerts:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/historical-orders-and-alerts"
   },
   {
    "url": "https://catalogue.data.gov.bc.ca/dataset/imagery-web-map-service",
@@ -1867,6 +2047,33 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://catalogue.data.gov.bc.ca/dataset/immunization-services-in-bc"
+  },
+  {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/indian-reserves-and-band-names-administrative-boundaries",
+   "used_by": [
+    "bc-indian-reserves-band-names:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/indian-reserves-and-band-names-administrative-boundaries"
+  },
+  {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/indigenous-census-population-profiles-health-regions-of-british-columbia",
+   "used_by": [
+    "bc-indigenous-census-profiles-health-regions:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/indigenous-census-population-profiles-health-regions-of-british-columbia"
+  },
+  {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/indigenous-economic-development-directory",
+   "used_by": [
+    "bc-indigenous-economic-development-directory:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/indigenous-economic-development-directory"
   },
   {
    "url": "https://catalogue.data.gov.bc.ca/dataset/international-commodity-exports-trade-data",
@@ -2058,6 +2265,15 @@
    "final_url": "https://catalogue.data.gov.bc.ca/dataset/pest-infestation-polygons"
   },
   {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/profiles-of-indigenous-peoples-pip-consultation-areas-public-map-service",
+   "used_by": [
+    "bc-consultative-areas-database-public:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/profiles-of-indigenous-peoples-pip-consultation-areas-public-map-service"
+  },
+  {
    "url": "https://catalogue.data.gov.bc.ca/dataset/property-transfer-tax-data-2026",
    "used_by": [
     "bc-property-transfer-tax-data:url"
@@ -2103,6 +2319,15 @@
    "final_url": "https://catalogue.data.gov.bc.ca/dataset/purchasing-card-transaction-account-expenditures"
   },
   {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-and-trails-rstbc-recreational-trails",
+   "used_by": [
+    "bc-rstbc-recreation-trails:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-and-trails-rstbc-recreational-trails"
+  },
+  {
    "url": "https://catalogue.data.gov.bc.ca/dataset/regional-geochemical-survey-data",
    "used_by": [
     "bc-regional-geochemical-survey-data:url"
@@ -2119,6 +2344,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://catalogue.data.gov.bc.ca/dataset/results-openings-svw"
+  },
+  {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/ski-resorts",
+   "used_by": [
+    "bc-ski-resorts:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/ski-resorts"
   },
   {
    "url": "https://catalogue.data.gov.bc.ca/dataset/soil-mapping-data-packages",
@@ -2155,6 +2389,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://catalogue.data.gov.bc.ca/dataset/sub-provincial-estimates-and-projection-for-the-indigenous-population-of-b-c-"
+  },
+  {
+   "url": "https://catalogue.data.gov.bc.ca/dataset/tsunami-notification-zones-for-bc",
+   "used_by": [
+    "bc-tsunami-notification-zones:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://catalogue.data.gov.bc.ca/dataset/tsunami-notification-zones-for-bc"
   },
   {
    "url": "https://catalogue.data.gov.bc.ca/dataset/ungulate-winter-range-approved",
@@ -3611,6 +3854,15 @@
    "final_url": "https://data.novascotia.ca/Roads-Driving-and-Transport/Permitted-Vehicles-by-Plate-Type/4pie-tbhb"
   },
   {
+   "url": "https://data.novascotia.ca/d/4zt7-x443",
+   "used_by": [
+    "ns-camping-parks-reservations:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.novascotia.ca/Lands-Forests-and-Wildlife/Natural-Resources-Camping-Parks-Reservation-Data/4zt7-x443"
+  },
+  {
    "url": "https://data.novascotia.ca/d/5546-ke2q",
    "used_by": [
     "ns-labour-agreements:url"
@@ -3728,6 +3980,15 @@
    "final_url": "https://data.novascotia.ca/Health-and-Wellness/Serious-Reportable-Events/b3tz-x7f8"
   },
   {
+   "url": "https://data.novascotia.ca/d/c6mf-qy4u",
+   "used_by": [
+    "ns-park-entrances:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.novascotia.ca/Nature-and-Environment/Provincial-Day-use-and-Camping-Park-Entrances/c6mf-qy4u"
+  },
+  {
    "url": "https://data.novascotia.ca/d/c8a3-radc",
    "used_by": [
     "ns-clabsi-icu:url"
@@ -3764,6 +4025,15 @@
    "final_url": "https://data.novascotia.ca/Health-and-Wellness/Diabetes-Crude-Prevalence/cumi-sw99"
   },
   {
+   "url": "https://data.novascotia.ca/d/cz56-9pdm",
+   "used_by": [
+    "ns-cruise-passenger-visits:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.novascotia.ca/Business-and-Industry/Cruise-Ship-Passenger-Visits/cz56-9pdm"
+  },
+  {
    "url": "https://data.novascotia.ca/d/daey-6b54",
    "used_by": [
     "ns-crime-incidents-offence-category:url"
@@ -3771,6 +4041,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://data.novascotia.ca/Crime-and-Justice/Crime-Statistics-Incidents-and-rates-by-offence-ca/daey-6b54"
+  },
+  {
+   "url": "https://data.novascotia.ca/d/e4rq-n5mz",
+   "used_by": [
+    "ns-visitor-exit-survey-regions:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.novascotia.ca/Business-and-Industry/Nova-Scotia-Visitor-Exit-Survey-Tourism-Regions-Vi/e4rq-n5mz"
   },
   {
    "url": "https://data.novascotia.ca/d/ejsc-tb9w",
@@ -3836,6 +4115,15 @@
    "final_url": "https://data.novascotia.ca/Mines-and-Minerals/Rebates-for-New-and-Used-Electric-Vehicles-in-Nova/fwin-zgki"
   },
   {
+   "url": "https://data.novascotia.ca/d/g482-y2e5",
+   "used_by": [
+    "ns-shubenacadie-wildlife-park-attendance:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.novascotia.ca/Lands-Forests-and-Wildlife/Shubenacadie-Wildlife-Park-Attendance/g482-y2e5"
+  },
+  {
    "url": "https://data.novascotia.ca/d/h57h-p9mm",
    "used_by": [
     "ns-marine-aquaculture-leases:url"
@@ -3899,6 +4187,15 @@
    "final_url": "https://data.novascotia.ca/Agriculture-and-Agri-business/Nova-Scotia-Agri-food-Exporters/imrd-gftp"
   },
   {
+   "url": "https://data.novascotia.ca/d/is4a-t3qd",
+   "used_by": [
+    "ns-visitor-exit-survey-communities:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.novascotia.ca/Business-and-Industry/Tourism-Nova-Scotia-Visitor-Exit-Survey-Communitie/is4a-t3qd"
+  },
+  {
    "url": "https://data.novascotia.ca/d/iu6y-z4n3",
    "used_by": [
     "ns-drug-toxicity-deaths:url"
@@ -3915,6 +4212,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://data.novascotia.ca/Education-Primary-to-Grade-12/Nova-Scotia-Public-School-Contact-Information/iyap-ttn5"
+  },
+  {
+   "url": "https://data.novascotia.ca/d/j264-b8x2",
+   "used_by": [
+    "ns-visitor-exit-survey-trip-purpose:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.novascotia.ca/Business-and-Industry/Nova-Scotia-Visitor-Exit-Survey-Trip-Purpose-by-Ma/j264-b8x2"
   },
   {
    "url": "https://data.novascotia.ca/d/jivi-kv67",
@@ -4187,6 +4493,15 @@
    "final_url": "https://data.novascotia.ca/Nature-and-Environment/Surface-Water-Quality-Monitoring-Network-Grab-Samp/wncu-ppda"
   },
   {
+   "url": "https://data.novascotia.ca/d/x6wf-yf6s",
+   "used_by": [
+    "ns-no2-construction-battalion-nominal-roll:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.novascotia.ca/Arts-Culture-and-History/No-2-Construction-Battalion-Nominal-Roll/x6wf-yf6s"
+  },
+  {
    "url": "https://data.novascotia.ca/d/x76a-axw2",
    "used_by": [
     "ns-long-term-care-facilities:url"
@@ -4212,6 +4527,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://data.novascotia.ca/Health-and-Wellness/Medical-Payments-to-Physicians-in-Nova-Scotia/xpt9-p9is"
+  },
+  {
+   "url": "https://data.novascotia.ca/d/xqm5-iybw",
+   "used_by": [
+    "ns-vic-visitation:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.novascotia.ca/Business-and-Industry/Tourism-Nova-Scotia-Provincial-VIC-Visitation/xqm5-iybw"
   },
   {
    "url": "https://data.novascotia.ca/d/y7tt-edu2",
@@ -4275,6 +4599,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://data.ontario.ca/dataset/assessment-files"
+  },
+  {
+   "url": "https://data.ontario.ca/dataset/attendance-at-government-agencies",
+   "used_by": [
+    "on-attendance-government-agencies:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.ontario.ca/dataset/attendance-at-government-agencies"
   },
   {
    "url": "https://data.ontario.ca/dataset/average-osap-debt",
@@ -4410,6 +4743,24 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://data.ontario.ca/dataset/electric-vehicles-in-ontario-by-forward-sortation-area"
+  },
+  {
+   "url": "https://data.ontario.ca/dataset/emergency-management-analysis",
+   "used_by": [
+    "on-mag-emergency-management-analysis:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.ontario.ca/dataset/emergency-management-analysis"
+  },
+  {
+   "url": "https://data.ontario.ca/dataset/emergency-management-historical-events",
+   "used_by": [
+    "on-emergency-management-historical-events:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.ontario.ca/dataset/emergency-management-historical-events"
   },
   {
    "url": "https://data.ontario.ca/dataset/emissions-performance-standards-eps-program-aggregated-compliance-data",
@@ -4601,6 +4952,15 @@
    "final_url": "https://data.ontario.ca/dataset/greenhouse-gas-emissions-reporting-by-facility"
   },
   {
+   "url": "https://data.ontario.ca/dataset/hotel-statistics",
+   "used_by": [
+    "on-hotel-statistics:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.ontario.ca/dataset/hotel-statistics"
+  },
+  {
    "url": "https://data.ontario.ca/dataset/in-year-fire-perimeters",
    "used_by": [
     "on-fire-perimeters:url"
@@ -4608,6 +4968,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://data.ontario.ca/dataset/in-year-fire-perimeters"
+  },
+  {
+   "url": "https://data.ontario.ca/dataset/inbound-visitor-spending-by-country",
+   "used_by": [
+    "on-inbound-visitor-spending-by-country:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.ontario.ca/dataset/inbound-visitor-spending-by-country"
   },
   {
    "url": "https://data.ontario.ca/dataset/incidents-and-closures",
@@ -4826,6 +5195,15 @@
    "final_url": "https://data.ontario.ca/dataset/ontario-field-crops-production-estimate-by-crop"
   },
   {
+   "url": "https://data.ontario.ca/dataset/ontario-first-nations-treaty-areas",
+   "used_by": [
+    "on-first-nations-treaty-areas:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.ontario.ca/dataset/ontario-first-nations-treaty-areas"
+  },
+  {
    "url": "https://data.ontario.ca/dataset/ontario-hydro-network-watercourse",
    "used_by": [
     "on-hydro-network:url"
@@ -4943,6 +5321,15 @@
    "final_url": "https://data.ontario.ca/dataset/ontario-top-baby-names-female"
   },
   {
+   "url": "https://data.ontario.ca/dataset/ontario-trail-network",
+   "used_by": [
+    "on-trail-network:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.ontario.ca/dataset/ontario-trail-network"
+  },
+  {
    "url": "https://data.ontario.ca/dataset/ontario-university-graduate-survey",
    "used_by": [
     "on-university-graduate-survey:url"
@@ -4977,6 +5364,24 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://data.ontario.ca/dataset/operating-grants-to-colleges-and-universities"
+  },
+  {
+   "url": "https://data.ontario.ca/dataset/outbound-visits",
+   "used_by": [
+    "on-outbound-visits:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.ontario.ca/dataset/outbound-visits"
+  },
+  {
+   "url": "https://data.ontario.ca/dataset/overnight-visitor-spending",
+   "used_by": [
+    "on-overnight-visitor-spending:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.ontario.ca/dataset/overnight-visitor-spending"
   },
   {
    "url": "https://data.ontario.ca/dataset/pavement-condition-for-provincial-highways",
@@ -5132,6 +5537,15 @@
    "final_url": "https://data.ontario.ca/dataset/rabies-cases-in-ontario"
   },
   {
+   "url": "https://data.ontario.ca/dataset/regional-tourism-organizations-geographic-boundaries",
+   "used_by": [
+    "on-rto-boundaries:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.ontario.ca/dataset/regional-tourism-organizations-geographic-boundaries"
+  },
+  {
    "url": "https://data.ontario.ca/dataset/regional-tourism-profiles",
    "used_by": [
     "on-regional-tourism-profiles:url"
@@ -5285,6 +5699,15 @@
    "final_url": "https://data.ontario.ca/dataset/tile-drainage-area"
   },
   {
+   "url": "https://data.ontario.ca/dataset/tourism-outlook",
+   "used_by": [
+    "on-tourism-outlook:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.ontario.ca/dataset/tourism-outlook"
+  },
+  {
    "url": "https://data.ontario.ca/dataset/tourism-related-employment",
    "used_by": [
     "on-tourism-related-employment:url"
@@ -5312,6 +5735,15 @@
    "final_url": "https://data.ontario.ca/dataset/transitions-to-postsecondary-education"
   },
   {
+   "url": "https://data.ontario.ca/dataset/travel-information-centres",
+   "used_by": [
+    "on-travel-information-centres:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.ontario.ca/dataset/travel-information-centres"
+  },
+  {
    "url": "https://data.ontario.ca/dataset/use-of-force-in-correctional-institutions",
    "used_by": [
     "on-corrections-use-of-force:url"
@@ -5319,6 +5751,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://data.ontario.ca/dataset/use-of-force-in-correctional-institutions"
+  },
+  {
+   "url": "https://data.ontario.ca/dataset/visitation-to-provincial-parks",
+   "used_by": [
+    "on-provincial-parks-visitation:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.ontario.ca/dataset/visitation-to-provincial-parks"
   },
   {
    "url": "https://data.ontario.ca/dataset/vital-events-data-by-month",
@@ -5475,6 +5916,15 @@
    "final_url": "https://data.princeedwardisland.ca/datasets/576af49a64a94665a89a655b8990a137_0"
   },
   {
+   "url": "https://data.princeedwardisland.ca/datasets/5dfe1118a75442cab00aa44bd3e667f7_0",
+   "used_by": [
+    "pe-historic-site-visits:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.princeedwardisland.ca/datasets/5dfe1118a75442cab00aa44bd3e667f7_0"
+  },
+  {
    "url": "https://data.princeedwardisland.ca/datasets/7fec2e84a4ed492a8d58f1b6bbc9ca23_0",
    "used_by": [
     "pe-motor-vehicle-collisions:url"
@@ -5509,6 +5959,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://data.princeedwardisland.ca/datasets/968d606d569143c2aa69222d23696279_0"
+  },
+  {
+   "url": "https://data.princeedwardisland.ca/datasets/dd9917a26b974ad2881fa91148bed25c_0",
+   "used_by": [
+    "pe-campground-occupancy:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.princeedwardisland.ca/datasets/dd9917a26b974ad2881fa91148bed25c_0"
   },
   {
    "url": "https://data.princeedwardisland.ca/datasets/e3c59ea5c9154796bf3a57f9816618bb_0/about",
@@ -5681,6 +6140,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://data.winnipeg.ca/Water-and-Waste/Recycling-Garbage-and-Yard-Waste-Collection-Days/6rcy-9uik"
+  },
+  {
+   "url": "https://data.winnipeg.ca/d/74hr-f8ai",
+   "used_by": [
+    "mb-winnipeg-short-term-rentals:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.winnipeg.ca/Neighbourhood-Liveability-Property-Standards-Licen/Short-Term-Rental-Accommodations/74hr-f8ai"
   },
   {
    "url": "https://data.winnipeg.ca/d/7753-3fjc",
@@ -5937,6 +6405,7 @@
     "winnipeg-census-values:licence_url",
     "winnipeg-public-wifi-sites:licence_url",
     "winnipeg-open-data-web-analytics:licence_url",
+    "mb-winnipeg-short-term-rentals:licence_url",
     "mb-school-enrolments-winnipeg-portal:licence_url"
    ],
    "status": "ok",
@@ -6011,9 +6480,18 @@
    "used_by": [
     "scc-judgments:url"
    ],
-   "status": "timeout",
-   "code": null,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://decisions.scc-csc.ca/scc-csc/en/nav.do"
+  },
+  {
+   "url": "https://decisions.sct-trp.ca/sct/en/nav.do",
+   "used_by": [
+    "sct-specific-claims-tribunal-decisions:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://decisions.sct-trp.ca/sct/en/nav.do"
   },
   {
    "url": "https://developer-apim.aeso.ca/",
@@ -6512,8 +6990,8 @@
    "used_by": [
     "statcan-ccei:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "broken",
+   "code": 500,
    "final_url": "https://energy-information.canada.ca/en"
   },
   {
@@ -6521,8 +6999,8 @@
    "used_by": [
     "ccei-high-frequency-electricity-data:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "broken",
+   "code": 500,
    "final_url": "https://energy-information.canada.ca/en/resources/high-frequency-electricity-data"
   },
   {
@@ -6988,6 +7466,15 @@
    "final_url": "https://geoportal.gov.mb.ca/datasets/manitoba::current-bwapws"
   },
   {
+   "url": "https://geoportal.gov.mb.ca/datasets/manitoba::first-nation-non-tle-agreements-mb",
+   "used_by": [
+    "mb-first-nation-non-tle-agreements:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://geoportal.gov.mb.ca/datasets/manitoba::first-nation-non-tle-agreements-mb"
+  },
+  {
    "url": "https://geoportal.gov.mb.ca/datasets/manitoba::manitoba-lidar-tracker",
    "used_by": [
     "mb-lidar-tracker:url"
@@ -7015,6 +7502,15 @@
    "final_url": "https://geoportal.gov.mb.ca/datasets/manitoba::overland-flood-alerts"
   },
   {
+   "url": "https://geoportal.gov.mb.ca/datasets/manitoba::treaty-land-entitlement-sites-in-manitoba",
+   "used_by": [
+    "mb-treaty-land-entitlement-sites:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://geoportal.gov.mb.ca/datasets/manitoba::treaty-land-entitlement-sites-in-manitoba"
+  },
+  {
    "url": "https://geospatial.alberta.ca/erv/",
    "used_by": [
     "ab-environmental-records-viewer:url"
@@ -7031,6 +7527,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://geospatial.alberta.ca/mimas/rest/services/wildfire/alberta_fire_status/MapServer"
+  },
+  {
+   "url": "https://geospatial.alberta.ca/titan/rest/services/boundary/military_base_and_training_ground/MapServer",
+   "used_by": [
+    "ab-dnd-military-bases-air-weapons-range:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://geospatial.alberta.ca/titan/rest/services/boundary/military_base_and_training_ground/MapServer"
   },
   {
    "url": "https://geoweb.dnv.org/data/",
@@ -7707,8 +8212,8 @@
    "used_by": [
     "kba-canada:url"
    ],
-   "status": "broken",
-   "code": 522,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://kbacanada.org/"
   },
   {
@@ -7719,6 +8224,33 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://kbacanada.org/how-to-access-and-download-data/"
+  },
+  {
+   "url": "https://labrc.com/",
+   "used_by": [
+    "labrc-first-nations-land-management-signatories:licence_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://labrc.com/"
+  },
+  {
+   "url": "https://labrc.com/map/",
+   "used_by": [
+    "labrc-first-nations-land-management-signatories:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://labrc.com/map/"
+  },
+  {
+   "url": "https://labrc.com/signatory-first-nations/",
+   "used_by": [
+    "labrc-first-nations-land-management-signatories:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://labrc.com/signatory-first-nations/"
   },
   {
    "url": "https://laws-lois.justice.gc.ca/eng/regulations/SI-97-5/FullText.html",
@@ -7786,6 +8318,8 @@
   {
    "url": "https://manitoba.ca/asset_library/en/legal/OpenMB-Information-Data-Use-Licence.pdf",
    "used_by": [
+    "mb-treaty-land-entitlement-sites:licence_url",
+    "mb-first-nation-non-tle-agreements:licence_url",
     "licence:mb-omb"
    ],
    "status": "ok",
@@ -8019,6 +8553,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://myride.quintetransit.ca/gtfs/google_transit.zip"
+  },
+  {
+   "url": "https://native-land.ca/",
+   "used_by": [
+    "native-land-digital-api:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://native-land.ca/"
   },
   {
    "url": "https://naturecounts.ca/nc/default/explore.jsp",
@@ -8376,6 +8919,15 @@
    "final_url": "https://open-data-portal-metrovancouver.hub.arcgis.com/pages/Open%20Government%20Licence"
   },
   {
+   "url": "https://open-data-static-files.service.yukon.ca/tourism-indicators/",
+   "used_by": [
+    "yt-tourism-indicators:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open-data-static-files.service.yukon.ca/tourism-indicators/"
+  },
+  {
    "url": "https://open-kitchenergis.opendata.arcgis.com/",
    "used_by": [
     "kitchener-open-data:url"
@@ -8425,6 +8977,11 @@
    "used_by": [
     "ab-energy-industry-activity-reports:licence_url",
     "ab-quest-ccs-reports:licence_url",
+    "ab-indian-reserves:licence_url",
+    "ab-treaty-boundary:licence_url",
+    "ab-metis-settlements-first-nations-profiles:licence_url",
+    "ab-indigenous-off-reserve-labour-force:licence_url",
+    "ab-health-indicators-first-nations-status:licence_url",
     "licence:ab-ogla"
    ],
    "status": "ok",
@@ -8585,6 +9142,24 @@
    "final_url": "https://open.alberta.ca/opendata/alberta-recreation-survey"
   },
   {
+   "url": "https://open.alberta.ca/opendata/alberta-tourism-market-monitor",
+   "used_by": [
+    "ab-tourism-market-monitor:url"
+   ],
+   "status": "timeout",
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/alberta-tourism-market-monitor"
+  },
+  {
+   "url": "https://open.alberta.ca/opendata/alberta-visitor-profiles",
+   "used_by": [
+    "ab-visitor-profiles:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.alberta.ca/opendata/alberta-visitor-profiles"
+  },
+  {
    "url": "https://open.alberta.ca/opendata/area-fugitive-emissions-from-oil-sands-mines",
    "used_by": [
     "ab-oil-sands-fugitive-emissions:url"
@@ -8720,6 +9295,42 @@
    "final_url": "https://open.alberta.ca/opendata/gda-2ae32b0d-c6f9-4e1b-81ab-6fdecc728e28"
   },
   {
+   "url": "https://open.alberta.ca/opendata/gda-8d015495-61e6-42bd-8870-66e28a70e392",
+   "used_by": [
+    "ab-dnd-military-bases-air-weapons-range:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.alberta.ca/opendata/gda-8d015495-61e6-42bd-8870-66e28a70e392"
+  },
+  {
+   "url": "https://open.alberta.ca/opendata/gda-bcf1b24c-16e9-4dc6-8729-c5096f302632",
+   "used_by": [
+    "ab-treaty-boundary:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.alberta.ca/opendata/gda-bcf1b24c-16e9-4dc6-8729-c5096f302632"
+  },
+  {
+   "url": "https://open.alberta.ca/opendata/gda-d393ed1c-39c9-4304-ad4e-15c6790382dc",
+   "used_by": [
+    "ab-indian-reserves:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.alberta.ca/opendata/gda-d393ed1c-39c9-4304-ad4e-15c6790382dc"
+  },
+  {
+   "url": "https://open.alberta.ca/opendata/gda-ebc5e373-5c15-477e-86aa-7360c53be84e",
+   "used_by": [
+    "ab-dnd-military-bases-air-weapons-range:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.alberta.ca/opendata/gda-ebc5e373-5c15-477e-86aa-7360c53be84e"
+  },
+  {
    "url": "https://open.alberta.ca/opendata/general-revenue-fund-details-of-expenditure-by-payee-data",
    "used_by": [
     "ab-general-revenue-fund-payments:url"
@@ -8736,6 +9347,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.alberta.ca/opendata/grant-disclosure"
+  },
+  {
+   "url": "https://open.alberta.ca/opendata/health-indicator-life-expectancy-at-birth-by-first-nations-status",
+   "used_by": [
+    "ab-health-indicators-first-nations-status:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.alberta.ca/opendata/health-indicator-life-expectancy-at-birth-by-first-nations-status"
   },
   {
    "url": "https://open.alberta.ca/opendata/high-school-completion-rate-of-students-within-3-years-and-within-5-years",
@@ -8882,6 +9502,15 @@
    "final_url": "https://open.alberta.ca/opendata/system-wide-headcount-enrolment-within-the-alberta-post-secondary-education-system"
   },
   {
+   "url": "https://open.alberta.ca/opendata/tourism-levy-registered-online-brokers",
+   "used_by": [
+    "ab-tourism-levy-online-brokers:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.alberta.ca/opendata/tourism-levy-registered-online-brokers"
+  },
+  {
    "url": "https://open.alberta.ca/opendata/traffic-volumes-at-points-on-the-highway",
    "used_by": [
     "ab-highway-traffic-volumes-points:url"
@@ -8916,6 +9545,24 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.alberta.ca/opendata/wildfire-data"
+  },
+  {
+   "url": "https://open.alberta.ca/publications/1925-5209",
+   "used_by": [
+    "ab-metis-settlements-first-nations-profiles:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.alberta.ca/publications/1925-5209"
+  },
+  {
+   "url": "https://open.alberta.ca/publications/3094714",
+   "used_by": [
+    "ab-indigenous-off-reserve-labour-force:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.alberta.ca/publications/3094714"
   },
   {
    "url": "https://open.alberta.ca/publications/quest-carbon-capture-and-storage-project-annual-report-2025",
@@ -8963,6 +9610,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/000a51f1-3781-a262-35f2-ff83df4898d9"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/000fe5aa-1d77-42d1-bfe7-458c51dacfef",
+   "used_by": [
+    "cbsa-historical-border-wait-times-land:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/000fe5aa-1d77-42d1-bfe7-458c51dacfef"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/0032ce54-c5dd-4b66-99a0-320a7b5e99f2",
    "used_by": [
     "ogp-federal-corporations:url"
@@ -8988,6 +9644,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/005494f2-1848-48d5-abe4-a76a7846f035"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/005a5def-2265-43fc-9e25-0e3003afeedb",
+   "used_by": [
+    "statcan-pttsa-gdp-employment:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/005a5def-2265-43fc-9e25-0e3003afeedb"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/006771a7-cbe0-f0fc-5aa3-4af1e8d11306",
@@ -9107,6 +9772,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/02969436-8c0b-4e6e-ad40-781cdb43cf24"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/02b9fc39-cd07-46ed-a413-42257e7ad717",
+   "used_by": [
+    "ccg-regions:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/02b9fc39-cd07-46ed-a413-42257e7ad717"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/02bf1fca-2fda-11e9-a466-1860247f53e3",
    "used_by": [
     "ogp-great-lakes-fish:url"
@@ -9161,6 +9835,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/04887d9f-5612-0038-e444-787b5ae0da13"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/05079497-581d-4e7b-9baa-87681561f912",
+   "used_by": [
+    "csis-public-report:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/05079497-581d-4e7b-9baa-87681561f912"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/055919c2-101e-4329-bfd7-1d0c333c0e62",
    "used_by": [
     "ogp-nts-indexes:url"
@@ -9195,6 +9878,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/05d08819-75b8-4f77-8688-aca5e7cce8ad"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/05e94924-f238-4e38-ad6d-87ec72ed39d5",
+   "used_by": [
+    "statcan-indigenous-health-indicators-region:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/05e94924-f238-4e38-ad6d-87ec72ed39d5"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/061c8cb7-ca4e-45be-a990-61fce7e7d2dc",
@@ -9330,6 +10022,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/08b810c2-7c81-40f1-adb1-c32c8a2c9f50"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/08bcdd3c-3571-481c-8047-781f105b9422",
+   "used_by": [
+    "statcan-indigenous-life-expectancy:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/08bcdd3c-3571-481c-8047-781f105b9422"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/08c4ffbc-c513-41a4-b741-d35b41b50c22",
@@ -9557,6 +10258,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/0e76433c-7aeb-46dc-a019-11db10ee28dd"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/0e94c5fd-42f1-4839-80e1-9a96e76c7cc0",
+   "used_by": [
+    "gac-exports-military-goods-report:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/0e94c5fd-42f1-4839-80e1-9a96e76c7cc0"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/0f249746-7337-4ef7-8ecd-a5f9db4c8b62",
    "used_by": [
     "ircc-settlement-program-initiatives:url"
@@ -9582,6 +10292,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/0fe65119-e96e-4a57-8bfe-9d9245fba06b"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/1018c301-d359-4077-8d9b-4e9fbe6a223f",
+   "used_by": [
+    "cbsa-office-directory:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/1018c301-d359-4077-8d9b-4e9fbe6a223f"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/1074f781-85d3-4c86-86cb-fd1c339197dc",
@@ -9620,6 +10339,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/11245675-b047-49fc-8bd1-cc2ce8314a6d"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/112cc734-a6e7-4dbf-81bf-f26876741744",
+   "used_by": [
+    "qc-civil-security-events-archive:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/112cc734-a6e7-4dbf-81bf-f26876741744"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/114417c3-41a4-4cf7-8acd-2eb9d16c97f3",
    "used_by": [
     "ogp-napl-temporal-series:url"
@@ -9636,6 +10364,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/126ba69b-f646-4f3b-8c2d-6984f2af82d7"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/1270405b-fa35-49a5-800e-a8ddac54a086",
+   "used_by": [
+    "dnd-caf-vehicle-equipment-list:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/1270405b-fa35-49a5-800e-a8ddac54a086"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/12b769c8-48b8-4562-80fb-4a2e5ee9b45b",
@@ -9746,6 +10483,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/1674baf5-6822-4788-afb3-f8659531d7c0"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/16b5e6bf-3fb6-4d4d-a87d-c79b7bfe8d9d",
+   "used_by": [
+    "qc-ice-jam-history:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/16b5e6bf-3fb6-4d4d-a87d-c79b7bfe8d9d"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/16b91c76-2c11-4232-a913-c1b20232132a",
    "used_by": [
     "ab-ground-cover-mosaic:url"
@@ -9755,6 +10501,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/16b91c76-2c11-4232-a913-c1b20232132a"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/17f980fa-8f0b-4bfe-9d6f-d044759a2d17",
+   "used_by": [
+    "statcan-metis-organization-membership-2021:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/17f980fa-8f0b-4bfe-9d6f-d044759a2d17"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/18752265-bda3-498c-a4ba-9dfe68cb98da",
    "used_by": [
     "ogp-mrdem:url"
@@ -9762,6 +10517,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/18752265-bda3-498c-a4ba-9dfe68cb98da"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/18beb583-8dbe-434e-ba49-970658fcd6ef",
+   "used_by": [
+    "dnd-caf-equipment:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/18beb583-8dbe-434e-ba49-970658fcd6ef"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/190a6a38-1fef-4bfa-8f60-e07a771ea558",
@@ -9780,6 +10544,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/191a905b-57ad-43e1-96e4-65190b707b27"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/1935bceb-4045-436e-9c1b-3997b55752a8",
+   "used_by": [
+    "qc-flood-water-levels:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/1935bceb-4045-436e-9c1b-3997b55752a8"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/1a759d95-3008-4078-87af-5bb1bdf657b3",
@@ -9825,6 +10598,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/1b026aab-edb3-4d5d-8231-270a09ed4e82"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/1b0822ab-598e-41ce-b92e-5e75a06df4be",
+   "used_by": [
+    "dnd-jag-summary-trial-charges:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/1b0822ab-598e-41ce-b92e-5e75a06df4be"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/1b1c2b92-b388-47d9-87d4-01aee8d3c3e4",
@@ -10061,6 +10843,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/20b8aafa-dec3-4db2-84c1-f2f96797ef3f"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/21051717-3953-4b07-b2db-85da98251d4f",
+   "used_by": [
+    "statcan-census-military-low-income:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/21051717-3953-4b07-b2db-85da98251d4f"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/216ed244-4415-49f7-ae92-e6b99670883e",
    "used_by": [
     "ogp-offshore-wind-pacific:url"
@@ -10086,6 +10877,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/21e9e429-951e-47c8-a0f3-49ba2b2ef66b"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/2205b0ce-7d87-42e6-9b1b-b8050e458ed0",
+   "used_by": [
+    "statcan-postsecondary-enrolments-indigenous:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/2205b0ce-7d87-42e6-9b1b-b8050e458ed0"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/221c1c75-4c42-4286-a4ce-ca6c3027b7fe",
@@ -10158,6 +10958,24 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/236680e0-0014-4edc-904b-2e1b9f4061ff"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/2457d303-8449-4f4e-af79-811ea747e3f5",
+   "used_by": [
+    "drdc-hmcs-nipigon-seakeeping-trial:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/2457d303-8449-4f4e-af79-811ea747e3f5"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/2519363e-2ae7-46f7-a2f5-f5b29a5079d9",
+   "used_by": [
+    "bc-historical-evacuation-orders-alerts:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/2519363e-2ae7-46f7-a2f5-f5b29a5079d9"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/2546769e-b7cd-4ea9-bb26-0246f1c99492",
@@ -10266,6 +11084,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/2916fad5-ebcc-4c86-b0f3-4f619b29f412"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/29595190-b8cd-405d-b04e-9e53981f9476",
+   "used_by": [
+    "isc-residential-schools-aerial-photography:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/29595190-b8cd-405d-b04e-9e53981f9476"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/29892c85-2ff5-484c-873c-f494ffba6e1b",
@@ -10385,6 +11212,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/2c09d2fd-9a8e-4d8c-b5af-95747e36eaac"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/2c30e366-ef2b-400e-8363-0b13e4a7b6f4",
+   "used_by": [
+    "drdc-nato-generic-destroyer:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/2c30e366-ef2b-400e-8363-0b13e4a7b6f4"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/2c3ed092-61bc-4f14-90ec-8ee642470140",
    "used_by": [
     "statcan-sport-participation:also_listed_at"
@@ -10475,6 +11311,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/2dedf2a4-d752-4ba4-bed6-85c15237ad2b"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/2ecbb91a-1aee-4b64-bfc8-aca5d0e8ac4b",
+   "used_by": [
+    "vac-prescription-drug-expenditures:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/2ecbb91a-1aee-4b64-bfc8-aca5d0e8ac4b"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/2eced1b2-6e9c-489e-814f-ec2282f29b68",
    "used_by": [
     "statcan-piaac-2022-proficiency:also_listed_at"
@@ -10538,6 +11383,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/31ef4cab-d2b3-4dba-8e91-48fe64211ec5"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/31f7c24f-638e-4d9b-bdbe-0c8bf8d0ad8a",
+   "used_by": [
+    "dnd-jag-court-martial-charges:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/31f7c24f-638e-4d9b-bdbe-0c8bf8d0ad8a"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/32bf34ea-d51f-46c9-9945-563989dfcc7b",
    "used_by": [
     "dfo-oceans-act-areas-of-interest:url"
@@ -10545,6 +11399,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/32bf34ea-d51f-46c9-9945-563989dfcc7b"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/3405df5b-38f6-4b94-8c4f-a9a385beae60",
+   "used_by": [
+    "statcan-tourism-hrm-jobs-hours-income:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/3405df5b-38f6-4b94-8c4f-a9a385beae60"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/340649e1-385a-45de-9b6c-753d0b54868c",
@@ -10563,6 +11426,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/340a348c-79b3-42b3-a3e5-ab8098ea7aed"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/341141a0-132b-42f7-97e9-d14fc85fbf60",
+   "used_by": [
+    "dnd-hmcs-st-johns-chiller-sensor-data:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/341141a0-132b-42f7-97e9-d14fc85fbf60"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/3474d5e1-7770-893d-2d3f-87d5658d3d5c",
@@ -10610,6 +11482,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/34f4ad36-f6c9-40de-85d3-eda5c240c080"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/3545e67c-ac9a-49bc-af5f-e9d16cd347b2",
+   "used_by": [
+    "ab-dnd-military-bases-air-weapons-range:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/3545e67c-ac9a-49bc-af5f-e9d16cd347b2"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/35c51098-5cd8-44b0-b1cd-c8ce2f5dae89",
    "used_by": [
     "ogp-nacei-electric-border-crossings:url"
@@ -10626,6 +11507,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/360024f2-17e9-4558-bfc1-3616485d65b9"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/361b0ab0-bc70-4f85-861b-d5552a78afee",
+   "used_by": [
+    "yt-campgrounds:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/361b0ab0-bc70-4f85-861b-d5552a78afee"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/3632f9e8-22e3-41c6-843f-7ccfaa1128ef",
@@ -10664,6 +11554,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/3822228b-2eeb-4b83-9c1c-868039884346"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/3829eee9-f898-4643-9ad8-f48575b8873d",
+   "used_by": [
+    "ps-canada-structures:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/3829eee9-f898-4643-9ad8-f48575b8873d"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/385a21ab-1f9d-4db7-bd11-20221efd20b4",
    "used_by": [
     "cfia-hemlock-woolly-adelgid-surveillance:url"
@@ -10698,6 +11597,24 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/390ee890-59bb-4f34-a37c-9732781ef8a0"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/39194018-abf3-45fd-9310-2acac0f64fa2",
+   "used_by": [
+    "isc-second-generation-cutoff-data-sheets:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/39194018-abf3-45fd-9310-2acac0f64fa2"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/3969368d-33b5-47c8-8953-f31b15d8e007",
+   "used_by": [
+    "pc-visitor-facilities:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/3969368d-33b5-47c8-8953-f31b15d8e007"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/39c7ad45-02e2-4b31-b344-51c36ba7a768",
@@ -10799,6 +11716,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/3cafbe89-c98b-4b44-88f1-594e8d28838d"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/3d069e6a-95cf-43dd-b2f8-5a4d15673b2e",
+   "used_by": [
+    "statcan-vts-trips-by-purpose-mode:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/3d069e6a-95cf-43dd-b2f8-5a4d15673b2e"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/3d075f54-c352-4c97-8bd6-6eedb17be47b",
    "used_by": [
     "aafc-infohort-daily-fob-prices:url"
@@ -10844,6 +11770,24 @@
    "final_url": "https://open.canada.ca/data/en/dataset/3d54f3bc-0763-4016-b1d7-d6ce14c9457f"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/3d85bcf2-e380-4b5a-814f-d31c35643da8",
+   "used_by": [
+    "statcan-lfs-indigenous-monthly:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/3d85bcf2-e380-4b5a-814f-d31c35643da8"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/3ddd1967-a5a1-47b2-b3b9-554495581ea2",
+   "used_by": [
+    "on-emergency-management-historical-events:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/3ddd1967-a5a1-47b2-b3b9-554495581ea2"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/3e0a7b9e-a5e9-4131-bde4-ac685a1f1a38",
    "used_by": [
     "ogp-canadian-clinical-drug-data-set:url"
@@ -10862,6 +11806,24 @@
    "final_url": "https://open.canada.ca/data/en/dataset/3ef8e8a9-8d05-4fea-a8bf-7f5023d2b6e1"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/3f24ccbe-c112-4169-a245-9f174dd62b3e",
+   "used_by": [
+    "statcan-ips-food-security-2022:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/3f24ccbe-c112-4169-a245-9f174dd62b3e"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/3f59f3e5-d589-45d4-a7ab-9622bbd0e876",
+   "used_by": [
+    "statcan-amusement-recreation-summary:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/3f59f3e5-d589-45d4-a7ab-9622bbd0e876"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/3f718801-099d-4037-bb0a-1d41ba8aca8b",
    "used_by": [
     "ised-csbfp-statistics:url"
@@ -10878,6 +11840,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/3f9e1080-4a08-4c0f-ace7-1b94a1afd61d"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/402358f9-2808-44f7-99b3-58f6f5f95b1f",
+   "used_by": [
+    "dnd-military-police-investigation-statistics:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/402358f9-2808-44f7-99b3-58f6f5f95b1f"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/4066a19d-f185-4b0d-9d9c-91997fe40acd",
@@ -11060,6 +12031,33 @@
    "final_url": "https://open.canada.ca/data/en/dataset/4501efc8-9fe0-4a52-9a60-f2657a969c0b"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/45104589-ec39-4240-898f-2c11f28bd513",
+   "used_by": [
+    "drdc-cloud-uav-dataset:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/45104589-ec39-4240-898f-2c11f28bd513"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/460aa2e0-5a37-47cf-a858-98b4327d29de",
+   "used_by": [
+    "dnd-caf-regf-members-by-rank:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/460aa2e0-5a37-47cf-a858-98b4327d29de"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/46bd8c84-ed61-47c9-b2ac-e689629a4f52",
+   "used_by": [
+    "statcan-leading-indicator-air-arrivals:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/46bd8c84-ed61-47c9-b2ac-e689629a4f52"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/46d80d38-bf82-41c4-99e6-72df1d05e2af",
    "used_by": [
     "ab-uca-historic-utility-rates:also_listed_at"
@@ -11087,6 +12085,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/477da0bc-a3f8-4054-b7be-3a27a575f413"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/478a3159-bdcc-4228-b0f4-c0bc4fc735b5",
+   "used_by": [
+    "statcan-household-emergency-preparedness:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/478a3159-bdcc-4228-b0f4-c0bc4fc735b5"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/47a167be-f373-49f5-bf51-70510baf507e",
    "used_by": [
     "cra-t2-corporate-statistics:url"
@@ -11112,6 +12119,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/490db619-ab58-4a2a-a245-2376ce1840de"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/49a83996-f59a-49af-9035-06ae19f6abcf",
+   "used_by": [
+    "statcan-travel-canadian-residents-purpose:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/49a83996-f59a-49af-9035-06ae19f6abcf"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/49b21ead-1403-4829-8510-0d3e08be3f75",
@@ -11157,6 +12173,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/4a182a2c-9dba-49b0-86e4-ea6c4f8d1929"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/4ac0d4de-d5a1-4baf-929d-d10cc6c65c4a",
+   "used_by": [
+    "yt-tourism-indicator-reports:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/4ac0d4de-d5a1-4baf-929d-d10cc6c65c4a"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/4ae27978-0931-49ab-9c17-0b119c0ba92f",
@@ -11247,6 +12272,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/4cb8dbc2-e35d-48dc-8ab3-cf9a80ad8f7d"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/4d29b81c-7ccb-46fe-8031-728261cd116f",
+   "used_by": [
+    "dnd-military-police-in-numbers:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/4d29b81c-7ccb-46fe-8031-728261cd116f"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/4d39c9f9-a85c-4bf2-b920-138fdd423384",
@@ -11348,6 +12382,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/5103e1c1-d34d-4775-88a3-fd7cdd536967"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/51411701-4b08-4740-a190-3a316f082eb7",
+   "used_by": [
+    "statcan-nti-tourism-share-gdp:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/51411701-4b08-4740-a190-3a316f082eb7"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/51abb172-68e8-40f4-9b86-404545446bb7",
    "used_by": [
     "ps-ucr-cyber-hate-victims:url"
@@ -11384,6 +12427,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/522d1b67-30d8-4a34-9b62-5da99b1035e6"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/524cbe9b-9a96-42fb-bc7e-f9cdab3cffae",
+   "used_by": [
+    "qc-civil-security-events:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/524cbe9b-9a96-42fb-bc7e-f9cdab3cffae"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/52e4b14b-597a-4ecf-a184-23a6e69b0d57",
    "used_by": [
     "ogp-express-entry-prs:url"
@@ -11391,6 +12443,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/52e4b14b-597a-4ecf-a184-23a6e69b0d57"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/5388a95a-fc3c-46ca-9f73-ea7b4e06730a",
+   "used_by": [
+    "statcan-pttsa-supply-expenditure:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/5388a95a-fc3c-46ca-9f73-ea7b4e06730a"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/53e61c06-cf86-40d5-90b6-86b62d48c281",
@@ -11429,6 +12490,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/5441dd55-0c1f-4774-94a5-f641f47eaf22"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/54a4e7a7-a1e2-4454-9688-5d8259dda494",
+   "used_by": [
+    "dnd-canadian-rangers-members:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/54a4e7a7-a1e2-4454-9688-5d8259dda494"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/54e855ec-3434-422e-933e-a32826cae895",
    "used_by": [
     "statcan-journeyperson-income:also_listed_at"
@@ -11436,6 +12506,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/54e855ec-3434-422e-933e-a32826cae895"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/552bac27-9ad1-4c41-bb66-00d3406c24be",
+   "used_by": [
+    "statcan-indigenous-income-2021:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/552bac27-9ad1-4c41-bb66-00d3406c24be"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/552cd8ea-8855-4986-b9c1-55328c14ef88",
@@ -11454,6 +12533,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/55438acb-aa67-407a-9fdb-1cb21eb24e28"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/556c84af-aebf-4ca9-9a9c-2f246601674c",
+   "used_by": [
+    "qc-montreal-advisories-alerts:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/556c84af-aebf-4ca9-9a9c-2f246601674c"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/560351c7-061f-442f-9539-e38bb453ccbf",
@@ -11490,6 +12578,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/5785bce6-9cb8-458e-8441-e8f02edc6a0c"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/57b86ac5-e127-41bc-94b8-14b2d89aed0b",
+   "used_by": [
+    "eccc-cesi-first-nations-drinking-water-advisories:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/57b86ac5-e127-41bc-94b8-14b2d89aed0b"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/57ba3e50-2024-4570-8acf-4b99544fb689",
@@ -11546,6 +12643,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/5a316fdc-3237-4ace-831e-67b4ca26a248"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/5aad65db-0321-4739-95a0-3db6738b327f",
+   "used_by": [
+    "dnd-cadet-corps-parade-locations:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/5aad65db-0321-4739-95a0-3db6738b327f"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/5ab871c2-d811-4b33-93cc-6bb1683c26d2",
    "used_by": [
     "cer-ef2026-electricity-cost-parameters:url"
@@ -11562,6 +12668,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/5ad5e20c-f2bb-497d-a2a2-440eec6e10cd"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/5bcbb8b0-ebfe-4ad8-afea-2073867708d0",
+   "used_by": [
+    "csis-screening-statistics:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/5bcbb8b0-ebfe-4ad8-afea-2073867708d0"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/5c0099e0-7081-404e-a95f-b0541de06630",
@@ -11582,6 +12697,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/5c358f51-bc8c-4565-854d-9d2e35e6b178"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/5cb09c26-94aa-4c5e-bb01-464033888ddd",
+   "used_by": [
+    "statcan-indigenous-gdi-by-industry:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/5cb09c26-94aa-4c5e-bb01-464033888ddd"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/5cb32773-e7b1-4681-b82a-43cc39778c1a",
    "used_by": [
     "tc-small-commercial-vessel-registry:url"
@@ -11589,6 +12713,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/5cb32773-e7b1-4681-b82a-43cc39778c1a"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/5cc506c9-159c-417b-88f1-1cf5182ec183",
+   "used_by": [
+    "statcan-nts-trips-by-destination:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/5cc506c9-159c-417b-88f1-1cf5182ec183"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/5d379500-64ab-4bc4-9b4e-ab6f9cbcc695",
@@ -11609,6 +12742,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/5e6b40bf-299f-4e05-87c8-d10b9c8210f9"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/5ec8e7fe-fe01-43d7-8eff-374536579381",
+   "used_by": [
+    "yt-community-visitor-surveys:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/5ec8e7fe-fe01-43d7-8eff-374536579381"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/5f676365-2a0f-4195-b174-40b0b5156579",
    "used_by": [
     "iaac-ceaa-1992-screenings:url"
@@ -11616,6 +12758,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/5f676365-2a0f-4195-b174-40b0b5156579"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/5fdd66df-6ce6-44f8-998f-5b1c983953b3",
+   "used_by": [
+    "statcan-indigenous-identity-registered-status-2021:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/5fdd66df-6ce6-44f8-998f-5b1c983953b3"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/6061f8c6-d4f0-4dba-a844-64f2a1f2bb51",
@@ -11636,6 +12787,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/60fcbe6c-b3eb-4c2d-a4f3-da9ab6679880"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/62155d6f-9167-4972-b77c-b90734b628dc",
+   "used_by": [
+    "isc-indigenous-community-infrastructure:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/62155d6f-9167-4972-b77c-b90734b628dc"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/6278d435-fdd6-4889-a3fb-7f31134cf8eb",
    "used_by": [
     "nrcan-cnsoer-oil-gas-activity:url"
@@ -11652,6 +12812,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/634ee4e0-c8f7-4971-b4de-12901b0b4be6"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/63cd43c6-3ac5-4b4b-ba89-718280cc5258",
+   "used_by": [
+    "dnd-cadet-enrollment:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/63cd43c6-3ac5-4b4b-ba89-718280cc5258"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/6417332a-7f37-49bd-8be9-ce0402deed2a",
@@ -11690,6 +12859,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/6457fad6-b6f5-47a3-9bd1-ad14aea4b9e0"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/646e9ce5-da30-4564-9e4c-6624a5f0093a",
+   "used_by": [
+    "dnd-chief-military-judge-court-martial-decisions:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/646e9ce5-da30-4564-9e4c-6624a5f0093a"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/6478153c-829f-4649-bd52-41f63b41021f",
    "used_by": [
     "cnsc-nuclear-facilities-map:url"
@@ -11697,6 +12875,24 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/6478153c-829f-4649-bd52-41f63b41021f"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/64a90e8d-5bc0-4027-8645-b5881b4068d4",
+   "used_by": [
+    "pc-trails:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/64a90e8d-5bc0-4027-8645-b5881b4068d4"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/652c49eb-7295-4ae2-8f26-39103f23b50d",
+   "used_by": [
+    "bc-first-responders:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/652c49eb-7295-4ae2-8f26-39103f23b50d"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/65720669-2903-418b-a149-199bba914aad",
@@ -11715,6 +12911,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/65d3db23-b83c-4f49-ab93-65c59ee0e6aa"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/65dfa39f-e699-4698-b8c7-29e1b99d7b23",
+   "used_by": [
+    "isc-indigenous-procurement-target-results:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/65dfa39f-e699-4698-b8c7-29e1b99d7b23"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/65e2d45e-efc6-4c29-9a9b-db59bc96aa0e",
@@ -11915,6 +13120,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/6e47f705-71ed-41f0-8fd5-d1a8508a3b63"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/6eb2de3d-ebe2-4fa3-828f-578ba8586a9c",
+   "used_by": [
+    "statcan-leading-indicator-land-arrivals:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/6eb2de3d-ebe2-4fa3-828f-578ba8586a9c"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/6ed50cd9-0d8c-471b-a5f6-26088298870e",
    "used_by": [
     "cnsc-radionuclide-release-datasets:url"
@@ -11949,6 +13163,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/7069387e-9986-4297-9f55-0288e9676947"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/707d9530-6b44-4765-8438-5df03916b012",
+   "used_by": [
+    "statcan-tourism-energy-ghg:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/707d9530-6b44-4765-8438-5df03916b012"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/70abca8a-80fe-49b8-8452-72164180a32a",
@@ -12014,6 +13237,24 @@
    "final_url": "https://open.canada.ca/data/en/dataset/72a4d4aa-db9e-48e7-aada-d5c6404234aa"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/72a58091-a786-40a9-8b32-f606dcee74e5",
+   "used_by": [
+    "statcan-census-military-veteran-demographics:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/72a58091-a786-40a9-8b32-f606dcee74e5"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/73111c78-298b-4be9-97f1-7aaa73cab477",
+   "used_by": [
+    "dnd-firing-practice-exercise-areas-atlantic:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/73111c78-298b-4be9-97f1-7aaa73cab477"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/736fa9b2-62e4-4e31-aea4-51869605b363",
    "used_by": [
     "hc-cpads-pumf:url"
@@ -12021,6 +13262,51 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/736fa9b2-62e4-4e31-aea4-51869605b363"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/7391423b-0160-4508-aa91-f28a119665c5",
+   "used_by": [
+    "statcan-knowledge-indigenous-languages-2021:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/7391423b-0160-4508-aa91-f28a119665c5"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/73dbaaca-24b6-4c04-bd52-e7b7ab0c3d8f",
+   "used_by": [
+    "cirnac-tribal-councils-location:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/73dbaaca-24b6-4c04-bd52-e7b7ab0c3d8f"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/74054d44-68cf-41af-8919-5f09f80dcd02",
+   "used_by": [
+    "pc-accommodation-campsites:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/74054d44-68cf-41af-8919-5f09f80dcd02"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/7408434a-43ce-48b6-b63b-8e3becc68ccc",
+   "used_by": [
+    "statcan-indigenous-owned-enterprises:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/7408434a-43ce-48b6-b63b-8e3becc68ccc"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/742b4dcb-b834-46c9-93b7-6878bb0ae295",
+   "used_by": [
+    "dnd-caf-pay-scales-officers:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/742b4dcb-b834-46c9-93b7-6878bb0ae295"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/744d8a3b-b9e0-41b8-be5f-5f869a36a221",
@@ -12048,6 +13334,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/750e6035-adf8-4426-966f-4c25b12a999e"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/7526edf9-598e-4eee-bc11-f76d65998f69",
+   "used_by": [
+    "statcan-ips-core-housing-need-2022:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/7526edf9-598e-4eee-bc11-f76d65998f69"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/7590d295-5c17-44c8-ad2e-2e8f1a4b6054",
@@ -12194,6 +13489,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/7ba5acf6-ebae-45b6-bb14-84ab56ad2055"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/7c0d95cf-390c-4029-8fbe-34bc96d1ceee",
+   "used_by": [
+    "statcan-census-military-family-housing:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/7c0d95cf-390c-4029-8fbe-34bc96d1ceee"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/7ca30e18-619a-457a-8ee2-b9cc78938cad",
    "used_by": [
     "esdc-oas-monthly-statistics:url"
@@ -12273,6 +13577,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/7ef8533b-b5d7-4f3b-bf1a-2f5556057d7a"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/7efd46d0-b5d3-4dff-af80-d376c42aec33",
+   "used_by": [
+    "bc-evacuation-orders-alerts:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/7efd46d0-b5d3-4dff-af80-d376c42aec33"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/7f245e4d-76c2-4caa-951a-45d1d2051333",
@@ -12365,6 +13678,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/809e4442-983a-4943-a2a0-382ba39c227a"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/80c75c39-80fe-4fff-8290-49e2b66e07e6",
+   "used_by": [
+    "dnd-caf-regf-intake:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/80c75c39-80fe-4fff-8290-49e2b66e07e6"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/812ae6be-42bb-4ccf-8d0e-d94cace1c698",
    "used_by": [
     "aafc-thematic-soil-maps-manitoba:url"
@@ -12372,6 +13694,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/812ae6be-42bb-4ccf-8d0e-d94cace1c698"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/82cad281-ff7d-47b3-b2ce-9f794257e86d",
+   "used_by": [
+    "cirnac-indigenous-agreements:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/82cad281-ff7d-47b3-b2ce-9f794257e86d"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/83934503-cfae-4773-b258-e336896c2c53",
@@ -12392,6 +13723,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/84540326-ac97-4ce7-83e2-3ec0eb753693"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/8473689f-2d06-4e84-ac8b-e91033fd0f0b",
+   "used_by": [
+    "bc-emergency-social-services-facilities:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/8473689f-2d06-4e84-ac8b-e91033fd0f0b"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/849db3e4-6e26-462a-b7dd-db0e6c8325fe",
    "used_by": [
     "ogp-national-address-register:url"
@@ -12399,6 +13739,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/849db3e4-6e26-462a-b7dd-db0e6c8325fe"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/85c6659f-e728-4722-8b2a-4343ed463c69",
+   "used_by": [
+    "statcan-indigenous-housing-suitability-2021:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/85c6659f-e728-4722-8b2a-4343ed463c69"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/85eaed08-de08-41f5-ac2b-16a046b7158e",
@@ -12453,6 +13802,24 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/87127901-bd6d-46de-9142-e1362d980174"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/8771079f-e279-4768-bbed-97e0867fe88c",
+   "used_by": [
+    "dnd-maritime-fleet-serviceability:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/8771079f-e279-4768-bbed-97e0867fe88c"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/87ccfc74-1065-4399-aeb7-34a07de25c0b",
+   "used_by": [
+    "cbsa-removals-by-region:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/87ccfc74-1065-4399-aeb7-34a07de25c0b"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/88567476-f69f-4ed1-bf25-e982cb38f8de",
@@ -12525,6 +13892,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/8a80c08b-ba7e-4a72-869e-f7fcdc6eb6e3"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/8b0c88a9-1917-4573-96ad-7ecd00e74c4e",
+   "used_by": [
+    "statcan-accommodation-services-summary:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/8b0c88a9-1917-4573-96ad-7ecd00e74c4e"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/8b434ac7-aedb-4698-90df-ba77424a551f",
@@ -12680,6 +14056,24 @@
    "final_url": "https://open.canada.ca/data/en/dataset/8ec4a9df-b76b-4a67-8f93-cdbc2e040098"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/8f810399-6380-4cd1-9ad1-0465a8c2a5ac",
+   "used_by": [
+    "vac-wait-time-tool:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/8f810399-6380-4cd1-9ad1-0465a8c2a5ac"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/8fd0f79b-2165-4206-aeda-d1477a97bfbe",
+   "used_by": [
+    "dnd-caf-employment-equity:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/8fd0f79b-2165-4206-aeda-d1477a97bfbe"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/90115b00-f9b8-49e8-afa3-b4cff8facaee",
    "used_by": [
     "ogp-study-permits:url"
@@ -12743,6 +14137,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/91269ac2-edb8-48a8-8a58-16f6db46920b"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/9139319a-9cef-4584-ab4e-6b5f4393ed15",
+   "used_by": [
+    "dnd-total-military-civilian-personnel:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/9139319a-9cef-4584-ab4e-6b5f4393ed15"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/913f8940-036a-45f2-a5f2-19bde76c1252",
    "used_by": [
     "ogp-vehicle-specifications:url"
@@ -12759,6 +14162,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/91b0c61a-85cf-487c-8389-0baf4bb6d8f9"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/91e225da-6d24-45b5-94b2-a775b9e19e95",
+   "used_by": [
+    "drdc-peer-reviewed-literature:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/91e225da-6d24-45b5-94b2-a775b9e19e95"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/920bc8e2-de26-4bf6-ac41-ed47962d0ff6",
@@ -12786,6 +14198,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/9253a01b-f1d9-4b67-ba98-857667827c7b"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/933da31c-8891-4954-a7ce-ba60442e24bb",
+   "used_by": [
+    "statcan-ips-indigenous-language-ability-2022:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/933da31c-8891-4954-a7ce-ba60442e24bb"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/936b1a57-c7de-4f42-b032-5d97bc541fe6",
@@ -12860,6 +14281,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/957b26dc-20db-4098-a698-95f8edf1c01f"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/9585d57a-3865-4dd1-a4b5-e26bb45383fa",
+   "used_by": [
+    "statcan-travel-arrangement-summary:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/9585d57a-3865-4dd1-a4b5-e26bb45383fa"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/95bc6c29-6ec1-4945-9be4-0ecfb71c7008",
    "used_by": [
     "csa-radarsat1-mosaics:also_listed_at"
@@ -12867,6 +14297,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/95bc6c29-6ec1-4945-9be4-0ecfb71c7008"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/976bb4f8-2b63-4150-910c-1f8e094cc83a",
+   "used_by": [
+    "dnd-manual-of-abbreviations:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/976bb4f8-2b63-4150-910c-1f8e094cc83a"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/97954e19-9671-40fc-808a-9ca0579069b5",
@@ -12894,6 +14333,24 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/9805f335-bc86-4174-88fd-036b5bbad4cb"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/98081802-a765-4656-bab0-d87b6afa5da2",
+   "used_by": [
+    "dnd-regf-positions-filled:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/98081802-a765-4656-bab0-d87b6afa5da2"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/98e56d84-011b-484c-8cb4-23c8c3db6ba1",
+   "used_by": [
+    "dnd-caf-pay-scales-reserve-officers:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/98e56d84-011b-484c-8cb4-23c8c3db6ba1"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64",
@@ -12948,6 +14405,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/9beb5fea-0a4c-4d5a-9134-136ce22a08e8"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/9bf72fa5-b927-5e46-91ff-9619f9a512f9",
+   "used_by": [
+    "mb-first-nation-non-tle-agreements:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/9bf72fa5-b927-5e46-91ff-9619f9a512f9"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/9c2f1cde-5e4f-dd05-ec62-6eca9ad41655",
@@ -13049,6 +14515,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/a0bff264-1c80-41ee-aef9-e7da347c5158"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/a106452c-8787-d3f9-8553-de97e40ad867",
+   "used_by": [
+    "ns-no2-construction-battalion-nominal-roll:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/a106452c-8787-d3f9-8553-de97e40ad867"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/a1361030-c554-4bf1-83fb-42392c03e1da",
    "used_by": [
     "cmhc-housing-starts-all-areas:url"
@@ -13065,6 +14540,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/a19446d3-2f74-4aea-85d3-33ed21d54850"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/a19ba95b-81b7-403d-adaa-8016d79b99dd",
+   "used_by": [
+    "statcan-food-services-summary:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/a19ba95b-81b7-403d-adaa-8016d79b99dd"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/a1acb126-9ce8-40a9-b889-5da2b1dd20cb",
@@ -13247,6 +14731,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/a6ddd775-8ed4-4174-93d2-1366f3f14025"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/a7119310-c5be-4a0b-8d1c-ab38947f5ae2",
+   "used_by": [
+    "bc-emergency-alert-archive:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/a7119310-c5be-4a0b-8d1c-ab38947f5ae2"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/a7576ff0-5c9d-4ba4-bf66-93b43912f4e1",
    "used_by": [
     "yt-public-contract-registry:url"
@@ -13364,6 +14857,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/ab36a4ab-9b69-49b1-8be6-6faa3f0d0c67"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/ab850304-04be-430e-b453-26019e5fde7b",
+   "used_by": [
+    "statcan-international-travel-services-account:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/ab850304-04be-430e-b453-26019e5fde7b"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/abf0347f-637b-4542-8d0b-d6f3496094f1",
    "used_by": [
     "aafc-weekly-poultry-slaughter:url"
@@ -13436,6 +14938,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/adad580f-76b0-4502-bd05-20c125de9116"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/adade235-fbf9-4d51-9e87-4d3b7ad30f31",
+   "used_by": [
+    "ab-dnd-military-bases-air-weapons-range:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/adade235-fbf9-4d51-9e87-4d3b7ad30f31"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/aea339af-481f-4639-9792-c23852aa14fe",
    "used_by": [
     "dnd-marine-wildlife-sightings:url"
@@ -13452,6 +14963,24 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/af0296fe-54f6-4c72-9e98-bdf55fafe33c"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/af6c6d7b-7c15-4eb3-94c8-86499c09fa7c",
+   "used_by": [
+    "statcan-indigenous-identity-age-gender-csd-2021:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/af6c6d7b-7c15-4eb3-94c8-86499c09fa7c"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/afa9c0a7-7cf5-4a7a-b034-cf1eb4705d9d",
+   "used_by": [
+    "dnd-rcn-high-priority-requisitions:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/afa9c0a7-7cf5-4a7a-b034-cf1eb4705d9d"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/afe7dd7d-9bc6-430b-a089-c4e3565eae8e",
@@ -13535,6 +15064,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/b27ec3ef-7338-4e76-a6fd-128339a92df5"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/b2aabe1d-22e0-469f-89d8-983de8f8b003",
+   "used_by": [
+    "statcan-tourism-government-revenue:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/b2aabe1d-22e0-469f-89d8-983de8f8b003"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/b3373df5-691a-46c7-bb62-adcc61da4d5f",
    "used_by": [
     "crtc-npas-implementation:url"
@@ -13580,6 +15118,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/b3dba669-6611-4cb1-b4be-6c317b9908ad"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/b3e959e8-f1cf-443b-97e8-90a7c95fd4f8",
+   "used_by": [
+    "statcan-interprovincial-tourism-expenditures:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/b3e959e8-f1cf-443b-97e8-90a7c95fd4f8"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/b426d8e9-9d77-478b-ba2c-d25eb34ea228",
    "used_by": [
     "eccc-cwmpp-pesticides-water:url"
@@ -13587,6 +15134,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/b426d8e9-9d77-478b-ba2c-d25eb34ea228"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/b439ed30-a27a-475d-a033-86a70ac21594",
+   "used_by": [
+    "yt-tourism-indicators:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/b439ed30-a27a-475d-a033-86a70ac21594"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/b4e2b302-9bc6-4b33-b880-6496f8cef0f1",
@@ -13614,6 +15170,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/b573bbaf-a28d-437b-9966-8b8738a22095"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/b5f50198-5c94-4a8a-aeb8-977a1e7f19ee",
+   "used_by": [
+    "statcan-nunavut-visitor-survey:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/b5f50198-5c94-4a8a-aeb8-977a1e7f19ee"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/b604f77c-f3e8-4af2-90d8-01e87fe5e435",
@@ -13796,6 +15361,24 @@
    "final_url": "https://open.canada.ca/data/en/dataset/bb905c07-36ba-4df7-ad46-2fd6e2c15b23"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/bba36626-c4b2-4370-9f9e-56fd294f2c26",
+   "used_by": [
+    "statcan-nti-tourism-supply:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/bba36626-c4b2-4370-9f9e-56fd294f2c26"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/bbc93ab8-3a92-44bd-a7e4-cb9cc40edeb3",
+   "used_by": [
+    "vac-facts-and-figures:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/bbc93ab8-3a92-44bd-a7e4-cb9cc40edeb3"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/bc83f18e-a1e5-4b21-a4bb-a870a1c2fc60",
    "used_by": [
     "csa-riometer-historic:url"
@@ -13830,6 +15413,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/bd8b86ad-fdae-4a8f-970f-51b198777c20"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/be54680b-ea62-46f3-aaa9-7644ed970aef",
+   "used_by": [
+    "cirnac-modern-treaties:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/be54680b-ea62-46f3-aaa9-7644ed970aef"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/beee0771-dab9-4be8-9b80-f8e8b3fdfd9d",
@@ -13877,6 +15469,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/bfb2331e-6d68-41c0-8cf4-c2e9c4d68eb7"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/bff41ae1-72ba-4290-96b4-2933f0e08c04",
+   "used_by": [
+    "dnd-cfha-housing-locations:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/bff41ae1-72ba-4290-96b4-2933f0e08c04"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/c00bfd49-6023-4b15-ab39-3913ed5bdde0",
    "used_by": [
     "nrcan-earth-conductivity-map:url"
@@ -13895,6 +15496,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/c08724b4-7a95-44f7-a1ee-8f5b74abab71"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/c088a9fc-32cb-4cf4-9fe5-2eb04be03ff2",
+   "used_by": [
+    "statcan-census-military-veteran-labour-market:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/c088a9fc-32cb-4cf4-9fe5-2eb04be03ff2"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/c14358a3-a1b0-417b-8abd-34c0cb109135",
    "used_by": [
     "cer-frontier-significant-discoveries:url"
@@ -13902,6 +15512,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/c14358a3-a1b0-417b-8abd-34c0cb109135"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/c19f1fbb-b74d-4902-831d-40cd00b0003d",
+   "used_by": [
+    "dnd-caf-regf-male-suicide-rates:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/c19f1fbb-b74d-4902-831d-40cd00b0003d"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/c1b0f627-8c29-427c-ab73-33968ad9176e",
@@ -13967,6 +15586,24 @@
    "final_url": "https://open.canada.ca/data/en/dataset/c372958b-9610-4153-9370-9583eb8d0a6b"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/c3893f29-43c7-4f34-ac7e-3ee8aefc2af1",
+   "used_by": [
+    "dnd-past-operations-database:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/c3893f29-43c7-4f34-ac7e-3ee8aefc2af1"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/c3f69340-effa-5452-aae2-e0bc4ecf39ea",
+   "used_by": [
+    "mb-treaty-land-entitlement-sites:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/c3f69340-effa-5452-aae2-e0bc4ecf39ea"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/c47bb599-d05c-180a-827c-8adf48671df7",
    "used_by": [
     "nb-property-assessment-data:also_listed_at"
@@ -13994,6 +15631,24 @@
    "final_url": "https://open.canada.ca/data/en/dataset/c488ca75-b78a-492b-9dfe-5490aebb3e31"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/c48a7ca3-8d53-470b-90c9-87decc3801c1",
+   "used_by": [
+    "dnd-caf-regf-attrition:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/c48a7ca3-8d53-470b-90c9-87decc3801c1"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/c496ba6c-aa04-4d4a-98b6-0643ae792294",
+   "used_by": [
+    "vac-remembrance-attitudes-survey:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/c496ba6c-aa04-4d4a-98b6-0643ae792294"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/c4a2bec6-27cd-45b6-9e33-ea33c5b9922f",
    "used_by": [
     "statcan-university-revenues:also_listed_at"
@@ -14010,6 +15665,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/c4c5c7f1-bfa6-4ff6-b4a0-c164cb2060f7"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/c5ae5b8b-900f-4c8d-8699-2f090d92fb57",
+   "used_by": [
+    "statcan-nts-visits-by-geography:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/c5ae5b8b-900f-4c8d-8699-2f090d92fb57"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/c5b58ccd-0011-4a80-8f24-034c86cbc14d",
@@ -14111,6 +15775,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/c80b950d-0a0a-44ed-87cc-53f69354750b"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/c83d436e-f2d5-464c-aed0-976998713606",
+   "used_by": [
+    "statcan-nts-outbound-by-country:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/c83d436e-f2d5-464c-aed0-976998713606"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/c85cc13e-c571-4b02-845c-897e8e63db4d",
    "used_by": [
     "competition-bureau-merger-reviews:url"
@@ -14118,6 +15791,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/c85cc13e-c571-4b02-845c-897e8e63db4d"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/c9ba06fc-6003-4c45-91b2-bc5be10e66f3",
+   "used_by": [
+    "statcan-nti-tourism-demand:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/c9ba06fc-6003-4c45-91b2-bc5be10e66f3"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/c9c59a8f-ebe9-4444-a543-63261372c648",
@@ -14136,6 +15818,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/ca075a79-5962-4fc0-9a51-7439f659ea62"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/ca32aebb-7d67-4637-a539-4106c2044696",
+   "used_by": [
+    "vac-research-reports:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/ca32aebb-7d67-4637-a539-4106c2044696"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/cb02d3b1-dacb-4401-beec-9f9fe178fc1c",
@@ -14172,6 +15863,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/cc3c0551-1bf7-47cf-9510-f2df2de55730"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/ccac9d72-d528-44bd-b0a5-6f9855662981",
+   "used_by": [
+    "yt-tourism-regions:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/ccac9d72-d528-44bd-b0a5-6f9855662981"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/ccd699c3-14c8-4f81-8c1f-0713ed2a4f70",
@@ -14235,6 +15935,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/cfdafa0c-a644-47cc-ad54-460304facf2e"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/d023eed0-4e87-48da-9e9f-375dca06b8b5",
+   "used_by": [
+    "qc-noms-traditionnels-autochtones:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/d023eed0-4e87-48da-9e9f-375dca06b8b5"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/d0d1d580-d54c-47bb-a767-78d78d57f027",
@@ -14381,6 +16090,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/d5512235-cfb2-4ccf-a886-547913f4aa52"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/d5f0bc5c-5da0-4788-9426-91a053079fbe",
+   "used_by": [
+    "statcan-census-military-indigenous-identity:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/d5f0bc5c-5da0-4788-9426-91a053079fbe"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/d6fe4b32-2eaf-4ac0-9e35-b3841f25e3a7",
    "used_by": [
     "hc-clinical-trials-api:docs_url"
@@ -14471,6 +16189,24 @@
    "final_url": "https://open.canada.ca/data/en/dataset/d99abc15-afb0-471e-b2a2-8d00d8caac2d"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/d9bafe48-5bf7-461b-a8d6-ba6d1e2245f0",
+   "used_by": [
+    "bc-tsunami-notification-zones:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/d9bafe48-5bf7-461b-a8d6-ba6d1e2245f0"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/d9cc4655-c7bd-43b7-a4d1-c1a8fcc68ec0",
+   "used_by": [
+    "dnd-accredited-military-museums:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/d9cc4655-c7bd-43b7-a4d1-c1a8fcc68ec0"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/d9f0cc12-8f12-4355-91d4-6ba7fcd8c6ec",
    "used_by": [
     "pch-arts-heritage-access-survey-2021:url"
@@ -14523,6 +16259,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/dc700f75-19d8-4913-9846-78615ca93784"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/de4c9c42-40ea-4069-91e3-1951206e3b60",
+   "used_by": [
+    "dnd-uxo-legacy-sites:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/de4c9c42-40ea-4069-91e3-1951206e3b60"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/dec76d3c-e636-427a-b741-77af6f3add33",
@@ -14579,6 +16324,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/dfa4daf1-669e-4514-82cd-982f27707ed0"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/dfdb58f8-737e-4fc9-8d37-d454c1869684",
+   "used_by": [
+    "dnd-daod-listing:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/dfdb58f8-737e-4fc9-8d37-d454c1869684"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/e00172b8-35c2-4651-a8c5-13ab30bd7236",
    "used_by": [
     "ogp-pipeline-tolls:url"
@@ -14633,6 +16387,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/e18d527a-ca1a-455a-9bb4-4b74c8a819e6"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/e1f0c975-f40c-4313-9be2-beb951e35f4e",
+   "used_by": [
+    "pc-places-administered:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/e1f0c975-f40c-4313-9be2-beb951e35f4e"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/e27c6eba-3c5d-4051-9db2-082dc6411c2c",
    "used_by": [
     "ogp-geographical-names:url"
@@ -14676,6 +16439,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/e42c2a4b-516f-42e0-bb2c-9ba18e054ca8"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/e4490f69-b289-4a90-ac53-108c0cef43c3",
+   "used_by": [
+    "statcan-food-services-monthly-sales:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/e4490f69-b289-4a90-ac53-108c0cef43c3"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/e4796892-dd6f-43a2-9b92-a24749e58a30",
@@ -14813,6 +16585,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/ea639e28-c0fc-48bf-b5dd-b8899bd43072"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/eaa1ff9c-a07c-4292-911c-612f39d81afb",
+   "used_by": [
+    "pc-attendance-2001-2019:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/eaa1ff9c-a07c-4292-911c-612f39d81afb"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/eb509e2e-6ddd-465a-9e7d-7578367ed9f7",
    "used_by": [
     "statcan-ei-claims-monthly:url"
@@ -14820,6 +16601,24 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/eb509e2e-6ddd-465a-9e7d-7578367ed9f7"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/eb73a783-84f1-438d-acf2-18117f38cc83",
+   "used_by": [
+    "csis-actual-expenditures:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/eb73a783-84f1-438d-acf2-18117f38cc83"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/ec07fb93-1946-4705-ac23-9fbddced11db",
+   "used_by": [
+    "statcan-education-indigenous-registered-status-2021:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/ec07fb93-1946-4705-ac23-9fbddced11db"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/ec6dc8e7-2fa0-4e49-8969-38541ca0a34d",
@@ -14876,6 +16675,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/ef1e3528-b570-4a42-92ef-18a9749af8f2"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/ef20f906-3857-4b8a-bc13-f39dc682a3ba",
+   "used_by": [
+    "statcan-vts-trips-by-country:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/ef20f906-3857-4b8a-bc13-f39dc682a3ba"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/ef42819f-35bb-49c0-a368-1e61fa876ee6",
    "used_by": [
     "csa-mopitt:url"
@@ -14883,6 +16691,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/ef42819f-35bb-49c0-a368-1e61fa876ee6"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/f0542860-29f5-4d50-8870-45ff754cbcd2",
+   "used_by": [
+    "statcan-indigenous-health-care-access-2024:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/f0542860-29f5-4d50-8870-45ff754cbcd2"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/f064a144-b4e0-4e9b-9970-e0fc2f84d1a8",
@@ -14930,6 +16747,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/f132b8a6-abad-43d6-b6ad-2301e778b1b6"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/f1cbadd7-66ae-42b0-9f8d-4f14a0c4f01b",
+   "used_by": [
+    "dnd-cfha-residential-housing-units:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/f1cbadd7-66ae-42b0-9f8d-4f14a0c4f01b"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/f241c519-a250-456b-8b1d-a1d483308c20",
    "used_by": [
     "ised-canadian-cooperatives:url"
@@ -14937,6 +16763,24 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/f241c519-a250-456b-8b1d-a1d483308c20"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/f242b881-75e3-40bb-a148-63410b4ce2af",
+   "used_by": [
+    "isc-inuit-regions-inuit-nunangat:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/f242b881-75e3-40bb-a148-63410b4ce2af"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/f281b150-0645-48e4-9c30-01f55f93f78e",
+   "used_by": [
+    "cirnac-historic-treaties:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/f281b150-0645-48e4-9c30-01f55f93f78e"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/f2d9985b-7195-4a12-8f6c-4efc9adca8d1",
@@ -15083,6 +16927,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/f7e5498e-0ad8-4417-85c9-9b8aff9b9eda"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/f81f10d0-401d-42f1-bec4-c2fab96c8825",
+   "used_by": [
+    "statcan-lfs-indigenous-annual:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/f81f10d0-401d-42f1-bec4-c2fab96c8825"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/f820f448-5ff5-4fae-97a7-5c89a3de2ef5",
    "used_by": [
     "dfo-bc-groundfish-catch-effort:url"
@@ -15227,6 +17080,24 @@
    "final_url": "https://open.canada.ca/data/en/dataset/faec2e23-b4e1-4be1-9922-8c02d501a329"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/fb1c834b-5a59-44f4-8ed9-6585e826f88d",
+   "used_by": [
+    "bc-parks-api:also_listed_at"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/fb1c834b-5a59-44f4-8ed9-6585e826f88d"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/fb739176-4bca-4a24-9046-5bb164041e15",
+   "used_by": [
+    "dnd-caf-suicide-smr-deployment:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/fb739176-4bca-4a24-9046-5bb164041e15"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/fb7dd0e4-2feb-4fc1-96e7-aa626109f09c",
    "used_by": [
     "ogp-ev-charging-planning-map:url"
@@ -15263,6 +17134,15 @@
    "final_url": "https://open.canada.ca/data/en/dataset/fc8f65ee-9782-4e92-933a-4064d3db60f2"
   },
   {
+   "url": "https://open.canada.ca/data/en/dataset/fcb465c4-04e7-4416-9bbe-052c02f6d1e2",
+   "used_by": [
+    "statcan-nonres-visitors-country-mode:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/fcb465c4-04e7-4416-9bbe-052c02f6d1e2"
+  },
+  {
    "url": "https://open.canada.ca/data/en/dataset/fcbc0200-79ba-4fa4-94a6-00e32facea6b",
    "used_by": [
     "ogp-ai-register:url"
@@ -15279,6 +17159,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.canada.ca/data/en/dataset/fcf3e4d7-054c-4165-ac34-b8809b2ae0cd"
+  },
+  {
+   "url": "https://open.canada.ca/data/en/dataset/fde79506-03b0-47ec-99bf-5b566860b9c7",
+   "used_by": [
+    "statcan-indigenous-dwelling-condition-2021:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.canada.ca/data/en/dataset/fde79506-03b0-47ec-99bf-5b566860b9c7"
   },
   {
    "url": "https://open.canada.ca/data/en/dataset/fdf82539-5a74-440b-86ef-a16b7801c706",
@@ -15581,6 +17470,15 @@
    "final_url": "https://open.ottawa.ca/datasets/ottawa::tree-inventory"
   },
   {
+   "url": "https://open.ottawa.ca/documents/84bf22a59087417e96873534337fc049",
+   "used_by": [
+    "on-ottawa-cultural-experiences-inventory:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.ottawa.ca/documents/84bf22a59087417e96873534337fc049"
+  },
+  {
    "url": "https://open.ottawa.ca/pages/open-data-licence",
    "used_by": [
     "on-ottawa-traffic-collisions:licence_url",
@@ -15793,6 +17691,15 @@
    "final_url": "https://open.toronto.ca/dataset/covid-19-cases-in-toronto/"
   },
   {
+   "url": "https://open.toronto.ca/dataset/cultural-hotspot-points-of-interest/",
+   "used_by": [
+    "on-toronto-cultural-hotspot-poi:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.toronto.ca/dataset/cultural-hotspot-points-of-interest/"
+  },
+  {
    "url": "https://open.toronto.ca/dataset/current-and-future-climate/",
    "used_by": [
     "on-toronto-current-future-climate:url"
@@ -15926,6 +17833,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.toronto.ca/dataset/heritage-register/"
+  },
+  {
+   "url": "https://open.toronto.ca/dataset/hotel-association-member-list-for-the-greater-toronto-area/",
+   "used_by": [
+    "on-toronto-hotel-association-members:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.toronto.ca/dataset/hotel-association-member-list-for-the-greater-toronto-area/"
   },
   {
    "url": "https://open.toronto.ca/dataset/immunization-coverage-for-students/",
@@ -16099,6 +18015,15 @@
    "final_url": "https://open.toronto.ca/dataset/permanent-bicycle-counters/"
   },
   {
+   "url": "https://open.toronto.ca/dataset/places-of-interest-and-toronto-attractions/",
+   "used_by": [
+    "on-toronto-places-of-interest-attractions:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.toronto.ca/dataset/places-of-interest-and-toronto-attractions/"
+  },
+  {
    "url": "https://open.toronto.ca/dataset/police-annual-statistical-report-regulated-interactions/",
    "used_by": [
     "on-toronto-police-regulated-interactions:url"
@@ -16205,6 +18130,24 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://open.toronto.ca/dataset/shootings-firearm-discharges/"
+  },
+  {
+   "url": "https://open.toronto.ca/dataset/short-term-rental-program-data/",
+   "used_by": [
+    "on-toronto-short-term-rental-program:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.toronto.ca/dataset/short-term-rental-program-data/"
+  },
+  {
+   "url": "https://open.toronto.ca/dataset/short-term-rentals-registration/",
+   "used_by": [
+    "on-toronto-short-term-rentals-registration:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.toronto.ca/dataset/short-term-rentals-registration/"
   },
   {
    "url": "https://open.toronto.ca/dataset/solarto/",
@@ -16434,7 +18377,12 @@
     "toronto-association-community-centres:licence_url",
     "toronto-free-public-wifi:licence_url",
     "toronto-web-analytics:licence_url",
-    "toronto-open-data-portal-usage:licence_url"
+    "toronto-open-data-portal-usage:licence_url",
+    "on-toronto-short-term-rentals-registration:licence_url",
+    "on-toronto-short-term-rental-program:licence_url",
+    "on-toronto-places-of-interest-attractions:licence_url",
+    "on-toronto-hotel-association-members:licence_url",
+    "on-toronto-cultural-hotspot-poi:licence_url"
    ],
    "status": "ok",
    "code": 200,
@@ -16461,8 +18409,48 @@
    "final_url": "https://open.yukon.ca/data"
   },
   {
+   "url": "https://open.yukon.ca/data/0e3c2357-1dc4-4b42-af3a-ffebfd645f60",
+   "used_by": [
+    "yt-indigenous-boundaries:url"
+   ],
+   "status": "blocked",
+   "code": 403,
+   "final_url": "https://open.yukon.ca/data/0e3c2357-1dc4-4b42-af3a-ffebfd645f60"
+  },
+  {
+   "url": "https://open.yukon.ca/data/3fe373cd-0919-402e-be0a-50cf01216715",
+   "used_by": [
+    "yt-first-nation-heritage-sites:url"
+   ],
+   "status": "blocked",
+   "code": 403,
+   "final_url": "https://open.yukon.ca/data/3fe373cd-0919-402e-be0a-50cf01216715"
+  },
+  {
+   "url": "https://open.yukon.ca/data/e34c3337-667f-409e-a4a0-4342c08df26c",
+   "used_by": [
+    "yt-first-nation-settlement-lands:url"
+   ],
+   "status": "blocked",
+   "code": 403,
+   "final_url": "https://open.yukon.ca/data/e34c3337-667f-409e-a4a0-4342c08df26c"
+  },
+  {
+   "url": "https://open.yukon.ca/information/53db5c16-068b-409d-8058-c9141576013d",
+   "used_by": [
+    "yt-first-nations-traditional-territories-maps:url"
+   ],
+   "status": "blocked",
+   "code": 403,
+   "final_url": "https://open.yukon.ca/information/53db5c16-068b-409d-8058-c9141576013d"
+  },
+  {
    "url": "https://open.yukon.ca/open-government-licence-yukon",
    "used_by": [
+    "yt-first-nation-settlement-lands:licence_url",
+    "yt-indigenous-boundaries:licence_url",
+    "yt-first-nations-traditional-territories-maps:licence_url",
+    "yt-first-nation-heritage-sites:licence_url",
     "licence:yk-oglyk"
    ],
    "status": "blocked",
@@ -17207,7 +19195,8 @@
     "ottawa-neighbourhood-equity-index:licence_url",
     "ottawa-2021-long-form-census-wards:licence_url",
     "ottawa-employment-social-services-centres:licence_url",
-    "ottawa-public-wifi-locations:licence_url"
+    "ottawa-public-wifi-locations:licence_url",
+    "on-ottawa-cultural-experiences-inventory:licence_url"
    ],
    "status": "blocked",
    "code": 403,
@@ -17480,6 +19469,15 @@
    "final_url": "https://scisat.ca/"
   },
   {
+   "url": "https://sct-trp.ca/",
+   "used_by": [
+    "sct-specific-claims-tribunal-decisions:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://sct-trp.ca/"
+  },
+  {
    "url": "https://search.open.canada.ca/opendata/?collection=aia",
    "used_by": [
     "tbs-algorithmic-impact-assessments:url"
@@ -17507,6 +19505,24 @@
    "final_url": "https://service.yukon.ca/apps/contract-registry"
   },
   {
+   "url": "https://services.aadnc-aandc.gc.ca/ILRS_Public/Home/Home.aspx?lang=en",
+   "used_by": [
+    "isc-indian-lands-registry-system:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://services.aadnc-aandc.gc.ca/ILRS_Public/Home/Home.aspx?lang=en"
+  },
+  {
+   "url": "https://services.aadnc-aandc.gc.ca/SCBRI_E/Main/ReportingCentre/External/externalreporting.aspx",
+   "used_by": [
+    "cirnac-specific-claims-reporting-centre:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://services.aadnc-aandc.gc.ca/SCBRI_E/Main/ReportingCentre/External/externalreporting.aspx"
+  },
+  {
    "url": "https://services.arcgis.com/mMUesHYPkXjaFGfS/arcgis/rest/services/Soil_Survey_MB/FeatureServer",
    "used_by": [
     "mb-soil-survey:docs_url"
@@ -17514,6 +19530,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://services.arcgis.com/mMUesHYPkXjaFGfS/arcgis/rest/services/Soil_Survey_MB/FeatureServer"
+  },
+  {
+   "url": "https://services.sac-isc.gc.ca/REA-IBD?lang=eng",
+   "used_by": [
+    "isc-indigenous-business-directory:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://services.sac-isc.gc.ca/REA-IBD?lang=eng"
   },
   {
    "url": "https://sidait-atris.rcaanc-cirnac.gc.ca/SIDAIT-GEO-ATRIS/",
@@ -17887,7 +19912,7 @@
    ],
    "status": "blocked",
    "code": 200,
-   "final_url": "https://validate.perfdrive.com/93ef4a4a4d78a81dd47b71ab834364b0/?ssa=69c4785e-e60d-432d-8454-af534cff3e05&ssb=86470249888&ssc=https%3A%2F%2Fwww.accessenvironment.ene.gov.on.ca%2F&ssi=2b28ff53-diwa-437d-8a14-989b18d6d59a&ssk=botmanager_support@radware.com&ssm=36044342910686517101293203068065&ssn=50b9ebc22bde9b8d0d64740bd08cef09054b71e61c07-c5ac-49c1-9616e1&sso=662d8bfd-49fe8db85d1b164cfde3518f8816f5b9ff0b62965cd50ff6&ssp=41942321141796238955179622800847335&ssq=24553664623285377371046232785301165319629&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA3MWU2MWMwNy1jNWFjLTQ5YzEtOWJmZC00OWZlOGRiODVkMWIxLTE3OTYyNDYyMzI5ODYwLTAwNDU0YjhmYjA2ZmE2ZTRhYzAxMCJ9"
+   "final_url": "https://validate.perfdrive.com/93ef4a4a4d78a81dd47b71ab834364b0/?ssa=fe961fcd-ace7-4a12-a4c9-55181d9da8cc&ssb=90046228738&ssc=https%3A%2F%2Fwww.accessenvironment.ene.gov.on.ca%2F&ssi=4ed4064d-diwa-4f60-8283-efcb98333e98&ssk=botmanager_support@radware.com&ssm=98483913724323719137426008363568&ssn=3f84ec3bba1d16d27727468fa2bb0cf8357f4276d0e9-63df-41e6-8b4fd5&sso=d99729fb-2fa4806a554affeb5563a74f71b862ce97869ee95bbf8c99&ssp=80824885231796210781179623098541736&ssq=50246865177678382828151776100908590759122&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA0Mjc2ZDBlOS02M2RmLTQxZTYtODlmYi0yZmE0ODA2YTU1NGExLTE3OTYyNTE3NzY3MzEyNTktMDA0MmY3ZGE4MGYzNjU1MzNjODEzIn0="
   },
   {
    "url": "https://www.aer.ca/copyright-disclaimer",
@@ -17991,13 +20016,42 @@
    "final_url": "https://www.alberta.ca/alberta-crop-reports"
   },
   {
+   "url": "https://www.alberta.ca/alberta-emergency-alert",
+   "used_by": [
+    "ab-alberta-emergency-alert-feed:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.alberta.ca/alberta-emergency-alert.aspx"
+  },
+  {
+   "url": "https://www.alberta.ca/data/aea/rss/feed-full.atom",
+   "used_by": [
+    "ab-alberta-emergency-alert-feed:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.alberta.ca/data/aea/rss/feed-full.atom"
+  },
+  {
    "url": "https://www.alberta.ca/disclaimer",
    "used_by": [
-    "ab-agrasid-soil-viewer:licence_url"
+    "ab-agrasid-soil-viewer:licence_url",
+    "ab-alberta-emergency-alert-feed:licence_url",
+    "ab-indigenous-consultation-areas:licence_url"
    ],
    "status": "ok",
    "code": 200,
    "final_url": "https://www.alberta.ca/disclaimer"
+  },
+  {
+   "url": "https://www.alberta.ca/indigenous-consultation-areas-in-alberta",
+   "used_by": [
+    "ab-indigenous-consultation-areas:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.alberta.ca/indigenous-consultation-areas-in-alberta"
   },
   {
    "url": "https://www.alberta.ca/stats/dashboard/respiratory-virus-dashboard.htm",
@@ -18288,7 +20342,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.canada.ca/en/environment-climate-change/services/environmental-indicators.html"
+   "final_url": "https://www.canada.ca/errors/404.html"
   },
   {
    "url": "https://www.canada.ca/en/environment-climate-change/services/water-overview/quantity/monitoring/survey/data-products-services/national-archive-hydat.html",
@@ -18324,7 +20378,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/reports-statistics/statistics-open-data.html"
+   "final_url": "https://www.canada.ca/errors/404.html"
   },
   {
    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/designated-learning-institutions-list.html",
@@ -18342,7 +20396,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.canada.ca/en/parole-board/corporate/transparency/reporting-to-canadians/performance-monitoring-report.html"
+   "final_url": "https://www.canada.ca/errors/404.html"
   },
   {
    "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/income-statistics-gst-hst-statistics.html",
@@ -18351,7 +20405,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/income-statistics-gst-hst-statistics.html"
+   "final_url": "https://www.canada.ca/errors/404.html"
   },
   {
    "url": "https://www.canada.ca/en/transparency/terms.html",
@@ -18380,7 +20434,11 @@
     "cirnac-atris:licence_url",
     "cra-charities-listings-search:licence_url",
     "ised-radio-equipment-list:licence_url",
-    "cccs-alerts-advisories-feed:licence_url"
+    "cccs-alerts-advisories-feed:licence_url",
+    "cirnac-specific-claims-reporting-centre:licence_url",
+    "sct-specific-claims-tribunal-decisions:licence_url",
+    "isc-indian-lands-registry-system:licence_url",
+    "isc-indigenous-business-directory:licence_url"
    ],
    "status": "ok",
    "code": 200,
@@ -18432,22 +20490,58 @@
    "final_url": "https://www.carte-igo.donneesquebec.ca/"
   },
   {
+   "url": "https://www.cbc.ca/aboutcbc/discover/termsofuse.html",
+   "used_by": [
+    "cbc-beyond-94:licence_url"
+   ],
+   "status": "timeout",
+   "code": null,
+   "final_url": "https://www.cbc.ca/aboutcbc/discover/termsofuse.html"
+  },
+  {
+   "url": "https://www.cbc.ca/newsinteractives/beyond-94",
+   "used_by": [
+    "cbc-beyond-94:url"
+   ],
+   "status": "timeout",
+   "code": null,
+   "final_url": "https://www.cbc.ca/newsinteractives/beyond-94"
+  },
+  {
    "url": "https://www.cbsa-asfc.gc.ca/bwt-taf/bwt-eng.csv",
    "used_by": [
     "cbsa-border-wait-times:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cbsa-asfc.gc.ca/bwt-taf/bwt-eng.csv"
+  },
+  {
+   "url": "https://www.cbsa-asfc.gc.ca/help-aide/in-ai-eng.html",
+   "used_by": [
+    "cbsa-stolen-vehicle-interceptions:licence_url"
+   ],
+   "status": "timeout",
+   "code": null,
+   "final_url": "https://www.cbsa-asfc.gc.ca/help-aide/in-ai-eng.html"
   },
   {
    "url": "https://www.cbsa-asfc.gc.ca/security-securite/detent/qstat-eng.html",
    "used_by": [
     "cbsa-detention-statistics:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cbsa-asfc.gc.ca/security-securite/detent/qstat-eng.html"
+  },
+  {
+   "url": "https://www.cbsa-asfc.gc.ca/security-securite/seizure-saisie-eng.html",
+   "used_by": [
+    "cbsa-stolen-vehicle-interceptions:url"
+   ],
+   "status": "timeout",
+   "code": null,
+   "final_url": "https://www.cbsa-asfc.gc.ca/security-securite/seizure-saisie-eng.html"
   },
   {
    "url": "https://www.cbsa-asfc.gc.ca/sima-lmsi/mif-mev/menu-eng.html",
@@ -18719,6 +20813,17 @@
    "final_url": "https://www.delta.ca/city-hall/municipal-information/open-data-catalogue"
   },
   {
+   "url": "https://www.destinationbc.ca/content/uploads/2019/04/OGL-DestinationBC.pdf",
+   "used_by": [
+    "bc-hellobc-visitor-centres:licence_url",
+    "bc-hellobc-accommodations:licence_url",
+    "bc-hellobc-activities-attractions:licence_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.destinationbc.ca/content/uploads/2019/04/OGL-DestinationBC.pdf"
+  },
+  {
    "url": "https://www.dfo-mpo.gc.ca/science/oceanography-oceanographie/accasp-psaccma/can-ewlat-ocanee/index-eng.html",
    "used_by": [
     "dfo-can-ewlat:docs_url"
@@ -18748,6 +20853,7 @@
   {
    "url": "https://www.donneesquebec.ca/fr/licence/",
    "used_by": [
+    "qc-noms-traditionnels-autochtones:licence_url",
     "licence:qc-cc-by"
    ],
    "status": "ok",
@@ -19160,6 +21266,15 @@
    "final_url": "https://www.donneesquebec.ca/recherche/dataset/decisions-de-la-cptaq"
   },
   {
+   "url": "https://www.donneesquebec.ca/recherche/dataset/decoupage-des-regions-touristiques-du-quebec",
+   "used_by": [
+    "qc-regions-touristiques:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.donneesquebec.ca/recherche/dataset/decoupage-des-regions-touristiques-du-quebec"
+  },
+  {
    "url": "https://www.donneesquebec.ca/recherche/dataset/documents_publies_quebec",
    "used_by": [
     "qc-banq-documents-published:url"
@@ -19259,6 +21374,15 @@
    "final_url": "https://www.donneesquebec.ca/recherche/dataset/especes-exotiques-envahissantes"
   },
   {
+   "url": "https://www.donneesquebec.ca/recherche/dataset/evenements-de-securite-civile",
+   "used_by": [
+    "qc-civil-security-events:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.donneesquebec.ca/recherche/dataset/evenements-de-securite-civile"
+  },
+  {
    "url": "https://www.donneesquebec.ca/recherche/dataset/exo-trains-gtfs",
    "used_by": [
     "exo-gtfs:docs_url"
@@ -19347,6 +21471,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://www.donneesquebec.ca/recherche/dataset/historique-production-consommation"
+  },
+  {
+   "url": "https://www.donneesquebec.ca/recherche/dataset/historique-publique-d-embacles-repertories-au-msp",
+   "used_by": [
+    "qc-ice-jam-history:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.donneesquebec.ca/recherche/dataset/historique-publique-d-embacles-repertories-au-msp"
   },
   {
    "url": "https://www.donneesquebec.ca/recherche/dataset/ilots-de-chaleur-fraicheur-urbains-et-ecarts-de-temperature-relatifs-2020-2022",
@@ -19608,6 +21741,33 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://www.donneesquebec.ca/recherche/dataset/municipalites-avec-populations-etablies-de-tiques-ixodes-scapularis"
+  },
+  {
+   "url": "https://www.donneesquebec.ca/recherche/dataset/niveaux-deau-inondation-msp",
+   "used_by": [
+    "qc-flood-water-levels:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.donneesquebec.ca/recherche/dataset/niveaux-deau-inondation-msp"
+  },
+  {
+   "url": "https://www.donneesquebec.ca/recherche/dataset/noms-traditionnels-autochtones",
+   "used_by": [
+    "qc-noms-traditionnels-autochtones:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.donneesquebec.ca/recherche/dataset/noms-traditionnels-autochtones"
+  },
+  {
+   "url": "https://www.donneesquebec.ca/recherche/dataset/observations-terrain-historiques-devenements-archives",
+   "used_by": [
+    "qc-civil-security-events-archive:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.donneesquebec.ca/recherche/dataset/observations-terrain-historiques-devenements-archives"
   },
   {
    "url": "https://www.donneesquebec.ca/recherche/dataset/occurrences-especes-en-situation-precaire",
@@ -19934,6 +22094,15 @@
    "final_url": "https://www.donneesquebec.ca/recherche/dataset/roles-d-evaluation-fonciere-du-quebec"
   },
   {
+   "url": "https://www.donneesquebec.ca/recherche/dataset/routes-et-circuits-touristiques-du-quebec",
+   "used_by": [
+    "qc-routes-circuits-touristiques:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.donneesquebec.ca/recherche/dataset/routes-et-circuits-touristiques-du-quebec"
+  },
+  {
    "url": "https://www.donneesquebec.ca/recherche/dataset/rscq-donnees-meteorologiques-horaires-recentes",
    "used_by": [
     "qc-rscq-hourly-weather:url"
@@ -19961,6 +22130,33 @@
    "final_url": "https://www.donneesquebec.ca/recherche/dataset/rsqaq-indice-de-la-qualite-de-l-air"
   },
   {
+   "url": "https://www.donneesquebec.ca/recherche/dataset/sentiers-estivaux",
+   "used_by": [
+    "qc-sepaq-summer-trails:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.donneesquebec.ca/recherche/dataset/sentiers-estivaux"
+  },
+  {
+   "url": "https://www.donneesquebec.ca/recherche/dataset/sit-quebec-campings",
+   "used_by": [
+    "qc-sit-campings:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.donneesquebec.ca/recherche/dataset/sit-quebec-campings"
+  },
+  {
+   "url": "https://www.donneesquebec.ca/recherche/dataset/sit-quebec-chalets-appartements-et-residences-de-tourisme",
+   "used_by": [
+    "qc-sit-residences-tourisme:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.donneesquebec.ca/recherche/dataset/sit-quebec-chalets-appartements-et-residences-de-tourisme"
+  },
+  {
    "url": "https://www.donneesquebec.ca/recherche/dataset/sit-quebec-culture-art-et-patrimoine",
    "used_by": [
     "qc-sit-culture-arts-heritage:url"
@@ -19968,6 +22164,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://www.donneesquebec.ca/recherche/dataset/sit-quebec-culture-art-et-patrimoine"
+  },
+  {
+   "url": "https://www.donneesquebec.ca/recherche/dataset/sit-quebec-divertissements-et-loisirs",
+   "used_by": [
+    "qc-sit-divertissements-loisirs:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.donneesquebec.ca/recherche/dataset/sit-quebec-divertissements-et-loisirs"
   },
   {
    "url": "https://www.donneesquebec.ca/recherche/dataset/sit-quebec-evenements",
@@ -19979,6 +22184,24 @@
    "final_url": "https://www.donneesquebec.ca/recherche/dataset/sit-quebec-evenements"
   },
   {
+   "url": "https://www.donneesquebec.ca/recherche/dataset/sit-quebec-gites",
+   "used_by": [
+    "qc-sit-gites:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.donneesquebec.ca/recherche/dataset/sit-quebec-gites"
+  },
+  {
+   "url": "https://www.donneesquebec.ca/recherche/dataset/sit-quebec-hebergements-collectifs",
+   "used_by": [
+    "qc-sit-hebergements-collectifs:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.donneesquebec.ca/recherche/dataset/sit-quebec-hebergements-collectifs"
+  },
+  {
    "url": "https://www.donneesquebec.ca/recherche/dataset/sit-quebec-hotels",
    "used_by": [
     "qc-sit-quebec-hotels:url"
@@ -19986,6 +22209,33 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://www.donneesquebec.ca/recherche/dataset/sit-quebec-hotels"
+  },
+  {
+   "url": "https://www.donneesquebec.ca/recherche/dataset/sit-quebec-nature-sports-et-plein-air",
+   "used_by": [
+    "qc-sit-nature-plein-air:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.donneesquebec.ca/recherche/dataset/sit-quebec-nature-sports-et-plein-air"
+  },
+  {
+   "url": "https://www.donneesquebec.ca/recherche/dataset/sit-quebec-pourvoiries",
+   "used_by": [
+    "qc-sit-pourvoiries:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.donneesquebec.ca/recherche/dataset/sit-quebec-pourvoiries"
+  },
+  {
+   "url": "https://www.donneesquebec.ca/recherche/dataset/sit-quebec-restauration",
+   "used_by": [
+    "qc-sit-restauration:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.donneesquebec.ca/recherche/dataset/sit-quebec-restauration"
   },
   {
    "url": "https://www.donneesquebec.ca/recherche/dataset/sites-maricoles",
@@ -20150,6 +22400,15 @@
    "final_url": "https://www.donneesquebec.ca/recherche/dataset/vehicules-en-circulation"
   },
   {
+   "url": "https://www.donneesquebec.ca/recherche/dataset/village-relais",
+   "used_by": [
+    "qc-village-relais:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.donneesquebec.ca/recherche/dataset/village-relais"
+  },
+  {
    "url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-art-public-information-sur-les-oeuvres-de-la-collection-municipale",
    "used_by": [
     "qc-montreal-public-art:url"
@@ -20157,6 +22416,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-art-public-information-sur-les-oeuvres-de-la-collection-municipale"
+  },
+  {
+   "url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-avis-alertes",
+   "used_by": [
+    "qc-montreal-advisories-alerts:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-avis-alertes"
   },
   {
    "url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-bibliotheques-montreal-statistiques",
@@ -20184,6 +22452,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-catalogue-bibliotheques"
+  },
+  {
+   "url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-conditions-ski",
+   "used_by": [
+    "qc-montreal-ski-conditions:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-conditions-ski"
   },
   {
    "url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-installations-recreatives-sportives-et-culturelles",
@@ -20417,7 +22694,7 @@
    ],
    "status": "blocked",
    "code": 200,
-   "final_url": "https://validate.perfdrive.com/?ssa=75a9fbab-582d-4673-b1cf-4b1ebe327caa&ssb=27512261121&ssc=https%3A%2F%2Fwww.electionspei.ca%2F&ssi=f2f5baef-djtu-435a-a1bc-1c924a9353b7&ssk=botmanager_support@radware.com&ssm=30430959364442174103158978549416&ssn=1685a34d6a7ca6b4f59f300bbd8594b78cf0d455ef7a-2539-4b1b-99444c&sso=ecaf1d0b-517333d571c408ddde97b9bae6c99d2fd2601c26a19bfe66&ssp=52212319681796276938179624772681442&ssq=07000334652919083668846529656063049590845&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBkNDU1ZWY3YS0yNTM5LTRiMWItOWQwYi01MTczMzNkNTcxYzQxLTE3OTYyNDY1MjkxNjMwLTAwNDhjNThiNzhiMmUzMWZjMzkxMCIsInJkIjoiZWxlY3Rpb25zcGVpLmNhIiwidXpteCI6IjdmYzAwMDhjOTEyNzhmLTNkZTctNDZiZi05YTFkLTE2ODBlNGQ1OWM0NjEtMTc5NjI0NjUyOTE2MzAtMDEwYWQ5NDg3YjQxZDRlYjUwNDEwIn0="
+   "final_url": "https://validate.perfdrive.com/?ssa=eb279e1e-2817-4eb3-8b76-ea654bf4b25d&ssb=57273281338&ssc=https%3A%2F%2Fwww.electionspei.ca%2F&ssi=e150757d-djtu-4f67-9535-c0a00e186c72&ssk=botmanager_support@radware.com&ssm=29616699210948413109879267079740&ssn=2180482face9655e523fb107370904ed039e03ae6c66-69d5-44f8-b3b660&sso=806b449c-9e4b17eb742b641197d3355b557fd7ddc6d7ede55e04c62f&ssp=07767235231796210381179622375496552&ssq=51912625209445321574852094836647959342346&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAwM2FlNmM2Ni02OWQ1LTQ0ZjgtYjQ5Yy05ZTRiMTdlYjc0MmIxLTE3OTYyNTIwOTQzODMwLTAwNDMzOTA1MDJlMDBlZWYyYjAxMCIsInV6bXgiOiI3ZmMwMDAxZGE2YTQzNC02YTkzLTQzOGEtODk5Zi05MmQ0M2QzODQ3N2UxLTE3OTYyNTIwOTQzODMwLTAxMDQ1N2JmZTRmZWVlMTY1N2YxMCIsInJkIjoiZWxlY3Rpb25zcGVpLmNhIn0="
   },
   {
    "url": "https://www.electionsquebec.qc.ca/donnees-ouvertes/",
@@ -20515,8 +22792,8 @@
    "used_by": [
     "fc-statistics:url"
    ],
-   "status": "timeout",
-   "code": null,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://www.fct-cf.ca/en/pages/about-the-court/reports-and-statistics/statistics"
   },
   {
@@ -20641,9 +22918,10 @@
    "used_by": [
     "nt-fire-history:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
-   "final_url": "https://www.geomatics.gov.nt.ca/sites/geomatics/files/resources/2025_firehistorydata.zip"
+   "status": "broken",
+   "code": null,
+   "final_url": "https://www.geomatics.gov.nt.ca/en/fire-history",
+   "detail": "DNS lookup failed"
   },
   {
    "url": "https://www.gnb.ca/en/campaign/geonb.html",
@@ -20804,6 +23082,15 @@
    "final_url": "https://www.gov.mb.ca/sd/water/lakes-beaches-rivers/data-request.html"
   },
   {
+   "url": "https://www.gov.nl.ca/copyright/",
+   "used_by": [
+    "nl-tourism-performance:licence_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.gov.nl.ca/education/k12/copyrightinformation/"
+  },
+  {
    "url": "https://www.gov.nl.ca/disclaimer/",
    "used_by": [
     "nl-statistics-agency:licence_url",
@@ -20863,6 +23150,15 @@
    "final_url": "https://www.gov.nl.ca/landuseatlas/details/"
   },
   {
+   "url": "https://www.gov.nl.ca/tcar/tourism-division/visitor-and-market-insights/",
+   "used_by": [
+    "nl-tourism-performance:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.gov.nl.ca/tcar/tourism-division/visitor-and-market-insights/"
+  },
+  {
    "url": "https://www.gov.nt.ca/en/open-government-licence-northwest-territories",
    "used_by": [
     "licence:nwt-tno"
@@ -20870,6 +23166,15 @@
    "status": "broken",
    "code": 504,
    "final_url": "https://www.gov.nt.ca/en/open-government-licence-northwest-territories"
+  },
+  {
+   "url": "https://www.gov.nt.ca/en/terms-use",
+   "used_by": [
+    "nt-tourism-research:licence_url"
+   ],
+   "status": "broken",
+   "code": 504,
+   "final_url": "https://www.gov.nt.ca/en/terms-use"
   },
   {
    "url": "https://www.gov.nu.ca/copyright",
@@ -21061,6 +23366,24 @@
    "final_url": "https://www.ieso.ca/en/Terms-of-Use"
   },
   {
+   "url": "https://www.indigenouswatchdog.org/",
+   "used_by": [
+    "indigenous-watchdog-trc-calls-to-action:licence_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.indigenouswatchdog.org/"
+  },
+  {
+   "url": "https://www.indigenouswatchdog.org/calls-to-action/",
+   "used_by": [
+    "indigenous-watchdog-trc-calls-to-action:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.indigenouswatchdog.org/calls-to-action/"
+  },
+  {
    "url": "https://www.innovation.ca/projects-results/funded-projects-dashboard",
    "used_by": [
     "cfi-funded-projects-dashboard:url"
@@ -21122,6 +23445,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://www.isrp.ca/"
+  },
+  {
+   "url": "https://www.iti.gov.nt.ca/en/tourism-research",
+   "used_by": [
+    "nt-tourism-research:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.iti.gov.nt.ca/en/tourism-research"
   },
   {
    "url": "https://www.jobbank.gc.ca/trend-analysis",
@@ -21421,6 +23753,7 @@
   {
    "url": "https://www.ontario.ca/page/open-government-licence-ontario",
    "used_by": [
+    "on-first-nations-treaty-areas:licence_url",
     "licence:on-oglo"
    ],
    "status": "ok",
@@ -21443,7 +23776,8 @@
     "on-tourism-related-employment:licence_url",
     "on-regional-tourism-profiles:licence_url",
     "on-public-accounts-ministry-statements:licence_url",
-    "on-public-accounts-detailed-payments:licence_url"
+    "on-public-accounts-detailed-payments:licence_url",
+    "on-hotel-statistics:licence_url"
    ],
    "status": "ok",
    "code": 200,
@@ -21463,8 +23797,8 @@
    "used_by": [
     "nt-orogo-well-data:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "broken",
+   "code": 504,
    "final_url": "https://www.orogo.gov.nt.ca/en/registry"
   },
   {
@@ -21472,8 +23806,8 @@
    "used_by": [
     "nt-orogo-well-data:licence_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "broken",
+   "code": 504,
    "final_url": "https://www.orogo.gov.nt.ca/en/terms-use"
   },
   {
@@ -21481,8 +23815,8 @@
    "used_by": [
     "nt-orogo-well-data:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "broken",
+   "code": 504,
    "final_url": "https://www.orogo.gov.nt.ca/en/well-data"
   },
   {
@@ -21536,8 +23870,8 @@
    "used_by": [
     "dfo-pacific-shellfish-closures:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/index-eng.html"
   },
   {
@@ -21565,7 +23899,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do?methode=afficher"
+   "final_url": "https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do;jsessionid=A410D7A34D6CF9CF513E55A1E8826D56?methode=afficher"
   },
   {
    "url": "https://www.pbo-dpb.ca/en/research--recherches/tools--outils",
@@ -21622,13 +23956,31 @@
    "final_url": "https://www.popdata.bc.ca/data"
   },
   {
+   "url": "https://www.princeedwardisland.ca/en/information/copyright-notice",
+   "used_by": [
+    "pe-tourism-statistics:licence_url"
+   ],
+   "status": "blocked",
+   "code": 200,
+   "final_url": "https://validate.perfdrive.com/?ssa=91c791f8-cd17-4fb9-976c-d76ccf4f02f8&ssb=52539291235&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Fsearch%3Ffulltext%3Dcopyright%2520notice&ssi=6988ad34-cbnf-44c4-a89b-c13279335ef8&ssk=botmanager_support@radware.com&ssm=90282812432774157132204318790219&ssn=703357f50056772c9146b54ea5c58c4a0dcc82f5225f-3688-4b65-a20085&sso=591a9642-7f2987e499f88fc27f6776e15d36ca4adb685417bde26fa8&ssp=02439170251796212580179625046845524&ssq=53082995211920085984052119529397825888210&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZmVjMzA2YjUtMjJjZC00MDMzLWExOTAtNjMxM2M0ZWI0YTQwMS0xNzk2MjUyMTE5MDcwNDMwLTAxMGMwNmU4YzIwMDU2MGFhOGUxMyIsInJkIjoicHJpbmNlZWR3YXJkaXNsYW5kLmNhIiwiX191em1mIjoiN2Y5MDAwODJmNTIyNWYtMzY4OC00YjY1LWE2NDItN2YyOTg3ZTQ5OWY4MS0xNzk2MjUyMTE5MDcwNDMwLTAwNWU0NDU4NWNmN2Q3OTk4Y2MxMyJ9"
+  },
+  {
+   "url": "https://www.princeedwardisland.ca/en/information/economic-development-and-tourism/tourism-statistics",
+   "used_by": [
+    "pe-tourism-statistics:url"
+   ],
+   "status": "blocked",
+   "code": 200,
+   "final_url": "https://validate.perfdrive.com/?ssa=b152ab50-411f-4fb7-a314-470fe27234c2&ssb=38029258034&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Finformation%2Feconomic-development-and-tourism%2Ftourism-statistics&ssi=52eeedf1-cbnf-4339-b02f-2f03cb66a6e4&ssk=botmanager_support@radware.com&ssm=70250399083872675106990530480620&ssn=604cfa2fb2cb2a8cceff10a018baa1d78f11e42a132c-3996-488c-877b5b&sso=c04f424d-ed08793df1090cc214d8de7da2afaf71e340f6ea4fdfcab3&ssp=27781105111796203490179629514157389&ssq=73541125212021217566752120432554449648470&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMjJjZjFmOWQtYzk2My00YzMwLWE1YTEtOTY0ZjFiNzFhNzQ1MS0xNzk2MjUyMTIwNTc4MC0wMTBlNWJkZDk5YzJiMWUxNDhmMTAiLCJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsIl9fdXptZiI6IjdmOTAwMGU0MmExMzJjLTM5OTYtNDg4Yy04MjRkLWVkMDg3OTNkZjEwOTEtMTc5NjI1MjEyMDU3ODAtMDA1YjdhZTg1OTMyZTJkMTI5MTEwIn0="
+  },
+  {
    "url": "https://www.princeedwardisland.ca/en/information/finance/geographic-information-systems",
    "used_by": [
     "pe-gis-data-catalogue:url"
    ],
    "status": "blocked",
    "code": 200,
-   "final_url": "https://validate.perfdrive.com/?ssa=52baa546-4d3a-4646-a32a-9e04f6436dc8&ssb=48685270513&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Finformation%2Ffinance%2Fgeographic-information-systems&ssi=8454ad7d-cbnf-4335-912d-b1b08678bfe2&ssk=botmanager_support@radware.com&ssm=48188238875120050102046566907591&ssn=01fa9b89da59b41d83df13e986edf8992defcbce9db2-2b16-4fbd-b4ddfb&sso=8a463e1b-bd83e88d1abd3f4fc54fc0d396fabaf13a00ebe44a3a691f&ssp=69582668571796282749179628862792879&ssq=59432884654920959733646549837151279093712&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsIl9fdXptZiI6IjdmOTAwMGNiY2U5ZGIyLTJiMTYtNGZiZC1iZTFiLWJkODNlODhkMWFiZDEtMTc5NjI0NjU0OTkyNTAtMDA1ZTFjMjQ2MzcwMzViYmE3ZTEwIiwidXpteCI6IjdmYzAwMDBiZGZhNGYyLWJmNmQtNGU5MS04ZWJjLTA2NzgxZDg4M2NlMjEtMTc5NjI0NjU0OTkyNTAtMDEwYjI3YmIwNzc3MjQyMGU0YzEwIn0="
+   "final_url": "https://validate.perfdrive.com/?ssa=29e5215d-9dd0-444f-8832-dbbf7b84969f&ssb=19516225160&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Finformation%2Ffinance%2Fgeographic-information-systems&ssi=c8571ac3-cbnf-477b-b791-bd6f27e457f8&ssk=botmanager_support@radware.com&ssm=89132645544874429164474820903901&ssn=7ff2fab8f48ab77762c8e4a611b18087a9bc82f5225f-3688-4b65-a18226&sso=90919642-7f2987e499f8260982326e1410cfdfc61de5bf2848eb5545&ssp=97590767021796209153179625247711008&ssq=32246975212179941489952119673029451808425&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZmVjMzA2YjUtMjJjZC00MDMzLWExOTAtNjMxM2M0ZWI0YTQwMS0xNzk2MjUyMTE5MDcwMjIxNS0wMTAyMmFmOTNiNzMzZmE3NDliMTYiLCJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsIl9fdXptZiI6IjdmOTAwMDgyZjUyMjVmLTM2ODgtNGI2NS1hNjQyLTdmMjk4N2U0OTlmODEtMTc5NjI1MjExOTA3MDIyMTUtMDA1NzQ1ZGY5ZjY0M2U4NWFkMDE2In0="
   },
   {
    "url": "https://www.princeedwardisland.ca/en/information/finance/gis-products-and-price-list",
@@ -21637,7 +23989,7 @@
    ],
    "status": "blocked",
    "code": 200,
-   "final_url": "https://validate.perfdrive.com/?ssa=b44ea524-d9f7-43da-93a8-a8bfb742eb89&ssb=95716254058&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Finformation%2Ffinance%2Fgis-products-and-price-list&ssi=4cfb4329-cbnf-4a32-bfc5-421df77723cc&ssk=botmanager_support@radware.com&ssm=80899353735428884101387037045217&ssn=d44b511db5aab8adf510088897c06b525a4263059f37-19b4-4d80-ba1c21&sso=2b0b8008-88bcb036c8398c326f76e7d7f3d8242b8c304a1f9558e6ac&ssp=18704992961796278639179624611301453&ssq=31645564655023743842746550159912961449408&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsIl9fdXptZiI6IjdmOTAwMDYzMDU5ZjM3LTE5YjQtNGQ4MC1iMDA4LTg4YmNiMDM2YzgzOTEtMTc5NjI0NjU1MDk0MTAtMDA1MGM2NDcxZWM4NmE0ODFmNzEwIiwidXpteCI6IjdmYzAwMDQzZjk2OGI0LWVhOGEtNGZmYS04YTA5LWIwNDg5M2Q2NTEyYTEtMTc5NjI0NjU1MDk0MTAtMDEwMzFhYjFhZGIzN2I5Yjc3NjEwIn0="
+   "final_url": "https://validate.perfdrive.com/?ssa=95e29952-9af3-4f29-9f98-377c4b6e1817&ssb=19516225160&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Finformation%2Ffinance%2Fgis-products-and-price-list&ssi=bdffa63c-cbnf-43e3-a0c9-a5fb64d50890&ssk=botmanager_support@radware.com&ssm=89132645544874429134474820903901&ssn=7ff2fab8f0ebb04c3c86def0c01b8087a9bce42a132c-3996-488c-818226&sso=9091924d-ed08793df1092609823249b75b63a376e42b221c48eb5545&ssp=97590767021796209153179625247711008&ssq=32246975212179941489952120673029451808425&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMjJjZjFmOWQtYzk2My00YzMwLWE1YTEtOTY0ZjFiNzFhNzQ1MS0xNzk2MjUyMTIwNTc4MTIxNi0wMTBjNGFlYThlODVjYjEzNGMxMTMiLCJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsIl9fdXptZiI6IjdmOTAwMGU0MmExMzJjLTM5OTYtNDg4Yy04MjRkLWVkMDg3OTNkZjEwOTEtMTc5NjI1MjEyMDU3ODEyMTYtMDA1YTdkM2NmYzQzYWU5MWYzZjEzIn0="
   },
   {
    "url": "https://www.princeedwardisland.ca/en/information/finance/open-government-licence-prince-edward-island",
@@ -21646,7 +23998,7 @@
    ],
    "status": "blocked",
    "code": 200,
-   "final_url": "https://validate.perfdrive.com/?ssa=9929883d-a6ca-49dd-ad93-13c4c73cdafd&ssb=73650275828&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Finformation%2Ffinance%2Fopen-government-licence-prince-edward-island&ssi=9f0656c4-cbnf-43d0-9280-c7c2ee495eef&ssk=botmanager_support@radware.com&ssm=89093524591120021101618911692967&ssn=1c274ef7c3c8c39e1d02c973f59468d388641d9ea505-7658-451f-aa810a&sso=2d81135c-33007af56e4fec26e7672598877fcd4f3e269271b45678c0&ssp=21133021051796238279179620471491800&ssq=57839614655104110808346551829105312502253&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAxZDllYTUwNS03NjU4LTQ1MWYtYTM1Yy0zMzAwN2FmNTZlNGYxLTE3OTYyNDY1NTE4NjUwLTAwNTg1NjhjNGIzNzcxZDRhYjQxMCIsInJkIjoicHJpbmNlZWR3YXJkaXNsYW5kLmNhIiwidXpteCI6IjdmYzAwMGZjMjVkNzQzLTRiY2QtNGQyYy05ZjcxLWM3YTBjY2EzMjhkNjEtMTc5NjI0NjU1MTg2NTAtMDEwZDU0ZjUzZjE3ZDRkMTRkZTEwIn0="
+   "final_url": "https://validate.perfdrive.com/?ssa=803e55b5-0c75-48ea-8da4-74b92579a637&ssb=51845200767&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Finformation%2Ffinance%2Fopen-government-licence-prince-edward-island&ssi=0996ce60-cbnf-4588-a391-a1b6855c6b52&ssk=botmanager_support@radware.com&ssm=95398492909588460103189850641119&ssn=e0b299e630f2d0e357508de7269c5c7744deff8ae9d2-01c9-470e-b03cfd&sso=69ecca32-e6f93bc2b73d43a0b2c85ef8154e26d3adaff5e9ea00feb8&ssp=48424254211796266402179621830379688&ssq=02775935212217461181452122100741636197320&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsInV6bXgiOiI3ZmMwMDBhNTdlMzMxNy1hNDI0LTQ4NGUtYjRhOC1kMzA4YWEyYzcwNDQxLTE3OTYyNTIxMjI1MzYwLTAxMGEyMWRlN2FmZjcyMjE0NDkxMCIsIl9fdXptZiI6IjdmOTAwMGZmOGFlOWQyLTAxYzktNDcwZS1iYTMyLWU2ZjkzYmMyYjczZDEtMTc5NjI1MjEyMjUzNjAtMDA1ZGI3N2RlOWNhZTYyNWYzZDEwIn0="
   },
   {
    "url": "https://www.princeedwardisland.ca/en/topic/statistics",
@@ -21655,7 +24007,7 @@
    ],
    "status": "blocked",
    "code": 200,
-   "final_url": "https://validate.perfdrive.com/?ssa=41a30559-d86b-470a-8112-b5c1624e70ce&ssb=23024298399&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Ftopic%2Fstatistics&ssi=c689ad01-cbnf-40dc-b51e-93fd3e74c702&ssk=botmanager_support@radware.com&ssm=52244742533869991130980257987591&ssn=f5f1732d90512aa4109607c96b6219fd825ecbce9db2-2b16-4fbd-bda49f&sso=d49c6e1b-bd83e88d1abd003be2e985a1acd4d5859e652a0c5a369bb9&ssp=38584115251796267181179620646558902&ssq=83616054655217405253446549257149268715431&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsIl9fdXptZiI6IjdmOTAwMGNiY2U5ZGIyLTJiMTYtNGZiZC1iZTFiLWJkODNlODhkMWFiZDEtMTc5NjI0NjU0OTkyNTI2NTQtMDA1MDMzMzM5M2E0ZjFhZGRkMTEzIiwidXpteCI6IjdmYzAwMDBiZGZhNGYyLWJmNmQtNGU5MS04ZWJjLTA2NzgxZDg4M2NlMjEtMTc5NjI0NjU0OTkyNTI2NTQtMDEwZjAyNzM5MzkxNzYzNTMyMjEzIn0="
+   "final_url": "https://validate.perfdrive.com/?ssa=983e073d-26c4-4713-bcad-77f1c3b3a05c&ssb=24886297464&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Ftopic%2Fstatistics&ssi=9da8bec7-cbnf-4452-83c9-75ebe86b2f67&ssk=botmanager_support@radware.com&ssm=52485298625725747199843539926843&ssn=9236f52064c20d058edfaa6f43e6b7abdc6b82f5225f-3688-4b65-adde21&sso=10943642-7f2987e499f8afff802c88e19508892ca2e8dee2527e1147&ssp=55011289631796262025179625988163994&ssq=63629985212319680840552119493260443087557&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZmVjMzA2YjUtMjJjZC00MDMzLWExOTAtNjMxM2M0ZWI0YTQwMS0xNzk2MjUyMTE5MDcwNDE4Ni0wMTAzNTZiYTk2Yzc2YTVlYTUwMTkiLCJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsIl9fdXptZiI6IjdmOTAwMDgyZjUyMjVmLTM2ODgtNGI2NS1hNjQyLTdmMjk4N2U0OTlmODEtMTc5NjI1MjExOTA3MDQxODYtMDA1MzFiOGZhMWU2NDAwMzk4OTE5In0="
   },
   {
    "url": "https://www.publichealthontario.ca/-/media/Data-Files/respiratory-virus-tool-technical-notes.pdf",
@@ -21712,12 +24064,30 @@
    "final_url": "https://www.publichealthontario.ca/en/data-and-analysis/substance-use/substance-use-harms-tool"
   },
   {
+   "url": "https://www.publicsafety.gc.ca/cnt/ntcs/trms-en.aspx",
+   "used_by": [
+    "ps-national-risk-profile:licence_url"
+   ],
+   "status": "timeout",
+   "code": null,
+   "final_url": "https://www.publicsafety.gc.ca/cnt/ntcs/trms-en.aspx"
+  },
+  {
+   "url": "https://www.publicsafety.gc.ca/cnt/rsrcs/pblctns/2023-nrp-pnr/index-en.aspx",
+   "used_by": [
+    "ps-national-risk-profile:url"
+   ],
+   "status": "timeout",
+   "code": null,
+   "final_url": "https://www.publicsafety.gc.ca/cnt/rsrcs/pblctns/2023-nrp-pnr/index-en.aspx"
+  },
+  {
    "url": "https://www.publicsafety.gc.ca/cnt/rsrcs/pblctns/ccrso-2023/index-en.aspx",
    "used_by": [
     "ps-ccrso:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.publicsafety.gc.ca/cnt/rsrcs/pblctns/ccrso-2023/index-en.aspx"
   },
   {
@@ -21794,12 +24164,21 @@
    "final_url": "https://www.rtl-longueuil.qc.ca/donnees-ouvertes"
   },
   {
+   "url": "https://www.sac-isc.gc.ca/eng/1100100032802/1610723869356",
+   "used_by": [
+    "isc-indigenous-business-directory:docs_url"
+   ],
+   "status": "timeout",
+   "code": null,
+   "final_url": "https://www.sac-isc.gc.ca/eng/1100100032802/1610723869356"
+  },
+  {
    "url": "https://www.sac-isc.gc.ca/eng/1506514143353/1533317130660",
    "used_by": [
     "isc-drinking-water-advisories:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.sac-isc.gc.ca/eng/1506514143353/1533317130660"
   },
   {
@@ -21908,9 +24287,9 @@
    "used_by": [
     "sshrc-awards-search:url"
    ],
-   "status": "redirected",
-   "code": 200,
-   "final_url": "http://www.outil.ost.uqam.ca/CRSH/RechProj.aspx?vLangue=Anglais"
+   "status": "timeout",
+   "code": null,
+   "final_url": "https://www.sshrc-crsh.gc.ca/results-resultats/award_search-recherche_attributions/index-eng.aspx"
   },
   {
    "url": "https://www.statcan.gc.ca/en/census-agriculture",
@@ -21947,6 +24326,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://www.statcan.gc.ca/en/developers/wds/user-guide"
+  },
+  {
+   "url": "https://www.statcan.gc.ca/en/subjects-start/indigenous_peoples",
+   "used_by": [
+    "statcan-indigenous-peoples-statistics-hub:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.statcan.gc.ca/en/subjects-start/indigenous_peoples"
   },
   {
    "url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
@@ -22100,6 +24488,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://www03.cmhc-schl.gc.ca/hmip-pimh/en"
+  },
+  {
+   "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/ipp-ppa/index.cfm?Lang=E",
+   "used_by": [
+    "statcan-indigenous-population-profile-2021:url"
+   ],
+   "status": "blocked",
+   "code": 403,
+   "final_url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/ipp-ppa/index.cfm?Lang=E"
   },
   {
    "url": "https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/index2021-eng.cfm",
@@ -22699,6 +25096,28 @@
    "detail": "New motor vehicle sales, monthly (data to 2026-09-01)"
   },
   {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110000301",
+   "used_by": [
+    "statcan-travel-arrangement-summary:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110000301",
+   "via": "statcan-wds",
+   "detail": "Travel arrangement services, summary statistics (data to 2025-01-01)"
+  },
+  {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110001901",
+   "used_by": [
+    "statcan-food-services-monthly-sales:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110001901",
+   "via": "statcan-wds",
+   "detail": "Monthly survey of food services and drinking places (data to 2026-09-01)"
+  },
+  {
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110005501",
    "used_by": [
     "statcan-sound-recording-summary:url"
@@ -22710,6 +25129,17 @@
    "detail": "Sound recording and music publishing, summary statistics (data to 2023-01-01)"
   },
   {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110005701",
+   "used_by": [
+    "statcan-amusement-recreation-summary:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110005701",
+   "via": "statcan-wds",
+   "detail": "Amusement and recreation, summary statistics (data to 2025-01-01)"
+  },
+  {
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110005901",
    "used_by": [
     "statcan-film-tv-production-summary:url"
@@ -22719,6 +25149,17 @@
    "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110005901",
    "via": "statcan-wds",
    "detail": "Film, television and video production, summary statistics (data to 2023-01-01)"
+  },
+  {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110017101",
+   "used_by": [
+    "statcan-food-services-summary:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110017101",
+   "via": "statcan-wds",
+   "detail": "Food services and drinking places, summary statistics (data to 2024-01-01)"
   },
   {
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110018201",
@@ -22985,6 +25426,50 @@
    "detail": "Access to public transport by distance and public transport carrying capacity, geography, gender, selected demographic and socio-economic characteristics, and count of public transport stops (data to 2025-01-01)"
   },
   {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410000401",
+   "used_by": [
+    "statcan-pttsa-supply-expenditure:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410000401",
+   "via": "statcan-wds",
+   "detail": "Provincial and territorial tourism supply and expenditure (data to 2022-01-01)"
+  },
+  {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410004201",
+   "used_by": [
+    "statcan-pttsa-gdp-employment:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410004201",
+   "via": "statcan-wds",
+   "detail": "Provincial and territorial gross domestic product (GDP) and employment generated by tourism and related measures (data to 2022-01-01)"
+  },
+  {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410004401",
+   "used_by": [
+    "statcan-interprovincial-tourism-expenditures:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410004401",
+   "via": "statcan-wds",
+   "detail": "Interprovincial tourism expenditures (data to 2022-01-01)"
+  },
+  {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410004501",
+   "used_by": [
+    "statcan-travel-canadian-residents-purpose:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410004501",
+   "via": "statcan-wds",
+   "detail": "Travel by Canadian residents in Canada and abroad by trip purpose (data to 2025-10-01)"
+  },
+  {
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410005001",
    "used_by": [
     "statcan-non-resident-visitors-country:url"
@@ -23007,6 +25492,61 @@
    "detail": "International travellers entering or returning to Canada, by type of transportation and traveller type (data to 2026-09-01)"
   },
   {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410005501",
+   "used_by": [
+    "statcan-nonres-visitors-country-mode:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410005501",
+   "via": "statcan-wds",
+   "detail": "Non-resident visitors entering Canada, by country of residence, mode of transportation, arrival type and traveller type (data to 2026-09-01)"
+  },
+  {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410005601",
+   "used_by": [
+    "statcan-leading-indicator-air-arrivals:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410005601",
+   "via": "statcan-wds",
+   "detail": "Leading indicator, International visitors entering or returning to Canada by air, by country of residence and traveller type (data to 2026-10-31)"
+  },
+  {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410005701",
+   "used_by": [
+    "statcan-leading-indicator-land-arrivals:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410005701",
+   "via": "statcan-wds",
+   "detail": "Leading indicator, International visitors entering or returning to Canada by land, by vehicle type, vehicle licence plate and traveller type (data to 2026-10-31)"
+  },
+  {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410006401",
+   "used_by": [
+    "statcan-vts-trips-by-purpose-mode:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410006401",
+   "via": "statcan-wds",
+   "detail": "Trips, nights and spending for visitors to Canada, by residency, trip purpose and mode of transport (data to 2026-04-01)"
+  },
+  {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410006501",
+   "used_by": [
+    "statcan-vts-trips-by-country:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410006501",
+   "via": "statcan-wds",
+   "detail": "Trips, nights and spending for visitors to Canada, by country of residence and mode of transport (data to 2026-04-01)"
+  },
+  {
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410006601",
    "used_by": [
     "statcan-visitor-spending:url"
@@ -23016,6 +25556,50 @@
    "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410006601",
    "via": "statcan-wds",
    "detail": "Visits, nights and spending for visitors to Canada by geography of visit, residency and mode of transport (data to 2026-04-01)"
+  },
+  {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410007001",
+   "used_by": [
+    "statcan-nts-visits-by-geography:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410007001",
+   "via": "statcan-wds",
+   "detail": "Visits, nights and expenditures for Canadian residents travelling in Canada and abroad by geography of visit, main trip purpose and visit duration (data to 2026-04-01)"
+  },
+  {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410007601",
+   "used_by": [
+    "statcan-nunavut-visitor-survey:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410007601",
+   "via": "statcan-wds",
+   "detail": "Visits and expenditures of non-Nunavut residents visiting Nunavut by geography of visit, area of residence, and main trip purpose (data to 2025-07-01)"
+  },
+  {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410007901",
+   "used_by": [
+    "statcan-nts-trips-by-destination:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410007901",
+   "via": "statcan-wds",
+   "detail": "Trips by Canadian residents travelling in Canada and abroad by geography of trip destination, main trip purpose and trip duration (data to 2026-04-01)"
+  },
+  {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410008001",
+   "used_by": [
+    "statcan-nts-outbound-by-country:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410008001",
+   "via": "statcan-wds",
+   "detail": "Visits, nights and expenditures for Canadian residents travelling abroad by country of visit and main trip purpose (data to 2026-04-01)"
   },
   {
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510001501",
@@ -23513,6 +26097,17 @@
    "detail": "Production and value of greenhouse fruits and vegetables (data to 2025-01-01)"
   },
   {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310010201",
+   "used_by": [
+    "statcan-accommodation-services-summary:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310010201",
+   "via": "statcan-wds",
+   "detail": "Accommodation services, summary statistics (data to 2024-01-01)"
+  },
+  {
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310018401",
    "used_by": [
     "statcan-sibs-innovation-activities:url"
@@ -23942,6 +26537,17 @@
    "detail": "Reconviction rates among adults sentenced to provincial custody or community supervision by type of correctional supervision (data to 2020-01-01)"
   },
   {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610000401",
+   "used_by": [
+    "statcan-international-travel-services-account:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610000401",
+   "via": "statcan-wds",
+   "detail": "International transactions in services, travel by category and geographical area, annual (data to 2024-01-01)"
+  },
+  {
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610002501",
    "used_by": [
     "statcan-fdi-flows-quarterly:url"
@@ -23975,6 +26581,28 @@
    "detail": "Indexes of business sector labour productivity, unit labour cost and related measures, seasonally adjusted (data to 2026-04-01)"
   },
   {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610023001",
+   "used_by": [
+    "statcan-nti-tourism-demand:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610023001",
+   "via": "statcan-wds",
+   "detail": "Tourism demand in Canada, constant prices (data to 2026-04-01)"
+  },
+  {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610023101",
+   "used_by": [
+    "statcan-nti-tourism-supply:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610023101",
+   "via": "statcan-wds",
+   "detail": "Supply of tourism commodities, constant prices (data to 2026-04-01)"
+  },
+  {
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610023201",
    "used_by": [
     "statcan-tourism-jobs:url"
@@ -23995,6 +26623,17 @@
    "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610023401",
    "via": "statcan-wds",
    "detail": "Tourism gross domestic product, constant prices (data to 2026-04-01)"
+  },
+  {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610023501",
+   "used_by": [
+    "statcan-nti-tourism-share-gdp:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610023501",
+   "via": "statcan-wds",
+   "detail": "Tourism share of gross domestic product at basic prices (data to 2026-04-01)"
   },
   {
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610043401",
@@ -24030,6 +26669,17 @@
    "detail": "Culture and sport indicators by domain and sub-domain, by province and territory, industry perspective (data to 2024-01-01)"
   },
   {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610046101",
+   "used_by": [
+    "statcan-tourism-government-revenue:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610046101",
+   "via": "statcan-wds",
+   "detail": "Government revenue attributable to tourism, summary indicators, annual (data to 2025-01-01)"
+  },
+  {
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610046701",
    "used_by": [
     "statcan-general-government-gross-debt:url"
@@ -24050,6 +26700,17 @@
    "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610065201",
    "via": "statcan-wds",
    "detail": "National culture and sport indicators by domain and sub-domain (data to 2026-01-01)"
+  },
+  {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610070001",
+   "used_by": [
+    "statcan-tourism-hrm-jobs-hours-income:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610070001",
+   "via": "statcan-wds",
+   "detail": "Jobs, hours worked and income in tourism industries, by class of worker and work activity (data to 2022-01-01)"
   },
   {
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3710000301",
@@ -24371,6 +27032,17 @@
    "detail": "Physical flow account for greenhouse gas emissions (data to 2023-01-01)"
   },
   {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810014101",
+   "used_by": [
+    "statcan-tourism-energy-ghg:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810014101",
+   "via": "statcan-wds",
+   "detail": "Energy use and greenhouse gas emissions associated with tourism, by product (data to 2022-01-01)"
+  },
+  {
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810017301",
    "used_by": [
     "statcan-household-vehicles-charging:url"
@@ -24391,6 +27063,17 @@
    "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810017901",
    "via": "statcan-wds",
    "detail": "Waste materials diverted, by type and by source (data to 2024-01-01)"
+  },
+  {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810018401",
+   "used_by": [
+    "statcan-household-emergency-preparedness:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810018401",
+   "via": "statcan-wds",
+   "detail": "Emergency preparedness (data to 2025-01-01)"
   },
   {
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4210000101",
@@ -24492,6 +27175,50 @@
    "detail": "Price-to-income ratio of residential property buyers by first-time home buyer status (data to 2023-01-01)"
   },
   {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810014201",
+   "used_by": [
+    "statcan-census-military-veteran-demographics:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810014201",
+   "via": "statcan-wds",
+   "detail": "Demographic characteristics of Canada's military and veteran population: Canada, provinces and territories, census metropolitan areas and census agglomerations with parts (data to 2021-01-01)"
+  },
+  {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810014401",
+   "used_by": [
+    "statcan-census-military-low-income:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810014401",
+   "via": "statcan-wds",
+   "detail": "Military service status and low-income status: Canada, provinces and territories, census metropolitan areas and census agglomerations with parts (data to 2021-01-01)"
+  },
+  {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810014501",
+   "used_by": [
+    "statcan-census-military-family-housing:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810014501",
+   "via": "statcan-wds",
+   "detail": "Housing conditions of Canadian military families: Canada, provinces and territories, census metropolitan areas and census agglomerations with parts (data to 2021-01-01)"
+  },
+  {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810014601",
+   "used_by": [
+    "statcan-census-military-veteran-labour-market:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810014601",
+   "via": "statcan-wds",
+   "detail": "Labour market characteristics of Canada's military and veteran populations: Canada, provinces and territories (data to 2021-01-01)"
+  },
+  {
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810023001",
    "used_by": [
     "statcan-indigenous-mother-tongue-2021:url"
@@ -24501,6 +27228,17 @@
    "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810023001",
    "via": "statcan-wds",
    "detail": "Indigenous mother tongue, Indigenous language spoken most often at home and other Indigenous language(s) spoken regularly at home: Canada, provinces and territories (data to 2021-01-01)"
+  },
+  {
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810028001",
+   "used_by": [
+    "statcan-census-military-indigenous-identity:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810028001",
+   "via": "statcan-wds",
+   "detail": "Military service status by Indigenous identity: Canada, provinces and territories (data to 2021-01-01)"
   },
   {
    "url": "https://www2.gnb.ca/content/gnb/en/departments/erd/open-data.html",
@@ -24579,7 +27317,9 @@
    "used_by": [
     "bc-imagery-wms:licence_url",
     "bc-air-photo-viewer:licence_url",
-    "bc-aris-assessment-reports:licence_url"
+    "bc-aris-assessment-reports:licence_url",
+    "bc-parks-attendance-reports:licence_url",
+    "bc-rstbc-recreation-trails:licence_url"
    ],
    "status": "ok",
    "code": 200,
@@ -24620,7 +27360,15 @@
     "bc-non-market-housing:licence_url",
     "bc-network-connectivity:licence_url",
     "bc-connectivity-infrastructure-projects:licence_url",
-    "bc-highways-without-cell-service:licence_url"
+    "bc-highways-without-cell-service:licence_url",
+    "bc-first-nations-treaty-lands:licence_url",
+    "bc-first-nations-treaty-areas:licence_url",
+    "bc-first-nations-treaty-related-lands:licence_url",
+    "bc-first-nation-statement-of-intent-boundaries:licence_url",
+    "bc-consultative-areas-database-public:licence_url",
+    "bc-first-nation-community-locations:licence_url",
+    "bc-indigenous-economic-development-directory:licence_url",
+    "bc-geographical-names-indigenous-tag:licence_url"
    ],
    "status": "ok",
    "code": 200,
@@ -24640,8 +27388,8 @@
    "used_by": [
     "tc-civil-aircraft-register:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://wwwapps.tc.gc.ca/saf-sec-sur/2/ccarcs-riacc/RchSimp.aspx"
   },
   {

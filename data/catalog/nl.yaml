@@ -455,3 +455,26 @@
     status: ok
     code: 200
     via: http
+- id: nl-tourism-performance
+  name: Newfoundland and Labrador tourism performance and visitor insights
+  description: NL tourism performance reports (YTD and annual KPIs), occupancy updates, market profiles and Visitor Exit Survey highlights.
+  url: https://www.gov.nl.ca/tcar/tourism-division/visitor-and-market-insights/
+  type: dataset
+  publisher: Government of Newfoundland and Labrador (Tourism, Culture, Arts and Recreation)
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.gov.nl.ca/copyright/
+  openness_note: PDF reports on gov.nl.ca; no open licence stated.
+  formats:
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

@@ -3800,7 +3800,7 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do?methode=afficher
+    final_url: https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do;jsessionid=A410D7A34D6CF9CF513E55A1E8826D56?methode=afficher
 - id: qc-mcc-classified-heritage-buildings
   name: Heritage buildings classified by the Québec Minister of Culture
   name_fr: Immeubles patrimoniaux classés par le ministre de la Culture et des Communications
@@ -4475,6 +4475,474 @@
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: 3aa1dce8-9d07-4274-b9d0-a92d5e066141
   metadata_modified: '2026-08-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sit-campings
+  name: Campgrounds - Québec tourism information system (SIT Québec)
+  name_fr: Campings - Système d'information touristique Québec (SIT Québec)
+  description: Registered campgrounds and ready-to-camp sites in Québec from SIT Québec, with daily CSV/JSON/XML feeds (Tourinsoft syndication).
+  url: https://www.donneesquebec.ca/recherche/dataset/sit-quebec-campings
+  type: dataset
+  publisher: Ministère du Tourisme du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sit-residences-tourisme
+  name: Cottages, apartments and tourist residences - SIT Québec
+  name_fr: Chalets, appartements et résidences de tourisme - SIT Québec
+  description: Registered tourist residences (cottages, apartments, short-term rental-type lodging) in Québec from SIT Québec, daily feeds.
+  url: https://www.donneesquebec.ca/recherche/dataset/sit-quebec-chalets-appartements-et-residences-de-tourisme
+  type: dataset
+  publisher: Ministère du Tourisme du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sit-gites
+  name: Bed and breakfasts (gîtes) - SIT Québec
+  name_fr: Gîtes touristiques - SIT Québec
+  description: Registered gîtes (B&Bs) in Québec from the tourism information system, as daily CSV/JSON/XML feeds.
+  url: https://www.donneesquebec.ca/recherche/dataset/sit-quebec-gites
+  type: dataset
+  publisher: Ministère du Tourisme du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sit-hebergements-collectifs
+  name: Collective tourist accommodation - SIT Québec
+  name_fr: Hébergements touristiques collectifs - SIT Québec
+  description: Youth hostels, student residences and holiday centres registered as tourist accommodation in Québec, from SIT Québec.
+  url: https://www.donneesquebec.ca/recherche/dataset/sit-quebec-hebergements-collectifs
+  type: dataset
+  publisher: Ministère du Tourisme du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sit-pourvoiries
+  name: Outfitters (pourvoiries) - SIT Québec
+  name_fr: Pourvoiries - SIT Québec
+  description: Hunting and fishing outfitters (pourvoiries) registered as tourist accommodation in Québec, daily feeds from SIT Québec.
+  url: https://www.donneesquebec.ca/recherche/dataset/sit-quebec-pourvoiries
+  type: dataset
+  publisher: Ministère du Tourisme du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sit-restauration
+  name: Restaurants and food offer - SIT Québec
+  name_fr: Restauration - SIT Québec
+  description: Tourist food offer in Québec (restaurants, country tables, cafés, food halls, food trucks) from SIT Québec; a sample, not exhaustive.
+  url: https://www.donneesquebec.ca/recherche/dataset/sit-quebec-restauration
+  type: dataset
+  publisher: Ministère du Tourisme du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sit-nature-plein-air
+  name: Nature, sports and outdoors - SIT Québec
+  name_fr: Nature, sports et plein air - SIT Québec
+  description: 'Outdoor tourism offer in Québec: parks, wildlife reserves, beaches, marinas, alpine and cross-country ski centres, golf, from SIT Québec.'
+  url: https://www.donneesquebec.ca/recherche/dataset/sit-quebec-nature-sports-et-plein-air
+  type: dataset
+  publisher: Ministère du Tourisme du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sit-divertissements-loisirs
+  name: Entertainment and leisure - SIT Québec
+  name_fr: Divertissements et loisirs - SIT Québec
+  description: Entertainment attractions in Québec (casinos, spas, water and amusement parks, zoos, botanical gardens, nightlife) from SIT Québec.
+  url: https://www.donneesquebec.ca/recherche/dataset/sit-quebec-divertissements-et-loisirs
+  type: dataset
+  publisher: Ministère du Tourisme du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-routes-circuits-touristiques
+  name: Québec tourist routes and circuits
+  name_fr: Routes et circuits touristiques du Québec
+  description: Signed thematic tourist routes and circuits (blue-sign scenic routes) linking visitor sites across Québec, as shapefile.
+  url: https://www.donneesquebec.ca/recherche/dataset/routes-et-circuits-touristiques-du-quebec
+  type: dataset
+  publisher: Ministère du Tourisme du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - society_and_culture
+    - transport
+  licence: qc-cc-by
+  formats:
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-regions-touristiques
+  name: Québec tourism regions
+  name_fr: Régions touristiques du Québec
+  description: Boundaries of Québec's 21 tourism regions, for mapping tourism statistics and SIT Québec offers.
+  url: https://www.donneesquebec.ca/recherche/dataset/decoupage-des-regions-touristiques-du-quebec
+  type: dataset
+  publisher: Ministère du Tourisme du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sepaq-summer-trails
+  name: Sépaq summer trails
+  name_fr: Sentiers estivaux (Sépaq)
+  description: Summer trails in Sépaq-managed parks and reserves (national parks of Québec), as SHP and JSON; companion winter trails layer.
+  url: https://www.donneesquebec.ca/recherche/dataset/sentiers-estivaux
+  type: dataset
+  publisher: Société des établissements de plein air du Québec (Sépaq)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - JSON
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-village-relais
+  name: Québec villages-relais (rest-stop villages)
+  name_fr: Villages-relais
+  description: 'Locations of MTMD-recognized villages-relais: small towns offering traveller services and safe stopovers along Québec highways.'
+  url: https://www.donneesquebec.ca/recherche/dataset/village-relais
+  type: dataset
+  publisher: Ministère des Transports et de la Mobilité durable du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - transport
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - GPKG
+    - WFS
+    - WMS
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-civil-security-events
+  name: Civil security events (Québec)
+  name_fr: Événements de sécurité civile
+  description: Geolocated civil security events (floods, landslides, fires, outages) logged by Quebec's Ministère de la Sécurité intérieure since June 2020.
+  url: https://www.donneesquebec.ca/recherche/dataset/evenements-de-securite-civile
+  type: dataset
+  publisher: Ministère de la Sécurité intérieure
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - WMS
+    - WFS
+  frequency: continual
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/524cbe9b-9a96-42fb-bc7e-f9cdab3cffae
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: evenements-de-securite-civile
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-civil-security-events-archive
+  name: History of civil security events - Archives (Québec)
+  name_fr: Historique des événements de sécurité civile - Archives
+  description: Archived Quebec civil security event observations up to June 2020, superseded by the current civil security events dataset.
+  url: https://www.donneesquebec.ca/recherche/dataset/observations-terrain-historiques-devenements-archives
+  type: dataset
+  publisher: Ministère de la Sécurité intérieure
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - history_and_archaeology
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - WMS
+    - WFS
+  frequency: not_planned
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/112cc734-a6e7-4dbf-81bf-f26876741744
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: observations-terrain-historiques-devenements-archives
+  metadata_modified: '2024-09-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-ice-jam-history
+  name: History of ice jams recorded by the MSI (Québec)
+  name_fr: Historique (publique) d'embâcles répertoriés au MSI
+  description: Locations and details of river ice jams recorded by Quebec's Ministère de la Sécurité intérieure during winter thaws and spring floods.
+  url: https://www.donneesquebec.ca/recherche/dataset/historique-publique-d-embacles-repertories-au-msp
+  type: dataset
+  publisher: Ministère de la Sécurité intérieure
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - CSV
+    - GEOJSON
+    - WMS
+    - WFS
+  frequency: irregular
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/16b5e6bf-3fb6-4d4d-a87d-c79b7bfe8d9d
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: historique-publique-d-embacles-repertories-au-msp
+  metadata_modified: '2026-11-19'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-flood-water-levels
+  name: Water levels during floods since 2017 (Québec)
+  name_fr: Niveaux d’eau lors d’une inondation (depuis 2017)
+  description: Field-documented flood water levels at affected sites in Quebec since 2017, from the MSI flood documentation process with Université Laval.
+  url: https://www.donneesquebec.ca/recherche/dataset/niveaux-deau-inondation-msp
+  type: dataset
+  publisher: Ministère de la Sécurité intérieure
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - SHP
+    - GEOJSON
+    - WMS
+    - WFS
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/1935bceb-4045-436e-9c1b-3997b55752a8
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: niveaux-deau-inondation-msp
+  metadata_modified: '2026-10-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-noms-traditionnels-autochtones
+  name: Traditional Indigenous place names (Québec Commission de toponymie)
+  name_fr: Noms traditionnels autochtones
+  description: Traditional Indigenous place names recorded by Québec's Commission de toponymie, with nation, meaning and location; CSV and XLSX.
+  url: https://www.donneesquebec.ca/recherche/dataset/noms-traditionnels-autochtones
+  type: dataset
+  publisher: Commission de toponymie du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - language_and_linguistics
+    - society_and_culture
+    - history_and_archaeology
+  licence: qc-cc-by
+  licence_url: https://www.donneesquebec.ca/fr/licence/
+  formats:
+    - CSV
+    - XLSX
+    - DOCX
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/d023eed0-4e87-48da-9e9f-375dca06b8b5
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: d023eed0-4e87-48da-9e9f-375dca06b8b5
+  metadata_modified: '2026-03-04'
   verified:
     date: '2026-12-02'
     status: ok

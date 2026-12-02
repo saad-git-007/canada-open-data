@@ -5453,8 +5453,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: cbsa-border-wait-times
   name: CBSA Current Border Wait Times
@@ -5475,8 +5475,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: ogp-cbsa-traveller-volumes
   name: CBSA Traveller Volumes by Port of Entry
@@ -5640,8 +5640,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: fc-decisions
   name: Federal Court Decisions
@@ -6264,6 +6264,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: eccc-species-at-risk-registry
   name: Species at Risk Public Registry
   description: Official registry of species listed under SARA with status, COSEWIC assessments, recovery documents and critical habitat; for conservation work.
@@ -6482,8 +6483,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: nrc-cadc
   name: Canadian Astronomy Data Centre (CADC)
@@ -6628,6 +6629,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: ogp-cafc-fraud-reports
   name: Canadian Anti-Fraud Centre Fraud Reporting System Data
   description: Fraud and identity-crime reports to the CAFC by fraud type, solicitation method, victim age/province and dollar loss; for fraud trend analysis.
@@ -7660,8 +7662,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: nrcan-comprehensive-energy-use-database
   name: Comprehensive Energy Use Database (CEUD)
@@ -10016,8 +10018,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: csa-mopitt
   name: MOPITT (Measurements of Pollution in the Troposphere) data archive
@@ -17439,8 +17441,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: broken
-    code: 522
+    status: ok
+    code: 200
     via: http
 - id: cwhc-hpai-wildlife-dashboard
   name: High Pathogenicity Avian Influenza - Wildlife Dashboard
@@ -18439,10 +18441,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: redirected
-    code: 200
+    status: timeout
+    code: null
     via: http
-    final_url: http://www.outil.ost.uqam.ca/CRSH/RechProj.aspx?vLangue=Anglais
 - id: ircc-designated-learning-institutions
   name: Designated learning institutions list
   name_fr: Liste des établissements d'enseignement désignés
@@ -21878,8 +21879,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: irb-statistics
   name: Immigration and Refugee Board statistics
@@ -21947,8 +21948,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: sst-caseload-statistics
   name: Social Security Tribunal caseload statistics
@@ -21994,8 +21995,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: rcmp-ncmpur-fast-facts
   name: RCMP missing persons statistics (NCMPUR Fast Fact Sheets)
@@ -22070,6 +22071,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: pch-cptc-certified-productions
   name: Canadian Film or Video Production Tax Credit (CPTC) - Certified Productions
   name_fr: Crédit d'impôt pour production cinématographique ou magnétoscopique canadienne (CIPC) - Productions certifiées
@@ -23442,6 +23444,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: statcan-population-estimates-csd
   name: Population estimates, July 1, by census subdivision, 2021 boundaries (17-10-0155-01)
   name_fr: Estimations de la population, 1er juillet, selon la subdivision de recensement, limites de 2021 (17-10-0155-01)
@@ -26530,4 +26533,3678 @@
     date: '2026-12-02'
     status: ok
     code: 200
+    via: http
+- id: statcan-nonres-visitors-country-mode
+  name: Non-resident visitors entering Canada, by country of residence, mode of transportation, arrival type and traveller type (24-10-0055-01)
+  name_fr: Visiteurs non-résidents entrant au Canada selon le pays de résidence, le mode de transport, le type d'arrivée et le type de voyageur (24-10-0055-01)
+  description: Monthly frontier counts of non-resident visitors by country of residence, mode, arrival type and same-day/overnight, for inbound market analysis.
+  url: https://open.canada.ca/data/en/dataset/fcb465c4-04e7-4416-9bbe-052c02f6d1e2
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410005501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: fcb465c4-04e7-4416-9bbe-052c02f6d1e2
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-leading-indicator-air-arrivals
+  name: Leading indicator, international visitors entering or returning to Canada by air, by country of residence and traveller type (24-10-0056-01)
+  name_fr: Indicateur avancé, visiteurs internationaux entrant ou revenant au Canada par voie aérienne, selon le pays de résidence et le type de voyageur (24-10-0056-01)
+  description: Daily leading-indicator counts of international air arrivals to Canada by country of residence, an early read on travel trends.
+  url: https://open.canada.ca/data/en/dataset/46bd8c84-ed61-47c9-b2ac-e689629a4f52
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410005601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 46bd8c84-ed61-47c9-b2ac-e689629a4f52
+  metadata_modified: '2026-11-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-leading-indicator-land-arrivals
+  name: Leading indicator, international visitors entering or returning to Canada by land, by vehicle type, vehicle licence plate and traveller type (24-10-0057-01)
+  name_fr: Indicateur avancé, visiteurs internationaux entrant ou revenant au Canada par voie terrestre, selon le type de véhicule, la plaque et le type de voyageur (24-10-0057-01)
+  description: Daily leading-indicator counts of land border arrivals by vehicle type and licence plate origin, for cross-border travel monitoring.
+  url: https://open.canada.ca/data/en/dataset/6eb2de3d-ebe2-4fa3-828f-578ba8586a9c
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410005701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 6eb2de3d-ebe2-4fa3-828f-578ba8586a9c
+  metadata_modified: '2026-11-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-vts-trips-by-purpose-mode
+  name: Trips, nights and spending for visitors to Canada, by residency, trip purpose and mode of transport (24-10-0064-01)
+  name_fr: Voyages, nuitées et dépenses pour les visiteurs au Canada selon la résidence, le motif du voyage et le mode de transport (24-10-0064-01)
+  description: Visitor Travel Survey estimates of trips, nights and spending by international visitors to Canada by trip purpose and mode, quarterly.
+  url: https://open.canada.ca/data/en/dataset/3d069e6a-95cf-43dd-b2f8-5a4d15673b2e
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410006401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3d069e6a-95cf-43dd-b2f8-5a4d15673b2e
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-vts-trips-by-country
+  name: Trips, nights and spending for visitors to Canada, by country of residence and mode of transport (24-10-0065-01)
+  name_fr: Voyages, nuitées et dépenses pour les visiteurs au Canada selon le pays de résidence et le mode de transport (24-10-0065-01)
+  description: Visitor Travel Survey quarterly trips, nights and spending of visitors to Canada by country of residence; core inbound market data.
+  url: https://open.canada.ca/data/en/dataset/ef20f906-3857-4b8a-bc13-f39dc682a3ba
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410006501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: ef20f906-3857-4b8a-bc13-f39dc682a3ba
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nts-visits-by-geography
+  name: Visits, nights and expenditures for Canadian residents travelling in Canada and abroad by geography of visit, trip purpose and duration (24-10-0070-01)
+  name_fr: Visites, nuitées et dépenses pour les résidents canadiens voyageant au Canada et à l'étranger selon la géographie de visite, le motif principal et la durée (24-10-0070-01)
+  description: National Travel Survey quarterly visits, nights and spending by Canadian residents by destination province/region, purpose and duration.
+  url: https://open.canada.ca/data/en/dataset/c5ae5b8b-900f-4c8d-8699-2f090d92fb57
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410007001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c5ae5b8b-900f-4c8d-8699-2f090d92fb57
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nts-trips-by-destination
+  name: Trips by Canadian residents travelling in Canada and abroad by geography of trip destination, main trip purpose and trip duration (24-10-0079-01)
+  name_fr: Voyages effectués par les résidents canadiens voyageant au Canada et à l'étranger selon la région de destination, le motif principal et la durée (24-10-0079-01)
+  description: National Travel Survey quarterly counts of domestic and outbound trips by Canadian residents by destination, purpose and duration.
+  url: https://open.canada.ca/data/en/dataset/5cc506c9-159c-417b-88f1-1cf5182ec183
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410007901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 5cc506c9-159c-417b-88f1-1cf5182ec183
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nts-outbound-by-country
+  name: Visits, nights and expenditures for Canadian residents travelling abroad by country of visit and main trip purpose (24-10-0080-01)
+  name_fr: Visites, nuitées et dépenses des résidents canadiens voyageant à l'étranger selon le pays de visite et le motif du voyage (24-10-0080-01)
+  description: National Travel Survey quarterly outbound visits, nights and spending by Canadians by country visited and trip purpose.
+  url: https://open.canada.ca/data/en/dataset/c83d436e-f2d5-464c-aed0-976998713606
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410008001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c83d436e-f2d5-464c-aed0-976998713606
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-travel-canadian-residents-purpose
+  name: Travel by Canadian residents in Canada and abroad by trip purpose (24-10-0045-01)
+  name_fr: Voyages des résidents canadiens au Canada et à l'étranger par but de voyage (24-10-0045-01)
+  description: Quarterly summary of domestic and international travel by Canadian residents by trip purpose (trips, spending), from the National Travel Survey.
+  url: https://open.canada.ca/data/en/dataset/49a83996-f59a-49af-9035-06ae19f6abcf
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410004501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 49a83996-f59a-49af-9035-06ae19f6abcf
+  metadata_modified: '2026-07-14'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-pttsa-supply-expenditure
+  name: Provincial and territorial tourism supply and expenditure (24-10-0004-01)
+  name_fr: Offre et dépenses touristiques provinciales et territoriales (24-10-0004-01)
+  description: 'Provincial-territorial tourism satellite account: supply of tourism commodities and tourism expenditure by province and territory.'
+  url: https://open.canada.ca/data/en/dataset/5388a95a-fc3c-46ca-9f73-ea7b4e06730a
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410000401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 5388a95a-fc3c-46ca-9f73-ea7b4e06730a
+  metadata_modified: '2026-05-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-pttsa-gdp-employment
+  name: Provincial and territorial gross domestic product (GDP) and employment generated by tourism and related measures (24-10-0042-01)
+  name_fr: Produit intérieur brut (PIB) et emploi provinciaux et territoriaux générés par le tourisme et mesures connexes (24-10-0042-01)
+  description: Tourism GDP and jobs by province and territory from the provincial-territorial tourism satellite account, for regional tourism impact.
+  url: https://open.canada.ca/data/en/dataset/005a5def-2265-43fc-9e25-0e3003afeedb
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410004201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 005a5def-2265-43fc-9e25-0e3003afeedb
+  metadata_modified: '2026-05-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-interprovincial-tourism-expenditures
+  name: Interprovincial tourism expenditures (24-10-0044-01)
+  name_fr: Dépenses touristiques interprovinciales (24-10-0044-01)
+  description: Tourism spending flows between provinces and territories (origin by destination) from the provincial-territorial tourism satellite account.
+  url: https://open.canada.ca/data/en/dataset/b3e959e8-f1cf-443b-97e8-90a7c95fd4f8
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410004401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b3e959e8-f1cf-443b-97e8-90a7c95fd4f8
+  metadata_modified: '2026-05-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nunavut-visitor-survey
+  name: Visits and expenditures of non-Nunavut residents visiting Nunavut by geography of visit, area of residence, and main trip purpose (24-10-0076-01)
+  name_fr: Visites et dépenses des non-résidents du Nunavut visitant le Nunavut selon la géographie de visite, la zone de résidence et le motif principal (24-10-0076-01)
+  description: Nunavut visitor survey estimates of visits and spending by non-residents by region of Nunavut and purpose; companion tables cover air and cruise.
+  url: https://open.canada.ca/data/en/dataset/b5f50198-5c94-4a8a-aeb8-977a1e7f19ee
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410007601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b5f50198-5c94-4a8a-aeb8-977a1e7f19ee
+  metadata_modified: '2026-07-08'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nti-tourism-demand
+  name: Tourism demand in Canada, constant prices (36-10-0230-01)
+  name_fr: Demande touristique au Canada, prix constants (36-10-0230-01)
+  description: 'National Tourism Indicators: quarterly tourism demand (domestic and international) by commodity in constant prices, since 1986.'
+  url: https://open.canada.ca/data/en/dataset/c9ba06fc-6003-4c45-91b2-bc5be10e66f3
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610023001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c9ba06fc-6003-4c45-91b2-bc5be10e66f3
+  metadata_modified: '2026-09-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nti-tourism-supply
+  name: Supply of tourism commodities, constant prices (36-10-0231-01)
+  name_fr: Offre de biens et services touristiques, prix constants (36-10-0231-01)
+  description: 'National Tourism Indicators: quarterly supply of tourism commodities (accommodation, transport, food, recreation) in constant prices.'
+  url: https://open.canada.ca/data/en/dataset/bba36626-c4b2-4370-9f9e-56fd294f2c26
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610023101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: bba36626-c4b2-4370-9f9e-56fd294f2c26
+  metadata_modified: '2026-09-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nti-tourism-share-gdp
+  name: Tourism share of gross domestic product at basic prices (36-10-0235-01)
+  name_fr: Part du tourisme au produit intérieur brut aux prix de base (36-10-0235-01)
+  description: 'National Tourism Indicators: quarterly tourism share of Canada''s GDP, a headline measure of the sector''s economic weight.'
+  url: https://open.canada.ca/data/en/dataset/51411701-4b08-4740-a190-3a316f082eb7
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610023501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 51411701-4b08-4740-a190-3a316f082eb7
+  metadata_modified: '2026-09-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-tourism-government-revenue
+  name: Government revenue attributable to tourism, summary indicators, annual (36-10-0461-01)
+  name_fr: Recettes des administrations publiques attribuables au tourisme, indicateurs sommaires, annuel (36-10-0461-01)
+  description: Annual tax and other government revenue attributable to tourism; related tables 36-10-0462 to 0465 break it down by level, source, product, industry.
+  url: https://open.canada.ca/data/en/dataset/b2aabe1d-22e0-469f-89d8-983de8f8b003
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610046101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b2aabe1d-22e0-469f-89d8-983de8f8b003
+  metadata_modified: '2026-09-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-tourism-hrm-jobs-hours-income
+  name: Jobs, hours worked and income in tourism industries, by class of worker and work activity (36-10-0700-01)
+  name_fr: Emplois, heures travaillées et revenus dans les industries du tourisme, selon la catégorie de travail et le travail (36-10-0700-01)
+  description: 'Human Resource Module of the tourism satellite account: jobs, hours and income in tourism industries; related tables 36-10-0701 to 0704.'
+  url: https://open.canada.ca/data/en/dataset/3405df5b-38f6-4b94-8c4f-a9a385beae60
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610070001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - labour
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3405df5b-38f6-4b94-8c4f-a9a385beae60
+  metadata_modified: '2024-09-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-tourism-energy-ghg
+  name: Energy use and greenhouse gas emissions associated with tourism, by product (38-10-0141-01)
+  name_fr: Utilisation d'énergie et émissions de gaz à effet de serre associées au tourisme, par produit (38-10-0141-01)
+  description: Energy use and GHG emissions attributable to tourism spending by product, for sustainable-tourism analysis.
+  url: https://open.canada.ca/data/en/dataset/707d9530-6b44-4765-8438-5df03916b012
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810014101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 707d9530-6b44-4765-8438-5df03916b012
+  metadata_modified: '2026-06-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-food-services-monthly-sales
+  name: Monthly survey of food services and drinking places (21-10-0019-01)
+  name_fr: Enquête mensuelle sur les services de restauration et débits de boissons (21-10-0019-01)
+  description: Monthly sales of restaurants, caterers and drinking places by province since 1998; key hospitality-sector indicator.
+  url: https://open.canada.ca/data/en/dataset/e4490f69-b289-4a90-ac53-108c0cef43c3
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110001901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e4490f69-b289-4a90-ac53-108c0cef43c3
+  metadata_modified: '2026-11-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-food-services-summary
+  name: Food services and drinking places, summary statistics (21-10-0171-01)
+  name_fr: Services de restauration et de débits de boissons, statistiques sommaires (21-10-0171-01)
+  description: Annual operating revenue, expenses, salaries and margins of food services and drinking places by province.
+  url: https://open.canada.ca/data/en/dataset/a19ba95b-81b7-403d-adaa-8016d79b99dd
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110017101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a19ba95b-81b7-403d-adaa-8016d79b99dd
+  metadata_modified: '2026-03-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-accommodation-services-summary
+  name: Accommodation services, summary statistics (33-10-0102-01)
+  name_fr: Services d'hébergement, statistiques sommaires (33-10-0102-01)
+  description: Annual revenue, expenses and margins of traveller accommodation, RV parks and camps, and rooming houses by province.
+  url: https://open.canada.ca/data/en/dataset/8b0c88a9-1917-4573-96ad-7ecd00e74c4e
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310010201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8b0c88a9-1917-4573-96ad-7ecd00e74c4e
+  metadata_modified: '2025-12-08'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-travel-arrangement-summary
+  name: Travel arrangement services, summary statistics (21-10-0003-01)
+  name_fr: Services de préparation de voyages, statistiques sommaires (21-10-0003-01)
+  description: Annual revenue, expenses and margins of travel agencies and tour operators by province.
+  url: https://open.canada.ca/data/en/dataset/9585d57a-3865-4dd1-a4b5-e26bb45383fa
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110000301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9585d57a-3865-4dd1-a4b5-e26bb45383fa
+  metadata_modified: '2026-10-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-amusement-recreation-summary
+  name: Amusement and recreation, summary statistics (21-10-0057-01)
+  name_fr: Divertissement et loisirs, statistiques sommaires (21-10-0057-01)
+  description: Annual revenue and expenses of amusement parks, ski facilities, golf courses, marinas and other recreation industries by province.
+  url: https://open.canada.ca/data/en/dataset/3f59f3e5-d589-45d4-a7ab-9622bbd0e876
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110005701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3f59f3e5-d589-45d4-a7ab-9622bbd0e876
+  metadata_modified: '2026-11-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-international-travel-services-account
+  name: International transactions in services, travel by category and geographical area, annual (36-10-0004-01)
+  name_fr: Transactions internationales de services, voyages par catégorie et zone géographique, annuel (36-10-0004-01)
+  description: Balance-of-payments travel receipts and payments by category and partner area since 1961; Canada's international travel account.
+  url: https://open.canada.ca/data/en/dataset/ab850304-04be-430e-b453-26019e5fde7b
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610000401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: ab850304-04be-430e-b453-26019e5fde7b
+  metadata_modified: '2025-11-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pc-trails
+  name: Parks Canada trails
+  name_fr: Sentiers de Parcs Canada
+  description: Hiking trail lines in national parks, national historic sites and marine conservation areas, for trip planning and visitor maps.
+  url: https://open.canada.ca/data/en/dataset/64a90e8d-5bc0-4027-8645-b5881b4068d4
+  type: dataset
+  publisher: Parks Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - ESRI REST
+    - GEOJSON
+    - SHP
+    - KML
+    - CSV
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 64a90e8d-5bc0-4027-8645-b5881b4068d4
+  metadata_modified: '2026-07-22'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pc-accommodation-campsites
+  name: Parks Canada accommodation (campsites)
+  name_fr: Hébergement de Parcs Canada
+  description: Locations of campsites and other accommodation at Parks Canada places, for camping and visitor-planning applications.
+  url: https://open.canada.ca/data/en/dataset/74054d44-68cf-41af-8919-5f09f80dcd02
+  type: dataset
+  publisher: Parks Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - SHP
+    - ESRI REST
+    - GEOJSON
+    - KML
+    - CSV
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 74054d44-68cf-41af-8919-5f09f80dcd02
+  metadata_modified: '2026-07-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pc-visitor-facilities
+  name: Parks Canada facilities (points)
+  name_fr: Installations de Parcs Canada (points)
+  description: Point locations of visitor facilities in Parks Canada places (visitor centres, parking, washrooms, picnic areas), weekly updates.
+  url: https://open.canada.ca/data/en/dataset/3969368d-33b5-47c8-8953-f31b15d8e007
+  type: dataset
+  publisher: Parks Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - ESRI REST
+    - GEOJSON
+    - SHP
+    - KML
+    - CSV
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3969368d-33b5-47c8-8953-f31b15d8e007
+  metadata_modified: '2026-07-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pc-places-administered
+  name: Places administered by Parks Canada
+  name_fr: Lieux administrés par Parcs Canada
+  description: Boundaries of national parks, park reserves and national marine conservation areas administered by Parks Canada.
+  url: https://open.canada.ca/data/en/dataset/e1f0c975-f40c-4313-9be2-beb951e35f4e
+  type: dataset
+  publisher: Parks Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - SHP
+    - ESRI REST
+    - CSV
+    - KML
+    - GEOJSON
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e1f0c975-f40c-4313-9be2-beb951e35f4e
+  metadata_modified: '2025-10-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pc-attendance-2001-2019
+  name: Parks Canada attendance 2001-02 to 2018-19
+  name_fr: Fréquentation à Parcs Canada 2001-2002 à 2018-2019
+  description: Historical annual visitor counts per national park and historic site, 2001-02 to 2018-19; long baseline for the yearly attendance files.
+  url: https://open.canada.ca/data/en/dataset/eaa1ff9c-a07c-4292-911c-612f39d81afb
+  type: dataset
+  publisher: Parks Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: eaa1ff9c-a07c-4292-911c-612f39d81afb
+  metadata_modified: '2024-12-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-uxo-legacy-sites
+  name: Unexploded Explosive Ordnance (UXO) Sites in Canada
+  name_fr: Munitions explosives non explosées (UXO) au Canada
+  description: List of sites across Canada where unexploded explosive ordnance has been found or may be present and is being assessed by National Defence.
+  url: https://open.canada.ca/data/en/dataset/de4c9c42-40ea-4069-91e3-1951206e3b60
+  type: dataset
+  publisher: National Defence
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: de4c9c42-40ea-4069-91e3-1951206e3b60
+  metadata_modified: '2026-06-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-firing-practice-exercise-areas-atlantic
+  name: Department of National Defence Firing Practice and Exercise Areas, Atlantic Canada
+  name_fr: Le ministère de la Défense nationale, zones de pratiques de tir et d’exercices, Canada atlantique
+  description: Offshore DND firing practice and exercise areas off Atlantic Canada (bombing, air-to-sea and ground firing) as GIS layers, REST service and CSV.
+  url: https://open.canada.ca/data/en/dataset/73111c78-298b-4be9-97f1-7aaa73cab477
+  type: dataset
+  publisher: National Defence
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - transport
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - ESRI REST
+    - FGDB/GDB
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 73111c78-298b-4be9-97f1-7aaa73cab477
+  metadata_modified: '2026-03-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-total-military-civilian-personnel
+  name: Total Number of Military and Civilian Personnel (National Defence)
+  name_fr: Nombre total de militaires et personnel civil
+  description: Annual counts of DND/CAF military and civilian personnel from 2001, split by gender, Regular and Reserve Force, officers and NCMs.
+  url: https://open.canada.ca/data/en/dataset/9139319a-9cef-4584-ab4e-6b5f4393ed15
+  type: dataset
+  publisher: National Defence
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - labour
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9139319a-9cef-4584-ab4e-6b5f4393ed15
+  metadata_modified: '2025-05-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-caf-regf-members-by-rank
+  name: Canadian Armed Forces Regular Force Members by Rank
+  name_fr: Membres de la Force régulière des Forces armées canadiennes par rang
+  description: Annual number of CAF Regular Force members by rank since 1997, published by Military Personnel Command.
+  url: https://open.canada.ca/data/en/dataset/460aa2e0-5a37-47cf-a858-98b4327d29de
+  type: dataset
+  publisher: National Defence (Military Personnel Command)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - labour
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 460aa2e0-5a37-47cf-a858-98b4327d29de
+  metadata_modified: '2026-04-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-caf-regf-attrition
+  name: Canadian Armed Forces Regular Force Attrition by Officers and Non-Commissioned Members
+  name_fr: L'attrition dans les Forces régulières des Forces armées canadiennes par les officiers et membres du rang
+  description: Annual attrition rate of the CAF Regular Force for officers and NCMs since 1998, for retention and workforce analysis.
+  url: https://open.canada.ca/data/en/dataset/c48a7ca3-8d53-470b-90c9-87decc3801c1
+  type: dataset
+  publisher: National Defence (Military Personnel Command)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - labour
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c48a7ca3-8d53-470b-90c9-87decc3801c1
+  metadata_modified: '2026-04-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-caf-regf-intake
+  name: Canadian Armed Forces Regular Force Intake
+  name_fr: Admission dans la Force régulière des Forces armées canadiennes
+  description: Annual intake of officers and NCMs into the CAF Regular Force since 1997, for tracking recruitment trends.
+  url: https://open.canada.ca/data/en/dataset/80c75c39-80fe-4fff-8290-49e2b66e07e6
+  type: dataset
+  publisher: National Defence (Military Personnel Command)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 80c75c39-80fe-4fff-8290-49e2b66e07e6
+  metadata_modified: '2026-04-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-caf-employment-equity
+  name: Canadian Armed Forces Employment Equity (EE) Statistics
+  name_fr: Équité en matière d’emploi des Forces armées canadiennes (EE) Statistiques
+  description: Representation of employment equity designated groups (women, Indigenous peoples, visible minorities) in the CAF by component and rank category.
+  url: https://open.canada.ca/data/en/dataset/8fd0f79b-2165-4206-aeda-d1477a97bfbe
+  type: dataset
+  publisher: National Defence
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - labour
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8fd0f79b-2165-4206-aeda-d1477a97bfbe
+  metadata_modified: '2025-05-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-canadian-rangers-members
+  name: Canadian Rangers Members
+  name_fr: Membres des Rangers canadiens
+  description: Historical annual count of Canadian Rangers, the CAF Reserve sub-component serving remote, northern and coastal communities.
+  url: https://open.canada.ca/data/en/dataset/54a4e7a7-a1e2-4454-9688-5d8259dda494
+  type: dataset
+  publisher: National Defence
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 54a4e7a7-a1e2-4454-9688-5d8259dda494
+  metadata_modified: '2026-03-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-caf-pay-scales-officers
+  name: Historical and current Canadian Armed Forces pay scales for Regular Force and Class C Officers
+  name_fr: Échelles salariales historiques et actuelles des Forces armées canadiennes pour les officiers de la Force régulière et de la classe C
+  description: Historical and current monthly pay scales for CAF Regular Force and Class C Reserve officers by rank and pay increment.
+  url: https://open.canada.ca/data/en/dataset/742b4dcb-b834-46c9-93b7-6878bb0ae295
+  type: dataset
+  publisher: National Defence (Military Personnel Command)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - labour
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 742b4dcb-b834-46c9-93b7-6878bb0ae295
+  metadata_modified: '2025-10-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-caf-pay-scales-reserve-officers
+  name: Historical and current Canadian Armed Forces pay scales for Reserve Force Class A and Class B Officers
+  name_fr: Échelles salariales historiques et actuelles des Forces armées canadiennes pour les officiers de classe A et de classe B de la Force de réserve
+  description: Historical and current pay scales for CAF Reserve Force Class A and Class B officers by rank and increment.
+  url: https://open.canada.ca/data/en/dataset/98e56d84-011b-484c-8cb4-23c8c3db6ba1
+  type: dataset
+  publisher: National Defence (Military Personnel Command)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - labour
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 98e56d84-011b-484c-8cb4-23c8c3db6ba1
+  metadata_modified: '2025-10-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-jag-summary-trial-charges
+  name: Summary of Charges Disposed of at Summary Trial (military justice)
+  name_fr: Sommaire des accusations jugées au procès sommaire
+  description: Annual counts of Code of Service Discipline charges disposed of at summary trial in the CAF, from the Judge Advocate General.
+  url: https://open.canada.ca/data/en/dataset/1b0822ab-598e-41ce-b92e-5e75a06df4be
+  type: dataset
+  publisher: National Defence (Office of the Judge Advocate General)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - law
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1b0822ab-598e-41ce-b92e-5e75a06df4be
+  metadata_modified: '2025-05-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-jag-court-martial-charges
+  name: Summary of Charges Disposed of at Court Martial
+  name_fr: Sommaire des accusations jugées à la cour martiale
+  description: Annual counts of charges disposed of at CAF courts martial by offence and outcome, from the Judge Advocate General.
+  url: https://open.canada.ca/data/en/dataset/31f7c24f-638e-4d9b-bdbe-0c8bf8d0ad8a
+  type: dataset
+  publisher: National Defence (Office of the Judge Advocate General)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - law
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 31f7c24f-638e-4d9b-bdbe-0c8bf8d0ad8a
+  metadata_modified: '2025-05-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-chief-military-judge-court-martial-decisions
+  name: Chief Military Judge published courts martial decisions
+  name_fr: Décisions publiées à la cour martiale par le Cabinet du juge militaire en chef
+  description: Index of published court martial decisions from the Office of the Chief Military Judge, for military law research.
+  url: https://open.canada.ca/data/en/dataset/646e9ce5-da30-4564-9e4c-6624a5f0093a
+  type: dataset
+  publisher: Office of the Chief Military Judge
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - law
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 646e9ce5-da30-4564-9e4c-6624a5f0093a
+  metadata_modified: '2025-05-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-military-police-investigation-statistics
+  name: Investigation Statistics for the Canadian Armed Forces (Military Police)
+  name_fr: Statistiques relatives aux enquêtes au sein des forces armées canadiennes
+  description: Number of investigations commenced each year by CAF Military Police, from the Security and Military Police Information System (SAMPIS).
+  url: https://open.canada.ca/data/en/dataset/402358f9-2808-44f7-99b3-58f6f5f95b1f
+  type: dataset
+  publisher: National Defence (Canadian Forces Provost Marshal)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - law
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 402358f9-2808-44f7-99b3-58f6f5f95b1f
+  metadata_modified: '2025-05-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-military-police-in-numbers
+  name: Military Police In Numbers
+  name_fr: La police militaire en chiffres
+  description: Number of Regular Force Military Police officers and NCMs by year since 2018.
+  url: https://open.canada.ca/data/en/dataset/4d29b81c-7ccb-46fe-8031-728261cd116f
+  type: dataset
+  publisher: National Defence (Canadian Forces Provost Marshal)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - law
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4d29b81c-7ccb-46fe-8031-728261cd116f
+  metadata_modified: '2025-02-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: drdc-peer-reviewed-literature
+  name: Defence Research and Development Canada List of Peer-Reviewed Scientific Open Literature Articles
+  name_fr: Liste des articles scientifiques évalués par les pairs dans la litérature ouverte de Recherche et développement pour la défense Canada
+  description: Citations of 2012 to 2019 peer-reviewed articles authored or co-authored by DRDC scientists, for defence science bibliometrics.
+  url: https://open.canada.ca/data/en/dataset/91e225da-6d24-45b5-94b2-a775b9e19e95
+  type: dataset
+  publisher: Defence Research and Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 91e225da-6d24-45b5-94b2-a775b9e19e95
+  metadata_modified: '2025-05-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-accredited-military-museums
+  name: Canadian Forces Accredited Military Museums
+  name_fr: Musées Militaires Accrédité des Forces canadiennes
+  description: List of accredited Canadian Forces military museums and base historical collections overseen by National Defence.
+  url: https://open.canada.ca/data/en/dataset/d9cc4655-c7bd-43b7-a4d1-c1a8fcc68ec0
+  type: dataset
+  publisher: National Defence (Directorate of History and Heritage)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - history_and_archaeology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d9cc4655-c7bd-43b7-a4d1-c1a8fcc68ec0
+  metadata_modified: '2025-05-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-cadet-corps-parade-locations
+  name: Cadet Corps and Squadron Parade Location
+  name_fr: Lieu de parade des corps de cadets et escadron
+  description: Locations of sea, army and air cadet corps and squadron parade sites across Canada.
+  url: https://open.canada.ca/data/en/dataset/5aad65db-0321-4739-95a0-3db6738b327f
+  type: dataset
+  publisher: National Defence (Canadian Cadet Organizations)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - education_and_training
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 5aad65db-0321-4739-95a0-3db6738b327f
+  metadata_modified: '2025-05-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-cadet-enrollment
+  name: Canadian Cadet Organizations - Cadet Enrollment
+  name_fr: Organisations cadets du Canada - inscription des cadets
+  description: Annual cadet enrolment in the Canadian Cadet Organizations by element and region.
+  url: https://open.canada.ca/data/en/dataset/63cd43c6-3ac5-4b4b-ba89-718280cc5258
+  type: dataset
+  publisher: National Defence (Canadian Cadet Organizations)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - education_and_training
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 63cd43c6-3ac5-4b4b-ba89-718280cc5258
+  metadata_modified: '2025-05-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: drdc-cloud-uav-dataset
+  name: 'CLOUD: Canadian Longterm Outdoor UAV Dataset'
+  name_fr: 'CLOUD : Jeu de données extérieures Canadiennes à long terme recueillies par un Véhicule aérien sans pilote'
+  description: Over 30 km of visual-inertial UAV flight data from three Canadian sites (DRDC with University of Toronto) for robotics and navigation research.
+  url: https://open.canada.ca/data/en/dataset/45104589-ec39-4240-898f-2c11f28bd513
+  type: dataset
+  publisher: Defence Research and Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - military
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 45104589-ec39-4240-898f-2c11f28bd513
+  metadata_modified: '2025-05-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-past-operations-database
+  name: Canadian Forces Past Operations Database
+  name_fr: Base de données des opérations passées des Forces Canadiennes
+  description: Record of international military operations the Canadian Forces have taken part in since 1945, with dates, locations and descriptions.
+  url: https://open.canada.ca/data/en/dataset/c3893f29-43c7-4f34-ac7e-3ee8aefc2af1
+  type: dataset
+  publisher: National Defence (Directorate of History and Heritage)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - history_and_archaeology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLS
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c3893f29-43c7-4f34-ac7e-3ee8aefc2af1
+  metadata_modified: '2025-03-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-cfha-housing-locations
+  name: Department of National Defence Housing Locations in Canada
+  name_fr: Emplacement des logements du ministère de la Défense nationale au Canada
+  description: DND residential housing locations across Canada and the number of houses at each since 2017, managed by the Canadian Forces Housing Agency.
+  url: https://open.canada.ca/data/en/dataset/bff41ae1-72ba-4290-96b4-2933f0e08c04
+  type: dataset
+  publisher: National Defence (Canadian Forces Housing Agency)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: bff41ae1-72ba-4290-96b4-2933f0e08c04
+  metadata_modified: '2025-03-10'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-cfha-residential-housing-units
+  name: Department of National Defence count of Residential Housing units
+  name_fr: Compte d’unités de logement résidentiel du ministère de la Défense nationale au Canada
+  description: Count of DND residential housing units managed by the Canadian Forces Housing Agency.
+  url: https://open.canada.ca/data/en/dataset/f1cbadd7-66ae-42b0-9f8d-4f14a0c4f01b
+  type: dataset
+  publisher: National Defence (Canadian Forces Housing Agency)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f1cbadd7-66ae-42b0-9f8d-4f14a0c4f01b
+  metadata_modified: '2024-11-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-caf-equipment
+  name: Canadian Armed Forces Equipment
+  name_fr: Équipement des Forces armées canadiennes
+  description: Aircraft, ships, vehicles and weapons used by the Canadian Armed Forces in training and operations.
+  url: https://open.canada.ca/data/en/dataset/18beb583-8dbe-434e-ba49-970658fcd6ef
+  type: dataset
+  publisher: National Defence
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 18beb583-8dbe-434e-ba49-970658fcd6ef
+  metadata_modified: '2024-12-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-caf-vehicle-equipment-list
+  name: Canadian Armed Forces Vehicle Equipment List
+  name_fr: Forces armée canadiennes liste d'équipement du véhicule
+  description: Listing of CAF land vehicle equipment, including armoured, recovery, engineering and reconnaissance vehicles.
+  url: https://open.canada.ca/data/en/dataset/1270405b-fa35-49a5-800e-a8ddac54a086
+  type: dataset
+  publisher: National Defence
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1270405b-fa35-49a5-800e-a8ddac54a086
+  metadata_modified: '2024-12-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-caf-regf-male-suicide-rates
+  name: Crude Canadian Armed Forces (CAF) Regular Force Male Suicide Rates
+  name_fr: Taux brut de suicide chez les hommes de la Force régulière
+  description: CAF Regular Force male suicide rates per 100,000 over multi-year periods, from CAF suicide surveillance.
+  url: https://open.canada.ca/data/en/dataset/c19f1fbb-b74d-4902-831d-40cd00b0003d
+  type: dataset
+  publisher: National Defence (Canadian Forces Health Services)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - military
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c19f1fbb-b74d-4902-831d-40cd00b0003d
+  metadata_modified: '2024-12-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-caf-suicide-smr-deployment
+  name: Standardized Mortality Ratios for Suicide in the CAF Regular Force Male Population by History of Deployment
+  name_fr: Ratios standardisés de mortalité des suicides chez les hommes de la Force régulière selon les antécédents de déploiement
+  description: Suicide standardized mortality ratios for CAF Regular Force males compared with Canadians, by deployment history.
+  url: https://open.canada.ca/data/en/dataset/fb739176-4bca-4a24-9046-5bb164041e15
+  type: dataset
+  publisher: National Defence (Canadian Forces Health Services)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - military
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: fb739176-4bca-4a24-9046-5bb164041e15
+  metadata_modified: '2024-12-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-daod-listing
+  name: Defence Administrative Orders and Directives (DAOD) Listing
+  name_fr: Directives et ordonnances administrative de la Défense (DOAD) - Liste
+  description: Listing of Defence Administrative Orders and Directives, the DND/CAF corporate administrative policy instruments.
+  url: https://open.canada.ca/data/en/dataset/dfdb58f8-737e-4fc9-8d37-d454c1869684
+  type: dataset
+  publisher: National Defence
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: dfdb58f8-737e-4fc9-8d37-d454c1869684
+  metadata_modified: '2024-11-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-manual-of-abbreviations
+  name: National Defence and the Canadian Armed Forces Manual of Abbreviations
+  name_fr: Défense nationale et les Forces armées canadiennes manuel des abréviations
+  description: Bilingual list of abbreviations used in DND and the CAF, issued under the authority of the Chief of the Defence Staff.
+  url: https://open.canada.ca/data/en/dataset/976bb4f8-2b63-4150-910c-1f8e094cc83a
+  type: dataset
+  publisher: National Defence
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - language_and_linguistics
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 976bb4f8-2b63-4150-910c-1f8e094cc83a
+  metadata_modified: '2025-05-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-hmcs-st-johns-chiller-sensor-data
+  name: Chiller Sensor Data - HMCS St. John's
+  name_fr: Données du capteur de refroidisseur  - NCSM St. John’s
+  description: 2015 to 2017 chiller sensor readings from the Integrated Platform Management System of HMCS St. John's, for predictive maintenance research.
+  url: https://open.canada.ca/data/en/dataset/341141a0-132b-42f7-97e9-d14fc85fbf60
+  type: dataset
+  publisher: National Defence (Royal Canadian Navy)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - science_and_technology
+    - education_and_training
+    - health_and_safety
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - XLS
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 341141a0-132b-42f7-97e9-d14fc85fbf60
+  metadata_modified: '2022-03-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-rcn-high-priority-requisitions
+  name: High Priority Requisition Supply Records for the West Coast Royal Canadian Navy Fleet
+  name_fr: Registres des approvisionnements de haute priorité pour la flotte de la Marine royale canadienne
+  description: Sanitized records of high-priority parts requisitions for the West Coast RCN fleet, for supply-chain analysis.
+  url: https://open.canada.ca/data/en/dataset/afa9c0a7-7cf5-4a7a-b034-cf1eb4705d9d
+  type: dataset
+  publisher: National Defence (Royal Canadian Navy)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - processes
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: afa9c0a7-7cf5-4a7a-b034-cf1eb4705d9d
+  metadata_modified: '2024-12-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-maritime-fleet-serviceability
+  name: Percentage of maritime key fleets that are serviceable to meet training and readiness requirements
+  name_fr: Pourcentage de flottes maritimes clés qui sont utilisables pour répondre aux exigences de formation et de préparation
+  description: Departmental Results Framework indicator on the share of key RCN fleets serviceable for training and readiness.
+  url: https://open.canada.ca/data/en/dataset/8771079f-e279-4768-bbed-97e0867fe88c
+  type: dataset
+  publisher: National Defence
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8771079f-e279-4768-bbed-97e0867fe88c
+  metadata_modified: '2025-05-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-regf-positions-filled
+  name: Percentage of Regular Force positions that are filled
+  name_fr: Pourcentage des postes de la Force régulière qui sont comblés
+  description: Departmental Results Framework indicator on the share of CAF Regular Force positions that are filled.
+  url: https://open.canada.ca/data/en/dataset/98081802-a765-4656-bab0-d87b6afa5da2
+  type: dataset
+  publisher: National Defence
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 98081802-a765-4656-bab0-d87b6afa5da2
+  metadata_modified: '2025-05-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: drdc-nato-generic-destroyer
+  name: 'The NATO Generic Destroyer: shared geometry for shipboard launch and recovery modelling'
+  name_fr: Le contre-torpilleur g´en´erique de l’OTAN – un mod`ele g´eom´etrique partag´e pour la recherche collaborative sur la mod´elisation et la simulation des op´erations de lancement et de r´ecup´eration…
+  description: NRC and DRDC source data for the NATO Generic Destroyer hull and superstructure geometry, for ship airwake and helicopter recovery simulation.
+  url: https://open.canada.ca/data/en/dataset/2c30e366-ef2b-400e-8363-0b13e4a7b6f4
+  type: dataset
+  publisher: Defence Research and Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2c30e366-ef2b-400e-8363-0b13e4a7b6f4
+  metadata_modified: '2024-11-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: drdc-hmcs-nipigon-seakeeping-trial
+  name: HMCS Nipigon 1997 Seakeeping Trial Data
+  name_fr: Essai de tenue en mer du NSCM Nipigon 1997
+  description: Ship properties, measured ship motions and ocean wave spectra from a 1997 HMCS Nipigon sea trial, for validating ship-motion predictions.
+  url: https://open.canada.ca/data/en/dataset/2457d303-8449-4f4e-af79-811ea747e3f5
+  type: dataset
+  publisher: Defence Research and Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - science_and_technology
+    - nature_and_environment
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - ZIP
+    - XLS
+    - PDF
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2457d303-8449-4f4e-af79-811ea747e3f5
+  metadata_modified: '2019-11-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: vac-facts-and-figures
+  name: Veterans Affairs Canada Facts & Figures
+  name_fr: Faits et Chiffres d'Anciens Combattants Canada
+  description: Current and forecast statistics on Veterans and other VAC clients, program uptake and expenditures, published twice yearly.
+  url: https://open.canada.ca/data/en/dataset/bbc93ab8-3a92-44bd-a7e4-cb9cc40edeb3
+  type: dataset
+  publisher: Veterans Affairs Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: bbc93ab8-3a92-44bd-a7e4-cb9cc40edeb3
+  metadata_modified: '2025-11-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: vac-prescription-drug-expenditures
+  name: Veterans Affairs Canada Annual Prescription Drug Expenditures
+  name_fr: Coût annuel des médicaments d'ordonnance d'Anciens Combattants Canada
+  description: Annual VAC prescription drug expenditures grouped by Anatomical Therapeutic Chemical (ATC) class.
+  url: https://open.canada.ca/data/en/dataset/2ecbb91a-1aee-4b64-bfc8-aca5d0e8ac4b
+  type: dataset
+  publisher: Veterans Affairs Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - military
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2ecbb91a-1aee-4b64-bfc8-aca5d0e8ac4b
+  metadata_modified: '2025-11-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: vac-wait-time-tool
+  name: Veterans Affairs Canada Wait Time Tool data
+  name_fr: L'outil de détermination des temps d'attente
+  description: Average weeks to a decision on VAC program applications, calculated over the past 90 days and published quarterly.
+  url: https://open.canada.ca/data/en/dataset/8f810399-6380-4cd1-9ad1-0465a8c2a5ac
+  type: dataset
+  publisher: Veterans Affairs Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+    - military
+    - processes
+  licence: ca-ogl-lgo
+  formats:
+    - XLS
+    - CSV
+    - ODT
+    - XLSX
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8f810399-6380-4cd1-9ad1-0465a8c2a5ac
+  metadata_modified: '2025-11-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: vac-remembrance-attitudes-survey
+  name: Attitudes Towards Remembrance and Veterans' Week Survey of Canadians
+  name_fr: Sondage sur les attitudes des Canadiens à l'égard de la commémoration et de la Semaine des vétérans
+  description: Annual survey results on Canadians' participation in remembrance activities and attitudes towards Veterans.
+  url: https://open.canada.ca/data/en/dataset/c496ba6c-aa04-4d4a-98b6-0643ae792294
+  type: dataset
+  publisher: Veterans Affairs Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - military
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c496ba6c-aa04-4d4a-98b6-0643ae792294
+  metadata_modified: '2025-11-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: vac-research-reports
+  name: Veterans Affairs Canada Research Reports and Papers
+  name_fr: Rapports et documents de recherche
+  description: Research Directorate reports on the health and well-being of Veterans, CAF members, RCMP members and their families.
+  url: https://open.canada.ca/data/en/dataset/ca32aebb-7d67-4637-a539-4106c2044696
+  type: dataset
+  publisher: Veterans Affairs Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - military
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: ca32aebb-7d67-4637-a539-4106c2044696
+  metadata_modified: '2025-11-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ps-canada-structures
+  name: Canada Structures
+  name_fr: Structures Canada
+  description: Public Safety Canada database combining ODB, OpenStreetMap and Microsoft building footprints for national exposure and disaster risk analysis.
+  url: https://open.canada.ca/data/en/dataset/3829eee9-f898-4643-9ad8-f48575b8873d
+  type: dataset
+  publisher: Public Safety Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - GPKG
+    - UNKNOWN
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3829eee9-f898-4643-9ad8-f48575b8873d
+  metadata_modified: '2026-04-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: csis-public-report
+  name: CSIS Public Report
+  name_fr: Rapport public du SCRS 2024
+  description: Annual unclassified CSIS report on national security threats and Service activities in the calendar year.
+  url: https://open.canada.ca/data/en/dataset/05079497-581d-4e7b-9baa-87681561f912
+  type: dataset
+  publisher: Canadian Security Intelligence Service
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+    - military
+    - information_and_communications
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 05079497-581d-4e7b-9baa-87681561f912
+  metadata_modified: '2025-08-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: csis-screening-statistics
+  name: CSIS Statistics - Immigration and Citizenship Screening Programs
+  name_fr: Statistiques - Immigration et citoyenneté - Programme de filtrage
+  description: Counts of immigration, citizenship and government security screening requests received by CSIS, 2014 to 2020.
+  url: https://open.canada.ca/data/en/dataset/5bcbb8b0-ebfe-4ad8-afea-2073867708d0
+  type: dataset
+  publisher: Canadian Security Intelligence Service
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+    - law
+    - information_and_communications
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 5bcbb8b0-ebfe-4ad8-afea-2073867708d0
+  metadata_modified: '2024-11-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: csis-actual-expenditures
+  name: CSIS Actual Expenditures
+  name_fr: DÉPENSES RÉELLES DU SCRS (en Millions de dollars)
+  description: CSIS actual expenditures in millions of dollars, 2012 to 2018.
+  url: https://open.canada.ca/data/en/dataset/eb73a783-84f1-438d-acf2-18117f38cc83
+  type: dataset
+  publisher: Canadian Security Intelligence Service
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+    - information_and_communications
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: eb73a783-84f1-438d-acf2-18117f38cc83
+  metadata_modified: '2024-11-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cbsa-office-directory
+  name: Directory of CBSA Offices
+  name_fr: Répertoire des bureaux de l'ASFC
+  description: All designated CBSA offices and service locations across Canada with services offered and hours of operation, in JSON and XLSX.
+  url: https://open.canada.ca/data/en/dataset/1018c301-d359-4077-8d9b-4e9fbe6a223f
+  type: dataset
+  publisher: Canada Border Services Agency
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+    - transport
+    - economics_and_industry
+    - information_and_communications
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+    - JSON
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1018c301-d359-4077-8d9b-4e9fbe6a223f
+  metadata_modified: '2026-07-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cbsa-historical-border-wait-times-land
+  name: Historical Border Wait Times - Land Mode
+  name_fr: Historique du temps d’attente à la frontière – Mode terrestre
+  description: Monthly historical wait times for travellers entering Canada at land ports of entry, by port.
+  url: https://open.canada.ca/data/en/dataset/000fe5aa-1d77-42d1-bfe7-458c51dacfef
+  type: dataset
+  publisher: Canada Border Services Agency
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - government_and_politics
+    - information_and_communications
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - TXT
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 000fe5aa-1d77-42d1-bfe7-458c51dacfef
+  metadata_modified: '2025-12-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cbsa-removals-by-region
+  name: CBSA Removals Processed by Region by Year
+  name_fr: Renvois exécutés par région par années
+  description: Number of persons removed from Canada by CBSA region for calendar years 2009 to 2013.
+  url: https://open.canada.ca/data/en/dataset/87ccfc74-1065-4399-aeb7-34a07de25c0b
+  type: dataset
+  publisher: Canada Border Services Agency
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - government_and_politics
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 87ccfc74-1065-4399-aeb7-34a07de25c0b
+  metadata_modified: '2021-12-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ccg-regions
+  name: Canada Coast Guard Regions
+  name_fr: Régions de la Garde côtière canadienne
+  description: Boundaries of the four Canadian Coast Guard administrative regions (Western, Arctic, Central, Atlantic) as GIS layers and REST service.
+  url: https://open.canada.ca/data/en/dataset/02b9fc39-cd07-46ed-a413-42257e7ad717
+  type: dataset
+  publisher: Fisheries and Oceans Canada (Canadian Coast Guard)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - ESRI REST
+    - FGDB/GDB
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 02b9fc39-cd07-46ed-a413-42257e7ad717
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: gac-exports-military-goods-report
+  name: Report on Exports of Military Goods from Canada
+  name_fr: Rapport sur les exportations de marchandises militaires du Canada
+  description: Annual reports with value, destination and category statistics on controlled military goods and technology exported from Canada.
+  url: https://open.canada.ca/data/en/dataset/0e94c5fd-42f1-4839-80e1-9a96e76c7cc0
+  type: dataset
+  publisher: Global Affairs Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - economics_and_industry
+    - information_and_communications
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 0e94c5fd-42f1-4839-80e1-9a96e76c7cc0
+  metadata_modified: '2026-10-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-census-military-veteran-labour-market
+  name: Labour market characteristics of Canada's military and veteran populations (98-10-0146-01)
+  name_fr: 'Caractéristiques sur le marché du travail de la population des militaires et des anciens combattants du Canada : Canada, provinces et territoires'
+  description: 2021 Census table of military service status by industry, occupation, work activity, age and gender for the population aged 17 and over.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810014601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - labour
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/c088a9fc-32cb-4cf4-9fe5-2eb04be03ff2
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-census-military-veteran-demographics
+  name: Demographic characteristics of Canada's military and veteran population (98-10-0142-01)
+  name_fr: 'Caractéristiques démographiques de la population des militaires et des anciens combattants du Canada : Canada, provinces et territoires, régions métropolitaines de recensement et agglomérations de rec'
+  description: 2021 Census table of military service status by visible minority, religion, generation status, age and gender, down to CMA/CA level.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810014201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/72a58091-a786-40a9-8b32-f606dcee74e5
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-census-military-family-housing
+  name: Housing conditions of Canadian military families (98-10-0145-01)
+  name_fr: 'Conditions de logement des familles de militaires canadiens : Canada, provinces et territoires, régions métropolitaines de recensement et agglomérations de recensement y compris les parties'
+  description: 2021 Census table of military service status by core housing need, suitability, household type, dwelling type and tenure, by CMA/CA.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810014501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/7c0d95cf-390c-4029-8fbe-34bc96d1ceee
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-census-military-low-income
+  name: Military service status and low-income status (98-10-0144-01)
+  name_fr: 'État de service militaire et statut de faible revenu : Canada, provinces et territoires, régions métropolitaines de recensement et agglomérations de recensement y compris les parties'
+  description: 2021 Census table of low-income status of current CAF members and Veterans compared with the population never in military service.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810014401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/21051717-3953-4b07-b2db-85da98251d4f
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-census-military-indigenous-identity
+  name: Military service status by Indigenous identity (98-10-0280-01)
+  name_fr: 'État de service militaire par identité autochtone : Canada, provinces et territoires'
+  description: 2021 Census table of military service status by Indigenous identity, age and gender for Canada, provinces and territories.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810028001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/d5f0bc5c-5da0-4788-9426-91a053079fbe
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-household-emergency-preparedness
+  name: Emergency preparedness (38-10-0184-01)
+  name_fr: Préparation aux situations d’urgence
+  description: Share of households that have taken steps to prepare for an emergency and the steps taken, from the Households and the Environment Survey.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810018401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P2Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/478a3159-bdcc-4228-b0f4-c0bc4fc735b5
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: ps-national-risk-profile
+  name: 'National Risk Profile: First Public Report'
+  name_fr: 'Profil national des risques : premier rapport public'
+  description: Public Safety Canada strategic national assessment of disaster risks and capabilities for earthquakes, wildfires and floods, with impact ratings and tables.
+  url: https://www.publicsafety.gc.ca/cnt/rsrcs/pblctns/2023-nrp-pnr/index-en.aspx
+  type: dataset
+  publisher: Public Safety Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://www.publicsafety.gc.ca/cnt/ntcs/trms-en.aspx
+  openness_note: Published report under Public Safety Canada terms and conditions; not released as an open dataset.
+  formats:
+    - HTML
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: timeout
+    code: null
+    via: http
+- id: cbsa-stolen-vehicle-interceptions
+  name: CBSA stolen vehicles intercepted and detained by region
+  description: Annual number of stolen vehicles intercepted and detained by the CBSA at ports, by region, from 2018, with context on export examinations.
+  url: https://www.cbsa-asfc.gc.ca/security-securite/seizure-saisie-eng.html
+  type: dataset
+  publisher: Canada Border Services Agency
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - transport
+  licence: terms-of-use
+  licence_url: https://www.cbsa-asfc.gc.ca/help-aide/in-ai-eng.html
+  openness_note: Statistics published as an HTML table on the CBSA website under its terms and conditions; no open data release.
+  formats:
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: timeout
+    code: null
+    via: http
+- id: cirnac-modern-treaties
+  name: Modern treaties (comprehensive land claim and self-government agreement boundaries)
+  name_fr: Traités modernes
+  description: Boundaries and attributes of modern treaties (post-1975 comprehensive land claim agreements) signed by Indigenous groups, Canada and provinces/territories.
+  url: https://open.canada.ca/data/en/dataset/be54680b-ea62-46f3-aaa9-7644ed970aef
+  type: dataset
+  publisher: Crown-Indigenous Relations and Northern Affairs Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - government_and_politics
+    - society_and_culture
+    - form_descriptors
+  licence: ca-ogl-lgo
+  formats:
+    - WMS
+    - KML
+    - WFS
+    - FGDB/GDB
+    - SHP
+    - CSV
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: be54680b-ea62-46f3-aaa9-7644ed970aef
+  metadata_modified: '2025-10-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cirnac-historic-treaties
+  name: Historic treaties (pre-1975 treaty boundaries)
+  name_fr: Traités historiques
+  description: Boundaries and attributes of historic treaties signed between Indigenous peoples and the Crown from 1725 to 1929, e.g. the Numbered Treaties.
+  url: https://open.canada.ca/data/en/dataset/f281b150-0645-48e4-9c30-01f55f93f78e
+  type: dataset
+  publisher: Crown-Indigenous Relations and Northern Affairs Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - history_and_archaeology
+    - society_and_culture
+    - form_descriptors
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - WMS
+    - KML
+    - WFS
+    - FGDB/GDB
+    - SHP
+    - CSV
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f281b150-0645-48e4-9c30-01f55f93f78e
+  metadata_modified: '2025-03-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cirnac-indigenous-agreements
+  name: Indigenous agreements (sectoral and self-government arrangement areas)
+  name_fr: Ententes autochtones
+  description: Areas covered by arrangements between Canada, provinces/territories and Indigenous groups on education, child and family services, health, housing and more.
+  url: https://open.canada.ca/data/en/dataset/82cad281-ff7d-47b3-b2ce-9f794257e86d
+  type: dataset
+  publisher: Crown-Indigenous Relations and Northern Affairs Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+    - law
+    - society_and_culture
+    - form_descriptors
+  licence: ca-ogl-lgo
+  formats:
+    - WMS
+    - KML
+    - WFS
+    - FGDB/GDB
+    - SHP
+    - CSV
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 82cad281-ff7d-47b3-b2ce-9f794257e86d
+  metadata_modified: '2025-03-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cirnac-tribal-councils-location
+  name: Tribal Councils Location
+  name_fr: Localisation des conseils tribaux
+  description: Point locations and attributes of all tribal councils (groupings of First Nations providing shared services) registered with CIRNAC/ISC.
+  url: https://open.canada.ca/data/en/dataset/73dbaaca-24b6-4c04-bd52-e7b7ab0c3d8f
+  type: dataset
+  publisher: Crown-Indigenous Relations and Northern Affairs Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+    - society_and_culture
+    - form_descriptors
+  licence: ca-ogl-lgo
+  formats:
+    - WFS
+    - FGDB/GDB
+    - SHP
+    - CSV
+    - WMS
+    - ESRI REST
+    - KML
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 73dbaaca-24b6-4c04-bd52-e7b7ab0c3d8f
+  metadata_modified: '2025-02-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: isc-indigenous-community-infrastructure
+  name: Indigenous Community Infrastructure (ISC-funded projects)
+  name_fr: L'infrastructure des communautés autochtones
+  description: Infrastructure projects funded by ISC in Indigenous communities (water, wastewater, housing, schools, etc.) with category, status, investment and community.
+  url: https://open.canada.ca/data/en/dataset/62155d6f-9167-4972-b77c-b90734b628dc
+  type: dataset
+  publisher: Indigenous Services Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+    - health_and_safety
+    - form_descriptors
+    - information_and_communications
+    - nature_and_environment
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - WMS
+    - GPKG
+    - CSV
+    - WFS
+    - ESRI REST
+    - FGDB/GDB
+    - SHP
+    - KML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 62155d6f-9167-4972-b77c-b90734b628dc
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: isc-inuit-regions-inuit-nunangat
+  name: Inuit Regions (Inuit Nunangat) boundaries
+  name_fr: Régions inuites (Inuit Nunangat)
+  description: Land boundaries of the four Inuit regions (Inuvialuit, Nunavut, Nunavik, Nunatsiavut) drawn from each land claim agreement; for illustration.
+  url: https://open.canada.ca/data/en/dataset/f242b881-75e3-40bb-a148-63410b4ce2af
+  type: dataset
+  publisher: Indigenous Services Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - government_and_politics
+    - form_descriptors
+  licence: ca-ogl-lgo
+  formats:
+    - WMS
+    - PDF
+    - CSV
+    - GPKG
+    - WFS
+    - FGDB/GDB
+    - SHP
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f242b881-75e3-40bb-a148-63410b4ce2af
+  metadata_modified: '2026-11-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: isc-indigenous-procurement-target-results
+  name: Results of the mandatory minimum 5% Indigenous procurement target (FY 2024-2025)
+  name_fr: Résultats de la cible minimale obligatoire de 5 % d’approvisionnement auprès des entreprises autochtones pour l’exercice 2024-2025
+  description: Per-department value and share of federal contracts awarded to Indigenous businesses against the 5% target; companion releases exist for other fiscal years.
+  url: https://open.canada.ca/data/en/dataset/65dfa39f-e699-4698-b8c7-29e1b99d7b23
+  type: dataset
+  publisher: Indigenous Services Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+    - processes
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 65dfa39f-e699-4698-b8c7-29e1b99d7b23
+  metadata_modified: '2026-10-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: isc-second-generation-cutoff-data-sheets
+  name: 'Second-Generation Cut-off and Section 10 voting thresholds: community-specific data sheets'
+  name_fr: 'Processus de collaboration sur l’exclusion après la deuxième génération et les seuils de vote en vertu de l’article 10: Fiches de données spécifiques aux communautés'
+  description: Per-First Nation Indian Act registration and membership projections prepared by ISC for the collaborative process on the second-generation cut-off.
+  url: https://open.canada.ca/data/en/dataset/39194018-abf3-45fd-9310-2acac0f64fa2
+  type: dataset
+  publisher: Indigenous Services Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - law
+    - society_and_culture
+    - government_and_politics
+    - information_and_communications
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 39194018-abf3-45fd-9310-2acac0f64fa2
+  metadata_modified: '2026-10-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: isc-residential-schools-aerial-photography
+  name: Historical aerial photography of Indian Residential Schools
+  name_fr: Photographies aériennes historiques des pensionnats indiens
+  description: Web map service of scanned historical aerial photographs of Indian Residential School sites, with site points, for research and site-context work.
+  url: https://open.canada.ca/data/en/dataset/29595190-b8cd-405d-b04e-9e53981f9476
+  type: dataset
+  publisher: Indigenous Services Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+    - form_descriptors
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - WMS
+    - CSV
+    - ESRI REST
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 29595190-b8cd-405d-b04e-9e53981f9476
+  metadata_modified: '2025-02-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-cesi-first-nations-drinking-water-advisories
+  name: 'CESI indicator: long-term drinking water advisories affecting First Nations water systems'
+  name_fr: Nombre d'avis à long terme sur la qualité de l'eau potable touchant les réseaux d'alimentation en eau des Premières Nations – Progrès réalisés à l'égard des 78 avis à long terme sur la qualité de l'ea
+  description: Canadian Environmental Sustainability Indicator tracking progress on the 78 long-term drinking water advisories on public systems on reserve as of 2016.
+  url: https://open.canada.ca/data/en/dataset/57b86ac5-e127-41bc-94b8-14b2d89aed0b
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 57b86ac5-e127-41bc-94b8-14b2d89aed0b
+  metadata_modified: '2019-08-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-indigenous-identity-registered-status-2021
+  name: Indigenous identity by Registered or Treaty Indian status and residence by Indigenous geography, 2021 Census (98-10-0264-01)
+  name_fr: 'Identité autochtone par statut d''Indien inscrit ou des traités et résidence selon la géographie autochtone : Canada, provinces et territoires'
+  description: 2021 Census counts of First Nations, Métis and Inuit by Registered/Treaty Indian status, on/off reserve and inside/outside Inuit Nunangat.
+  url: https://open.canada.ca/data/en/dataset/5fdd66df-6ce6-44f8-998f-5b1c983953b3
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 5fdd66df-6ce6-44f8-998f-5b1c983953b3
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-indigenous-identity-age-gender-csd-2021
+  name: Indigenous identity population by gender and age, census divisions and subdivisions, 2021 Census (98-10-0293-01)
+  name_fr: 'Population ayant une identité autochtone selon le genre et l''âge : Canada, provinces et territoires, divisions de recensement et subdivisions de recensement'
+  description: 2021 Census Indigenous identity population by gender and age down to census divisions and subdivisions, including reserves.
+  url: https://open.canada.ca/data/en/dataset/af6c6d7b-7c15-4eb3-94c8-86499c09fa7c
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: af6c6d7b-7c15-4eb3-94c8-86499c09fa7c
+  metadata_modified: '2023-11-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-knowledge-indigenous-languages-2021
+  name: Knowledge of Indigenous languages by Indigenous identity and residence by Indigenous geography, 2021 Census (98-10-0270-01)
+  name_fr: 'Connaissance des langues autochtones par les réponses uniques et multiples portant sur la connaissance des langues, identité autochtone et résidence selon la géographie autochtone : Canada, provinces '
+  description: 2021 Census counts of people able to converse in each Indigenous language, by Indigenous identity and on/off reserve or Inuit Nunangat residence.
+  url: https://open.canada.ca/data/en/dataset/7391423b-0160-4508-aa91-f28a119665c5
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - language_and_linguistics
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 7391423b-0160-4508-aa91-f28a119665c5
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-indigenous-income-2021
+  name: Income statistics by Indigenous identity and residence by Indigenous geography, 2021 Census (98-10-0281-01)
+  name_fr: 'Statistiques du revenu par identité autochtone et résidence selon la géographie autochtone : Canada, provinces et territoires'
+  description: 2021 Census income statistics for First Nations, Métis and Inuit by residence on/off reserve and inside/outside Inuit Nunangat.
+  url: https://open.canada.ca/data/en/dataset/552bac27-9ad1-4c41-bb66-00d3406c24be
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 552bac27-9ad1-4c41-bb66-00d3406c24be
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-indigenous-housing-suitability-2021
+  name: Persons per room and housing suitability by Indigenous identity and residence by Indigenous geography, 2021 Census (98-10-0284-01)
+  name_fr: 'Nombre de personnes par pièce par identité autochtone, taille convenable du logement et résidence selon la géographie autochtone : Canada, provinces et territoires'
+  description: 2021 Census crowding measures (persons per room, housing suitability) for Indigenous people on and off reserve and in Inuit Nunangat.
+  url: https://open.canada.ca/data/en/dataset/85c6659f-e728-4722-8b2a-4343ed463c69
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 85c6659f-e728-4722-8b2a-4343ed463c69
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-indigenous-dwelling-condition-2021
+  name: Dwelling condition by Indigenous identity and residence by Indigenous geography, 2021 Census (98-10-0286-01)
+  name_fr: 'État du logement par identité autochtone et résidence selon la géographie autochtone : Canada, provinces et territoires'
+  description: 2021 Census share of Indigenous people living in dwellings needing major repairs, by on/off reserve and Inuit Nunangat residence.
+  url: https://open.canada.ca/data/en/dataset/fde79506-03b0-47ec-99bf-5b566860b9c7
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - health_and_safety
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: fde79506-03b0-47ec-99bf-5b566860b9c7
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-metis-organization-membership-2021
+  name: Membership in a Métis organization or Settlement by Indigenous identity, 2021 Census (98-10-0268-01)
+  name_fr: 'Membre d''une organisation métisse ou d''un établissement métis par identité autochtone : Canada, provinces et territoires, régions métropolitaines de recensement et agglomérations de recensement y comp'
+  description: 2021 Census counts of people reporting membership in a Métis organization or Alberta Métis Settlement, by geography.
+  url: https://open.canada.ca/data/en/dataset/17f980fa-8f0b-4bfe-9d6f-d044759a2d17
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 17f980fa-8f0b-4bfe-9d6f-d044759a2d17
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-education-indigenous-registered-status-2021
+  name: Highest level of education by census year, Indigenous identity and Registered Indian status (98-10-0413-01)
+  name_fr: 'Plus haut niveau de scolarité, selon l’année de recensement, l’identité autochtone et le statut d’Indien inscrit : Canada, provinces et territoires'
+  description: Census comparison (2016 and 2021) of highest education level by Indigenous identity and Registered Indian status, by province and territory.
+  url: https://open.canada.ca/data/en/dataset/ec07fb93-1946-4705-ac23-9fbddced11db
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - education_and_training
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: ec07fb93-1946-4705-ac23-9fbddced11db
+  metadata_modified: '2023-06-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-indigenous-monthly
+  name: Labour force characteristics by detailed Indigenous group living off reserve, three-month moving averages, monthly (14-10-0401-01)
+  name_fr: Caractéristiques de la population active selon le groupe autochtone détaillé vivant hors réserve, moyennes mobiles de trois mois, données mensuelles non désaisonnalisées
+  description: Monthly Labour Force Survey employment, unemployment and participation for First Nations off reserve, Métis and Inuit (3-month averages).
+  url: https://open.canada.ca/data/en/dataset/3d85bcf2-e380-4b5a-814f-d31c35643da8
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3d85bcf2-e380-4b5a-814f-d31c35643da8
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-indigenous-annual
+  name: Labour force characteristics by Indigenous group living off reserve, annual (14-10-0470-01)
+  name_fr: Caractéristiques de la population active selon le groupe autochtone vivant hors réserve, données annuelles
+  description: Annual Labour Force Survey estimates for First Nations people living off reserve, Métis and Inuit by province, sex and age.
+  url: https://open.canada.ca/data/en/dataset/f81f10d0-401d-42f1-bec4-c2fab96c8825
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f81f10d0-401d-42f1-bec4-c2fab96c8825
+  metadata_modified: '2026-01-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-ips-indigenous-language-ability-2022
+  name: Self-rated ability to speak or understand an Indigenous language, Indigenous Peoples Survey 2022 (41-10-0060-01)
+  name_fr: Autoévaluation de la capacité à parler ou comprendre une langue autochtone selon les Premières Nations vivant hors réserve, Métis et Inuit, le groupe d'âge et le genre
+  description: 2022 Indigenous Peoples Survey (formerly Aboriginal Peoples Survey) results on Indigenous language ability for First Nations off reserve, Métis and Inuit.
+  url: https://open.canada.ca/data/en/dataset/933da31c-8891-4954-a7ce-ba60442e24bb
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - language_and_linguistics
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 933da31c-8891-4954-a7ce-ba60442e24bb
+  metadata_modified: '2024-08-14'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-ips-core-housing-need-2022
+  name: Core housing need by tenure, First Nations people living off reserve, Métis and Inuit (Indigenous Peoples Survey 2022) (41-10-0069-01)
+  name_fr: Nombre de personnes selon besoins impérieux en matière de logement, le mode d'occupation et les Premières Nations vivant hors réserve, Métis et Inuit
+  description: 2022 Indigenous Peoples Survey counts of persons in core housing need by tenure for First Nations off reserve, Métis and Inuit.
+  url: https://open.canada.ca/data/en/dataset/7526edf9-598e-4eee-bc11-f76d65998f69
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 7526edf9-598e-4eee-bc11-f76d65998f69
+  metadata_modified: '2024-08-14'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-ips-food-security-2022
+  name: Food security status of First Nations people living off reserve, Métis and Inuit (Indigenous Peoples Survey 2022) (41-10-0063-01)
+  name_fr: État de sécurité alimentaire des Premières Nations vivant hors réserve, Métis et Inuit selon le groupe d’âge
+  description: 2022 Indigenous Peoples Survey household food security status by Indigenous group and age group.
+  url: https://open.canada.ca/data/en/dataset/3f24ccbe-c112-4169-a245-9f174dd62b3e
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3f24ccbe-c112-4169-a245-9f174dd62b3e
+  metadata_modified: '2024-08-14'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-indigenous-health-care-access-2024
+  name: Health care access and experiences of First Nations people living off reserve, Métis and Inuit, 2024 (41-10-0081-01)
+  name_fr: Certaines caractéristiques des accès aux soins de santé et expériences connexes selon les Premières Nations vivant hors réserve, Métis et Inuit, et le genre
+  description: 2024 survey indicators of health care access, unmet needs and experiences for First Nations off reserve, Métis and Inuit, by gender.
+  url: https://open.canada.ca/data/en/dataset/f0542860-29f5-4d50-8870-45ff754cbcd2
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f0542860-29f5-4d50-8870-45ff754cbcd2
+  metadata_modified: '2025-04-08'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-indigenous-gdi-by-industry
+  name: Gross domestic income attributable to Indigenous people by industry (36-10-0695-01)
+  name_fr: Revenu intérieur brut attribuable aux Autochtones selon l'industrie
+  description: Indigenous economic account estimates of gross domestic income attributable to Indigenous people, by industry, annual from 2012.
+  url: https://open.canada.ca/data/en/dataset/5cb09c26-94aa-4c5e-bb01-464033888ddd
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - labour
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 5cb09c26-94aa-4c5e-bb01-464033888ddd
+  metadata_modified: '2025-12-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-indigenous-owned-enterprises
+  name: Number of enterprises in Canada by geography and Indigenous group of owner (33-10-0841-01)
+  name_fr: Nombre d’entreprises au Canada, selon la région géographique et l’appartenance du propriétaire à un groupe autochtone
+  description: Counts of First Nations-, Métis- and Inuit-owned enterprises by province/territory, 2019 to 2021, from linked administrative data.
+  url: https://open.canada.ca/data/en/dataset/7408434a-43ce-48b6-b63b-8e3becc68ccc
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 7408434a-43ce-48b6-b63b-8e3becc68ccc
+  metadata_modified: '2024-09-10'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-indigenous-health-indicators-region
+  name: Health indicators for First Nations people living off reserve, Métis and Inuit, by region and sex (13-10-0926-01)
+  name_fr: Indicateurs de santé pour les Premières Nations vivant hors réserve, les Métis et les Inuits, par région et par sexe, estimations sur une période de deux ans
+  description: Two-year Canadian Community Health Survey estimates (perceived health, chronic conditions, smoking, etc.) for Indigenous groups by region.
+  url: https://open.canada.ca/data/en/dataset/05e94924-f238-4e38-ad6d-87ec72ed39d5
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 05e94924-f238-4e38-ad6d-87ec72ed39d5
+  metadata_modified: '2025-12-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-indigenous-life-expectancy
+  name: Life expectancy at birth of Indigenous populations in Canada (17-10-0160-01)
+  name_fr: Espérance de vie à la naissance des populations autochtones au Canada
+  description: Life expectancy at birth for First Nations, Métis and Inuit from census-linked mortality cohorts, 2006 to 2016.
+  url: https://open.canada.ca/data/en/dataset/08bcdd3c-3571-481c-8047-781f105b9422
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 08bcdd3c-3571-481c-8047-781f105b9422
+  metadata_modified: '2025-06-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-postsecondary-enrolments-indigenous
+  name: Postsecondary enrolments by Indigenous identity, educational qualification, field of study, gender and age (37-10-0273-01)
+  name_fr: Effectifs postsecondaires selon l'identité autochtone, le titre scolaire, le domaine d'études (regroupements principaux), le genre et l'âge
+  description: Postsecondary Student Information System enrolments by Indigenous identity, credential, field of study, gender and age.
+  url: https://open.canada.ca/data/en/dataset/2205b0ce-7d87-42e6-9b1b-b8050e458ed0
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - education_and_training
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2205b0ce-7d87-42e6-9b1b-b8050e458ed0
+  metadata_modified: '2026-06-10'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-indigenous-population-profile-2021
+  name: Indigenous Population Profile, 2021 Census of Population (98-510-X)
+  name_fr: Profil de la population autochtone, Recensement de la population de 2021
+  description: Census profile of First Nations, Métis and Inuit populations for Canada, provinces, CMAs, reserves and Indigenous communities, with downloadable tables.
+  url: https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/ipp-ppa/index.cfm?Lang=E
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - HTML
+  frequency: P5Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: blocked
+    code: 403
+    via: http
+- id: statcan-indigenous-peoples-statistics-hub
+  name: Statistics on Indigenous peoples (Statistics Canada subject hub)
+  name_fr: Statistiques sur les peuples autochtones
+  description: Statistics Canada entry point to all Indigenous data tables, census profiles, Indigenous Peoples Survey results, analysis and the Indigenous statistical program.
+  url: https://www.statcan.gc.ca/en/subjects-start/indigenous_peoples
+  type: portal
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - HTML
+    - XML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cirnac-specific-claims-reporting-centre
+  name: Reporting Centre on Specific Claims (Specific Claims Tracking System)
+  name_fr: Centre de rapports sur les revendications particulières
+  description: 'Public reports on specific claims in progress and resolved: national summary, settlement report, Specific Claims Tribunal awards and status by First Nation.'
+  url: https://services.aadnc-aandc.gc.ca/SCBRI_E/Main/ReportingCentre/External/externalreporting.aspx
+  type: dataset
+  publisher: Crown-Indigenous Relations and Northern Affairs Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  openness_note: Query tool producing PDF/Excel reports; no explicit open licence stated, Canada.ca terms apply.
+  formats:
+    - PDF
+    - XLS
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: sct-specific-claims-tribunal-decisions
+  name: Specific Claims Tribunal decisions database
+  name_fr: Décisions du Tribunal des revendications particulières
+  description: Searchable full-text decisions of the Specific Claims Tribunal Canada on First Nations' specific claims against the Crown, with RSS feeds.
+  url: https://decisions.sct-trp.ca/sct/en/nav.do
+  docs_url: https://sct-trp.ca/
+  type: dataset
+  publisher: Specific Claims Tribunal Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  openness_note: Court-style decisions database; Canada.ca terms linked from the tribunal site, no open data licence.
+  formats:
+    - HTML
+    - PDF
+    - RSS
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: isc-indian-lands-registry-system
+  name: Indian Lands Registry System (ILRS) public site
+  name_fr: Système d'enregistrement des terres indiennes (SETI)
+  description: Public search of instruments, evidence of title and parcels for reserve lands administered under the Indian Act, with eRIP parcel maps.
+  url: https://services.aadnc-aandc.gc.ca/ILRS_Public/Home/Home.aspx?lang=en
+  type: dataset
+  publisher: Indigenous Services Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  openness_note: Public registry search; users accept a privacy notice and acceptable-use policy; no bulk download or open licence.
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: isc-indigenous-business-directory
+  name: Indigenous Business Directory (IBD)
+  name_fr: Répertoire des entreprises autochtones (REA)
+  description: Federal directory of First Nations, Inuit and Métis businesses eligible for set-asides under the Procurement Strategy for Indigenous Business; public profiles.
+  url: https://services.sac-isc.gc.ca/REA-IBD?lang=eng
+  docs_url: https://www.sac-isc.gc.ca/eng/1100100032802/1610723869356
+  type: dataset
+  publisher: Indigenous Services Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  openness_note: Searchable web directory of public business profiles; no bulk export or open licence found.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: labrc-first-nations-land-management-signatories
+  name: 'First Nations Land Management: Framework Agreement signatory First Nations'
+  description: List and map of First Nations signatory to the Framework Agreement on First Nation Land Management, with operational/developmental Land Code status.
+  url: https://labrc.com/signatory-first-nations/
+  docs_url: https://labrc.com/map/
+  type: dataset
+  publisher: First Nations Land Management Resource Centre (Lands Advisory Board)
+  jurisdiction:
+    level: indigenous
+    region: CA
+  subjects:
+    - government_and_politics
+    - law
+  licence: terms-of-use
+  licence_url: https://labrc.com/
+  openness_note: Published openly as a web table and map by a First Nations-led body; no licence stated.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: native-land-digital-api
+  name: Native Land Digital map and API (Indigenous territories, languages and treaties)
+  description: Crowd-informed GeoJSON of Indigenous territories, languages and treaties (incl. Canada) via map, API, Mapbox tilesets; not an authoritative boundary source.
+  url: https://native-land.ca/
+  docs_url: https://api-docs.native-land.ca/
+  type: api
+  publisher: Native Land Digital
+  jurisdiction:
+    level: indigenous
+    region: CA
+  subjects:
+    - society_and_culture
+    - language_and_linguistics
+    - history_and_archaeology
+  licence: terms-of-use
+  licence_url: https://api-docs.native-land.ca/data-sovereignty-treaty
+  openness_note: Free, but since late 2024 all API requests need a key and acceptance of Native Land's Data Sovereignty Treaty; maps are not legal boundaries.
+  formats:
+    - GeoJSON
+    - JSON
+    - Mapbox tiles
+  frequency: continual
+  auth: free-key
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: indigenous-watchdog-trc-calls-to-action
+  name: 'Indigenous Watchdog: TRC Calls to Action status tracker'
+  description: Ongoing status tracking (not started, in progress, completed) of the 94 Truth and Reconciliation Commission Calls to Action, with periodic status reports.
+  url: https://www.indigenouswatchdog.org/calls-to-action/
+  type: dataset
+  publisher: Indigenous Watchdog
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - government_and_politics
+    - history_and_archaeology
+  licence: terms-of-use
+  licence_url: https://www.indigenouswatchdog.org/
+  openness_note: Independent non-profit website; content readable publicly but no open licence.
+  formats:
+    - HTML
+  frequency: P6M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cbc-beyond-94
+  name: 'Beyond 94: Truth and Reconciliation in Canada (CBC News tracker)'
+  description: CBC News interactive tracking the status of each of the 94 TRC Calls to Action, with explanations and updates.
+  url: https://www.cbc.ca/newsinteractives/beyond-94
+  type: dataset
+  publisher: CBC/Radio-Canada (CBC News)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://www.cbc.ca/aboutcbc/discover/termsofuse.html
+  openness_note: Journalism product under CBC terms of use (all rights reserved); viewable, not openly licensed for reuse.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: timeout
+    code: null
     via: http

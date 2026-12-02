@@ -824,3 +824,65 @@
     status: ok
     code: 200
     via: http
+- id: mb-treaty-land-entitlement-sites
+  name: Treaty Land Entitlement Sites in Manitoba
+  description: Crown land selections by First Nations under Manitoba Treaty Land Entitlement (TLE) Agreements, pursuant to the Crown Lands Act.
+  url: https://geoportal.gov.mb.ca/datasets/manitoba::treaty-land-entitlement-sites-in-manitoba
+  type: dataset
+  publisher: Government of Manitoba
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - law
+    - government_and_politics
+  licence: mb-omb
+  licence_url: https://manitoba.ca/asset_library/en/legal/OpenMB-Information-Data-Use-Licence.pdf
+  formats:
+    - CSV
+    - ESRI REST
+    - GeoJSON
+    - GPKG
+    - KML
+    - SHP
+    - FGDB
+  frequency: irregular
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/c3f69340-effa-5452-aae2-e0bc4ecf39ea
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mb-first-nation-non-tle-agreements
+  name: First Nation Non-TLE Agreements lands (Manitoba)
+  description: Crown land parcels covered by flood compensation and other settlement agreements with specific First Nations in Manitoba (excluding TLE).
+  url: https://geoportal.gov.mb.ca/datasets/manitoba::first-nation-non-tle-agreements-mb
+  type: dataset
+  publisher: Government of Manitoba
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - law
+    - government_and_politics
+  licence: mb-omb
+  licence_url: https://manitoba.ca/asset_library/en/legal/OpenMB-Information-Data-Use-Licence.pdf
+  formats:
+    - CSV
+    - ESRI REST
+    - GeoJSON
+    - GPKG
+    - KML
+    - SHP
+    - FGDB
+  frequency: irregular
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/9bf72fa5-b927-5e46-91ff-9619f9a512f9
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

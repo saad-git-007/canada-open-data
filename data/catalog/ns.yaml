@@ -2617,3 +2617,234 @@
     code: 200
     via: http
     final_url: https://data.novascotia.ca/Business-and-Industry/Invest-Nova-Scotia-Start-Up-Acceleration-Initiativ/m9jf-b8v6
+- id: ns-cruise-passenger-visits
+  name: Nova Scotia cruise ship passenger visits
+  description: Quarterly cruise ship passenger visitors to Nova Scotia, broken down by Port of Halifax and Port of Sydney.
+  url: https://data.novascotia.ca/d/cz56-9pdm
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+    - transport
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - Socrata API
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/Cruise-Ship-Passenger-Visits/cz56-9pdm
+- id: ns-vic-visitation
+  name: Tourism Nova Scotia provincial visitor information centre visitation
+  description: Monthly number of visitors counselled at each provincial Visitor Information Centre in Nova Scotia.
+  url: https://data.novascotia.ca/d/xqm5-iybw
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - Socrata API
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/Tourism-Nova-Scotia-Provincial-VIC-Visitation/xqm5-iybw
+- id: ns-camping-parks-reservations
+  name: Nova Scotia provincial camping parks reservation data
+  description: Reservation records from Nova Scotia's provincial park camping reservation system, for campground demand analysis.
+  url: https://data.novascotia.ca/d/4zt7-x443
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - Socrata API
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Lands-Forests-and-Wildlife/Natural-Resources-Camping-Parks-Reservation-Data/4zt7-x443
+- id: ns-park-entrances
+  name: Nova Scotia provincial day-use and camping park entrances
+  description: Coordinates of entrances to Nova Scotia provincial day-use and camping parks, for navigation and visitor maps.
+  url: https://data.novascotia.ca/d/c6mf-qy4u
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - Socrata API
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Nature-and-Environment/Provincial-Day-use-and-Camping-Park-Entrances/c6mf-qy4u
+- id: ns-visitor-exit-survey-regions
+  name: 'Nova Scotia Visitor Exit Survey: tourism regions visited'
+  description: Share of non-resident overnight visitors who visited each Nova Scotia tourism region, from the Visitor Exit Survey.
+  url: https://data.novascotia.ca/d/e4rq-n5mz
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - Socrata API
+  frequency: P2Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/Nova-Scotia-Visitor-Exit-Survey-Tourism-Regions-Vi/e4rq-n5mz
+- id: ns-visitor-exit-survey-trip-purpose
+  name: 'Nova Scotia Visitor Exit Survey: trip purpose by market of origin'
+  description: Reasons non-resident overnight visitors travelled to Nova Scotia, by market of origin, from the Visitor Exit Survey.
+  url: https://data.novascotia.ca/d/j264-b8x2
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - Socrata API
+  frequency: P2Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/Nova-Scotia-Visitor-Exit-Survey-Trip-Purpose-by-Ma/j264-b8x2
+- id: ns-visitor-exit-survey-communities
+  name: 'Tourism Nova Scotia Visitor Exit Survey: communities visited'
+  description: Communities visited (overnight or short stop) by non-resident overnight visitors to Nova Scotia, from the Visitor Exit Survey.
+  url: https://data.novascotia.ca/d/is4a-t3qd
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - Socrata API
+  frequency: P2Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/Tourism-Nova-Scotia-Visitor-Exit-Survey-Communitie/is4a-t3qd
+- id: ns-shubenacadie-wildlife-park-attendance
+  name: Shubenacadie Wildlife Park attendance
+  description: Weekly visitor counts (adult, youth, child) at the provincially run Shubenacadie Wildlife Park.
+  url: https://data.novascotia.ca/d/g482-y2e5
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - Socrata API
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Lands-Forests-and-Wildlife/Shubenacadie-Wildlife-Park-Attendance/g482-y2e5
+- id: ns-no2-construction-battalion-nominal-roll
+  name: 'No. 2 Construction Battalion: Nominal Roll'
+  description: Nova Scotia Archives transcription of the March 1917 nominal roll of No. 2 Construction Battalion, the only Black battalion raised in Canada in WWI.
+  url: https://data.novascotia.ca/d/x6wf-yf6s
+  type: dataset
+  publisher: Nova Scotia Archives
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - military
+    - history_and_archaeology
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/a106452c-8787-d3f9-8553-de97e40ad867
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: x6wf-yf6s
+  metadata_modified: '2017-01-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/No-2-Construction-Battalion-Nominal-Roll/x6wf-yf6s

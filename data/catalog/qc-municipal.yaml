@@ -2116,3 +2116,58 @@
     status: ok
     code: 200
     via: http
+- id: qc-montreal-ski-conditions
+  name: Montréal ski trail and large-park winter site conditions
+  name_fr: Conditions de ski et sentiers ainsi que les grands parcs (sites hivernaux)
+  description: Cross-country ski trail and winter-site conditions in Montréal's large parks, from the city's winter conditions service.
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-conditions-ski
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-advisories-alerts
+  name: Montréal advisories and alerts
+  name_fr: Avis et alertes
+  description: Advisories and alerts published by the City of Montréal (boil-water notices, emergencies, closures), updated daily as CSV and GeoJSON.
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-avis-alertes
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - health_and_safety
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+  frequency: P1D
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/556c84af-aebf-4ca9-9a9c-2f246601674c
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: vmtl-avis-alertes
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

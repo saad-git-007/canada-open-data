@@ -555,3 +555,235 @@
     status: ok
     code: 200
     via: http
+- id: yt-tourism-indicators
+  name: Yukon tourism indicators
+  description: 'Data behind the Yukon tourism indicators dashboard: border crossings, air arrivals, accommodation and more, auto-updated CSVs.'
+  url: https://open.canada.ca/data/en/dataset/b439ed30-a27a-475d-a033-86a70ac21594
+  docs_url: https://open-data-static-files.service.yukon.ca/tourism-indicators/
+  type: dataset
+  publisher: Government of Yukon (Tourism and Culture)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - economics_and_industry
+    - transport
+    - society_and_culture
+  licence: yk-oglyk
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b439ed30-a27a-475d-a033-86a70ac21594
+  metadata_modified: '2026-11-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: yt-tourism-indicator-reports
+  name: Yukon quarterly and monthly tourism indicator reports
+  description: 'Yukon tourism performance reports: border crossings, air passenger volumes, accommodation occupancy and more.'
+  url: https://open.canada.ca/data/en/dataset/4ac0d4de-d5a1-4baf-929d-d10cc6c65c4a
+  type: dataset
+  publisher: Government of Yukon (Tourism and Culture)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: yk-oglyk
+  formats:
+    - PDF
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4ac0d4de-d5a1-4baf-929d-d10cc6c65c4a
+  metadata_modified: '2026-11-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: yt-community-visitor-surveys
+  name: Yukon community visitor surveys
+  description: 2016 surveys of travellers in Carcross and Dawson City on activities, motivations and spending in the community.
+  url: https://open.canada.ca/data/en/dataset/5ec8e7fe-fe01-43d7-8eff-374536579381
+  type: dataset
+  publisher: Government of Yukon (Tourism and Culture)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: yk-oglyk
+  formats:
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 5ec8e7fe-fe01-43d7-8eff-374536579381
+  metadata_modified: '2026-11-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: yt-tourism-regions
+  name: Yukon tourism regions
+  description: Boundaries of Yukon's 9 tourism regions used to track wilderness tourism statistics, as an ArcGIS REST layer.
+  url: https://open.canada.ca/data/en/dataset/ccac9d72-d528-44bd-b0a5-6f9855662981
+  type: dataset
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: yk-oglyk
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: ccac9d72-d528-44bd-b0a5-6f9855662981
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: yt-campgrounds
+  name: Yukon government campgrounds
+  description: Index of Yukon government campgrounds across the territory (PDF/HTML), for road-trip and camping planning.
+  url: https://open.canada.ca/data/en/dataset/361b0ab0-bc70-4f85-861b-d5552a78afee
+  type: dataset
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: yk-oglyk
+  formats:
+    - PDF
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 361b0ab0-bc70-4f85-861b-d5552a78afee
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: yt-first-nation-settlement-lands
+  name: Yukon First Nation Settlement Lands
+  description: Surveyed cadastral framework of Settlement Land of Yukon First Nations with ratified agreements, plus Tetlit Gwich'in Yukon lands.
+  url: https://open.yukon.ca/data/e34c3337-667f-409e-a4a0-4342c08df26c
+  type: dataset
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - law
+    - government_and_politics
+  licence: yk-oglyk
+  licence_url: https://open.yukon.ca/open-government-licence-yukon
+  formats:
+    - ESRI REST
+    - HTML
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: blocked
+    code: 403
+    via: http
+- id: yt-indigenous-boundaries
+  name: Yukon Indigenous Boundaries (1:250,000)
+  description: Boundaries associated with Indigenous governments and groups with rights in Yukon (elected governments and designated rights-holder entities), 1:250k.
+  url: https://open.yukon.ca/data/0e3c2357-1dc4-4b42-af3a-ffebfd645f60
+  type: dataset
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - government_and_politics
+    - society_and_culture
+  licence: yk-oglyk
+  licence_url: https://open.yukon.ca/open-government-licence-yukon
+  formats:
+    - ESRI REST
+    - HTML
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: blocked
+    code: 403
+    via: http
+- id: yt-first-nations-traditional-territories-maps
+  name: Yukon First Nations Traditional Territories maps
+  description: Map sheets of the Traditional Territory of each Yukon First Nation, where land claim rights apply on and off Settlement Land.
+  url: https://open.yukon.ca/information/53db5c16-068b-409d-8058-c9141576013d
+  type: dataset
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - society_and_culture
+    - law
+  licence: yk-oglyk
+  licence_url: https://open.yukon.ca/open-government-licence-yukon
+  formats:
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: blocked
+    code: 403
+    via: http
+- id: yt-first-nation-heritage-sites
+  name: Yukon First Nation Heritage Sites
+  description: Locations of Yukon First Nation heritage sites as published by the Government of Yukon on GeoYukon, for land-use planning and heritage work.
+  url: https://open.yukon.ca/data/3fe373cd-0919-402e-be0a-50cf01216715
+  type: dataset
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: yk-oglyk
+  licence_url: https://open.yukon.ca/open-government-licence-yukon
+  formats:
+    - ESRI REST
+    - HTML
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: blocked
+    code: 403
+    via: http

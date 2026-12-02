@@ -2298,3 +2298,270 @@
     status: ok
     code: 200
     via: http
+- id: ab-tourism-market-monitor
+  name: Alberta Tourism Market Monitor
+  description: 'Alberta tourism indicators: hotel occupancy and rates, air passengers, national park visits, attraction attendance, sector jobs.'
+  url: https://open.alberta.ca/opendata/alberta-tourism-market-monitor
+  type: dataset
+  publisher: Government of Alberta (Tourism)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - XLSX
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: timeout
+    code: null
+    via: http
+- id: ab-visitor-profiles
+  name: Alberta visitor profiles
+  description: Visitor origin, trip purpose, accommodation, length of stay, seasonality and spending for Alberta and its tourism regions.
+  url: https://open.alberta.ca/opendata/alberta-visitor-profiles
+  type: dataset
+  publisher: Government of Alberta (Tourism)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-tourism-levy-online-brokers
+  name: Alberta tourism levy registered online brokers
+  description: List of online brokers (short-term rental platforms) registered to collect Alberta's tourism levy on accommodation.
+  url: https://open.alberta.ca/opendata/tourism-levy-registered-online-brokers
+  type: dataset
+  publisher: Alberta Treasury Board and Finance
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-alberta-emergency-alert-feed
+  name: Alberta Emergency Alert Atom feed
+  description: Atom feed (with CAP 1.1 namespace) of Alberta Emergency Alert critical and information alerts, for alert relays, apps and alert history.
+  url: https://www.alberta.ca/data/aea/rss/feed-full.atom
+  docs_url: https://www.alberta.ca/alberta-emergency-alert
+  type: api
+  publisher: Government of Alberta (Alberta Emergency Management Agency)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - health_and_safety
+    - information_and_communications
+  licence: terms-of-use
+  licence_url: https://www.alberta.ca/disclaimer
+  openness_note: Public alert feed published on alberta.ca under the site terms; no open data licence is stated for the feed.
+  formats:
+    - Atom
+    - CAP
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-dnd-military-bases-air-weapons-range
+  name: DND Military Base and Air Weapons Range boundaries (Alberta)
+  description: Polygons of National Defence military bases and the Air Weapons Range in Alberta, as an Alberta map service, for land-use and access planning.
+  url: https://open.alberta.ca/opendata/gda-8d015495-61e6-42bd-8870-66e28a70e392
+  docs_url: https://geospatial.alberta.ca/titan/rest/services/boundary/military_base_and_training_ground/MapServer
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - military
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - XML
+  frequency: irregular
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/3545e67c-ac9a-49bc-af5f-e9d16cd347b2
+    - https://open.canada.ca/data/en/dataset/adade235-fbf9-4d51-9e87-4d3b7ad30f31
+    - https://open.alberta.ca/opendata/gda-ebc5e373-5c15-477e-86aa-7360c53be84e
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: gda-8d015495-61e6-42bd-8870-66e28a70e392
+  metadata_modified: '2026-09-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-indian-reserves
+  name: Indian Reserve boundaries (Alberta)
+  description: Polygons of Indian Reserves in Alberta with associated Bands/Nations and Tribal Council, from the Alberta Provincial Geospatial Centre.
+  url: https://open.alberta.ca/opendata/gda-d393ed1c-39c9-4304-ad4e-15c6790382dc
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - government_and_politics
+    - society_and_culture
+  licence: ab-ogla
+  licence_url: https://open.alberta.ca/licence
+  formats:
+    - ESRI REST
+    - HTML
+    - XML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-treaty-boundary
+  name: Treaty Boundary (Alberta)
+  description: Polygons of historical treaty lands in Alberta negotiated with First Nations, from the Alberta Provincial Geospatial Centre, for mapping and planning.
+  url: https://open.alberta.ca/opendata/gda-bcf1b24c-16e9-4dc6-8729-c5096f302632
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - law
+    - history_and_archaeology
+  licence: ab-ogla
+  licence_url: https://open.alberta.ca/licence
+  formats:
+    - ESRI REST
+    - WMS
+    - XML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-indigenous-consultation-areas
+  name: Indigenous consultation areas in Alberta (First Nations and Metis Settlements)
+  description: Maps and revision notices of the areas where Alberta directs consultation with each First Nation and Metis Settlement on land and resource decisions.
+  url: https://www.alberta.ca/indigenous-consultation-areas-in-alberta
+  type: dataset
+  publisher: Government of Alberta (Aboriginal Consultation Office)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - government_and_politics
+    - law
+  licence: terms-of-use
+  licence_url: https://www.alberta.ca/disclaimer
+  openness_note: Consultation-area maps published as PDFs/web tool (LAIRT) on alberta.ca; no open-licensed polygon download found.
+  formats:
+    - PDF
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-metis-settlements-first-nations-profiles
+  name: 'Metis Settlements and First Nations in Alberta: community profiles'
+  description: 'Profiles of Alberta''s 8 Metis Settlements and 48 First Nations: population, land base, location and quick facts.'
+  url: https://open.alberta.ca/publications/1925-5209
+  type: dataset
+  publisher: Government of Alberta (Indigenous Relations)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ab-ogla
+  licence_url: https://open.alberta.ca/licence
+  formats:
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-indigenous-off-reserve-labour-force
+  name: 'Labour force statistics: Alberta Indigenous people living off-reserve'
+  description: 'Monthly Alberta labour market statistics for off-reserve Indigenous people: employment, unemployment, rates, industry and region breakdowns.'
+  url: https://open.alberta.ca/publications/3094714
+  type: dataset
+  publisher: Government of Alberta (Jobs, Economy and Trade)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - labour
+    - persons
+  licence: ab-ogla
+  licence_url: https://open.alberta.ca/licence
+  formats:
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-health-indicators-first-nations-status
+  name: Alberta health indicators by First Nations status (life expectancy and related series)
+  description: 'Alberta Health indicator series comparing First Nations and non-First Nations Albertans: life expectancy, infant mortality, diabetes, injury and more.'
+  url: https://open.alberta.ca/opendata/health-indicator-life-expectancy-at-birth-by-first-nations-status
+  type: dataset
+  publisher: Government of Alberta (Health)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - health_and_safety
+    - persons
+  licence: ab-ogla
+  licence_url: https://open.alberta.ca/licence
+  formats:
+    - URI
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

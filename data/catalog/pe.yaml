@@ -324,3 +324,74 @@
     status: ok
     code: 200
     via: http
+- id: pe-campground-occupancy
+  name: PEI provincial parks campground occupancy
+  description: Site nights available and sold by year for all Prince Edward Island provincial park campgrounds.
+  url: https://data.princeedwardisland.ca/datasets/dd9917a26b974ad2881fa91148bed25c_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pe-historic-site-visits
+  name: PEI historic site visits
+  description: Annual visits to Prince Edward Island provincial historic sites since 2004.
+  url: https://data.princeedwardisland.ca/datasets/5dfe1118a75442cab00aa44bd3e667f7_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - society_and_culture
+    - history_and_archaeology
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pe-tourism-statistics
+  name: PEI tourism statistics (tourism indicators)
+  description: 'Prince Edward Island tourism indicators: accommodation occupancy, room nights, visitation and related reports.'
+  url: https://www.princeedwardisland.ca/en/information/economic-development-and-tourism/tourism-statistics
+  type: dataset
+  publisher: Government of Prince Edward Island (Tourism PEI)
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.princeedwardisland.ca/en/information/copyright-notice
+  openness_note: Reports on the government website; no open licence stated; page content not verified (bot check).
+  formats:
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: blocked
+    code: 200
+    via: http

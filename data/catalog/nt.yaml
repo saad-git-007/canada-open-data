@@ -301,8 +301,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: broken
+    code: 504
     via: http
 - id: nt-fire-history
   name: NWT Fire History
@@ -378,6 +378,29 @@
     endpoint: https://open.canada.ca/data/api/action
     id: 41c05c4a-b3d7-6750-52fe-8ba22d11b8b9
   metadata_modified: '2026-11-11'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nt-tourism-research
+  name: NWT tourism research and visitation statistics
+  description: GNWT tourism visitation and spending estimates by market and activity (e.g. aurora viewing), year-in-review reports.
+  url: https://www.iti.gov.nt.ca/en/tourism-research
+  type: dataset
+  publisher: Government of the Northwest Territories (Industry, Tourism and Investment)
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.gov.nt.ca/en/terms-use
+  openness_note: PDF reports on the ITI website; no open licence stated.
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
   verified:
     date: '2026-12-02'
     status: ok

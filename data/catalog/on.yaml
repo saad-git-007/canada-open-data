@@ -4285,3 +4285,321 @@
     status: ok
     code: 200
     via: http
+- id: on-provincial-parks-visitation
+  name: Visitation to Ontario provincial parks
+  name_fr: Visites aux parcs provinciaux
+  description: 'Annual visitation for every operating Ontario provincial park: day visits, camper nights and July-August camping occupancy.'
+  url: https://data.ontario.ca/dataset/visitation-to-provincial-parks
+  type: dataset
+  publisher: Ontario Ministry of the Environment, Conservation and Parks
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - XLSX
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-hotel-statistics
+  name: Ontario hotel statistics
+  name_fr: Statistiques sur le milieu hôtelier
+  description: Monthly hotel occupancy rate, average daily rate and RevPAR for Ontario and its tourism regions.
+  url: https://data.ontario.ca/dataset/hotel-statistics
+  type: dataset
+  publisher: Ontario Ministry of Tourism, Culture and Gaming
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.ontario.ca/page/terms-use
+  openness_note: Listed under 'Ontario.ca Terms of Use' rather than OGL-Ontario (source is third-party hotel data).
+  formats:
+    - XLSX
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-inbound-visitor-spending-by-country
+  name: Ontario inbound visitor spending by country
+  name_fr: Dépenses des visiteurs d'entrée par pays
+  description: Annual visitor spending in Ontario by selected overseas countries; part of a series of Ontario inbound/outbound visit and spending tables.
+  url: https://data.ontario.ca/dataset/inbound-visitor-spending-by-country
+  type: dataset
+  publisher: Ontario Ministry of Tourism, Culture and Gaming
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-overnight-visitor-spending
+  name: Ontario overnight visitor spending
+  name_fr: Dépenses liées aux visites avec nuitée
+  description: Annual overnight visitor spending in Ontario grouped by market (Ontario, other Canada, U.S., overseas).
+  url: https://data.ontario.ca/dataset/overnight-visitor-spending
+  type: dataset
+  publisher: Ontario Ministry of Tourism, Culture and Gaming
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-outbound-visits
+  name: Ontario outbound visits
+  name_fr: Visites de sortie
+  description: Annual number of trips by Ontario residents to selected destinations; companion outbound spending tables by province, country and state.
+  url: https://data.ontario.ca/dataset/outbound-visits
+  type: dataset
+  publisher: Ontario Ministry of Tourism, Culture and Gaming
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-tourism-outlook
+  name: Ontario tourism outlook
+  name_fr: Prévisions touristiques
+  description: Forecasts of inbound and outbound tourism in Ontario with performance indicators by country of origin.
+  url: https://data.ontario.ca/dataset/tourism-outlook
+  type: dataset
+  publisher: Ontario Ministry of Tourism, Culture and Gaming
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-attendance-government-agencies
+  name: Attendance at Ontario government agencies (attractions)
+  name_fr: Fréquentation des organismes gouvernementaux
+  description: Monthly attendance at Ontario government attraction agencies (e.g. museums, science centre, parks commissions) since 2005.
+  url: https://data.ontario.ca/dataset/attendance-at-government-agencies
+  type: dataset
+  publisher: Ontario Ministry of Tourism, Culture and Gaming
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - HTML
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-travel-information-centres
+  name: Ontario travel information centres
+  name_fr: Centres d'information touristique
+  description: Locations of Ontario Travel Information Centres for travellers, as KML/ZIP with data dictionary; also shown on Ontario 511.
+  url: https://data.ontario.ca/dataset/travel-information-centres
+  type: dataset
+  publisher: Ontario Ministry of Transportation
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - transport
+    - society_and_culture
+  licence: on-oglo
+  formats:
+    - KML
+    - ZIP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-trail-network
+  name: Ontario Trail Network (OTN)
+  name_fr: Réseau de pistes et de sentiers de l'Ontario
+  description: Province-wide geospatial network of managed trails (segments and access points) for recreation, active transport and tourism.
+  url: https://data.ontario.ca/dataset/ontario-trail-network
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - transport
+  licence: on-oglo
+  formats:
+    - SHP
+    - GeoJSON
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-rto-boundaries
+  name: Ontario Regional Tourism Organizations boundaries
+  name_fr: Organismes touristiques régionaux - limites géographiques
+  description: Polygon and line boundaries of Ontario's 13 Regional Tourism Organization regions, for mapping tourism statistics.
+  url: https://data.ontario.ca/dataset/regional-tourism-organizations-geographic-boundaries
+  type: dataset
+  publisher: Ontario Ministry of Tourism, Culture and Gaming
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: on-oglo
+  formats:
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-emergency-management-historical-events
+  name: Emergency Management historical events (Ontario)
+  name_fr: Gestion de situations d’urgence historiques
+  description: Historical Ontario emergency events (mostly community evacuations, major structural loss or MNR emergency response) as spatial data.
+  url: https://data.ontario.ca/dataset/emergency-management-historical-events
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - health_and_safety
+    - history_and_archaeology
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: irregular
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/3ddd1967-a5a1-47b2-b3b9-554495581ea2
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: emergency-management-historical-events
+  metadata_modified: '2025-10-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-mag-emergency-management-analysis
+  name: Emergency management analysis (Ministry of the Attorney General)
+  name_fr: Analyse de la gestion des situations d’urgence
+  description: Regional and ministry-wide assessments of emergencies (power failures, severe weather, civil protest) at Ontario's Ministry of the Attorney General.
+  url: https://data.ontario.ca/dataset/emergency-management-analysis
+  type: dataset
+  publisher: Ontario Ministry of the Attorney General
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - health_and_safety
+    - government_and_politics
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: emergency-management-analysis
+  metadata_modified: '2022-12-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-first-nations-treaty-areas
+  name: Ontario First Nations treaty areas
+  name_fr: Régions des Premières Nations visées par des traités en Ontario
+  description: Areas of the 46 treaties and other agreements (incl. Crown land purchases) signed in Ontario between 1781 and 1930, used for Ontario's treaty map.
+  url: https://data.ontario.ca/dataset/ontario-first-nations-treaty-areas
+  type: dataset
+  publisher: Government of Ontario (Indigenous Affairs)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - law
+    - history_and_archaeology
+  licence: on-oglo
+  licence_url: https://www.ontario.ca/page/open-government-licence-ontario
+  formats:
+    - WEB
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 25422df1-401b-42fc-adc4-b717a44f11f1
+  metadata_modified: '2023-11-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

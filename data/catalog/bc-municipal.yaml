@@ -983,15 +983,16 @@
   licence_url: https://opendata.vancouver.ca/pages/licence/
   formats:
     - CSV
-    - GeoJSON
-    - SHP
     - JSON
+    - GEOJSON
+    - API (ODS)
   frequency: as_needed
   auth: none
   source:
     platform: opendatasoft
     endpoint: https://opendata.vancouver.ca
     id: schools
+  metadata_modified: '2023-07-01'
   verified:
     date: '2026-12-02'
     status: ok

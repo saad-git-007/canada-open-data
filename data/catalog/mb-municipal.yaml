@@ -929,3 +929,30 @@
     code: 200
     via: http
     final_url: https://data.winnipeg.ca/dataset/Web-Analytics/k87h-wzbk
+- id: mb-winnipeg-short-term-rentals
+  name: Winnipeg short-term rental accommodations
+  description: Issued short-term rental licences in Winnipeg from the city's licensing and bylaw enforcement system.
+  url: https://data.winnipeg.ca/d/74hr-f8ai
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - Socrata API
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Neighbourhood-Liveability-Property-Standards-Licen/Short-Term-Rental-Accommodations/74hr-f8ai
