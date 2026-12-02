@@ -18,10 +18,11 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: yt-511
   name: 511 Yukon developer API
   description: Live road conditions, events and cameras on Yukon highways.
@@ -41,7 +42,7 @@
   frequency: realtime
   auth: free-key
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -63,10 +64,11 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: yt-geoyukon
   name: GeoYukon
   description: 'Yukon spatial data viewer with downloadable layers: land, mining claims, environment and infrastructure.'
@@ -85,7 +87,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -111,10 +113,11 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: yt-yesab-registry
   name: YESAB Online Registry
   description: Public registry of Yukon environmental and socio-economic assessments - project proposals, documents, comments and recommendations.
@@ -134,7 +137,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -158,7 +161,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http

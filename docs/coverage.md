@@ -1,6 +1,6 @@
 # Coverage
 
-Measured 2026-12-01 by `scripts/harvest.py` against the portals' own catalogue APIs. These numbers come from the publishers, not from this project. They show how much each portal holds and how much of it this list features.
+Measured 2026-12-02 by `scripts/harvest.py` against the portals' own catalogue APIs. These numbers come from the publishers, not from this project. They show how much each portal holds and how much of it this list features.
 
 ## Portal sizes
 
@@ -16,7 +16,6 @@ Measured 2026-12-01 by `scripts/harvest.py` against the portals' own catalogue A
 | Oil Sands Monitoring Program Data Catalogue | Alberta | ckan | 977 | 10 | 0 |  |
 | Nova Scotia Open Data Portal | Nova Scotia | socrata | 712 | – | 9 |  |
 | City of Toronto Open Data | Ontario | ckan | 557 | 1 | 10 |  |
-| Niagara Open Data | Ontario | ckan | 549 | 11 | 0 |  |
 | City of Waterloo Open Data | Ontario | arcgis-hub | 437 | 4 | 0 |  |
 | Cambridge GeoHub | Ontario | arcgis-hub | 437 | 4 | 0 |  |
 | Open Calgary | Alberta | socrata | 414 | – | 9 |  |
@@ -34,7 +33,7 @@ Measured 2026-12-01 by `scripts/harvest.py` against the portals' own catalogue A
 | Open Data Kingston | Ontario | arcgis-hub | 201 | 3 | 0 |  |
 | City of Vancouver Open Data Portal | British Columbia | opendatasoft | 200 | 2 | 7 |  |
 | Open Data Prince George | British Columbia | arcgis-hub | 167 | 1 | 0 |  |
-| Kamloops Open Data Catalogue | British Columbia | arcgis-hub | 156 | 1 | 0 |  |
+| Kamloops Open Data Catalogue | British Columbia | arcgis-hub | 156 | 2 | 0 |  |
 | City of Abbotsford Open Data Hub | British Columbia | arcgis-hub | 136 | 1 | 0 |  |
 | London Open Data | Ontario | arcgis-hub | 131 | 2 | 0 |  |
 | Saskatchewan GeoHub | Saskatchewan | arcgis-hub | 128 | 6 | 0 |  |
@@ -67,7 +66,6 @@ Measured 2026-12-01 by `scripts/harvest.py` against the portals' own catalogue A
 | Government of Newfoundland and Labrador GeoHub | Newfoundland and Labrador | arcgis-hub | 25 | 1 | 0 |  |
 | Ville de Shawinigan open data | Quebec | ckan | 23 | 1 | 35 | `organization:ville-de-shawinigan` |
 | Ville de Rouyn-Noranda open data | Quebec | ckan | 20 | 1 | 35 | `organization:ville-de-rouyn-noranda` |
-| TRCA open data | Ontario | ckan | 19 | 4 | 0 |  |
 | Edmundston open data / Données ouvertes Edmundston | New Brunswick | arcgis-hub | 18 | 1 | 0 |  |
 | City of Delta Open Data | British Columbia | arcgis-hub | 17 | 1 | 0 |  |
 | St. Catharines Open Data | Ontario | arcgis-hub | 15 | 4 | 0 |  |
@@ -77,6 +75,8 @@ Measured 2026-12-01 by `scripts/harvest.py` against the portals' own catalogue A
 | Ville de Sherbrooke open data | Quebec | ckan | 7 | 1 | 35 | `organization:ville-de-sherbrooke` |
 | Coquitlam Open Data | British Columbia | arcgis-hub | – | – | 0 |  |
 | New Westminster Open Data Portal | British Columbia | arcgis-hub | – | – | 0 |  |
+| TRCA open data | Ontario | ckan | – | – | 0 |  |
+| Niagara Open Data | Ontario | ckan | – | – | 0 |  |
 
 Notes:
 - Alberta's portal also holds about 35,000 publications. The count above is filtered to `type:opendata`.

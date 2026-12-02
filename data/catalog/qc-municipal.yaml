@@ -23,7 +23,7 @@
     platform: ckan
     endpoint: https://donnees.montreal.ca/api/3/action
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -53,7 +53,7 @@
     id: actes-criminels
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -82,7 +82,7 @@
     id: requete-311
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -113,7 +113,7 @@
     id: permis-construction
   metadata_modified: '2026-11-26'
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -142,7 +142,7 @@
     id: arbres
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -174,7 +174,7 @@
     id: collisions-routieres
   metadata_modified: '2026-08-27'
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -202,7 +202,7 @@
     id: cyclistes
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -226,7 +226,7 @@
   frequency: realtime
   auth: free-key
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -250,7 +250,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -274,7 +274,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -298,7 +298,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -328,7 +328,7 @@
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     fq: organization:ville-de-longueuil
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -357,7 +357,7 @@
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     fq: organization:ville-de-levis
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -386,7 +386,7 @@
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     fq: organization:ville-de-trois-rivieres
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -415,7 +415,7 @@
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     fq: organization:ville-de-saguenay
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -444,7 +444,7 @@
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     fq: organization:ville-de-repentigny
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -473,7 +473,7 @@
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     fq: organization:ville-de-sherbrooke
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -502,7 +502,7 @@
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     fq: organization:ville-de-saint-hyacinthe
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -531,7 +531,7 @@
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     fq: organization:ville-de-rimouski
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -560,7 +560,7 @@
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     fq: organization:ville-de-shawinigan
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -589,7 +589,7 @@
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     fq: organization:ville-de-rouyn-noranda
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -619,7 +619,7 @@
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     fq: organization:cm-quebec
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -645,10 +645,11 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: exo-gtfs
   name: exo GTFS feeds
   name_fr: Données ouvertes exo (GTFS)
@@ -669,7 +670,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -693,7 +694,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -717,7 +718,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -741,7 +742,7 @@
   frequency: P3M
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -764,7 +765,7 @@
   frequency: P3M
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -788,7 +789,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -814,7 +815,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -838,7 +839,7 @@
   frequency: realtime
   auth: free-key
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -860,7 +861,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -884,7 +885,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -908,7 +909,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -931,7 +932,7 @@
   frequency: realtime
   auth: free-key
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http

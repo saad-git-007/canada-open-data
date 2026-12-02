@@ -21,7 +21,7 @@
     platform: arcgis-hub
     endpoint: https://data.princeedwardisland.ca
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -43,10 +43,11 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: blocked
     code: 200
-    via: http
+    via: browser
+    note: human verification required
 - id: pe-gis-data-catalogue
   name: Prince Edward Island GIS data catalogue
   description: Provincial GIS layers for PEI (property parcels, civic addresses, roads, hydrography, land use, orthophotos); some free, some at cost.
@@ -68,7 +69,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -91,7 +92,8 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-01'
-    status: blocked
+    date: '2026-12-02'
+    status: broken
     code: 200
-    via: http
+    via: browser
+    note: page renders as not found

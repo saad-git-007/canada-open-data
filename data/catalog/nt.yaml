@@ -21,7 +21,7 @@
     platform: ckan
     endpoint: https://opendata.gov.nt.ca/api/3/action
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -43,10 +43,11 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
-    code: 504
-    via: manual
+    code: 200
+    via: http
+    final_url: https://www.statsnwt.ca/en
 - id: nt-geomatics
   name: NWT Centre for Geomatics
   description: 'Territorial spatial data and imagery: base maps, permafrost, fire history and land administration.'
@@ -66,10 +67,10 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-01'
-    status: broken
-    code: 504
-    via: http
+    date: '2026-12-02'
+    status: ok
+    code: null
+    via: browser
 - id: nt-discovery-portal
   name: NWT Discovery Portal
   description: GNWT catalogue of environmental monitoring data, reports and traditional knowledge for the NWT, incl. all NWT CIMP project results.
@@ -91,7 +92,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -116,9 +117,9 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-01'
-    status: ok
-    code: 200
+    date: '2026-12-02'
+    status: broken
+    code: 504
     via: http
 - id: nt-mvlwb-registry
   name: Mackenzie Valley Land and Water Board public registry
@@ -139,7 +140,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -162,7 +163,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -187,7 +188,7 @@
   frequency: irregular
   auth: application
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -211,7 +212,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -235,7 +236,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
