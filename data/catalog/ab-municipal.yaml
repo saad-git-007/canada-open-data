@@ -83,7 +83,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: 35ra-9556
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-01'
     status: ok
@@ -391,7 +391,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: 7hsn-idqi
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-01'
     status: ok
@@ -554,7 +554,7 @@
   auth: none
   verified:
     date: '2026-12-01'
-    status: error
-    code: null
-    via: browser
-    note: page rendered without content
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.reddeer.ca/datasets

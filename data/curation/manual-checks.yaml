@@ -22,3 +22,18 @@
   result: ok
   method: stealth Firefox (browser-use MCP)
   note: Renders "Home - The First Nations Information Governance Centre".
+- url: https://app.geo.ca/en-ca/map-browser/record/6c343726-1e92-451a-876a-76e17d398a1c
+  date: 2026-12-01
+  result: ok
+  method: stealth Firefox (browser-use MCP)
+  note: Renders the CPCAD metadata record. GEO.ca answers plain HTTP clients with 405; all record pages share this route.
+- url: https://app.geo.ca/en-ca/map-browser/record/eodms-rcm-ard
+  date: 2026-12-01
+  result: ok
+  method: stealth Firefox (browser-use MCP)
+  note: Renders "Collection - RADARSAT Constellation Mission, CEOS-ARD".
+- url: https://geo.ca/home/
+  date: 2026-12-01
+  result: ok
+  method: stealth Firefox (browser-use MCP)
+  note: Renders the GEO.ca home page with theme counts (Imagery 95,973 records).

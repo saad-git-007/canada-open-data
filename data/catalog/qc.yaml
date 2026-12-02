@@ -96,9 +96,9 @@
   auth: none
   verified:
     date: '2026-12-01'
-    status: ok
+    status: blocked
     code: 403
-    via: browser
+    via: http
 - id: qc-land-occupation
   name: Cartographie de l’occupation des terres du Québec
   name_fr: Cartographie de l’occupation des terres du Québec
@@ -401,6 +401,80 @@
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: chirurgies-portrait-de-la-liste-d-attente
   metadata_modified: '2026-11-13'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-flood-zones
+  name: Flood zones
+  name_fr: Zones inondables
+  description: Mapped flood zones for Québec municipalities, used to regulate land use in flood-prone areas.
+  url: https://open.canada.ca/data/en/dataset/12c51ab4-e22a-4abd-bf90-eaeb274a98c9
+  type: dataset
+  publisher: Government and Municipalities of Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+    - form_descriptors
+    - science_and_technology
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - ESRI REST
+    - GEOJSON
+    - KML
+    - ZIP
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://app.geo.ca/en-ca/map-browser/record/12c51ab4-e22a-4abd-bf90-eaeb274a98c9
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 12c51ab4-e22a-4abd-bf90-eaeb274a98c9
+  metadata_modified: '2026-06-19'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-deprivation-indices
+  name: Indices of deprivation
+  name_fr: Indices de défavorisation
+  description: Material and social deprivation indices for small areas of Québec, calculated from census data.
+  url: https://open.canada.ca/data/en/dataset/004de02c-19f1-4da0-9af8-33f893e41972
+  type: dataset
+  publisher: Government and Municipalities of Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - society_and_culture
+    - form_descriptors
+    - nature_and_environment
+    - science_and_technology
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - FGDB/GDB
+    - GEOJSON
+    - GPKG
+    - PDF
+    - SHP
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://app.geo.ca/en-ca/map-browser/record/004de02c-19f1-4da0-9af8-33f893e41972
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 004de02c-19f1-4da0-9af8-33f893e41972
+  metadata_modified: '2026-11-25'
   verified:
     date: '2026-12-01'
     status: ok

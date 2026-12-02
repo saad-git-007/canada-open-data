@@ -83,8 +83,24 @@ def hub_counts(endpoint):
     return total, len(sources) or None
 
 
+GEOCORE = "https://geocore.api.geo.ca/geo"
+GEO_WORLD = {"north": 90, "east": 180, "south": -90, "west": -180, "keyword": "", "lang": "en"}
+
+
+def geocore_page(start, size=50, sort="popularity-desc"):
+    r = S.get(GEOCORE, params={**GEO_WORLD, "min": start, "max": start + size - 1, "sort": sort}, timeout=120)
+    r.raise_for_status()
+    return r.json().get("Items", [])
+
+
+def geocore_counts(endpoint):
+    items = geocore_page(1, 1)
+    return (int(items[0]["total"]) if items else 0), None
+
+
 COUNTERS = {"ckan": lambda h: ckan_counts(h["endpoint"], h.get("fq", "")), "socrata": lambda h: socrata_counts(h["endpoint"]),
-            "opendatasoft": lambda h: ods_counts(h["endpoint"]), "arcgis-hub": lambda h: hub_counts(h["endpoint"])}
+            "opendatasoft": lambda h: ods_counts(h["endpoint"]), "arcgis-hub": lambda h: hub_counts(h["endpoint"]),
+            "geocore": lambda h: geocore_counts(h["endpoint"])}
 
 
 def host(u):
@@ -102,7 +118,8 @@ def main():
             continue
         hosts = {host(e["url"]), host(h["endpoint"])}
         featured = [x["id"] for x in cat if x is not e and x.get("type") != "portal" and (
-            host(x["url"]) in hosts or (x.get("source") and host(x["source"]["endpoint"]) in hosts))]
+            host(x["url"]) in hosts or (x.get("source") and host(x["source"]["endpoint"]) in hosts)
+            or any(host(u).endswith(tuple("." + h for h in hosts)) for u in x.get("also_listed_at", [])))]
         row = {"id": e["id"], "name": e["name"], "region": e["jurisdiction"]["region"], "level": e["jurisdiction"]["level"],
                "platform": h["platform"], "api": h["endpoint"], "filter": h.get("fq", ""), "featured": len(featured)}
         try:
@@ -150,6 +167,21 @@ def main():
                                 "covered_top100": sum(1 for t in top if t["entry"]),
                                 "excluded_top100": sum(1 for t in top if t["excluded"]),
                                 "missing_top100": sum(1 for t in top if not t["entry"] and not t["excluded"])}
+
+    # 4. GEO.ca (Canadian Geospatial Data Infrastructure): its 100 most popular records vs. this catalogue
+    try:
+        items = [x for s in (1, 51) for x in geocore_page(s)][:100]
+        geo = [{"rank": n + 1, "id": x["id"], "title": x["title"].strip(), "popularity": int(x.get("popularity") or 0),
+                "publisher": x.get("organisation", "").split(";")[0].strip(),
+                "entry": in_cat.get(x["id"]), "excluded": None if in_cat.get(x["id"]) else excl.get(x["id"])}
+               for n, x in enumerate(items)]
+        out["geo_top_popular"] = {"datasets": geo, "covered": sum(1 for t in geo if t["entry"]),
+                                  "excluded": sum(1 for t in geo if t["excluded"]),
+                                  "missing": sum(1 for t in geo if not t["entry"] and not t["excluded"])}
+        g = out["geo_top_popular"]
+        print(f"geo.ca top-100 popular: covered {g['covered']}, excluded {g['excluded']}, missing {g['missing']}")
+    except Exception as exc:  # noqa: BLE001
+        out["errors"].append(f"geo.ca popularity: {exc}")
     write_json("coverage.json", out)
     d = out["ogp_top_downloads"]
     print(f"top-100 downloads: covered {d['covered_top100']}, excluded {d['excluded_top100']}, missing {d['missing_top100']}",

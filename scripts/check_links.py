@@ -7,7 +7,8 @@ report to data/generated/link-report.json.
 Status meanings
   ok          2xx response (after redirects, if the final host is the same site)
   redirected  2xx, but the final address is on a different host (review the link)
-  blocked     401/403/429: the server refused this automated client; the page may be fine in a browser
+  blocked     401/403/429, or 405 to a plain GET: the server refused this automated client;
+              the page may be fine in a browser
   broken      404/410/5xx or DNS failure
   timeout     no response within the timeout (twice)
   error       TLS or other connection error
@@ -104,7 +105,7 @@ def _check(url: str) -> dict:
                 status = "blocked"
             elif 200 <= code < 300:
                 status = "ok" if _same_site(url, r.url) else "redirected"
-            elif code in (401, 403, 429):
+            elif code in (401, 403, 429, 405):  # 405 to a GET is a firewall refusing the client, not a missing page
                 status = "blocked"
             else:
                 status = "broken"

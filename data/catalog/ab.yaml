@@ -303,3 +303,32 @@
     status: ok
     code: 200
     via: http
+- id: ab-ground-cover-mosaic
+  name: Alberta Ground Cover Classification Mosaic
+  description: Ground cover classification mosaic of Alberta from satellite imagery.
+  url: https://open.canada.ca/data/en/dataset/16b91c76-2c11-4232-a913-c1b20232132a
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - XML
+    - ZIP
+  frequency: continual
+  auth: none
+  also_listed_at:
+    - https://app.geo.ca/en-ca/map-browser/record/16b91c76-2c11-4232-a913-c1b20232132a
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 16b91c76-2c11-4232-a913-c1b20232132a
+  metadata_modified: '2026-08-19'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

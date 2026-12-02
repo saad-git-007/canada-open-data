@@ -163,3 +163,78 @@
     status: ok
     code: 200
     via: http
+- id: nb-wetlands
+  name: Wetlands
+  name_fr: Terres humides
+  description: Mapped wetlands of New Brunswick, the provincial reference layer for wetland regulation.
+  url: https://open.canada.ca/data/en/dataset/006771a7-cbe0-f0fc-5aa3-4af1e8d11306
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - nature_and_environment
+    - form_descriptors
+    - science_and_technology
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - KMZ
+    - RSS
+    - SHP
+    - XML
+  frequency: unknown
+  auth: none
+  also_listed_at:
+    - https://app.geo.ca/en-ca/map-browser/record/006771a7-cbe0-f0fc-5aa3-4af1e8d11306
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 006771a7-cbe0-f0fc-5aa3-4af1e8d11306
+  metadata_modified: '2026-11-25'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nb-mineral-occurrence
+  name: Mineral Occurrence
+  name_fr: Base de données des venues minérales
+  description: Mineral occurrences in New Brunswick with commodity, deposit type and references.
+  url: https://open.canada.ca/data/en/dataset/058b74e9-de96-77c5-f196-e679a3d7ea38
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+    - form_descriptors
+    - science_and_technology
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - KMZ
+    - RSS
+    - SHP
+    - XML
+  frequency: unknown
+  auth: none
+  also_listed_at:
+    - https://app.geo.ca/en-ca/map-browser/record/058b74e9-de96-77c5-f196-e679a3d7ea38
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 058b74e9-de96-77c5-f196-e679a3d7ea38
+  metadata_modified: '2026-02-18'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

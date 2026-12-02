@@ -198,7 +198,7 @@
     platform: ckan
     endpoint: https://catalogue.data.gov.bc.ca/api/3/action
     id: bc-wildfire-fire-perimeters-current
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-01'
     status: ok
@@ -404,6 +404,35 @@
     endpoint: https://open.canada.ca/data/api/action
     id: 30aeb5c1-4285-46c8-b60b-15b1a6f4258b
   metadata_modified: '2026-01-28'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-env-monitoring-locations
+  name: BC Environmental Monitoring Locations
+  description: Environmental monitoring sites registered with British Columbia's environment ministry.
+  url: https://open.canada.ca/data/en/dataset/634ee4e0-c8f7-4971-b4de-12901b0b4be6
+  type: dataset
+  publisher: Government of British Columbia
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - KML
+    - WMS
+  frequency: irregular
+  auth: none
+  also_listed_at:
+    - https://app.geo.ca/en-ca/map-browser/record/634ee4e0-c8f7-4971-b4de-12901b0b4be6
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 634ee4e0-c8f7-4971-b4de-12901b0b4be6
+  metadata_modified: '2026-11-25'
   verified:
     date: '2026-12-01'
     status: ok

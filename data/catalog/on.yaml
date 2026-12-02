@@ -346,3 +346,67 @@
     status: ok
     code: 200
     via: http
+- id: on-extreme-flow-statistics
+  name: Extreme Flow Statistics
+  name_fr: Statistiques sur les débits extrêmes
+  description: Flood and low-flow frequency statistics for Ontario streamflow gauges.
+  url: https://open.canada.ca/data/en/dataset/126ba69b-f646-4f3b-8c2d-6984f2af82d7
+  type: dataset
+  publisher: Government of Ontario
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - PDF
+    - ZIP
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://app.geo.ca/en-ca/map-browser/record/126ba69b-f646-4f3b-8c2d-6984f2af82d7
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 126ba69b-f646-4f3b-8c2d-6984f2af82d7
+  metadata_modified: '2026-10-07'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-built-up-area
+  name: Built-Up Area
+  name_fr: Zones bâties
+  description: Built-up areas of Ontario mapped from imagery, for urban growth and land-use analysis.
+  url: https://open.canada.ca/data/en/dataset/289a0f56-b04d-4742-b1b7-353270e837c0
+  type: dataset
+  publisher: Government of Ontario
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - ESRI REST
+    - ZIP
+  frequency: unknown
+  auth: none
+  also_listed_at:
+    - https://app.geo.ca/en-ca/map-browser/record/289a0f56-b04d-4742-b1b7-353270e837c0
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 289a0f56-b04d-4742-b1b7-353270e837c0
+  metadata_modified: '2026-10-07'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

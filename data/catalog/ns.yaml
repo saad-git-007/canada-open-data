@@ -311,3 +311,37 @@
     code: 200
     via: http
     final_url: https://data.novascotia.ca/Roads-Driving-and-Transport/Nova-Scotia-Road-Network-NSRN-/484g-adjn
+- id: ns-licensed-lenders
+  name: Licensed Lenders in Nova Scotia
+  description: Businesses licensed to lend money in Nova Scotia, with location and licence details.
+  url: https://open.canada.ca/data/en/dataset/000a51f1-3781-a262-35f2-ff83df4898d9
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - KMZ
+    - RSS
+    - SHP
+    - XML
+  frequency: P3M
+  auth: none
+  also_listed_at:
+    - https://app.geo.ca/en-ca/map-browser/record/000a51f1-3781-a262-35f2-ff83df4898d9
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 000a51f1-3781-a262-35f2-ff83df4898d9
+  metadata_modified: '2026-11-25'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

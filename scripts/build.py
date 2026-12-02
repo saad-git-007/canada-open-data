@@ -224,6 +224,9 @@ def build_readme(cat, cov, link_date):
           f"| **{status['ok']} / {len(cat)}** entry links confirmed | checked {link_date}; {status['blocked']} sit behind human-verification pages |"]
     if top:
         L.append(f"| **{top['covered_top100']} / 100** | of open.canada.ca's most-downloaded datasets are listed; the other {top['excluded_top100']} are excluded with a reason |")
+    geo = cov.get("geo_top_popular") if cov else None
+    if geo:
+        L.append(f"| **{geo['covered']} / 100** | of GEO.ca's most-viewed geospatial records are listed; the other {geo['excluded']} are excluded with a reason |")
     L.append("")
 
     essentials = ["open-government-portal", "statcan-wds", "geo-ca", "msc-geomet-ogc-api", "bank-of-canada-valet", "census-2021-boundary-files"]
@@ -381,6 +384,16 @@ def build_coverage(cat, cov):
         for t in top["datasets"]:
             st = f"listed as `{t['entry']}`" if t["entry"] else (f"excluded: {t['excluded']}" if t["excluded"] else "**missing**")
             L.append(f"| {t['rank']} | [{esc(t['title'])}](https://open.canada.ca/data/en/dataset/{t['id']}) | {t['downloads']:,} | {esc(st)} |")
+    geo = cov.get("geo_top_popular")
+    if geo:
+        L += ["", "## Most viewed on GEO.ca", "",
+              "Source: the [GEO.ca](https://geo.ca/) search API (`geocore.api.geo.ca`), sorted by its own popularity score. "
+              "GEO.ca indexes the federal, provincial and territorial records of the Canadian Geospatial Data Infrastructure. "
+              f"**{geo['covered']} listed, {geo['excluded']} excluded with a reason, {geo['missing']} missing.**", "",
+              "| Rank | Record | Publisher | Status |", "|---|---|---|---|"]
+        for t in geo["datasets"]:
+            st = f"listed as `{t['entry']}`" if t["entry"] else (f"excluded: {t['excluded']}" if t["excluded"] else "**missing**")
+            L.append(f"| {t['rank']} | [{esc(t['title'])}](https://app.geo.ca/en-ca/map-browser/record/{t['id']}) | {esc(t['publisher'])} | {esc(st)} |")
     return "\n".join(L) + "\n"
 
 

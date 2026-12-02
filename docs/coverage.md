@@ -6,7 +6,8 @@ Measured 2026-12-01 by `scripts/harvest.py` against the portals' own catalogue A
 
 | Portal | Where | Platform | Datasets (API count) | Publishers | Featured here | Query |
 |---|---|---|---|---|---|---|
-| Open Government Portal (open.canada.ca) | Canada | ckan | 48379 | 133 | 109 |  |
+| GEO.ca (Canadian Geospatial Data Infrastructure) | Canada | geocore | 103441 | – | 57 |  |
+| Open Government Portal (open.canada.ca) | Canada | ckan | 48379 | 133 | 158 |  |
 | BC Data Catalogue | British Columbia | ckan | 3373 | 164 | 9 |  |
 | Alberta Open Government Portal | Alberta | ckan | 3021 | 51 | 5 | `type:opendata` |
 | Données Québec | Quebec | ckan | 1621 | 121 | 10 |  |
@@ -19,7 +20,7 @@ Measured 2026-12-01 by `scripts/harvest.py` against the portals' own catalogue A
 | GNWT Open Data Portal | Northwest Territories | ckan | 341 | 10 | 0 |  |
 | Open Ottawa | Ontario | arcgis-hub | 302 | 1 | 0 |  |
 | Halifax Open Data | Nova Scotia | arcgis-hub | 248 | 2 | 0 |  |
-| Ontario GeoHub (Land Information Ontario) | Ontario | arcgis-hub | 246 | 19 | 0 |  |
+| Ontario GeoHub (Land Information Ontario) | Ontario | arcgis-hub | 246 | 16 | 0 |  |
 | Mississauga Open Data | Ontario | arcgis-hub | 241 | 1 | 0 |  |
 | Winnipeg Open Data | Manitoba | socrata | 237 | – | 6 |  |
 | Saint John Open Data | New Brunswick | arcgis-hub | 231 | 1 | 0 |  |
@@ -46,24 +47,24 @@ Publishers ranked by record count on open.canada.ca, and how many entries here c
 
 | Publisher | Records on open.canada.ca | Entries here |
 |---|---|---|
-| Statistics Canada | 10,273 | 24 |
-| Natural Resources Canada | 10,257 | 18 |
+| Statistics Canada | 10,273 | 25 |
+| Natural Resources Canada | 10,257 | 45 |
 | Health Canada | 2,987 | 6 |
 | Government of Yukon | 2,965 | 3 |
-| Government of Alberta | 2,901 | 3 |
+| Government of Alberta | 2,901 | 4 |
 | Global Affairs Canada | 2,316 | 0 |
-| Government of British Columbia | 1,685 | 5 |
-| Government and Municipalities of Québec | 1,529 | 0 |
-| Environment and Climate Change Canada | 1,224 | 11 |
-| Government of Ontario | 993 | 2 |
-| Fisheries and Oceans Canada | 938 | 6 |
+| Government of British Columbia | 1,685 | 6 |
+| Government and Municipalities of Québec | 1,529 | 2 |
+| Environment and Climate Change Canada | 1,224 | 14 |
+| Government of Ontario | 993 | 4 |
+| Fisheries and Oceans Canada | 938 | 8 |
 | Public Health Agency of Canada | 761 | 1 |
-| Government of Nova Scotia | 751 | 10 |
+| Government of Nova Scotia | 751 | 11 |
 | Parks Canada | 599 | 0 |
 | Department of Justice Canada | 551 | 2 |
 | Transportation Safety Board of Canada | 451 | 1 |
 | Government of Saskatchewan | 413 | 2 |
-| Agriculture and Agri-Food Canada | 401 | 1 |
+| Agriculture and Agri-Food Canada | 401 | 5 |
 | Office of the Auditor General of Canada | 382 | 0 |
 | Canada Revenue Agency | 349 | 2 |
 | Communications Security Establishment Canada | 341 | 0 |
@@ -73,13 +74,13 @@ Publishers ranked by record count on open.canada.ca, and how many entries here c
 | Employment and Social Development Canada | 269 | 9 |
 | Government of Manitoba | 264 | 2 |
 | Public Services and Procurement Canada | 242 | 1 |
-| Government of New Brunswick | 234 | 4 |
-| Canadian Nuclear Safety Commission | 204 | 0 |
+| Government of New Brunswick | 234 | 6 |
+| Canadian Nuclear Safety Commission | 204 | 1 |
 | National Defence | 176 | 1 |
 
 ## Most downloaded federal datasets
 
-Source: the portal's own [Open Government Analytics](https://open.canada.ca/data/en/dataset/2916fad5-ebcc-4c86-b0f3-4f619b29f412) (top 100 per month), summed over 2025-12 to 2026-11. **77 listed, 23 excluded with a reason, 0 missing.** Exclusions live in `data/curation/exclusions.yaml`.
+Source: the portal's own [Open Government Analytics](https://open.canada.ca/data/en/dataset/2916fad5-ebcc-4c86-b0f3-4f619b29f412) (top 100 per month), summed over 2025-12 to 2026-11. **78 listed, 22 excluded with a reason, 0 missing.** Exclusions live in `data/curation/exclusions.yaml`.
 
 | Rank | Dataset | Downloads (12 mo) | Status |
 |---|---|---|---|
@@ -170,7 +171,7 @@ Source: the portal's own [Open Government Analytics](https://open.canada.ca/data
 | 85 | [Annual Crop Inventory](https://open.canada.ca/data/en/dataset/ba2645d5-4458-414d-b196-6303ac06c1c9) | 858 | listed as `ogp-annual-crop-inventory` |
 | 86 | [ISED AI Engagement task force reports](https://open.canada.ca/data/en/dataset/df68c04c-c156-44b1-8cf7-cdf532a2ce9b) | 826 | excluded: Consultation reports (publications), not a dataset |
 | 87 | [Temporary Foreign Worker Program Labour Market Impact Assessment Statistics 2018-2025](https://open.canada.ca/data/en/dataset/76defa14-473e-41e2-abfa-60021c4d934b) | 775 | listed as `ogp-lmia-statistics` |
-| 88 | [High Resolution Digital Elevation Model Mosaic (HRDEM Mosaic) - CanElevation Series](https://open.canada.ca/data/en/dataset/0fe65119-e96e-4a57-8bfe-9d9245fba06b) | 772 | excluded: Mosaic product of HRDEM (ogp-hrdem) |
+| 88 | [High Resolution Digital Elevation Model Mosaic (HRDEM Mosaic) - CanElevation Series](https://open.canada.ca/data/en/dataset/0fe65119-e96e-4a57-8bfe-9d9245fba06b) | 772 | listed as `ogp-hrdem-mosaic` |
 | 89 | [LiDAR Point Clouds - CanElevation Series](https://open.canada.ca/data/en/dataset/7069387e-9986-4297-9f55-0288e9676947) | 754 | listed as `ogp-lidar-point-clouds` |
 | 90 | [Pest Management Regulatory Agency (PMRA) List of Formulants](https://open.canada.ca/data/en/dataset/ededff77-a021-48d6-89a5-cdbcd75fb4ff) | 725 | listed as `ogp-pmra-formulants` |
 | 91 | [SSHRC’s Expenditures File](https://open.canada.ca/data/en/dataset/b4e2b302-9bc6-4b33-b880-6496f8cef0f1) | 693 | listed as `ogp-sshrc-expenditures` |
@@ -183,3 +184,110 @@ Source: the portal's own [Open Government Analytics](https://open.canada.ca/data
 | 98 | [Mapping of Goods and Services Identification Number to United Nations Standard Products and Services Code](https://open.canada.ca/data/en/dataset/588eab5b-7b16-4a26-b996-23b955965ffa) | 545 | excluded: Crosswalk companion to GSIN (ogp-gsin) |
 | 99 | [Trust companies](https://open.canada.ca/data/en/dataset/203bb08d-fdff-46f6-93ec-00e5d1d76a81) | 537 | excluded: Subset of OSFI 'Who we regulate' (ogp-osfi-regulated) |
 | 100 | [Revenues from domestic sales of environmental and clean technology goods and services, by type of good and service, Canada and regions](https://open.canada.ca/data/en/dataset/fc78a825-3386-487a-8d9a-984bf17a4dba) | 529 | excluded: Single Statistics Canada table; every table is reachable through statcan-wds |
+
+## Most viewed on GEO.ca
+
+Source: the [GEO.ca](https://geo.ca/) search API (`geocore.api.geo.ca`), sorted by its own popularity score. GEO.ca indexes the federal, provincial and territorial records of the Canadian Geospatial Data Infrastructure. **58 listed, 42 excluded with a reason, 0 missing.**
+
+| Rank | Record | Publisher | Status |
+|---|---|---|---|
+| 1 | [Principal Mineral Areas, Producing Mines, and Oil and Gas Fields (900A)](https://app.geo.ca/en-ca/map-browser/record/000183ed-8864-42f0-ae43-c4313a860720) | Government of Canada | listed as `ogp-mineral-areas-900a` |
+| 2 | [Collection - Sentinel-1](https://app.geo.ca/en-ca/map-browser/record/eodms-sentinel-1) | Government of Canada | listed as `eodms` |
+| 3 | [Collection - RADARSAT Constellation Mission, CEOS-ARD](https://app.geo.ca/en-ca/map-browser/record/eodms-rcm-ard) | Government of Canada | listed as `eodms` |
+| 4 | [High Resolution Digital Elevation Model Mosaic (HRDEM Mosaic) - CanElevation Series](https://app.geo.ca/en-ca/map-browser/record/0fe65119-e96e-4a57-8bfe-9d9245fba06b) | Government of Canada | listed as `ogp-hrdem-mosaic` |
+| 5 | [Automatically Extracted Buildings](https://app.geo.ca/en-ca/map-browser/record/7a5cda52-c7df-427f-9ced-26f19a8a64d6) | Government of Canada | listed as `ogp-automated-buildings` |
+| 6 | [Record - S1A-EW-GRDM-1SDH-20240523T063959-20240523T064104-053995-069068-596B-Sentinel-1](https://app.geo.ca/en-ca/map-browser/record/eodms-sentinel-1-885aa4c3-a4cc-46de-9da3-f8277ce77612) | Government of Canada | excluded: Single Sentinel-1 scene; the collection is listed as eodms |
+| 7 | [National Hydro Network - NHN - GeoBase Series](https://app.geo.ca/en-ca/map-browser/record/a4b190fe-e090-4e6d-881e-b87956c07977) | Government of Canada | listed as `ogp-national-hydro-network` |
+| 8 | [Floods in Canada - Cartographic Product Collection](https://app.geo.ca/en-ca/map-browser/record/08b810c2-7c81-40f1-adb1-c32c8a2c9f50) | Government of Canada | listed as `ogp-floods-collection` |
+| 9 | [Canadian Digital Elevation Model, 1945-2011](https://app.geo.ca/en-ca/map-browser/record/7f245e4d-76c2-4caa-951a-45d1d2051333) | Government of Canada | excluded: Superseded by the Medium Resolution DEM (ogp-mrdem) |
+| 10 | [Temporal Series of the National Air Photo Library (NAPL) - Regina, Saskatchewan (1947-1967)](https://app.geo.ca/en-ca/map-browser/record/03ccfb5c-a06e-43e3-80fd-09d4f8f69703) | Government of Canada | excluded: One city of the NAPL temporal series (ogp-napl-temporal-series) |
+| 11 | [Land Surface Evapotranspiration for Canada's Landmass](https://app.geo.ca/en-ca/map-browser/record/0005301b-624e-4000-8dad-a1a1ac6b46c2) | Government of Canada | listed as `ogp-evapotranspiration` |
+| 12 | [High Resolution Digital Elevation Model (HRDEM) - CanElevation Series](https://app.geo.ca/en-ca/map-browser/record/957782bf-847c-4644-a757-e383c0057995) | Government of Canada | listed as `ogp-hrdem` |
+| 13 | [Historical Flood Events (HFE)](https://app.geo.ca/en-ca/map-browser/record/fe83a604-aa5a-4e46-903c-685f8b0cc33c) | Government of Canada | listed as `ogp-historical-flood-events` |
+| 14 | [Land Cover of Canada - Cartographic Product Collection](https://app.geo.ca/en-ca/map-browser/record/11990a35-912e-4002-b197-d57dd88836d7) | Government of Canada | excluded: Map-product collection of the land-cover series (ogp-land-cover-2020) |
+| 15 | [Canadian Protected and Conserved Areas Database (CPCAD)](https://app.geo.ca/en-ca/map-browser/record/6c343726-1e92-451a-876a-76e17d398a1c) | Government of Canada | listed as `ogp-cpcad` |
+| 16 | [Territories for which a ministerial decree has been published in order to exempt them from the application of the ZIS](https://app.geo.ca/en-ca/map-browser/record/0206674f-c06b-4664-b36f-414a0cbb224f) | Government and Municipalities of Québec | excluded: Legal decree layer that complements qc-flood-zones |
+| 17 | [The Canadian Radiological Monitoring Network – Airborne Radioactivity](https://app.geo.ca/en-ca/map-browser/record/21b821cf-0f1c-40ee-8925-eab12d357668) | Government of Canada | listed as `ogp-radiological-monitoring` |
+| 18 | [Temporal Series of the National Air Photo Library (NAPL) - Ottawa River, Ontario/Quebec (1950-2001)](https://app.geo.ca/en-ca/map-browser/record/f129611d-7ca1-418b-8390-ebac5adf958e) | Government of Canada | excluded: One area of the NAPL temporal series (ogp-napl-temporal-series) |
+| 19 | [National Road Network - NRN - GeoBase Series](https://app.geo.ca/en-ca/map-browser/record/3d282116-e556-400c-9306-ca1a3cada77f) | Government of Canada | listed as `ogp-national-road-network` |
+| 20 | [Federal Electoral Districts - Canada 2019](https://app.geo.ca/en-ca/map-browser/record/5931f6f0-0008-4b0c-94d7-a1ff596182c5) | Government of Canada | excluded: Boundaries of the 2013 representation order, replaced for elections from 2025 |
+| 21 | [Orthoimages of Canada, 1999-2003](https://app.geo.ca/en-ca/map-browser/record/560351c7-061f-442f-9539-e38bb453ccbf) | Government of Canada | excluded: Earlier edition of the orthoimage series (ogp-orthoimages-2005-2010) |
+| 22 | [Maps of reporting facilities – criteria air contaminants](https://app.geo.ca/en-ca/map-browser/record/274ede77-27b9-46b8-96c8-4d7d4a706f08) | Government of Canada | excluded: Map rendering of NPRI data (ogp-npri-releases) |
+| 23 | [Extreme Weather Indices: Precipitation](https://app.geo.ca/en-ca/map-browser/record/0a2e22a2-a7a1-47d4-9249-3eaafe1c815b) | Government of Canada | listed as `ogp-extreme-weather-indices` |
+| 24 | [Canada's National Earthquake Scenario Catalogue](https://app.geo.ca/en-ca/map-browser/record/085024ac-5a48-427a-a2ea-d62af73f2142) | Government of Canada | listed as `ogp-earthquake-scenarios` |
+| 25 | [Administrative Boundaries in Canada - CanVec Series - Administrative Features](https://app.geo.ca/en-ca/map-browser/record/306e5004-534b-4110-9feb-58e3a5c3fd97) | Government of Canada | excluded: One theme of CanVec (ogp-canvec) |
+| 26 | [Inuit Communities Location](https://app.geo.ca/en-ca/map-browser/record/2bcf34b5-4e9a-431b-9e43-1eace6c873bd) | Government of Canada | listed as `ogp-inuit-communities` |
+| 27 | [2015 Land Cover of Canada](https://app.geo.ca/en-ca/map-browser/record/4e615eae-b90c-420b-adee-2ca35896caf6) | Government of Canada | excluded: Earlier edition of the land-cover series (ogp-land-cover-2020) |
+| 28 | [Stories from the land: Indigenous Place Names in Canada](https://app.geo.ca/en-ca/map-browser/record/0a309f2c-4f11-4ddb-bce1-e7ba6f8c20cf) | Government of Canada | listed as `ogp-indigenous-place-names` |
+| 29 | [Groundwater Composition, Groundwater Geoscience Program](https://app.geo.ca/en-ca/map-browser/record/04887d9f-5612-0038-e444-787b5ae0da13) | Government of Canada | listed as `ogp-groundwater-composition` |
+| 30 | [Natural Resource (NR) Areas](https://app.geo.ca/en-ca/map-browser/record/c1861ba4-abb8-4947-b3e5-7f7c4d7257d5) | Government of British Columbia | excluded: BC administrative region boundaries |
+| 31 | [Canada Wide Vegetation Maps from Medium Resolution Satellite Imagery - Collection](https://app.geo.ca/en-ca/map-browser/record/033ac0b8-653c-43b2-a843-171fa1c9ace4) | Government of Canada | listed as `ogp-vegetation-maps` |
+| 32 | [Polling Division Boundaries - Canada 2021](https://app.geo.ca/en-ca/map-browser/record/0ed37cd6-d831-4183-bf43-b05e29570298) | Government of Canada | excluded: Polling divisions of the 2013 representation order, replaced for elections from 2025 |
+| 33 | [GeoSuite](https://app.geo.ca/en-ca/map-browser/record/010079a8-b93c-4616-984e-c84b7f1c8ae1) | Government of Canada | listed as `ogp-geosuite` |
+| 34 | [Temporal Series of the National Air Photo Library (NAPL) - Markham, Ontario (1960-1974)](https://app.geo.ca/en-ca/map-browser/record/230f1f6d-353e-4d02-800b-368f4c48dc86) | Government of Canada | excluded: One city of the NAPL temporal series (ogp-napl-temporal-series) |
+| 35 | [MODIS 10-daily composite surface albedo time series of Canada - Revision 0](https://app.geo.ca/en-ca/map-browser/record/02fd8f1b-d5d5-6073-e107-28c038ddcc9c) | Government of Canada | listed as `ogp-modis-albedo` |
+| 36 | [Ministry of Natural Resources Region](https://app.geo.ca/en-ca/map-browser/record/01612b53-98a2-4c30-bba5-be74adfc0611) | Government of Ontario | excluded: Ontario ministry administrative regions |
+| 37 | [Flood zones](https://app.geo.ca/en-ca/map-browser/record/12c51ab4-e22a-4abd-bf90-eaeb274a98c9) | Government and Municipalities of Québec | listed as `qc-flood-zones` |
+| 38 | [Aboriginal Lands of Canada Legislative Boundaries](https://app.geo.ca/en-ca/map-browser/record/522b07b9-78e2-4819-b736-ad9208eb1067) | Government of Canada | listed as `ogp-aboriginal-lands` |
+| 39 | [Hydrogeological Units, Groundwater Geoscience Program](https://app.geo.ca/en-ca/map-browser/record/34c0dbf2-9595-84f3-679c-7d2d7c90ecfe) | Government of Canada | listed as `ogp-hydrogeological-units` |
+| 40 | [High resolution forest change for Canada  (Change Year) 1985-2011](https://app.geo.ca/en-ca/map-browser/record/5a316fdc-3237-4ace-831e-67b4ca26a248) | Government of Canada | listed as `ogp-forest-change` |
+| 41 | [Licensed Lenders in Nova Scotia](https://app.geo.ca/en-ca/map-browser/record/000a51f1-3781-a262-35f2-ff83df4898d9) | Government of Nova Scotia | listed as `ns-licensed-lenders` |
+| 42 | [Wetlands](https://app.geo.ca/en-ca/map-browser/record/006771a7-cbe0-f0fc-5aa3-4af1e8d11306) | Government of New Brunswick | listed as `nb-wetlands` |
+| 43 | [Critical minerals advanced projects, mines and processing facilities in Canada](https://app.geo.ca/en-ca/map-browser/record/22b2db8a-dc12-47f2-9737-99d3da921751) | Government of Canada | listed as `ogp-critical-minerals` |
+| 44 | [Extreme Flow Statistics](https://app.geo.ca/en-ca/map-browser/record/126ba69b-f646-4f3b-8c2d-6984f2af82d7) | Government of Ontario | listed as `on-extreme-flow-statistics` |
+| 45 | [National Railway Network - NRWN - GeoBase Series](https://app.geo.ca/en-ca/map-browser/record/ac26807e-a1e8-49fa-87bf-451175a859b8) | Government of Canada | listed as `ogp-national-railway-network` |
+| 46 | [Airports](https://app.geo.ca/en-ca/map-browser/record/3a1eb6ef-6054-4f9d-b1f6-c30322cd7abf) | Government of Canada | listed as `ogp-airports` |
+| 47 | [Acquisition plans of the RADARSAT Constellation Mission](https://app.geo.ca/en-ca/map-browser/record/d2a5bf2b-064c-4baf-b69e-0986ae6922cf) | Government of Canada | excluded: Operational acquisition schedule; the imagery is in eodms |
+| 48 | [The Canadian Radiological Monitoring Network – Tritium in Drinking Water](https://app.geo.ca/en-ca/map-browser/record/0f45b62a-b4f6-4eaa-ad84-2fca80108d0b) | Government of Canada | excluded: Sibling series of the radiological network (ogp-radiological-monitoring) |
+| 49 | [Hydrology: Hydrometric Watershed Boundaries (Historical)](https://app.geo.ca/en-ca/map-browser/record/02c0e328-e871-4d05-a672-8faf99ebfc11) | Government of British Columbia | excluded: Historical BC watershed boundaries, no longer maintained |
+| 50 | [Mineral Occurrence](https://app.geo.ca/en-ca/map-browser/record/058b74e9-de96-77c5-f196-e679a3d7ea38) | Government of New Brunswick | listed as `nb-mineral-occurrence` |
+| 51 | [GeoSearch](https://app.geo.ca/en-ca/map-browser/record/0074d598-1866-4d84-8ee3-037211103939) | Government of Canada | excluded: Interactive viewer; the boundaries are in census-2021-boundary-files |
+| 52 | [Alberta near real-time groundwater level monitoring network](https://app.geo.ca/en-ca/map-browser/record/13324e83-3c64-4ea1-8311-387f353cda9d) | Government of Canada | excluded: Regional monitoring feed for Alberta wells only |
+| 53 | [Canadian Weather Energy and Engineering Datasets (CWEEDS)](https://app.geo.ca/en-ca/map-browser/record/005494f2-1848-48d5-abe4-a76a7846f035) | Government of Canada | listed as `ogp-cweeds` |
+| 54 | [Extreme Weather Indices: Heat](https://app.geo.ca/en-ca/map-browser/record/13143a81-0313-4152-94d7-7f60dd15fbc8) | Government of Canada | excluded: Sibling index of ogp-extreme-weather-indices |
+| 55 | [Canadian Breeding Bird Census Plots](https://app.geo.ca/en-ca/map-browser/record/0a2dfadd-57eb-4d64-a56d-ff53c431aaaa) | Government of Canada | listed as `ogp-breeding-bird-census` |
+| 56 | [High-resolution wetland year count for Canada (1984-2016)](https://app.geo.ca/en-ca/map-browser/record/02c992bb-9692-4bff-9517-7a92b09676c7) | Government of Canada | listed as `ogp-wetland-year-count` |
+| 57 | [Important Areas for Geography in Strait of Georgia Ecoregion](https://app.geo.ca/en-ca/map-browser/record/012fae15-282b-44c9-ad82-0978efea211c) | Government of Canada | excluded: Regional DFO ecological layer (Strait of Georgia) |
+| 58 | [100 Class - Canadian Ecological Domain Classification from Satellite Data](https://app.geo.ca/en-ca/map-browser/record/01e01816-9f08-49eb-a5ac-7480195d90d4) | Government of Canada | listed as `ogp-ecological-domains` |
+| 59 | [Areas of High Quality Natural Cover in the Lake Simcoe Watershed](https://app.geo.ca/en-ca/map-browser/record/0040d6dc-fd3f-487d-8929-a15be341046f) | Government of Ontario | excluded: Local layer for the Lake Simcoe watershed |
+| 60 | [Indexes of the National Topographic System of Canada](https://app.geo.ca/en-ca/map-browser/record/055919c2-101e-4329-bfd7-1d0c333c0e62) | Government of Canada | listed as `ogp-nts-indexes` |
+| 61 | [Electronic Navigational Chart (ENC) Maritime Chart Service DFO](https://app.geo.ca/en-ca/map-browser/record/12b769c8-48b8-4562-80fb-4a2e5ee9b45b) | Government of Canada | listed as `ogp-enc-chart-service` |
+| 62 | [Climate Moisture Index for Canada - Long-term (2071-2100) under RCP 2.6](https://app.geo.ca/en-ca/map-browser/record/01f88afc-5002-4dee-9ed9-fd26e32bd643) | Government of Canada | listed as `ogp-climate-moisture-index` |
+| 63 | [Biomass Inventory Mapping and Analysis – Business Data](https://app.geo.ca/en-ca/map-browser/record/1a759d95-3008-4078-87af-5bb1bdf657b3) | Government of Canada | listed as `ogp-bimat-businesses` |
+| 64 | [Canada Mosaic - RADARSAT-2](https://app.geo.ca/en-ca/map-browser/record/65720669-2903-418b-a149-199bba914aad) | Government of Canada | listed as `ogp-radarsat2-mosaic` |
+| 65 | [Heat wave days for warm season crops (>35°C)](https://app.geo.ca/en-ca/map-browser/record/00d88e2a-915c-4253-b023-81da34127219) | Government of Canada | excluded: Sibling agroclimate index of ogp-extreme-weather-indices |
+| 66 | [The Canadian Radiological Monitoring Network – Strontium-90 in Milk](https://app.geo.ca/en-ca/map-browser/record/12acd145-626a-49eb-b850-0a59c9bc7506) | Government of Canada | excluded: Sibling series of the radiological network (ogp-radiological-monitoring) |
+| 67 | [Annual Crop Inventory 2021](https://app.geo.ca/en-ca/map-browser/record/199e4ab6-832b-4434-ac39-e4887d7cc4e5) | Government of Canada | excluded: Single year of the Annual Crop Inventory (ogp-annual-crop-inventory) |
+| 68 | [Built-Up Area](https://app.geo.ca/en-ca/map-browser/record/289a0f56-b04d-4742-b1b7-353270e837c0) | Government of Ontario | listed as `on-built-up-area` |
+| 69 | [First Nations Location](https://app.geo.ca/en-ca/map-browser/record/b6567c5c-8339-4055-99fa-63f92114d9e4) | Government of Canada | listed as `ogp-first-nations-location` |
+| 70 | [Surficial geology index map](https://app.geo.ca/en-ca/map-browser/record/cebc283f-bae1-4eae-a91f-a26480cd4e4a) | Government of Canada | listed as `ogp-surficial-geology-index` |
+| 71 | [Mines, Energy and Communication Networks in Canada - CanVec Series - Resources Management Features](https://app.geo.ca/en-ca/map-browser/record/92dbea79-f644-4a62-b25e-8eb993ca0264) | Government of Canada | excluded: One theme of CanVec (ogp-canvec) |
+| 72 | [Remote Communities Energy Database](https://app.geo.ca/en-ca/map-browser/record/0e76433c-7aeb-46dc-a019-11db10ee28dd) | Government of Canada | listed as `ogp-remote-communities-energy` |
+| 73 | [Maps of reporting facilities – facility location](https://app.geo.ca/en-ca/map-browser/record/3b7dd693-52dc-4e55-828f-37c8172f009b) | Government of Canada | excluded: Map rendering of NPRI data (ogp-npri-releases) |
+| 74 | [Great Lakes Fish Biodiversity Database](https://app.geo.ca/en-ca/map-browser/record/02bf1fca-2fda-11e9-a466-1860247f53e3) | Government of Canada | listed as `ogp-great-lakes-fish` |
+| 75 | [LiDAR Point Clouds - CanElevation Series](https://app.geo.ca/en-ca/map-browser/record/7069387e-9986-4297-9f55-0288e9676947) | Government of Canada | listed as `ogp-lidar-point-clouds` |
+| 76 | [Dams](https://app.geo.ca/en-ca/map-browser/record/9690384f-9488-4643-90cb-de6bc956b965) | Government of Canada | excluded: Parks Canada asset inventory layer |
+| 77 | [Docks](https://app.geo.ca/en-ca/map-browser/record/4c285144-b303-4791-8d24-94d2586b6623) | Government of Canada | excluded: Parks Canada asset inventory layer |
+| 78 | [FADM - Designated Areas](https://app.geo.ca/en-ca/map-browser/record/01779d10-7a9a-4d9c-8b5c-80acc30dda81) | Government of British Columbia | excluded: BC forestry administrative designations |
+| 79 | [Spatial Density of Oilseeds in Canada](https://app.geo.ca/en-ca/map-browser/record/58ff6334-4d0a-4459-ac29-f1c39abe3a6c) | Government of Canada | excluded: Derived from the Annual Crop Inventory (ogp-annual-crop-inventory) |
+| 80 | [Maps of reporting facilities – virtual globe format](https://app.geo.ca/en-ca/map-browser/record/004f6b03-ac84-4c7c-90cb-35949e6260bc) | Government of Canada | excluded: Map rendering of NPRI data (ogp-npri-releases) |
+| 81 | [Indices of deprivation](https://app.geo.ca/en-ca/map-browser/record/004de02c-19f1-4da0-9af8-33f893e41972) | Government and Municipalities of Québec | listed as `qc-deprivation-indices` |
+| 82 | [Alberta Ground Cover Classification Mosaic](https://app.geo.ca/en-ca/map-browser/record/16b91c76-2c11-4232-a913-c1b20232132a) | Government of Alberta | listed as `ab-ground-cover-mosaic` |
+| 83 | [Transport Networks in Canada - CanVec Series - Transport Features](https://app.geo.ca/en-ca/map-browser/record/2dac78ba-8543-48a6-8f07-faeef56f9895) | Government of Canada | excluded: One theme of CanVec (ogp-canvec) |
+| 84 | [Canadian Geographical Names - CGN](https://app.geo.ca/en-ca/map-browser/record/e27c6eba-3c5d-4051-9db2-082dc6411c2c) | Government of Canada | listed as `ogp-geographical-names` |
+| 85 | [Digital Elevation Model of Canada - Canada3D, 2001](https://app.geo.ca/en-ca/map-browser/record/042f4628-94b2-40ac-9bc1-ca3ac2a27d82) | Government of Canada | excluded: 2001 elevation model superseded by the Medium Resolution DEM (ogp-mrdem) |
+| 86 | [Grain Elevators in Canada](https://app.geo.ca/en-ca/map-browser/record/05870f11-a52a-4bf4-bc15-910fd0b8a1a3) | Government of Canada | listed as `ogp-grain-elevators` |
+| 87 | [Orthoimages of Canada, 2005-2010](https://app.geo.ca/en-ca/map-browser/record/d799c202-603d-4e5c-b1eb-d058803f80f9) | Government of Canada | listed as `ogp-orthoimages-2005-2010` |
+| 88 | [Floating Structures in the Pacific Northwest](https://app.geo.ca/en-ca/map-browser/record/049770ef-6cb3-44ee-afc8-5d77d6200a12) | Government of Canada | excluded: Regional DFO inventory layer (Pacific Northwest) |
+| 89 | [Land Cover for Agricultural Regions of Canada, circa 2000](https://app.geo.ca/en-ca/map-browser/record/16d2f828-96bb-468d-9b7d-1307c81e17b8) | Government of Canada | excluded: circa-2000 land cover, superseded by ogp-annual-crop-inventory and ogp-land-cover-2020 |
+| 90 | [Temporal Series of the National Air Photo Library (NAPL) - Salish region, British Columbia (1950-1982)](https://app.geo.ca/en-ca/map-browser/record/f498bb69-3982-4b62-94db-4c0e0065bc17) | Government of Canada | excluded: One area of the NAPL temporal series (ogp-napl-temporal-series) |
+| 91 | [Vegetation Zones of Canada: a Biogeoclimatic Perspective](https://app.geo.ca/en-ca/map-browser/record/22b0166b-9db3-46b7-9baf-6584a3acc7b1) | Government of Canada | listed as `ogp-vegetation-zones` |
+| 92 | [Collection of Temporal Series of the National Air Photo Library (NAPL)](https://app.geo.ca/en-ca/map-browser/record/114417c3-41a4-4cf7-8acd-2eb9d16c97f3) | Government of Canada | listed as `ogp-napl-temporal-series` |
+| 93 | [Prairie Agricultural Landscapes](https://app.geo.ca/en-ca/map-browser/record/0b2303be-ef05-49a8-8082-44a3eabcfa57) | Government of Canada | listed as `ogp-prairie-ag-landscapes` |
+| 94 | [Maps of reporting facilities – total releases to air (non-CAC)](https://app.geo.ca/en-ca/map-browser/record/22abff18-6f9d-4926-b7de-3a80c178bf95) | Government of Canada | excluded: Map rendering of NPRI data (ogp-npri-releases) |
+| 95 | [Priority Places for Species at Risk (Terrestrial)](https://app.geo.ca/en-ca/map-browser/record/91269ac2-edb8-48a8-8a58-16f6db46920b) | Government of Canada | listed as `ogp-priority-places-sar` |
+| 96 | [Diversity, Richness, and Biomass Hotspots](https://app.geo.ca/en-ca/map-browser/record/1030ed22-2fa3-42f5-b26f-b27a7b167159) | Government of Canada | excluded: Regional DFO marine ecology layer |
+| 97 | [Crop Stress Index](https://app.geo.ca/en-ca/map-browser/record/07fc840d-69de-4d23-af0d-51d6df042d8a) | Government of Canada | excluded: Sibling agroclimate index of ogp-extreme-weather-indices |
+| 98 | [BC Environmental Monitoring Locations](https://app.geo.ca/en-ca/map-browser/record/634ee4e0-c8f7-4971-b4de-12901b0b4be6) | Government of British Columbia | listed as `bc-env-monitoring-locations` |
+| 99 | [Forest Inventory Zones](https://app.geo.ca/en-ca/map-browser/record/67e95c68-c1ef-4363-b351-0dfead151122) | Government of British Columbia | excluded: BC forest inventory administrative zones |
+| 100 | [Radionuclide Releases - Nuclear Processing Facilities / Direct Discharge](https://app.geo.ca/en-ca/map-browser/record/0c25772d-da22-4ac1-b130-c1d97b935f6f) | Government of Canada | listed as `ogp-radionuclide-releases` |

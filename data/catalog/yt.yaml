@@ -21,8 +21,7 @@
     date: '2026-12-01'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: yt-511
   name: 511 Yukon developer API
   description: Live road conditions, events and cameras on Yukon highways.
@@ -67,8 +66,7 @@
     date: '2026-12-01'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: yt-geoyukon
   name: GeoYukon
   description: 'Yukon spatial data viewer with downloadable layers: land, mining claims, environment and infrastructure.'

@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-01",
  "links_checked": "2026-12-01",
- "count": 321,
+ "count": 371,
  "subjects": {
   "arts_music_literature": {
    "code": "arts_music_literature",
@@ -368,9 +368,21 @@
     "platform": "ckan",
     "api": "https://open.canada.ca/data/api/action",
     "filter": "",
-    "featured": 109,
+    "featured": 158,
     "datasets": 48379,
     "publishers": 133
+   },
+   {
+    "id": "geo-ca",
+    "name": "GEO.ca (Canadian Geospatial Data Infrastructure)",
+    "region": "CA",
+    "level": "federal",
+    "platform": "geocore",
+    "api": "https://geocore.api.geo.ca/geo",
+    "filter": "",
+    "featured": 57,
+    "datasets": 103441,
+    "publishers": null
    },
    {
     "id": "winnipeg-open-data",
@@ -538,7 +550,7 @@
     "filter": "",
     "featured": 0,
     "datasets": 246,
-    "publishers": 19
+    "publishers": 16
    },
    {
     "id": "montreal-open-data",
@@ -599,12 +611,12 @@
    {
     "org": "Statistics Canada",
     "records": 10273,
-    "catalog_entries": 24
+    "catalog_entries": 25
    },
    {
     "org": "Natural Resources Canada",
     "records": 10257,
-    "catalog_entries": 18
+    "catalog_entries": 45
    },
    {
     "org": "Health Canada",
@@ -619,7 +631,7 @@
    {
     "org": "Government of Alberta",
     "records": 2901,
-    "catalog_entries": 3
+    "catalog_entries": 4
    },
    {
     "org": "Global Affairs Canada",
@@ -629,27 +641,27 @@
    {
     "org": "Government of British Columbia",
     "records": 1685,
-    "catalog_entries": 5
+    "catalog_entries": 6
    },
    {
     "org": "Government and Municipalities of Québec",
     "records": 1529,
-    "catalog_entries": 0
+    "catalog_entries": 2
    },
    {
     "org": "Environment and Climate Change Canada",
     "records": 1224,
-    "catalog_entries": 11
+    "catalog_entries": 14
    },
    {
     "org": "Government of Ontario",
     "records": 993,
-    "catalog_entries": 2
+    "catalog_entries": 4
    },
    {
     "org": "Fisheries and Oceans Canada",
     "records": 938,
-    "catalog_entries": 6
+    "catalog_entries": 8
    },
    {
     "org": "Public Health Agency of Canada",
@@ -659,7 +671,7 @@
    {
     "org": "Government of Nova Scotia",
     "records": 751,
-    "catalog_entries": 10
+    "catalog_entries": 11
    },
    {
     "org": "Parks Canada",
@@ -684,7 +696,7 @@
    {
     "org": "Agriculture and Agri-Food Canada",
     "records": 401,
-    "catalog_entries": 1
+    "catalog_entries": 5
    },
    {
     "org": "Office of the Auditor General of Canada",
@@ -734,12 +746,12 @@
    {
     "org": "Government of New Brunswick",
     "records": 234,
-    "catalog_entries": 4
+    "catalog_entries": 6
    },
    {
     "org": "Canadian Nuclear Safety Commission",
     "records": 204,
-    "catalog_entries": 0
+    "catalog_entries": 1
    },
    {
     "org": "National Defence",
@@ -764,7 +776,7 @@
    {
     "org": "Canadian Space Agency",
     "records": 134,
-    "catalog_entries": 1
+    "catalog_entries": 2
    },
    {
     "org": "Impact Assessment Agency of Canada",
@@ -1514,8 +1526,8 @@
      "id": "0fe65119-e96e-4a57-8bfe-9d9245fba06b",
      "title": "High Resolution Digital Elevation Model Mosaic (HRDEM Mosaic) - CanElevation Series",
      "downloads": 772,
-     "entry": null,
-     "excluded": "Mosaic product of HRDEM (ogp-hrdem)"
+     "entry": "ogp-hrdem-mosaic",
+     "excluded": null
     },
     {
      "rank": 89,
@@ -1615,12 +1627,960 @@
     }
    ],
    "covered_top50": 41,
-   "covered_top100": 77,
-   "excluded_top100": 23,
+   "covered_top100": 78,
+   "excluded_top100": 22,
    "missing_top100": 0
+  },
+  "geo_top_popular": {
+   "datasets": [
+    {
+     "rank": 1,
+     "id": "000183ed-8864-42f0-ae43-c4313a860720",
+     "title": "Principal Mineral Areas, Producing Mines, and Oil and Gas Fields (900A)",
+     "popularity": 2260806,
+     "publisher": "Government of Canada",
+     "entry": "ogp-mineral-areas-900a",
+     "excluded": null
+    },
+    {
+     "rank": 2,
+     "id": "eodms-sentinel-1",
+     "title": "Collection - Sentinel-1",
+     "popularity": 1500000,
+     "publisher": "Government of Canada",
+     "entry": "eodms",
+     "excluded": null
+    },
+    {
+     "rank": 3,
+     "id": "eodms-rcm-ard",
+     "title": "Collection - RADARSAT Constellation Mission, CEOS-ARD",
+     "popularity": 1500000,
+     "publisher": "Government of Canada",
+     "entry": "eodms",
+     "excluded": null
+    },
+    {
+     "rank": 4,
+     "id": "0fe65119-e96e-4a57-8bfe-9d9245fba06b",
+     "title": "High Resolution Digital Elevation Model Mosaic (HRDEM Mosaic) - CanElevation Series",
+     "popularity": 1190424,
+     "publisher": "Government of Canada",
+     "entry": "ogp-hrdem-mosaic",
+     "excluded": null
+    },
+    {
+     "rank": 5,
+     "id": "7a5cda52-c7df-427f-9ced-26f19a8a64d6",
+     "title": "Automatically Extracted Buildings",
+     "popularity": 1050589,
+     "publisher": "Government of Canada",
+     "entry": "ogp-automated-buildings",
+     "excluded": null
+    },
+    {
+     "rank": 6,
+     "id": "eodms-sentinel-1-885aa4c3-a4cc-46de-9da3-f8277ce77612",
+     "title": "Record - S1A-EW-GRDM-1SDH-20240523T063959-20240523T064104-053995-069068-596B-Sentinel-1",
+     "popularity": 1000000,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Single Sentinel-1 scene; the collection is listed as eodms"
+    },
+    {
+     "rank": 7,
+     "id": "a4b190fe-e090-4e6d-881e-b87956c07977",
+     "title": "National Hydro Network - NHN - GeoBase Series",
+     "popularity": 991223,
+     "publisher": "Government of Canada",
+     "entry": "ogp-national-hydro-network",
+     "excluded": null
+    },
+    {
+     "rank": 8,
+     "id": "08b810c2-7c81-40f1-adb1-c32c8a2c9f50",
+     "title": "Floods in Canada - Cartographic Product Collection",
+     "popularity": 721024,
+     "publisher": "Government of Canada",
+     "entry": "ogp-floods-collection",
+     "excluded": null
+    },
+    {
+     "rank": 9,
+     "id": "7f245e4d-76c2-4caa-951a-45d1d2051333",
+     "title": "Canadian Digital Elevation Model, 1945-2011",
+     "popularity": 700798,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Superseded by the Medium Resolution DEM (ogp-mrdem)"
+    },
+    {
+     "rank": 10,
+     "id": "03ccfb5c-a06e-43e3-80fd-09d4f8f69703",
+     "title": "Temporal Series of the National Air Photo Library (NAPL) - Regina, Saskatchewan (1947-1967)",
+     "popularity": 530162,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "One city of the NAPL temporal series (ogp-napl-temporal-series)"
+    },
+    {
+     "rank": 11,
+     "id": "0005301b-624e-4000-8dad-a1a1ac6b46c2",
+     "title": "Land Surface Evapotranspiration for Canada's Landmass",
+     "popularity": 360121,
+     "publisher": "Government of Canada",
+     "entry": "ogp-evapotranspiration",
+     "excluded": null
+    },
+    {
+     "rank": 12,
+     "id": "957782bf-847c-4644-a757-e383c0057995",
+     "title": "High Resolution Digital Elevation Model (HRDEM) - CanElevation Series",
+     "popularity": 341582,
+     "publisher": "Government of Canada",
+     "entry": "ogp-hrdem",
+     "excluded": null
+    },
+    {
+     "rank": 13,
+     "id": "fe83a604-aa5a-4e46-903c-685f8b0cc33c",
+     "title": "Historical Flood Events (HFE)",
+     "popularity": 300241,
+     "publisher": "Government of Canada",
+     "entry": "ogp-historical-flood-events",
+     "excluded": null
+    },
+    {
+     "rank": 14,
+     "id": "11990a35-912e-4002-b197-d57dd88836d7",
+     "title": "Land Cover of Canada - Cartographic Product Collection",
+     "popularity": 270959,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Map-product collection of the land-cover series (ogp-land-cover-2020)"
+    },
+    {
+     "rank": 15,
+     "id": "6c343726-1e92-451a-876a-76e17d398a1c",
+     "title": "Canadian Protected and Conserved Areas Database (CPCAD)",
+     "popularity": 260524,
+     "publisher": "Government of Canada",
+     "entry": "ogp-cpcad",
+     "excluded": null
+    },
+    {
+     "rank": 16,
+     "id": "0206674f-c06b-4664-b36f-414a0cbb224f",
+     "title": "Territories for which a ministerial decree has been published in order to exempt them from the application of the ZIS",
+     "popularity": 240054,
+     "publisher": "Government and Municipalities of Québec",
+     "entry": null,
+     "excluded": "Legal decree layer that complements qc-flood-zones"
+    },
+    {
+     "rank": 17,
+     "id": "21b821cf-0f1c-40ee-8925-eab12d357668",
+     "title": "The Canadian Radiological Monitoring Network – Airborne Radioactivity",
+     "popularity": 220355,
+     "publisher": "Government of Canada",
+     "entry": "ogp-radiological-monitoring",
+     "excluded": null
+    },
+    {
+     "rank": 18,
+     "id": "f129611d-7ca1-418b-8390-ebac5adf958e",
+     "title": "Temporal Series of the National Air Photo Library (NAPL) - Ottawa River, Ontario/Quebec (1950-2001)",
+     "popularity": 210166,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "One area of the NAPL temporal series (ogp-napl-temporal-series)"
+    },
+    {
+     "rank": 19,
+     "id": "3d282116-e556-400c-9306-ca1a3cada77f",
+     "title": "National Road Network - NRN - GeoBase Series",
+     "popularity": 191991,
+     "publisher": "Government of Canada",
+     "entry": "ogp-national-road-network",
+     "excluded": null
+    },
+    {
+     "rank": 20,
+     "id": "5931f6f0-0008-4b0c-94d7-a1ff596182c5",
+     "title": "Federal Electoral Districts - Canada 2019",
+     "popularity": 190189,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Boundaries of the 2013 representation order, replaced for elections from 2025"
+    },
+    {
+     "rank": 21,
+     "id": "560351c7-061f-442f-9539-e38bb453ccbf",
+     "title": "Orthoimages of Canada, 1999-2003",
+     "popularity": 180355,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Earlier edition of the orthoimage series (ogp-orthoimages-2005-2010)"
+    },
+    {
+     "rank": 22,
+     "id": "274ede77-27b9-46b8-96c8-4d7d4a706f08",
+     "title": "Maps of reporting facilities – criteria air contaminants",
+     "popularity": 180162,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Map rendering of NPRI data (ogp-npri-releases)"
+    },
+    {
+     "rank": 23,
+     "id": "0a2e22a2-a7a1-47d4-9249-3eaafe1c815b",
+     "title": "Extreme Weather Indices: Precipitation",
+     "popularity": 170195,
+     "publisher": "Government of Canada",
+     "entry": "ogp-extreme-weather-indices",
+     "excluded": null
+    },
+    {
+     "rank": 24,
+     "id": "085024ac-5a48-427a-a2ea-d62af73f2142",
+     "title": "Canada's National Earthquake Scenario Catalogue",
+     "popularity": 160088,
+     "publisher": "Government of Canada",
+     "entry": "ogp-earthquake-scenarios",
+     "excluded": null
+    },
+    {
+     "rank": 25,
+     "id": "306e5004-534b-4110-9feb-58e3a5c3fd97",
+     "title": "Administrative Boundaries in Canada - CanVec Series - Administrative Features",
+     "popularity": 151295,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "One theme of CanVec (ogp-canvec)"
+    },
+    {
+     "rank": 26,
+     "id": "2bcf34b5-4e9a-431b-9e43-1eace6c873bd",
+     "title": "Inuit Communities Location",
+     "popularity": 140760,
+     "publisher": "Government of Canada",
+     "entry": "ogp-inuit-communities",
+     "excluded": null
+    },
+    {
+     "rank": 27,
+     "id": "4e615eae-b90c-420b-adee-2ca35896caf6",
+     "title": "2015 Land Cover of Canada",
+     "popularity": 130631,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Earlier edition of the land-cover series (ogp-land-cover-2020)"
+    },
+    {
+     "rank": 28,
+     "id": "0a309f2c-4f11-4ddb-bce1-e7ba6f8c20cf",
+     "title": "Stories from the land: Indigenous Place Names in Canada",
+     "popularity": 130483,
+     "publisher": "Government of Canada",
+     "entry": "ogp-indigenous-place-names",
+     "excluded": null
+    },
+    {
+     "rank": 29,
+     "id": "04887d9f-5612-0038-e444-787b5ae0da13",
+     "title": "Groundwater Composition, Groundwater Geoscience Program",
+     "popularity": 130120,
+     "publisher": "Government of Canada",
+     "entry": "ogp-groundwater-composition",
+     "excluded": null
+    },
+    {
+     "rank": 30,
+     "id": "c1861ba4-abb8-4947-b3e5-7f7c4d7257d5",
+     "title": "Natural Resource (NR) Areas",
+     "popularity": 130113,
+     "publisher": "Government of British Columbia",
+     "entry": null,
+     "excluded": "BC administrative region boundaries"
+    },
+    {
+     "rank": 31,
+     "id": "033ac0b8-653c-43b2-a843-171fa1c9ace4",
+     "title": "Canada Wide Vegetation Maps from Medium Resolution Satellite Imagery - Collection",
+     "popularity": 130064,
+     "publisher": "Government of Canada",
+     "entry": "ogp-vegetation-maps",
+     "excluded": null
+    },
+    {
+     "rank": 32,
+     "id": "0ed37cd6-d831-4183-bf43-b05e29570298",
+     "title": "Polling Division Boundaries - Canada 2021",
+     "popularity": 130044,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Polling divisions of the 2013 representation order, replaced for elections from 2025"
+    },
+    {
+     "rank": 33,
+     "id": "010079a8-b93c-4616-984e-c84b7f1c8ae1",
+     "title": "GeoSuite",
+     "popularity": 130024,
+     "publisher": "Government of Canada",
+     "entry": "ogp-geosuite",
+     "excluded": null
+    },
+    {
+     "rank": 34,
+     "id": "230f1f6d-353e-4d02-800b-368f4c48dc86",
+     "title": "Temporal Series of the National Air Photo Library (NAPL) - Markham, Ontario (1960-1974)",
+     "popularity": 120206,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "One city of the NAPL temporal series (ogp-napl-temporal-series)"
+    },
+    {
+     "rank": 35,
+     "id": "02fd8f1b-d5d5-6073-e107-28c038ddcc9c",
+     "title": "MODIS 10-daily composite surface albedo time series of Canada - Revision 0",
+     "popularity": 120167,
+     "publisher": "Government of Canada",
+     "entry": "ogp-modis-albedo",
+     "excluded": null
+    },
+    {
+     "rank": 36,
+     "id": "01612b53-98a2-4c30-bba5-be74adfc0611",
+     "title": "Ministry of Natural Resources Region",
+     "popularity": 120070,
+     "publisher": "Government of Ontario",
+     "entry": null,
+     "excluded": "Ontario ministry administrative regions"
+    },
+    {
+     "rank": 37,
+     "id": "12c51ab4-e22a-4abd-bf90-eaeb274a98c9",
+     "title": "Flood zones",
+     "popularity": 120067,
+     "publisher": "Government and Municipalities of Québec",
+     "entry": "qc-flood-zones",
+     "excluded": null
+    },
+    {
+     "rank": 38,
+     "id": "522b07b9-78e2-4819-b736-ad9208eb1067",
+     "title": "Aboriginal Lands of Canada Legislative Boundaries",
+     "popularity": 111832,
+     "publisher": "Government of Canada",
+     "entry": "ogp-aboriginal-lands",
+     "excluded": null
+    },
+    {
+     "rank": 39,
+     "id": "34c0dbf2-9595-84f3-679c-7d2d7c90ecfe",
+     "title": "Hydrogeological Units, Groundwater Geoscience Program",
+     "popularity": 110143,
+     "publisher": "Government of Canada",
+     "entry": "ogp-hydrogeological-units",
+     "excluded": null
+    },
+    {
+     "rank": 40,
+     "id": "5a316fdc-3237-4ace-831e-67b4ca26a248",
+     "title": "High resolution forest change for Canada  (Change Year) 1985-2011",
+     "popularity": 110103,
+     "publisher": "Government of Canada",
+     "entry": "ogp-forest-change",
+     "excluded": null
+    },
+    {
+     "rank": 41,
+     "id": "000a51f1-3781-a262-35f2-ff83df4898d9",
+     "title": "Licensed Lenders in Nova Scotia",
+     "popularity": 110070,
+     "publisher": "Government of Nova Scotia",
+     "entry": "ns-licensed-lenders",
+     "excluded": null
+    },
+    {
+     "rank": 42,
+     "id": "006771a7-cbe0-f0fc-5aa3-4af1e8d11306",
+     "title": "Wetlands",
+     "popularity": 110022,
+     "publisher": "Government of New Brunswick",
+     "entry": "nb-wetlands",
+     "excluded": null
+    },
+    {
+     "rank": 43,
+     "id": "22b2db8a-dc12-47f2-9737-99d3da921751",
+     "title": "Critical minerals advanced projects, mines and processing facilities in Canada",
+     "popularity": 100140,
+     "publisher": "Government of Canada",
+     "entry": "ogp-critical-minerals",
+     "excluded": null
+    },
+    {
+     "rank": 44,
+     "id": "126ba69b-f646-4f3b-8c2d-6984f2af82d7",
+     "title": "Extreme Flow Statistics",
+     "popularity": 100024,
+     "publisher": "Government of Ontario",
+     "entry": "on-extreme-flow-statistics",
+     "excluded": null
+    },
+    {
+     "rank": 45,
+     "id": "ac26807e-a1e8-49fa-87bf-451175a859b8",
+     "title": "National Railway Network - NRWN - GeoBase Series",
+     "popularity": 91129,
+     "publisher": "Government of Canada",
+     "entry": "ogp-national-railway-network",
+     "excluded": null
+    },
+    {
+     "rank": 46,
+     "id": "3a1eb6ef-6054-4f9d-b1f6-c30322cd7abf",
+     "title": "Airports",
+     "popularity": 90808,
+     "publisher": "Government of Canada",
+     "entry": "ogp-airports",
+     "excluded": null
+    },
+    {
+     "rank": 47,
+     "id": "d2a5bf2b-064c-4baf-b69e-0986ae6922cf",
+     "title": "Acquisition plans of the RADARSAT Constellation Mission",
+     "popularity": 90429,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Operational acquisition schedule; the imagery is in eodms"
+    },
+    {
+     "rank": 48,
+     "id": "0f45b62a-b4f6-4eaa-ad84-2fca80108d0b",
+     "title": "The Canadian Radiological Monitoring Network – Tritium in Drinking Water",
+     "popularity": 90185,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Sibling series of the radiological network (ogp-radiological-monitoring)"
+    },
+    {
+     "rank": 49,
+     "id": "02c0e328-e871-4d05-a672-8faf99ebfc11",
+     "title": "Hydrology: Hydrometric Watershed Boundaries (Historical)",
+     "popularity": 90091,
+     "publisher": "Government of British Columbia",
+     "entry": null,
+     "excluded": "Historical BC watershed boundaries, no longer maintained"
+    },
+    {
+     "rank": 50,
+     "id": "058b74e9-de96-77c5-f196-e679a3d7ea38",
+     "title": "Mineral Occurrence",
+     "popularity": 90051,
+     "publisher": "Government of New Brunswick",
+     "entry": "nb-mineral-occurrence",
+     "excluded": null
+    },
+    {
+     "rank": 51,
+     "id": "0074d598-1866-4d84-8ee3-037211103939",
+     "title": "GeoSearch",
+     "popularity": 90040,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Interactive viewer; the boundaries are in census-2021-boundary-files"
+    },
+    {
+     "rank": 52,
+     "id": "13324e83-3c64-4ea1-8311-387f353cda9d",
+     "title": "Alberta near real-time groundwater level monitoring network",
+     "popularity": 90030,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Regional monitoring feed for Alberta wells only"
+    },
+    {
+     "rank": 53,
+     "id": "005494f2-1848-48d5-abe4-a76a7846f035",
+     "title": "Canadian Weather Energy and Engineering Datasets (CWEEDS)",
+     "popularity": 80235,
+     "publisher": "Government of Canada",
+     "entry": "ogp-cweeds",
+     "excluded": null
+    },
+    {
+     "rank": 54,
+     "id": "13143a81-0313-4152-94d7-7f60dd15fbc8",
+     "title": "Extreme Weather Indices: Heat",
+     "popularity": 80195,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Sibling index of ogp-extreme-weather-indices"
+    },
+    {
+     "rank": 55,
+     "id": "0a2dfadd-57eb-4d64-a56d-ff53c431aaaa",
+     "title": "Canadian Breeding Bird Census Plots",
+     "popularity": 80155,
+     "publisher": "Government of Canada",
+     "entry": "ogp-breeding-bird-census",
+     "excluded": null
+    },
+    {
+     "rank": 56,
+     "id": "02c992bb-9692-4bff-9517-7a92b09676c7",
+     "title": "High-resolution wetland year count for Canada (1984-2016)",
+     "popularity": 80104,
+     "publisher": "Government of Canada",
+     "entry": "ogp-wetland-year-count",
+     "excluded": null
+    },
+    {
+     "rank": 57,
+     "id": "012fae15-282b-44c9-ad82-0978efea211c",
+     "title": "Important Areas for Geography in Strait of Georgia Ecoregion",
+     "popularity": 80090,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Regional DFO ecological layer (Strait of Georgia)"
+    },
+    {
+     "rank": 58,
+     "id": "01e01816-9f08-49eb-a5ac-7480195d90d4",
+     "title": "100 Class - Canadian Ecological Domain Classification from Satellite Data",
+     "popularity": 80046,
+     "publisher": "Government of Canada",
+     "entry": "ogp-ecological-domains",
+     "excluded": null
+    },
+    {
+     "rank": 59,
+     "id": "0040d6dc-fd3f-487d-8929-a15be341046f",
+     "title": "Areas of High Quality Natural Cover in the Lake Simcoe Watershed",
+     "popularity": 80024,
+     "publisher": "Government of Ontario",
+     "entry": null,
+     "excluded": "Local layer for the Lake Simcoe watershed"
+    },
+    {
+     "rank": 60,
+     "id": "055919c2-101e-4329-bfd7-1d0c333c0e62",
+     "title": "Indexes of the National Topographic System of Canada",
+     "popularity": 70397,
+     "publisher": "Government of Canada",
+     "entry": "ogp-nts-indexes",
+     "excluded": null
+    },
+    {
+     "rank": 61,
+     "id": "12b769c8-48b8-4562-80fb-4a2e5ee9b45b",
+     "title": "Electronic Navigational Chart (ENC) Maritime Chart Service DFO",
+     "popularity": 70247,
+     "publisher": "Government of Canada",
+     "entry": "ogp-enc-chart-service",
+     "excluded": null
+    },
+    {
+     "rank": 62,
+     "id": "01f88afc-5002-4dee-9ed9-fd26e32bd643",
+     "title": "Climate Moisture Index for Canada - Long-term (2071-2100) under RCP 2.6",
+     "popularity": 70239,
+     "publisher": "Government of Canada",
+     "entry": "ogp-climate-moisture-index",
+     "excluded": null
+    },
+    {
+     "rank": 63,
+     "id": "1a759d95-3008-4078-87af-5bb1bdf657b3",
+     "title": "Biomass Inventory Mapping and Analysis – Business Data",
+     "popularity": 70231,
+     "publisher": "Government of Canada",
+     "entry": "ogp-bimat-businesses",
+     "excluded": null
+    },
+    {
+     "rank": 64,
+     "id": "65720669-2903-418b-a149-199bba914aad",
+     "title": "Canada Mosaic - RADARSAT-2",
+     "popularity": 70194,
+     "publisher": "Government of Canada",
+     "entry": "ogp-radarsat2-mosaic",
+     "excluded": null
+    },
+    {
+     "rank": 65,
+     "id": "00d88e2a-915c-4253-b023-81da34127219",
+     "title": "Heat wave days for warm season crops (>35°C)",
+     "popularity": 70110,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Sibling agroclimate index of ogp-extreme-weather-indices"
+    },
+    {
+     "rank": 66,
+     "id": "12acd145-626a-49eb-b850-0a59c9bc7506",
+     "title": "The Canadian Radiological Monitoring Network – Strontium-90 in Milk",
+     "popularity": 70103,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Sibling series of the radiological network (ogp-radiological-monitoring)"
+    },
+    {
+     "rank": 67,
+     "id": "199e4ab6-832b-4434-ac39-e4887d7cc4e5",
+     "title": "Annual Crop Inventory 2021",
+     "popularity": 70082,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Single year of the Annual Crop Inventory (ogp-annual-crop-inventory)"
+    },
+    {
+     "rank": 68,
+     "id": "289a0f56-b04d-4742-b1b7-353270e837c0",
+     "title": "Built-Up Area",
+     "popularity": 70024,
+     "publisher": "Government of Ontario",
+     "entry": "on-built-up-area",
+     "excluded": null
+    },
+    {
+     "rank": 69,
+     "id": "b6567c5c-8339-4055-99fa-63f92114d9e4",
+     "title": "First Nations Location",
+     "popularity": 61881,
+     "publisher": "Government of Canada",
+     "entry": "ogp-first-nations-location",
+     "excluded": null
+    },
+    {
+     "rank": 70,
+     "id": "cebc283f-bae1-4eae-a91f-a26480cd4e4a",
+     "title": "Surficial geology index map",
+     "popularity": 60689,
+     "publisher": "Government of Canada",
+     "entry": "ogp-surficial-geology-index",
+     "excluded": null
+    },
+    {
+     "rank": 71,
+     "id": "92dbea79-f644-4a62-b25e-8eb993ca0264",
+     "title": "Mines, Energy and Communication Networks in Canada - CanVec Series - Resources Management Features",
+     "popularity": 60599,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "One theme of CanVec (ogp-canvec)"
+    },
+    {
+     "rank": 72,
+     "id": "0e76433c-7aeb-46dc-a019-11db10ee28dd",
+     "title": "Remote Communities Energy Database",
+     "popularity": 60233,
+     "publisher": "Government of Canada",
+     "entry": "ogp-remote-communities-energy",
+     "excluded": null
+    },
+    {
+     "rank": 73,
+     "id": "3b7dd693-52dc-4e55-828f-37c8172f009b",
+     "title": "Maps of reporting facilities – facility location",
+     "popularity": 60199,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Map rendering of NPRI data (ogp-npri-releases)"
+    },
+    {
+     "rank": 74,
+     "id": "02bf1fca-2fda-11e9-a466-1860247f53e3",
+     "title": "Great Lakes Fish Biodiversity Database",
+     "popularity": 60186,
+     "publisher": "Government of Canada",
+     "entry": "ogp-great-lakes-fish",
+     "excluded": null
+    },
+    {
+     "rank": 75,
+     "id": "7069387e-9986-4297-9f55-0288e9676947",
+     "title": "LiDAR Point Clouds - CanElevation Series",
+     "popularity": 60175,
+     "publisher": "Government of Canada",
+     "entry": "ogp-lidar-point-clouds",
+     "excluded": null
+    },
+    {
+     "rank": 76,
+     "id": "9690384f-9488-4643-90cb-de6bc956b965",
+     "title": "Dams",
+     "popularity": 60134,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Parks Canada asset inventory layer"
+    },
+    {
+     "rank": 77,
+     "id": "4c285144-b303-4791-8d24-94d2586b6623",
+     "title": "Docks",
+     "popularity": 60120,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Parks Canada asset inventory layer"
+    },
+    {
+     "rank": 78,
+     "id": "01779d10-7a9a-4d9c-8b5c-80acc30dda81",
+     "title": "FADM - Designated Areas",
+     "popularity": 60096,
+     "publisher": "Government of British Columbia",
+     "entry": null,
+     "excluded": "BC forestry administrative designations"
+    },
+    {
+     "rank": 79,
+     "id": "58ff6334-4d0a-4459-ac29-f1c39abe3a6c",
+     "title": "Spatial Density of Oilseeds in Canada",
+     "popularity": 60089,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Derived from the Annual Crop Inventory (ogp-annual-crop-inventory)"
+    },
+    {
+     "rank": 80,
+     "id": "004f6b03-ac84-4c7c-90cb-35949e6260bc",
+     "title": "Maps of reporting facilities – virtual globe format",
+     "popularity": 60074,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Map rendering of NPRI data (ogp-npri-releases)"
+    },
+    {
+     "rank": 81,
+     "id": "004de02c-19f1-4da0-9af8-33f893e41972",
+     "title": "Indices of deprivation",
+     "popularity": 60066,
+     "publisher": "Government and Municipalities of Québec",
+     "entry": "qc-deprivation-indices",
+     "excluded": null
+    },
+    {
+     "rank": 82,
+     "id": "16b91c76-2c11-4232-a913-c1b20232132a",
+     "title": "Alberta Ground Cover Classification Mosaic",
+     "popularity": 60026,
+     "publisher": "Government of Alberta",
+     "entry": "ab-ground-cover-mosaic",
+     "excluded": null
+    },
+    {
+     "rank": 83,
+     "id": "2dac78ba-8543-48a6-8f07-faeef56f9895",
+     "title": "Transport Networks in Canada - CanVec Series - Transport Features",
+     "popularity": 50856,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "One theme of CanVec (ogp-canvec)"
+    },
+    {
+     "rank": 84,
+     "id": "e27c6eba-3c5d-4051-9db2-082dc6411c2c",
+     "title": "Canadian Geographical Names - CGN",
+     "popularity": 50497,
+     "publisher": "Government of Canada",
+     "entry": "ogp-geographical-names",
+     "excluded": null
+    },
+    {
+     "rank": 85,
+     "id": "042f4628-94b2-40ac-9bc1-ca3ac2a27d82",
+     "title": "Digital Elevation Model of Canada - Canada3D, 2001",
+     "popularity": 50363,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "2001 elevation model superseded by the Medium Resolution DEM (ogp-mrdem)"
+    },
+    {
+     "rank": 86,
+     "id": "05870f11-a52a-4bf4-bc15-910fd0b8a1a3",
+     "title": "Grain Elevators in Canada",
+     "popularity": 50290,
+     "publisher": "Government of Canada",
+     "entry": "ogp-grain-elevators",
+     "excluded": null
+    },
+    {
+     "rank": 87,
+     "id": "d799c202-603d-4e5c-b1eb-d058803f80f9",
+     "title": "Orthoimages of Canada, 2005-2010",
+     "popularity": 50257,
+     "publisher": "Government of Canada",
+     "entry": "ogp-orthoimages-2005-2010",
+     "excluded": null
+    },
+    {
+     "rank": 88,
+     "id": "049770ef-6cb3-44ee-afc8-5d77d6200a12",
+     "title": "Floating Structures in the Pacific Northwest",
+     "popularity": 50249,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Regional DFO inventory layer (Pacific Northwest)"
+    },
+    {
+     "rank": 89,
+     "id": "16d2f828-96bb-468d-9b7d-1307c81e17b8",
+     "title": "Land Cover for Agricultural Regions of Canada, circa 2000",
+     "popularity": 50234,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "circa-2000 land cover, superseded by ogp-annual-crop-inventory and ogp-land-cover-2020"
+    },
+    {
+     "rank": 90,
+     "id": "f498bb69-3982-4b62-94db-4c0e0065bc17",
+     "title": "Temporal Series of the National Air Photo Library (NAPL) - Salish region, British Columbia (1950-1982)",
+     "popularity": 50229,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "One area of the NAPL temporal series (ogp-napl-temporal-series)"
+    },
+    {
+     "rank": 91,
+     "id": "22b0166b-9db3-46b7-9baf-6584a3acc7b1",
+     "title": "Vegetation Zones of Canada: a Biogeoclimatic Perspective",
+     "popularity": 50222,
+     "publisher": "Government of Canada",
+     "entry": "ogp-vegetation-zones",
+     "excluded": null
+    },
+    {
+     "rank": 92,
+     "id": "114417c3-41a4-4cf7-8acd-2eb9d16c97f3",
+     "title": "Collection of Temporal Series of the National Air Photo Library (NAPL)",
+     "popularity": 50206,
+     "publisher": "Government of Canada",
+     "entry": "ogp-napl-temporal-series",
+     "excluded": null
+    },
+    {
+     "rank": 93,
+     "id": "0b2303be-ef05-49a8-8082-44a3eabcfa57",
+     "title": "Prairie Agricultural Landscapes",
+     "popularity": 50196,
+     "publisher": "Government of Canada",
+     "entry": "ogp-prairie-ag-landscapes",
+     "excluded": null
+    },
+    {
+     "rank": 94,
+     "id": "22abff18-6f9d-4926-b7de-3a80c178bf95",
+     "title": "Maps of reporting facilities – total releases to air (non-CAC)",
+     "popularity": 50162,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Map rendering of NPRI data (ogp-npri-releases)"
+    },
+    {
+     "rank": 95,
+     "id": "91269ac2-edb8-48a8-8a58-16f6db46920b",
+     "title": "Priority Places for Species at Risk (Terrestrial)",
+     "popularity": 50160,
+     "publisher": "Government of Canada",
+     "entry": "ogp-priority-places-sar",
+     "excluded": null
+    },
+    {
+     "rank": 96,
+     "id": "1030ed22-2fa3-42f5-b26f-b27a7b167159",
+     "title": "Diversity, Richness, and Biomass Hotspots",
+     "popularity": 50132,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Regional DFO marine ecology layer"
+    },
+    {
+     "rank": 97,
+     "id": "07fc840d-69de-4d23-af0d-51d6df042d8a",
+     "title": "Crop Stress Index",
+     "popularity": 50127,
+     "publisher": "Government of Canada",
+     "entry": null,
+     "excluded": "Sibling agroclimate index of ogp-extreme-weather-indices"
+    },
+    {
+     "rank": 98,
+     "id": "634ee4e0-c8f7-4971-b4de-12901b0b4be6",
+     "title": "BC Environmental Monitoring Locations",
+     "popularity": 50099,
+     "publisher": "Government of British Columbia",
+     "entry": "bc-env-monitoring-locations",
+     "excluded": null
+    },
+    {
+     "rank": 99,
+     "id": "67e95c68-c1ef-4363-b351-0dfead151122",
+     "title": "Forest Inventory Zones",
+     "popularity": 50095,
+     "publisher": "Government of British Columbia",
+     "entry": null,
+     "excluded": "BC forest inventory administrative zones"
+    },
+    {
+     "rank": 100,
+     "id": "0c25772d-da22-4ac1-b130-c1d97b935f6f",
+     "title": "Radionuclide Releases - Nuclear Processing Facilities / Direct Discharge",
+     "popularity": 50058,
+     "publisher": "Government of Canada",
+     "entry": "ogp-radionuclide-releases",
+     "excluded": null
+    }
+   ],
+   "covered": 58,
+   "excluded": 42,
+   "missing": 0
   }
  },
  "entries": [
+  {
+   "id": "ogp-ecological-domains",
+   "name": "100 Class - Canadian Ecological Domain Classification from Satellite Data.",
+   "name_fr": "Classification des domaines écologiques",
+   "description": "100-class ecological domain classification of Canada derived from satellite data.",
+   "url": "https://open.canada.ca/data/en/dataset/01e01816-9f08-49eb-a5ac-7480195d90d4",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "nature_and_environment",
+    "form_descriptors",
+    "science_and_technology"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "WMS",
+    "ZIP",
+    "PDF"
+   ],
+   "frequency": "as_needed",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/01e01816-9f08-49eb-a5ac-7480195d90d4"
+   ],
+   "metadata_modified": "2026-02-04",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "As Needed"
+  },
   {
    "id": "ogp-land-cover-2020",
    "name": "2020 Land Cover of Canada",
@@ -1685,8 +2645,7 @@
     "date": "2026-12-01",
     "status": "blocked",
     "code": 403,
-    "via": "browser",
-    "note": "human verification required"
+    "via": "http"
    },
    "primary_subject": "society_and_culture",
    "open_licence": true,
@@ -1840,6 +2799,92 @@
    "frequency_label": "As Needed"
   },
   {
+   "id": "ogp-aboriginal-lands",
+   "name": "Aboriginal Lands of Canada Legislative Boundaries",
+   "name_fr": "Limites législatives des terres autochtones du Canada",
+   "description": "Legislative boundaries of First Nations reserves, settlement lands and other Indigenous lands from the Canada Lands Survey System.",
+   "url": "https://open.canada.ca/data/en/dataset/522b07b9-78e2-4819-b736-ad9208eb1067",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "law",
+    "society_and_culture",
+    "government_and_politics"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "WMS",
+    "ESRI REST",
+    "KMZ",
+    "SHP",
+    "PDF",
+    "GML",
+    "KML"
+   ],
+   "frequency": "P1M",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/522b07b9-78e2-4819-b736-ad9208eb1067"
+   ],
+   "metadata_modified": "2024-02-15",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "law",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Monthly"
+  },
+  {
+   "id": "ogp-airports",
+   "name": "Airports",
+   "name_fr": "Aéroports",
+   "description": "Locations and attributes of airports and aerodromes across Canada.",
+   "url": "https://open.canada.ca/data/en/dataset/3a1eb6ef-6054-4f9d-b1f6-c30322cd7abf",
+   "type": "dataset",
+   "publisher": "Transport Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "ESRI REST",
+    "SHP",
+    "WMS",
+    "FGDB/GDB",
+    "CSV"
+   ],
+   "frequency": "as_needed",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/3a1eb6ef-6054-4f9d-b1f6-c30322cd7abf"
+   ],
+   "metadata_modified": "2021-05-19",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "As Needed"
+  },
+  {
    "id": "ogp-annual-crop-inventory",
    "name": "Annual Crop Inventory",
    "name_fr": "Inventaire annuel des cultures",
@@ -1941,6 +2986,9 @@
    ],
    "frequency": "as_needed",
    "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/7a5cda52-c7df-427f-9ced-26f19a8a64d6"
+   ],
    "metadata_modified": "2026-09-04",
    "verified": {
     "date": "2026-12-01",
@@ -1953,6 +3001,48 @@
    "licence_name": "Open Government Licence – Canada",
    "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
    "frequency_label": "As Needed"
+  },
+  {
+   "id": "ogp-bimat-businesses",
+   "name": "Biomass Inventory Mapping and Analysis – Business Data",
+   "name_fr": "Cartographie et d'analyse de inventaire au biomasse - Données commerciales",
+   "description": "Biomass and bioenergy businesses in Canada from AAFC's Biomass Inventory Mapping and Analysis Tool.",
+   "url": "https://open.canada.ca/data/en/dataset/1a759d95-3008-4078-87af-5bb1bdf657b3",
+   "type": "dataset",
+   "publisher": "Agriculture and Agri-Food Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "agriculture",
+    "economics_and_industry",
+    "transport"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "PDF",
+    "FGDB/GDB",
+    "GEOJSON",
+    "CSV"
+   ],
+   "frequency": "not_planned",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/1a759d95-3008-4078-87af-5bb1bdf657b3"
+   ],
+   "metadata_modified": "2025-10-15",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "agriculture",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Not Planned"
   },
   {
    "id": "ogp-cabin",
@@ -2027,6 +3117,83 @@
    "frequency_label": "Annually"
   },
   {
+   "id": "ogp-radarsat2-mosaic",
+   "name": "Canada Mosaic - RADARSAT-2",
+   "name_fr": "Mosaïque du Canada - RADARSAT-2",
+   "description": "Canada-wide mosaic of RADARSAT-2 synthetic aperture radar imagery.",
+   "url": "https://open.canada.ca/data/en/dataset/65720669-2903-418b-a149-199bba914aad",
+   "type": "dataset",
+   "publisher": "Canadian Space Agency",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "science_and_technology",
+    "nature_and_environment",
+    "form_descriptors"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "KML"
+   ],
+   "frequency": "as_needed",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/65720669-2903-418b-a149-199bba914aad"
+   ],
+   "metadata_modified": "2017-12-12",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "science_and_technology",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "As Needed"
+  },
+  {
+   "id": "ogp-vegetation-maps",
+   "name": "Canada Wide Vegetation Maps from Medium Resolution Satellite Imagery - Collection",
+   "name_fr": "Cartes de la végétation pancanadienne à partir d'images satellitaires à moyenne résolution - Collection",
+   "description": "Canada-wide vegetation and land-cover maps classified from medium-resolution satellite imagery.",
+   "url": "https://open.canada.ca/data/en/dataset/033ac0b8-653c-43b2-a843-171fa1c9ace4",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "nature_and_environment",
+    "form_descriptors"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "PDF"
+   ],
+   "frequency": "as_needed",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/033ac0b8-653c-43b2-a843-171fa1c9ace4"
+   ],
+   "metadata_modified": "2025-01-07",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "As Needed"
+  },
+  {
    "id": "ogp-air-pollutant-inventory",
    "name": "Canada's Air Pollutant Emissions Inventory",
    "name_fr": "Inventaire canadien des émissions de polluants atmosphériques",
@@ -2055,6 +3222,46 @@
     "via": "http"
    },
    "primary_subject": "nature_and_environment",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "As Needed"
+  },
+  {
+   "id": "ogp-earthquake-scenarios",
+   "name": "Canada's National Earthquake Scenario Catalogue",
+   "name_fr": "Catalogue national de scénarios de tremblement de terre",
+   "description": "Modelled earthquake scenarios for Canadian regions with ground shaking, damage, casualties and economic loss.",
+   "url": "https://open.canada.ca/data/en/dataset/085024ac-5a48-427a-a2ea-d62af73f2142",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "health_and_safety",
+    "science_and_technology",
+    "form_descriptors",
+    "nature_and_environment"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "PDF"
+   ],
+   "frequency": "as_needed",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/085024ac-5a48-427a-a2ea-d62af73f2142"
+   ],
+   "metadata_modified": "2024-12-16",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "health_and_safety",
    "open_licence": true,
    "licence_name": "Open Government Licence – Canada",
    "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
@@ -2206,6 +3413,48 @@
    "frequency_label": "As Needed"
   },
   {
+   "id": "ogp-breeding-bird-census",
+   "name": "Canadian Breeding Bird Census Plots",
+   "name_fr": "Parcelles de recensement des oiseaux nicheurs du Canada",
+   "description": "Locations and survey results of Canadian Breeding Bird Census plots.",
+   "url": "https://open.canada.ca/data/en/dataset/0a2dfadd-57eb-4d64-a56d-ff53c431aaaa",
+   "type": "dataset",
+   "publisher": "Environment and Climate Change Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "nature_and_environment",
+    "science_and_technology"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "FGDB/GDB",
+    "PDF",
+    "XLS",
+    "CSV",
+    "XML"
+   ],
+   "frequency": "not_planned",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/0a2dfadd-57eb-4d64-a56d-ff53c431aaaa"
+   ],
+   "metadata_modified": "2025-04-02",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Not Planned"
+  },
+  {
    "id": "ogp-charter-languages",
    "name": "Canadian Charter of Rights and Freedoms in various languages",
    "name_fr": "Charte canadienne des droits et libertés en différentes langues",
@@ -2339,6 +3588,9 @@
    ],
    "frequency": "P1W",
    "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/e27c6eba-3c5d-4051-9db2-082dc6411c2c"
+   ],
    "metadata_modified": "2025-12-22",
    "verified": {
     "date": "2026-12-01",
@@ -2533,6 +3785,47 @@
    "frequency_label": "Every two years"
   },
   {
+   "id": "ogp-cpcad",
+   "name": "Canadian Protected and Conserved Areas Database (CPCAD)",
+   "name_fr": "Base de données canadienne sur les aires protégées et de conservation (BDCAPC)",
+   "description": "Boundaries and attributes of every protected and conserved area in Canada: federal, provincial, territorial and Indigenous.",
+   "url": "https://open.canada.ca/data/en/dataset/6c343726-1e92-451a-876a-76e17d398a1c",
+   "type": "dataset",
+   "publisher": "Environment and Climate Change Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "nature_and_environment",
+    "government_and_politics"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "ESRI REST",
+    "WMS",
+    "FGDB/GDB",
+    "PDF"
+   ],
+   "frequency": "P1Y",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/6c343726-1e92-451a-876a-76e17d398a1c"
+   ],
+   "metadata_modified": "2026-03-25",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Annually"
+  },
+  {
    "id": "ogp-large-vessels",
    "name": "Canadian Register of Large Vessels",
    "name_fr": "Registre canadien d'immatriculation des gros bâtiments",
@@ -2639,6 +3932,46 @@
    "licence_name": "Open Government Licence – Canada",
    "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
    "frequency_label": "Annually"
+  },
+  {
+   "id": "ogp-cweeds",
+   "name": "Canadian Weather Energy and Engineering Datasets (CWEEDS)",
+   "name_fr": "Fichiers météorologiques canadiens pour l'énergie et le génie (FMCEG)",
+   "description": "Canadian Weather Energy and Engineering Datasets: hourly weather years for building-energy and solar simulation.",
+   "url": "https://open.canada.ca/data/en/dataset/005494f2-1848-48d5-abe4-a76a7846f035",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "nature_and_environment",
+    "science_and_technology"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "ESRI REST",
+    "PDF",
+    "WMS"
+   ],
+   "frequency": "as_needed",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/005494f2-1848-48d5-abe4-a76a7846f035"
+   ],
+   "metadata_modified": "2023-05-18",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "As Needed"
   },
   {
    "id": "cwfis-datamart",
@@ -2858,6 +4191,49 @@
    "frequency_label": "Daily"
   },
   {
+   "id": "ogp-climate-moisture-index",
+   "name": "Climate Moisture Index for Canada - Long-term (2071-2100) under RCP 2.6",
+   "name_fr": "Indice d'humidité climatique au Canada - Long terme (2071-2100) selon le RCP 2.6",
+   "description": "Projected climate moisture index for Canada, 2071 to 2100 under RCP 2.6, for drought and forest planning.",
+   "url": "https://open.canada.ca/data/en/dataset/01f88afc-5002-4dee-9ed9-fd26e32bd643",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "nature_and_environment",
+    "agriculture",
+    "science_and_technology"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "WMS",
+    "TIFF",
+    "FGDB/GDB",
+    "ESRI REST",
+    "MXD"
+   ],
+   "frequency": "as_needed",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/01f88afc-5002-4dee-9ed9-fd26e32bd643"
+   ],
+   "metadata_modified": "2022-02-07",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "As Needed"
+  },
+  {
    "id": "cmhc-hmip",
    "name": "CMHC Housing Market Information Portal",
    "description": "Housing starts, completions, rents and vacancy rates by metro area and neighbourhood, from CMHC surveys.",
@@ -2891,6 +4267,45 @@
    "licence_name": "Publisher terms of use (public access; not an open licence)",
    "licence_link": "https://www.cmhc-schl.gc.ca/about-us/terms-conditions",
    "frequency_label": "Monthly"
+  },
+  {
+   "id": "ogp-napl-temporal-series",
+   "name": "Collection of Temporal Series of the National Air Photo Library (NAPL)",
+   "name_fr": "Collection de séries temporelles de la photothèque nationale de l'air (PNA)",
+   "description": "Georeferenced historical air-photo mosaics of Canadian places from the National Air Photo Library, decade by decade.",
+   "url": "https://open.canada.ca/data/en/dataset/114417c3-41a4-4cf7-8acd-2eb9d16c97f3",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "history_and_archaeology",
+    "nature_and_environment",
+    "form_descriptors"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "Collection (formats per member record)"
+   ],
+   "frequency": "not_planned",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/114417c3-41a4-4cf7-8acd-2eb9d16c97f3"
+   ],
+   "metadata_modified": "2023-01-11",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "history_and_archaeology",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Not Planned"
   },
   {
    "id": "ogp-seafisheries-landings",
@@ -3104,6 +4519,47 @@
    "frequency_label": "As Needed"
   },
   {
+   "id": "ogp-critical-minerals",
+   "name": "Critical minerals advanced projects, mines and processing facilities in Canada",
+   "name_fr": "Projets avancés, mines et installations de traitement de minéraux critiques du Canada",
+   "description": "Advanced critical-mineral projects, mines and processing facilities in Canada, with commodity and stage.",
+   "url": "https://open.canada.ca/data/en/dataset/22b2db8a-dc12-47f2-9737-99d3da921751",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "economics_and_industry"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "ESRI REST",
+    "WMS",
+    "FGDB/GDB",
+    "MXD",
+    "SHP"
+   ],
+   "frequency": "P1Y",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/22b2db8a-dc12-47f2-9737-99d3da921751"
+   ],
+   "metadata_modified": "2026-02-27",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "economics_and_industry",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Annually"
+  },
+  {
    "id": "ogp-bc-aquaculture-licences",
    "name": "Current valid British Columbia aquaculture licence holders",
    "name_fr": "Liste des détenteurs actuels de permis valides d'aquaculture en Colombie-Britannique",
@@ -3247,6 +4703,47 @@
    "frequency_label": "Daily"
   },
   {
+   "id": "eodms",
+   "name": "Earth Observation Data Management System (EODMS)",
+   "description": "Search and download of Canadian satellite and air-photo archives: RADARSAT Constellation, RADARSAT-1/2, Sentinel-1, NAPL.",
+   "url": "https://www.eodms-sgdot.nrcan-rncan.gc.ca/index-en.html",
+   "docs_url": "https://www.eodms-sgdot.nrcan-rncan.gc.ca/wes/rapi/collections",
+   "type": "portal",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "science_and_technology",
+    "nature_and_environment"
+   ],
+   "licence": "mixed",
+   "openness_note": "Searching is open; downloading imagery needs a free EODMS account. Terms are shown per collection.",
+   "formats": [
+    "GeoTIFF",
+    "SAFE",
+    "REST API"
+   ],
+   "frequency": "continual",
+   "auth": "account",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/eodms-rcm-ard",
+    "https://app.geo.ca/en-ca/map-browser/record/eodms-sentinel-1"
+   ],
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "science_and_technology",
+   "open_licence": true,
+   "licence_name": "Varies by dataset (portal hosts several licences)",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Continual"
+  },
+  {
    "id": "earthquakes-canada",
    "name": "Earthquakes Canada search",
    "description": "Searchable national earthquake database with location, depth and magnitude, exportable for any date range.",
@@ -3279,6 +4776,46 @@
    "licence_name": "Open Government Licence – Canada",
    "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
    "frequency_label": "Real time"
+  },
+  {
+   "id": "ogp-enc-chart-service",
+   "name": "Electronic Navigational Chart (ENC) Maritime Chart Service DFO",
+   "name_fr": "Service de cartes maritimes (CEN) Cartes Électroniques de Navigation MPO",
+   "description": "Canadian Hydrographic Service electronic navigational charts served as a web map service.",
+   "url": "https://open.canada.ca/data/en/dataset/12b769c8-48b8-4562-80fb-4a2e5ee9b45b",
+   "type": "dataset",
+   "publisher": "Fisheries and Oceans Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "transport",
+    "nature_and_environment",
+    "form_descriptors"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "WMS",
+    "ESRI REST"
+   ],
+   "frequency": "P1W",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/12b769c8-48b8-4562-80fb-4a2e5ee9b45b"
+   ],
+   "metadata_modified": "2026-03-24",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Weekly"
   },
   {
    "id": "ogp-energuide-homes",
@@ -3428,6 +4965,46 @@
    "frequency_label": "Monthly"
   },
   {
+   "id": "ogp-extreme-weather-indices",
+   "name": "Extreme Weather Indices: Precipitation",
+   "name_fr": "Indices de conditions météorologiques extrêmes : Précipitation",
+   "description": "AAFC extreme weather indices for Canadian farmland; this record covers precipitation, with sibling heat indices.",
+   "url": "https://open.canada.ca/data/en/dataset/0a2e22a2-a7a1-47d4-9249-3eaafe1c815b",
+   "type": "dataset",
+   "publisher": "Agriculture and Agri-Food Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "agriculture",
+    "nature_and_environment",
+    "science_and_technology"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "PDF",
+    "GEOTIF"
+   ],
+   "frequency": "P1D",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/0a2e22a2-a7a1-47d4-9249-3eaafe1c815b"
+   ],
+   "metadata_modified": "2025-07-21",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "agriculture",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Daily"
+  },
+  {
    "id": "statcan-farm-cash-receipts",
    "name": "Farm cash receipts (32-10-0045-01)",
    "description": "Farm income from crops, livestock and program payments, by commodity and province.",
@@ -3518,7 +5095,7 @@
    ],
    "frequency": "P1D",
    "auth": "none",
-   "metadata_modified": "2026-12-01",
+   "metadata_modified": "2026-12-02",
    "verified": {
     "date": "2026-12-01",
     "status": "ok",
@@ -3664,6 +5241,9 @@
    ],
    "frequency": "P1D",
    "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/b6567c5c-8339-4055-99fa-63f92114d9e4"
+   ],
    "metadata_modified": "2026-04-14",
    "verified": {
     "date": "2026-12-01",
@@ -3676,6 +5256,44 @@
    "licence_name": "Open Government Licence – Canada",
    "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
    "frequency_label": "Daily"
+  },
+  {
+   "id": "ogp-floods-collection",
+   "name": "Floods in Canada - Cartographic Product Collection",
+   "name_fr": "Inondations au Canada - collections de produits cartographiques",
+   "description": "Flood extent maps produced from satellite imagery during Canadian flood events, organised by year and event.",
+   "url": "https://open.canada.ca/data/en/dataset/08b810c2-7c81-40f1-adb1-c32c8a2c9f50",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "health_and_safety",
+    "nature_and_environment"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "Collection (formats per member record)"
+   ],
+   "frequency": "irregular",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/08b810c2-7c81-40f1-adb1-c32c8a2c9f50"
+   ],
+   "metadata_modified": "2023-01-03",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "health_and_safety",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Irregular"
   },
   {
    "id": "ogp-fuel-consumption",
@@ -3786,8 +5404,9 @@
   {
    "id": "geo-ca",
    "name": "GEO.ca (Canadian Geospatial Data Infrastructure)",
-   "description": "Single search across federal, provincial and territorial geospatial collections of the Canadian Geospatial Data Infrastructure.",
-   "url": "https://geo.ca/",
+   "description": "Single search across 100,000+ federal, provincial and territorial geospatial records of the Canadian Geospatial Data Infrastructure.",
+   "url": "https://geo.ca/home/",
+   "docs_url": "https://geo.ca/getting-started/",
    "type": "portal",
    "publisher": "Natural Resources Canada",
    "jurisdiction": {
@@ -3817,6 +5436,45 @@
    "licence_name": "Varies by dataset (portal hosts several licences)",
    "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
    "frequency_label": "Continual"
+  },
+  {
+   "id": "ogp-geosuite",
+   "name": "GeoSuite",
+   "name_fr": "GéoSuite",
+   "description": "Census 2021 geographic hierarchy: codes, names and relationships of every standard geographic area, for linking tables.",
+   "url": "https://open.canada.ca/data/en/dataset/010079a8-b93c-4616-984e-c84b7f1c8ae1",
+   "type": "dataset",
+   "publisher": "Statistics Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "society_and_culture",
+    "government_and_politics"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "PDF",
+    "ZIP"
+   ],
+   "frequency": "as_needed",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/010079a8-b93c-4616-984e-c84b7f1c8ae1"
+   ],
+   "metadata_modified": "2022-04-13",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "society_and_culture",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "As Needed"
   },
   {
    "id": "ogp-gsin",
@@ -3963,6 +5621,86 @@
    "frequency_label": "Annually"
   },
   {
+   "id": "ogp-grain-elevators",
+   "name": "Grain Elevators in Canada",
+   "name_fr": "Les silos à grains du Canada",
+   "description": "Licensed grain elevators in Canada with location, type and storage capacity.",
+   "url": "https://open.canada.ca/data/en/dataset/05870f11-a52a-4bf4-bc15-910fd0b8a1a3",
+   "type": "dataset",
+   "publisher": "Agriculture and Agri-Food Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "agriculture",
+    "transport"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "GEOJSON",
+    "FGDB/GDB",
+    "PDF",
+    "ESRI REST"
+   ],
+   "frequency": "P1Y",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/05870f11-a52a-4bf4-bc15-910fd0b8a1a3"
+   ],
+   "metadata_modified": "2026-01-13",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "agriculture",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Annually"
+  },
+  {
+   "id": "ogp-great-lakes-fish",
+   "name": "Great Lakes Fish Biodiversity Database",
+   "name_fr": "Base de données sur la biodiversité des poissons des Grand Lacs",
+   "description": "Fish species occurrence records from the Canadian waters of the Great Lakes.",
+   "url": "https://open.canada.ca/data/en/dataset/02bf1fca-2fda-11e9-a466-1860247f53e3",
+   "type": "dataset",
+   "publisher": "Fisheries and Oceans Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "nature_and_environment",
+    "science_and_technology"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "ESRI REST",
+    "CSV"
+   ],
+   "frequency": "P1Y",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/02bf1fca-2fda-11e9-a466-1860247f53e3"
+   ],
+   "metadata_modified": "2026-03-24",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Annually"
+  },
+  {
    "id": "ogp-ghgrp-facilities",
    "name": "Greenhouse Gas Reporting Program (GHGRP) - Greenhouse Gas (GHG) Emissions Data by Facility",
    "name_fr": "Programme de déclaration des gaz à effet de serre (PDGES) - Données sur les émissions de gaz à effet de serre (GES) des installations",
@@ -3995,6 +5733,44 @@
    "licence_name": "Open Government Licence – Canada",
    "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
    "frequency_label": "Annually"
+  },
+  {
+   "id": "ogp-groundwater-composition",
+   "name": "Groundwater Composition, Groundwater Geoscience Program",
+   "name_fr": "Composition de l'eau souterraine, Programme géoscientifique des eaux souterraines",
+   "description": "Groundwater chemistry samples from Canadian aquifers compiled by the Groundwater Geoscience Program.",
+   "url": "https://open.canada.ca/data/en/dataset/04887d9f-5612-0038-e444-787b5ae0da13",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "nature_and_environment"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "WMS",
+    "PDF"
+   ],
+   "frequency": "unknown",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/04887d9f-5612-0038-e444-787b5ae0da13"
+   ],
+   "metadata_modified": "2020-09-25",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Unknown"
   },
   {
    "id": "health-infobase",
@@ -4057,6 +5833,9 @@
    ],
    "frequency": "unknown",
    "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/957782bf-847c-4644-a757-e383c0057995"
+   ],
    "metadata_modified": "2026-10-26",
    "verified": {
     "date": "2026-12-01",
@@ -4069,6 +5848,130 @@
    "licence_name": "Open Government Licence – Canada",
    "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
    "frequency_label": "Unknown"
+  },
+  {
+   "id": "ogp-hrdem-mosaic",
+   "name": "High Resolution Digital Elevation Model Mosaic (HRDEM Mosaic) - CanElevation Series",
+   "name_fr": "Mosaïque du Modèle numérique d'élévation de haute résolution (Mosaïque MNEHR) - Série CanÉlévation",
+   "description": "Seamless 1 m and 2 m lidar elevation mosaic of Canada (terrain and surface models) served as cloud-optimized GeoTIFF and WCS.",
+   "url": "https://open.canada.ca/data/en/dataset/0fe65119-e96e-4a57-8bfe-9d9245fba06b",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "nature_and_environment",
+    "science_and_technology",
+    "form_descriptors"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "WMS",
+    "WCS",
+    "FGDB/GDB",
+    "PDF",
+    "JSON"
+   ],
+   "frequency": "unknown",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/0fe65119-e96e-4a57-8bfe-9d9245fba06b"
+   ],
+   "metadata_modified": "2026-11-12",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Unknown"
+  },
+  {
+   "id": "ogp-forest-change",
+   "name": "High resolution forest change for Canada  (Change Year) 1985-2011",
+   "name_fr": "Suivi haute résolution des changements forestiers au Canada (Année du Changement) 1985-2011",
+   "description": "30 m maps of forest change across Canada, 1985 to 2011, with the year and type of each disturbance.",
+   "url": "https://open.canada.ca/data/en/dataset/5a316fdc-3237-4ace-831e-67b4ca26a248",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "nature_and_environment",
+    "form_descriptors",
+    "science_and_technology"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "WMS",
+    "ZIP"
+   ],
+   "frequency": "as_needed",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/5a316fdc-3237-4ace-831e-67b4ca26a248"
+   ],
+   "metadata_modified": "2022-02-22",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "As Needed"
+  },
+  {
+   "id": "ogp-wetland-year-count",
+   "name": "High-resolution wetland year count for Canada (1984-2016)",
+   "name_fr": "Dénombrement annuel à haute résolution des terres humides du Canada (1984-2016)",
+   "description": "Number of years each 30 m pixel was mapped as wetland, 1984 to 2016, from Landsat imagery.",
+   "url": "https://open.canada.ca/data/en/dataset/02c992bb-9692-4bff-9517-7a92b09676c7",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "nature_and_environment",
+    "form_descriptors",
+    "science_and_technology"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "WMS",
+    "ZIP",
+    "PDF"
+   ],
+   "frequency": "as_needed",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/02c992bb-9692-4bff-9517-7a92b09676c7"
+   ],
+   "metadata_modified": "2026-03-16",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "As Needed"
   },
   {
    "id": "ogp-caf-pay",
@@ -4139,6 +6042,50 @@
    "frequency_label": "Daily"
   },
   {
+   "id": "ogp-historical-flood-events",
+   "name": "Historical Flood Events (HFE)",
+   "name_fr": "Événements historiques d'inondation (EHI)",
+   "description": "Recorded flood events in Canada with dates, causes, affected places and sources.",
+   "url": "https://open.canada.ca/data/en/dataset/fe83a604-aa5a-4e46-903c-685f8b0cc33c",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "health_and_safety",
+    "nature_and_environment",
+    "form_descriptors",
+    "science_and_technology"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "ESRI REST",
+    "WMS",
+    "FGDB/GDB",
+    "PDF",
+    "GPKG"
+   ],
+   "frequency": "irregular",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/fe83a604-aa5a-4e46-903c-685f8b0cc33c"
+   ],
+   "metadata_modified": "2026-11-20",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "health_and_safety",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Irregular"
+  },
+  {
    "id": "ogp-transfer-tables",
    "name": "Historical Transfer Tables: 1980 to present",
    "name_fr": "Tableaux de transferts historiques : 1980 au présent",
@@ -4173,6 +6120,46 @@
    "licence_name": "Open Government Licence – Canada",
    "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
    "frequency_label": "Biannually"
+  },
+  {
+   "id": "ogp-hydrogeological-units",
+   "name": "Hydrogeological Units, Groundwater Geoscience Program",
+   "name_fr": "Unités hydrogéologiques, Programme géoscientifique des eaux souterraines",
+   "description": "Hydrogeological units (aquifer types) mapped across Canada by the Groundwater Geoscience Program.",
+   "url": "https://open.canada.ca/data/en/dataset/34c0dbf2-9595-84f3-679c-7d2d7c90ecfe",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "nature_and_environment",
+    "form_descriptors",
+    "science_and_technology"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "WMS",
+    "PDF"
+   ],
+   "frequency": "as_needed",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/34c0dbf2-9595-84f3-679c-7d2d7c90ecfe"
+   ],
+   "metadata_modified": "2020-05-05",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "As Needed"
   },
   {
    "id": "statcan-crime-incidents",
@@ -4234,6 +6221,9 @@
    ],
    "frequency": "not_planned",
    "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/055919c2-101e-4329-bfd7-1d0c333c0e62"
+   ],
    "metadata_modified": "2021-11-24",
    "verified": {
     "date": "2026-12-01",
@@ -4317,6 +6307,51 @@
    "frequency_label": "Monthly"
   },
   {
+   "id": "ogp-inuit-communities",
+   "name": "Inuit Communities Location",
+   "name_fr": "Localisation des communautés inuites",
+   "description": "Locations and names of the Inuit communities of Inuit Nunangat, with their region.",
+   "url": "https://open.canada.ca/data/en/dataset/2bcf34b5-4e9a-431b-9e43-1eace6c873bd",
+   "type": "dataset",
+   "publisher": "Indigenous Services Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "society_and_culture",
+    "form_descriptors"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "WMS",
+    "KML",
+    "CSV",
+    "GPKG",
+    "FGDB/GDB",
+    "SHP",
+    "WFS",
+    "ESRI REST"
+   ],
+   "frequency": "P1Y",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/2bcf34b5-4e9a-431b-9e43-1eace6c873bd"
+   ],
+   "metadata_modified": "2026-10-08",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "society_and_culture",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Annually"
+  },
+  {
    "id": "ogp-jobbank-postings",
    "name": "Job Postings Advertised on Canada's National Job Bank Website",
    "name_fr": "Offres d'emploi publiées sur le site Web du Guichet-Emplois national du Canada",
@@ -4383,6 +6418,47 @@
    "licence_name": "Statistics Canada Open Licence",
    "licence_link": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
    "frequency_label": "Monthly"
+  },
+  {
+   "id": "ogp-evapotranspiration",
+   "name": "Land Surface Evapotranspiration for Canada's Landmass",
+   "name_fr": "Évapotranspiration de la surface terrestre continentale du Canada",
+   "description": "Satellite-derived land-surface evapotranspiration for Canada's landmass, for water-balance and drought analysis.",
+   "url": "https://open.canada.ca/data/en/dataset/0005301b-624e-4000-8dad-a1a1ac6b46c2",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "nature_and_environment",
+    "form_descriptors",
+    "science_and_technology"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "WMS",
+    "JSON",
+    "GEOTIF"
+   ],
+   "frequency": "irregular",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/0005301b-624e-4000-8dad-a1a1ac6b46c2"
+   ],
+   "metadata_modified": "2024-10-29",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Irregular"
   },
   {
    "id": "statcan-deaths-cause",
@@ -4481,6 +6557,9 @@
    ],
    "frequency": "unknown",
    "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/7069387e-9986-4297-9f55-0288e9676947"
+   ],
    "metadata_modified": "2026-11-26",
    "verified": {
     "date": "2026-12-01",
@@ -4672,6 +6751,45 @@
     "via": "http"
    },
    "primary_subject": "science_and_technology",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Unknown"
+  },
+  {
+   "id": "ogp-modis-albedo",
+   "name": "MODIS 10-daily composite surface albedo time series of Canada - Revision 0",
+   "name_fr": "MODIS 10 jours composite albédo de la surface séries chronologiques du Canada - Révision 0",
+   "description": "Time series of 10-day composite surface albedo for Canada from MODIS satellite imagery.",
+   "url": "https://open.canada.ca/data/en/dataset/02fd8f1b-d5d5-6073-e107-28c038ddcc9c",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "nature_and_environment",
+    "science_and_technology",
+    "form_descriptors"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "ESRI REST"
+   ],
+   "frequency": "unknown",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/02fd8f1b-d5d5-6073-e107-28c038ddcc9c"
+   ],
+   "metadata_modified": "2022-02-26",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
    "open_licence": true,
    "licence_name": "Open Government Licence – Canada",
    "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
@@ -4891,6 +7009,9 @@
    ],
    "frequency": "as_needed",
    "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/a4b190fe-e090-4e6d-881e-b87956c07977"
+   ],
    "metadata_modified": "2022-11-07",
    "verified": {
     "date": "2026-12-01",
@@ -4941,6 +7062,46 @@
    "frequency_label": "As Needed"
   },
   {
+   "id": "ogp-national-railway-network",
+   "name": "National Railway Network - NRWN - GeoBase Series",
+   "name_fr": "Réseau ferroviaire national - RFN - Série GéoBase",
+   "description": "GeoBase National Railway Network: track segments, stations, crossings and junctions for all of Canada.",
+   "url": "https://open.canada.ca/data/en/dataset/ac26807e-a1e8-49fa-87bf-451175a859b8",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "WMS",
+    "SHP",
+    "PDF",
+    "KMZ"
+   ],
+   "frequency": "irregular",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/ac26807e-a1e8-49fa-87bf-451175a859b8"
+   ],
+   "metadata_modified": "2021-05-19",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Irregular"
+  },
+  {
    "id": "ogp-national-road-network",
    "name": "National Road Network - NRN - GeoBase Series",
    "name_fr": "Réseau routier national - RRN - Série GéoBase",
@@ -4965,6 +7126,9 @@
    ],
    "frequency": "P1Y",
    "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/3d282116-e556-400c-9306-ca1a3cada77f"
+   ],
    "metadata_modified": "2024-12-18",
    "verified": {
     "date": "2026-12-01",
@@ -5000,10 +7164,10 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-01",
-    "status": "error",
-    "code": 404,
-    "via": "browser",
-    "note": "page rendered without content"
+    "status": "ok",
+    "code": 200,
+    "via": "http",
+    "final_url": "https://www.canada.ca/errors/404.html"
    },
    "primary_subject": "nature_and_environment",
    "open_licence": true,
@@ -5287,7 +7451,7 @@
    ],
    "frequency": "P1M",
    "auth": "none",
-   "metadata_modified": "2026-12-01",
+   "metadata_modified": "2026-12-02",
    "verified": {
     "date": "2026-12-01",
     "status": "ok",
@@ -5410,6 +7574,48 @@
    "licence_name": "Open Government Licence – Canada",
    "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
    "frequency_label": "Monthly"
+  },
+  {
+   "id": "ogp-orthoimages-2005-2010",
+   "name": "Orthoimages of Canada, 2005-2010",
+   "name_fr": "Orthoimages du Canada, 2005-2010",
+   "description": "Orthorectified satellite imagery covering Canada, 2005 to 2010.",
+   "url": "https://open.canada.ca/data/en/dataset/d799c202-603d-4e5c-b1eb-d058803f80f9",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "nature_and_environment",
+    "science_and_technology",
+    "form_descriptors"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "GEOTIF",
+    "SHP",
+    "PDF",
+    "KMZ"
+   ],
+   "frequency": "not_planned",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/d799c202-603d-4e5c-b1eb-d058803f80f9"
+   ],
+   "metadata_modified": "2021-09-10",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Not Planned"
   },
   {
    "id": "ogp-permanent-residents",
@@ -5622,6 +7828,129 @@
    "frequency_label": "Annually"
   },
   {
+   "id": "ogp-prairie-ag-landscapes",
+   "name": "Prairie Agricultural Landscapes",
+   "name_fr": "Paysages agricoles des Prairies",
+   "description": "Agricultural landscape classification of the Prairie provinces from Agriculture and Agri-Food Canada.",
+   "url": "https://open.canada.ca/data/en/dataset/0b2303be-ef05-49a8-8082-44a3eabcfa57",
+   "type": "dataset",
+   "publisher": "Agriculture and Agri-Food Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "agriculture"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "FGDB/GDB",
+    "GEOJSON",
+    "PDF",
+    "ESRI REST"
+   ],
+   "frequency": "not_planned",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/0b2303be-ef05-49a8-8082-44a3eabcfa57"
+   ],
+   "metadata_modified": "2025-09-10",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "agriculture",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Not Planned"
+  },
+  {
+   "id": "ogp-mineral-areas-900a",
+   "name": "Principal Mineral Areas, Producing Mines, and Oil and Gas Fields (900A)",
+   "name_fr": "Principales régions minières, principales mines productrices, principaux champs de pétrole et de gaz (900A)",
+   "description": "Map 900A: producing mines, metallurgical works, oil sands and oil and gas fields across Canada, with yearly production statistics.",
+   "url": "https://open.canada.ca/data/en/dataset/000183ed-8864-42f0-ae43-c4313a860720",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "economics_and_industry",
+    "nature_and_environment"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "ESRI REST",
+    "WMS",
+    "FGDB/GDB",
+    "MXD",
+    "SHP",
+    "PDF"
+   ],
+   "frequency": "P1Y",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/000183ed-8864-42f0-ae43-c4313a860720"
+   ],
+   "metadata_modified": "2026-02-27",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "economics_and_industry",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Annually"
+  },
+  {
+   "id": "ogp-priority-places-sar",
+   "name": "Priority Places for Species at Risk (Terrestrial)",
+   "name_fr": "Lieux prioritaires pour les espèces en péril (terrestres)",
+   "description": "Priority places for terrestrial species at risk, where federal and partner conservation work is focused.",
+   "url": "https://open.canada.ca/data/en/dataset/91269ac2-edb8-48a8-8a58-16f6db46920b",
+   "type": "dataset",
+   "publisher": "Environment and Climate Change Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "nature_and_environment",
+    "science_and_technology"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "FGDB/GDB",
+    "ESRI REST",
+    "WMS"
+   ],
+   "frequency": "as_needed",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/91269ac2-edb8-48a8-8a58-16f6db46920b"
+   ],
+   "metadata_modified": "2025-11-18",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "As Needed"
+  },
+  {
    "id": "ogp-proactive-grants",
    "name": "Proactive Disclosure - Grants and Contributions",
    "name_fr": "Divulgation des octrois de subventions et de contributions",
@@ -5695,6 +8024,46 @@
    "licence_name": "Open Government Licence – Canada",
    "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
    "frequency_label": "Quarterly"
+  },
+  {
+   "id": "ogp-radionuclide-releases",
+   "name": "Radionuclide Releases - Nuclear Processing Facilities / Direct Discharge",
+   "name_fr": "Rejets de radionucléides - Installations de traitement nucléaire / Évacuations directes",
+   "description": "Radionuclide releases to air and water from Canadian nuclear facilities, reported to the CNSC.",
+   "url": "https://open.canada.ca/data/en/dataset/0c25772d-da22-4ac1-b130-c1d97b935f6f",
+   "type": "dataset",
+   "publisher": "Canadian Nuclear Safety Commission",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "health_and_safety",
+    "nature_and_environment"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "CSV",
+    "ESRI REST",
+    "WMS"
+   ],
+   "frequency": "P1Y",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/0c25772d-da22-4ac1-b130-c1d97b935f6f"
+   ],
+   "metadata_modified": "2024-08-30",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "health_and_safety",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Annually"
   },
   {
    "id": "wateroffice-realtime",
@@ -5800,6 +8169,45 @@
    "frequency_label": "Quarterly"
   },
   {
+   "id": "ogp-remote-communities-energy",
+   "name": "Remote Communities Energy Database",
+   "name_fr": "Base de données énergétique des collectivités éloignées",
+   "description": "Remote and off-grid communities in Canada with population, electricity source and fuel use.",
+   "url": "https://open.canada.ca/data/en/dataset/0e76433c-7aeb-46dc-a019-11db10ee28dd",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "economics_and_industry",
+    "society_and_culture",
+    "information_and_communications"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "ESRI REST"
+   ],
+   "frequency": "as_needed",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/0e76433c-7aeb-46dc-a019-11db10ee28dd"
+   ],
+   "metadata_modified": "2022-02-22",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "economics_and_industry",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "As Needed"
+  },
+  {
    "id": "ogp-npri-releases",
    "name": "Reporting facilities – pollutant release and transfer data",
    "name_fr": "Installations ayant soumis une déclaration – Données sur les rejets et les transferts de polluants",
@@ -5855,7 +8263,7 @@
    ],
    "frequency": "P1Y",
    "auth": "none",
-   "metadata_modified": "2026-12-01",
+   "metadata_modified": "2026-12-02",
    "verified": {
     "date": "2026-12-01",
     "status": "ok",
@@ -5930,8 +8338,7 @@
     "date": "2026-12-01",
     "status": "blocked",
     "code": 403,
-    "via": "browser",
-    "note": "human verification required"
+    "via": "http"
    },
    "primary_subject": "economics_and_industry",
    "open_licence": true,
@@ -6044,6 +8451,90 @@
    "licence_name": "Open Government Licence – Canada",
    "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
    "frequency_label": "As Needed"
+  },
+  {
+   "id": "ogp-indigenous-place-names",
+   "name": "Stories from the land: Indigenous Place Names in Canada",
+   "name_fr": "Récits du territoire : noms de lieux autochtones au Canada",
+   "description": "Indigenous place names across Canada from the national geographical names database, with the language of each name.",
+   "url": "https://open.canada.ca/data/en/dataset/0a309f2c-4f11-4ddb-bce1-e7ba6f8c20cf",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "language_and_linguistics",
+    "society_and_culture",
+    "form_descriptors"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "ESRI REST",
+    "WMS",
+    "FGDB/GDB",
+    "MXD"
+   ],
+   "frequency": "as_needed",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/0a309f2c-4f11-4ddb-bce1-e7ba6f8c20cf"
+   ],
+   "metadata_modified": "2026-01-30",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "language_and_linguistics",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "As Needed"
+  },
+  {
+   "id": "ogp-surficial-geology-index",
+   "name": "Surficial geology index map",
+   "name_fr": "Carte index de la géologie des formations en surface",
+   "description": "Index of Geological Survey of Canada surficial geology maps, with a link to each map.",
+   "url": "https://open.canada.ca/data/en/dataset/cebc283f-bae1-4eae-a91f-a26480cd4e4a",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "nature_and_environment",
+    "science_and_technology",
+    "form_descriptors"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "ESRI REST",
+    "WMS",
+    "FGDB/GDB",
+    "MXD"
+   ],
+   "frequency": "P6M",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/cebc283f-bae1-4eae-a91f-a26480cd4e4a"
+   ],
+   "metadata_modified": "2025-02-07",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Biannually"
   },
   {
    "id": "ogp-tv-program-logs",
@@ -6304,6 +8795,49 @@
    "frequency_label": "Annually"
   },
   {
+   "id": "ogp-radiological-monitoring",
+   "name": "The Canadian Radiological Monitoring Network – Airborne Radioactivity",
+   "name_fr": "Réseau canadien de surveillance radiologique – Radioactivité de l'air",
+   "description": "Canadian Radiological Monitoring Network measurements of airborne radioactivity at stations across the country.",
+   "url": "https://open.canada.ca/data/en/dataset/21b821cf-0f1c-40ee-8925-eab12d357668",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "health_and_safety",
+    "science_and_technology",
+    "nature_and_environment"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "CSV",
+    "ESRI REST",
+    "WMS",
+    "TXT",
+    "PPT"
+   ],
+   "frequency": "as_needed",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/21b821cf-0f1c-40ee-8925-eab12d357668"
+   ],
+   "metadata_modified": "2026-03-24",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "health_and_safety",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "As Needed"
+  },
+  {
    "id": "ogp-open-database-buildings",
    "name": "The Open Database of Buildings",
    "name_fr": "La base de données ouvertes sur les immeubles",
@@ -6446,6 +8980,50 @@
    "frequency_label": "Not Planned"
   },
   {
+   "id": "ogp-canvec",
+   "name": "Topographic Data of Canada - CanVec Series",
+   "name_fr": "Données topographiques du Canada - Série CanVec",
+   "description": "CanVec topographic vector data for all of Canada: roads, rail, hydrography, buildings, boundaries and land cover.",
+   "url": "https://open.canada.ca/data/en/dataset/8ba2aa2a-7bb9-4448-b4d7-f164409fe056",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "nature_and_environment",
+    "transport",
+    "form_descriptors",
+    "science_and_technology"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "PDF",
+    "WMS",
+    "FGDB/GDB",
+    "SHP",
+    "KMZ"
+   ],
+   "frequency": "not_planned",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/8ba2aa2a-7bb9-4448-b4d7-f164409fe056"
+   ],
+   "metadata_modified": "2025-12-22",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Not Planned"
+  },
+  {
    "id": "ogp-tr-to-pr-transitions",
    "name": "Transition from Temporary Resident to Permanent Resident Status – Monthly IRCC Updates",
    "name_fr": "Transition du statut de résident temporaire au statut de résident permanent  – Mises à jour mensuelles d’IRCC",
@@ -6480,6 +9058,49 @@
    "licence_name": "Open Government Licence – Canada",
    "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
    "frequency_label": "Monthly"
+  },
+  {
+   "id": "ogp-vegetation-zones",
+   "name": "Vegetation Zones of Canada: a Biogeoclimatic Perspective",
+   "name_fr": "Zones de végétation du Canada : une perspective biogéoclimatique",
+   "description": "Vegetation zones of Canada from a biogeoclimatic perspective: a national ecological framework layer.",
+   "url": "https://open.canada.ca/data/en/dataset/22b0166b-9db3-46b7-9baf-6584a3acc7b1",
+   "type": "dataset",
+   "publisher": "Natural Resources Canada",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "nature_and_environment",
+    "science_and_technology"
+   ],
+   "licence": "ca-ogl-lgo",
+   "formats": [
+    "CSV",
+    "ESRI REST",
+    "FGDB/GDB",
+    "GPKG",
+    "SHP",
+    "WMS"
+   ],
+   "frequency": "as_needed",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/22b0166b-9db3-46b7-9baf-6584a3acc7b1"
+   ],
+   "metadata_modified": "2021-11-30",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Canada",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "As Needed"
   },
   {
    "id": "ogp-jobbank-wages",
@@ -6925,8 +9546,8 @@
    "verified": {
     "date": "2026-12-01",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": 403,
+    "via": "manual"
    },
    "primary_subject": "health_and_safety",
    "open_licence": false,
@@ -7000,6 +9621,43 @@
    "licence_name": "Open Government Licence – Alberta",
    "licence_link": "https://open.alberta.ca/licence",
    "frequency_label": "Monthly"
+  },
+  {
+   "id": "ab-ground-cover-mosaic",
+   "name": "Alberta Ground Cover Classification Mosaic",
+   "description": "Ground cover classification mosaic of Alberta from satellite imagery.",
+   "url": "https://open.canada.ca/data/en/dataset/16b91c76-2c11-4232-a913-c1b20232132a",
+   "type": "dataset",
+   "publisher": "Government of Alberta",
+   "jurisdiction": {
+    "level": "provincial",
+    "region": "AB"
+   },
+   "subjects": [
+    "nature_and_environment"
+   ],
+   "licence": "ab-ogla",
+   "formats": [
+    "XML",
+    "ZIP"
+   ],
+   "frequency": "continual",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/16b91c76-2c11-4232-a913-c1b20232132a"
+   ],
+   "metadata_modified": "2026-08-19",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Alberta",
+   "licence_link": "https://open.alberta.ca/licence",
+   "frequency_label": "Continual"
   },
   {
    "id": "ab-open-government-portal",
@@ -7351,6 +10009,43 @@
    "frequency_label": "Continual"
   },
   {
+   "id": "bc-env-monitoring-locations",
+   "name": "BC Environmental Monitoring Locations",
+   "description": "Environmental monitoring sites registered with British Columbia's environment ministry.",
+   "url": "https://open.canada.ca/data/en/dataset/634ee4e0-c8f7-4971-b4de-12901b0b4be6",
+   "type": "dataset",
+   "publisher": "Government of British Columbia",
+   "jurisdiction": {
+    "level": "provincial",
+    "region": "BC"
+   },
+   "subjects": [
+    "nature_and_environment"
+   ],
+   "licence": "bc-oglbc",
+   "formats": [
+    "KML",
+    "WMS"
+   ],
+   "frequency": "irregular",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/634ee4e0-c8f7-4971-b4de-12901b0b4be6"
+   ],
+   "metadata_modified": "2026-11-25",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – British Columbia",
+   "licence_link": "https://www2.gov.bc.ca/gov/content/data/open-data/open-government-licence-bc",
+   "frequency_label": "Irregular"
+  },
+  {
    "id": "bc-openmaps",
    "name": "BC Geographic Warehouse web services (openmaps)",
    "description": "OGC WMS/WFS endpoint serving hundreds of provincial spatial layers straight from the BC Geographic Warehouse.",
@@ -7513,7 +10208,7 @@
    ],
    "frequency": "unknown",
    "auth": "none",
-   "metadata_modified": "2026-12-01",
+   "metadata_modified": "2026-12-02",
    "verified": {
     "date": "2026-12-01",
     "status": "ok",
@@ -8064,6 +10759,52 @@
    "frequency_label": "Continual"
   },
   {
+   "id": "nb-mineral-occurrence",
+   "name": "Mineral Occurrence",
+   "name_fr": "Base de données des venues minérales",
+   "description": "Mineral occurrences in New Brunswick with commodity, deposit type and references.",
+   "url": "https://open.canada.ca/data/en/dataset/058b74e9-de96-77c5-f196-e679a3d7ea38",
+   "type": "dataset",
+   "publisher": "Government of New Brunswick",
+   "jurisdiction": {
+    "level": "provincial",
+    "region": "NB"
+   },
+   "subjects": [
+    "economics_and_industry",
+    "nature_and_environment",
+    "form_descriptors",
+    "science_and_technology"
+   ],
+   "licence": "nb-oglnb",
+   "formats": [
+    "CSV",
+    "GEOJSON",
+    "KML",
+    "KMZ",
+    "RSS",
+    "SHP",
+    "XML"
+   ],
+   "frequency": "unknown",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/058b74e9-de96-77c5-f196-e679a3d7ea38"
+   ],
+   "metadata_modified": "2026-02-18",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "economics_and_industry",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – New Brunswick",
+   "licence_link": "http://www.snb.ca/e/2000/data-E.html",
+   "frequency_label": "Unknown"
+  },
+  {
    "id": "nb-511",
    "name": "New Brunswick 511 developer API",
    "description": "Live highway events, road conditions and cameras for New Brunswick.",
@@ -8131,6 +10872,51 @@
     "via": "http"
    },
    "primary_subject": "transport",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – New Brunswick",
+   "licence_link": "http://www.snb.ca/e/2000/data-E.html",
+   "frequency_label": "Unknown"
+  },
+  {
+   "id": "nb-wetlands",
+   "name": "Wetlands",
+   "name_fr": "Terres humides",
+   "description": "Mapped wetlands of New Brunswick, the provincial reference layer for wetland regulation.",
+   "url": "https://open.canada.ca/data/en/dataset/006771a7-cbe0-f0fc-5aa3-4af1e8d11306",
+   "type": "dataset",
+   "publisher": "Government of New Brunswick",
+   "jurisdiction": {
+    "level": "provincial",
+    "region": "NB"
+   },
+   "subjects": [
+    "nature_and_environment",
+    "form_descriptors",
+    "science_and_technology"
+   ],
+   "licence": "nb-oglnb",
+   "formats": [
+    "CSV",
+    "GEOJSON",
+    "KML",
+    "KMZ",
+    "RSS",
+    "SHP",
+    "XML"
+   ],
+   "frequency": "unknown",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/006771a7-cbe0-f0fc-5aa3-4af1e8d11306"
+   ],
+   "metadata_modified": "2026-11-25",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
    "open_licence": true,
    "licence_name": "Open Government Licence – New Brunswick",
    "licence_link": "http://www.snb.ca/e/2000/data-E.html",
@@ -8416,6 +11202,48 @@
    "frequency_label": "As Needed"
   },
   {
+   "id": "ns-licensed-lenders",
+   "name": "Licensed Lenders in Nova Scotia",
+   "description": "Businesses licensed to lend money in Nova Scotia, with location and licence details.",
+   "url": "https://open.canada.ca/data/en/dataset/000a51f1-3781-a262-35f2-ff83df4898d9",
+   "type": "dataset",
+   "publisher": "Government of Nova Scotia",
+   "jurisdiction": {
+    "level": "provincial",
+    "region": "NS"
+   },
+   "subjects": [
+    "economics_and_industry"
+   ],
+   "licence": "ns-oglns",
+   "formats": [
+    "CSV",
+    "GEOJSON",
+    "KML",
+    "KMZ",
+    "RSS",
+    "SHP",
+    "XML"
+   ],
+   "frequency": "P3M",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/000a51f1-3781-a262-35f2-ff83df4898d9"
+   ],
+   "metadata_modified": "2026-11-25",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "economics_and_industry",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Nova Scotia",
+   "licence_link": "https://novascotia.ca/opendata/licence.asp",
+   "frequency_label": "Quarterly"
+  },
+  {
    "id": "ns-municipal-tax-rates",
    "name": "Municipal Property Tax Rates",
    "description": "Residential and commercial property tax rates for every Nova Scotia municipality by year.",
@@ -8634,6 +11462,46 @@
    "frequency_label": "Unknown"
   },
   {
+   "id": "on-built-up-area",
+   "name": "Built-Up Area",
+   "name_fr": "Zones bâties",
+   "description": "Built-up areas of Ontario mapped from imagery, for urban growth and land-use analysis.",
+   "url": "https://open.canada.ca/data/en/dataset/289a0f56-b04d-4742-b1b7-353270e837c0",
+   "type": "dataset",
+   "publisher": "Government of Ontario",
+   "jurisdiction": {
+    "level": "provincial",
+    "region": "ON"
+   },
+   "subjects": [
+    "society_and_culture",
+    "nature_and_environment",
+    "economics_and_industry"
+   ],
+   "licence": "on-oglo",
+   "formats": [
+    "ESRI REST",
+    "ZIP"
+   ],
+   "frequency": "unknown",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/289a0f56-b04d-4742-b1b7-353270e837c0"
+   ],
+   "metadata_modified": "2026-10-07",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "society_and_culture",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Ontario",
+   "licence_link": "https://www.ontario.ca/page/open-government-licence-ontario",
+   "frequency_label": "Unknown"
+  },
+  {
    "id": "on-death-registrations",
    "name": "Death registrations in Ontario (by location)",
    "name_fr": "Enregistrement des décès en Ontario (par lieu)",
@@ -8669,6 +11537,46 @@
    "licence_name": "Open Government Licence – Ontario",
    "licence_link": "https://www.ontario.ca/page/open-government-licence-ontario",
    "frequency_label": "Quarterly"
+  },
+  {
+   "id": "on-extreme-flow-statistics",
+   "name": "Extreme Flow Statistics",
+   "name_fr": "Statistiques sur les débits extrêmes",
+   "description": "Flood and low-flow frequency statistics for Ontario streamflow gauges.",
+   "url": "https://open.canada.ca/data/en/dataset/126ba69b-f646-4f3b-8c2d-6984f2af82d7",
+   "type": "dataset",
+   "publisher": "Government of Ontario",
+   "jurisdiction": {
+    "level": "provincial",
+    "region": "ON"
+   },
+   "subjects": [
+    "nature_and_environment",
+    "health_and_safety",
+    "economics_and_industry"
+   ],
+   "licence": "on-oglo",
+   "formats": [
+    "PDF",
+    "ZIP"
+   ],
+   "frequency": "as_needed",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/126ba69b-f646-4f3b-8c2d-6984f2af82d7"
+   ],
+   "metadata_modified": "2026-10-07",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "nature_and_environment",
+   "open_licence": true,
+   "licence_name": "Open Government Licence – Ontario",
+   "licence_link": "https://www.ontario.ca/page/open-government-licence-ontario",
+   "frequency_label": "As Needed"
   },
   {
    "id": "on-incidents-closures",
@@ -9078,8 +11986,7 @@
     "date": "2026-12-01",
     "status": "blocked",
     "code": 200,
-    "via": "browser",
-    "note": "human verification required"
+    "via": "http"
    },
    "primary_subject": "economics_and_industry",
    "open_licence": true,
@@ -9271,6 +12178,50 @@
    "frequency_label": "Annually"
   },
   {
+   "id": "qc-flood-zones",
+   "name": "Flood zones",
+   "name_fr": "Zones inondables",
+   "description": "Mapped flood zones for Québec municipalities, used to regulate land use in flood-prone areas.",
+   "url": "https://open.canada.ca/data/en/dataset/12c51ab4-e22a-4abd-bf90-eaeb274a98c9",
+   "type": "dataset",
+   "publisher": "Government and Municipalities of Québec",
+   "jurisdiction": {
+    "level": "provincial",
+    "region": "QC"
+   },
+   "subjects": [
+    "health_and_safety",
+    "nature_and_environment",
+    "form_descriptors",
+    "science_and_technology"
+   ],
+   "licence": "qc-cc-by",
+   "formats": [
+    "CSV",
+    "ESRI REST",
+    "GEOJSON",
+    "KML",
+    "ZIP"
+   ],
+   "frequency": "as_needed",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/12c51ab4-e22a-4abd-bf90-eaeb274a98c9"
+   ],
+   "metadata_modified": "2026-06-19",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "health_and_safety",
+   "open_licence": true,
+   "licence_name": "Creative Commons Attribution 4.0 (CC BY 4.0) – Québec",
+   "licence_link": "https://www.donneesquebec.ca/fr/licence/",
+   "frequency_label": "As Needed"
+  },
+  {
    "id": "qc-lake-bathymetry",
    "name": "Géobase des bathymétries de lac du Québec (GBLQ)",
    "name_fr": "Géobase des bathymétries de lac du Québec (GBLQ)",
@@ -9307,6 +12258,52 @@
    "licence_name": "Creative Commons Attribution 4.0 (CC BY 4.0) – Québec",
    "licence_link": "https://www.donneesquebec.ca/fr/licence/",
    "frequency_label": "As Needed"
+  },
+  {
+   "id": "qc-deprivation-indices",
+   "name": "Indices of deprivation",
+   "name_fr": "Indices de défavorisation",
+   "description": "Material and social deprivation indices for small areas of Québec, calculated from census data.",
+   "url": "https://open.canada.ca/data/en/dataset/004de02c-19f1-4da0-9af8-33f893e41972",
+   "type": "dataset",
+   "publisher": "Government and Municipalities of Québec",
+   "jurisdiction": {
+    "level": "provincial",
+    "region": "QC"
+   },
+   "subjects": [
+    "health_and_safety",
+    "society_and_culture",
+    "form_descriptors",
+    "nature_and_environment",
+    "science_and_technology"
+   ],
+   "licence": "qc-cc-by",
+   "formats": [
+    "CSV",
+    "FGDB/GDB",
+    "GEOJSON",
+    "GPKG",
+    "PDF",
+    "SHP"
+   ],
+   "frequency": "P1Y",
+   "auth": "none",
+   "also_listed_at": [
+    "https://app.geo.ca/en-ca/map-browser/record/004de02c-19f1-4da0-9af8-33f893e41972"
+   ],
+   "metadata_modified": "2026-11-25",
+   "verified": {
+    "date": "2026-12-01",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "health_and_safety",
+   "open_licence": true,
+   "licence_name": "Creative Commons Attribution 4.0 (CC BY 4.0) – Québec",
+   "licence_link": "https://www.donneesquebec.ca/fr/licence/",
+   "frequency_label": "Annually"
   },
   {
    "id": "qc-isq",
@@ -9402,9 +12399,9 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-01",
-    "status": "ok",
+    "status": "blocked",
     "code": 403,
-    "via": "browser"
+    "via": "http"
    },
    "primary_subject": "transport",
    "open_licence": true,
@@ -9867,8 +12864,7 @@
     "date": "2026-12-01",
     "status": "blocked",
     "code": 403,
-    "via": "browser",
-    "note": "human verification required"
+    "via": "http"
    },
    "primary_subject": "society_and_culture",
    "open_licence": false,
@@ -9968,8 +12964,7 @@
     "date": "2026-12-01",
     "status": "blocked",
     "code": 403,
-    "via": "browser",
-    "note": "human verification required"
+    "via": "http"
    },
    "primary_subject": "society_and_culture",
    "open_licence": true,
@@ -10003,8 +12998,7 @@
     "date": "2026-12-01",
     "status": "blocked",
     "code": 403,
-    "via": "browser",
-    "note": "human verification required"
+    "via": "http"
    },
    "primary_subject": "government_and_politics",
    "open_licence": true,
@@ -10551,7 +13545,7 @@
    ],
    "frequency": "continual",
    "auth": "none",
-   "metadata_modified": "2026-12-01",
+   "metadata_modified": "2026-12-02",
    "verified": {
     "date": "2026-12-01",
     "status": "ok",
@@ -10776,7 +13770,7 @@
    ],
    "frequency": "P1D",
    "auth": "none",
-   "metadata_modified": "2026-12-01",
+   "metadata_modified": "2026-12-02",
    "verified": {
     "date": "2026-12-01",
     "status": "ok",
@@ -10926,10 +13920,10 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-01",
-    "status": "error",
-    "code": null,
-    "via": "browser",
-    "note": "page rendered without content"
+    "status": "ok",
+    "code": 200,
+    "via": "http",
+    "final_url": "https://data.reddeer.ca/datasets"
    },
    "primary_subject": "government_and_politics",
    "open_licence": true,
@@ -11447,7 +14441,7 @@
    ],
    "frequency": "realtime",
    "auth": "none",
-   "metadata_modified": "2026-12-01",
+   "metadata_modified": "2026-12-02",
    "verified": {
     "date": "2026-12-01",
     "status": "ok",
@@ -11637,7 +14631,7 @@
    ],
    "frequency": "realtime",
    "auth": "none",
-   "metadata_modified": "2026-12-01",
+   "metadata_modified": "2026-12-02",
    "verified": {
     "date": "2026-12-01",
     "status": "ok",

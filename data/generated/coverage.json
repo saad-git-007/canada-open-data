@@ -69,9 +69,21 @@
    "platform": "ckan",
    "api": "https://open.canada.ca/data/api/action",
    "filter": "",
-   "featured": 109,
+   "featured": 158,
    "datasets": 48379,
    "publishers": 133
+  },
+  {
+   "id": "geo-ca",
+   "name": "GEO.ca (Canadian Geospatial Data Infrastructure)",
+   "region": "CA",
+   "level": "federal",
+   "platform": "geocore",
+   "api": "https://geocore.api.geo.ca/geo",
+   "filter": "",
+   "featured": 57,
+   "datasets": 103441,
+   "publishers": null
   },
   {
    "id": "winnipeg-open-data",
@@ -239,7 +251,7 @@
    "filter": "",
    "featured": 0,
    "datasets": 246,
-   "publishers": 19
+   "publishers": 16
   },
   {
    "id": "montreal-open-data",
@@ -300,12 +312,12 @@
   {
    "org": "Statistics Canada",
    "records": 10273,
-   "catalog_entries": 24
+   "catalog_entries": 25
   },
   {
    "org": "Natural Resources Canada",
    "records": 10257,
-   "catalog_entries": 18
+   "catalog_entries": 45
   },
   {
    "org": "Health Canada",
@@ -320,7 +332,7 @@
   {
    "org": "Government of Alberta",
    "records": 2901,
-   "catalog_entries": 3
+   "catalog_entries": 4
   },
   {
    "org": "Global Affairs Canada",
@@ -330,27 +342,27 @@
   {
    "org": "Government of British Columbia",
    "records": 1685,
-   "catalog_entries": 5
+   "catalog_entries": 6
   },
   {
    "org": "Government and Municipalities of Québec",
    "records": 1529,
-   "catalog_entries": 0
+   "catalog_entries": 2
   },
   {
    "org": "Environment and Climate Change Canada",
    "records": 1224,
-   "catalog_entries": 11
+   "catalog_entries": 14
   },
   {
    "org": "Government of Ontario",
    "records": 993,
-   "catalog_entries": 2
+   "catalog_entries": 4
   },
   {
    "org": "Fisheries and Oceans Canada",
    "records": 938,
-   "catalog_entries": 6
+   "catalog_entries": 8
   },
   {
    "org": "Public Health Agency of Canada",
@@ -360,7 +372,7 @@
   {
    "org": "Government of Nova Scotia",
    "records": 751,
-   "catalog_entries": 10
+   "catalog_entries": 11
   },
   {
    "org": "Parks Canada",
@@ -385,7 +397,7 @@
   {
    "org": "Agriculture and Agri-Food Canada",
    "records": 401,
-   "catalog_entries": 1
+   "catalog_entries": 5
   },
   {
    "org": "Office of the Auditor General of Canada",
@@ -435,12 +447,12 @@
   {
    "org": "Government of New Brunswick",
    "records": 234,
-   "catalog_entries": 4
+   "catalog_entries": 6
   },
   {
    "org": "Canadian Nuclear Safety Commission",
    "records": 204,
-   "catalog_entries": 0
+   "catalog_entries": 1
   },
   {
    "org": "National Defence",
@@ -465,7 +477,7 @@
   {
    "org": "Canadian Space Agency",
    "records": 134,
-   "catalog_entries": 1
+   "catalog_entries": 2
   },
   {
    "org": "Impact Assessment Agency of Canada",
@@ -1215,8 +1227,8 @@
     "id": "0fe65119-e96e-4a57-8bfe-9d9245fba06b",
     "title": "High Resolution Digital Elevation Model Mosaic (HRDEM Mosaic) - CanElevation Series",
     "downloads": 772,
-    "entry": null,
-    "excluded": "Mosaic product of HRDEM (ogp-hrdem)"
+    "entry": "ogp-hrdem-mosaic",
+    "excluded": null
    },
    {
     "rank": 89,
@@ -1316,8 +1328,915 @@
    }
   ],
   "covered_top50": 41,
-  "covered_top100": 77,
-  "excluded_top100": 23,
+  "covered_top100": 78,
+  "excluded_top100": 22,
   "missing_top100": 0
+ },
+ "geo_top_popular": {
+  "datasets": [
+   {
+    "rank": 1,
+    "id": "000183ed-8864-42f0-ae43-c4313a860720",
+    "title": "Principal Mineral Areas, Producing Mines, and Oil and Gas Fields (900A)",
+    "popularity": 2260806,
+    "publisher": "Government of Canada",
+    "entry": "ogp-mineral-areas-900a",
+    "excluded": null
+   },
+   {
+    "rank": 2,
+    "id": "eodms-sentinel-1",
+    "title": "Collection - Sentinel-1",
+    "popularity": 1500000,
+    "publisher": "Government of Canada",
+    "entry": "eodms",
+    "excluded": null
+   },
+   {
+    "rank": 3,
+    "id": "eodms-rcm-ard",
+    "title": "Collection - RADARSAT Constellation Mission, CEOS-ARD",
+    "popularity": 1500000,
+    "publisher": "Government of Canada",
+    "entry": "eodms",
+    "excluded": null
+   },
+   {
+    "rank": 4,
+    "id": "0fe65119-e96e-4a57-8bfe-9d9245fba06b",
+    "title": "High Resolution Digital Elevation Model Mosaic (HRDEM Mosaic) - CanElevation Series",
+    "popularity": 1190424,
+    "publisher": "Government of Canada",
+    "entry": "ogp-hrdem-mosaic",
+    "excluded": null
+   },
+   {
+    "rank": 5,
+    "id": "7a5cda52-c7df-427f-9ced-26f19a8a64d6",
+    "title": "Automatically Extracted Buildings",
+    "popularity": 1050589,
+    "publisher": "Government of Canada",
+    "entry": "ogp-automated-buildings",
+    "excluded": null
+   },
+   {
+    "rank": 6,
+    "id": "eodms-sentinel-1-885aa4c3-a4cc-46de-9da3-f8277ce77612",
+    "title": "Record - S1A-EW-GRDM-1SDH-20240523T063959-20240523T064104-053995-069068-596B-Sentinel-1",
+    "popularity": 1000000,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Single Sentinel-1 scene; the collection is listed as eodms"
+   },
+   {
+    "rank": 7,
+    "id": "a4b190fe-e090-4e6d-881e-b87956c07977",
+    "title": "National Hydro Network - NHN - GeoBase Series",
+    "popularity": 991223,
+    "publisher": "Government of Canada",
+    "entry": "ogp-national-hydro-network",
+    "excluded": null
+   },
+   {
+    "rank": 8,
+    "id": "08b810c2-7c81-40f1-adb1-c32c8a2c9f50",
+    "title": "Floods in Canada - Cartographic Product Collection",
+    "popularity": 721024,
+    "publisher": "Government of Canada",
+    "entry": "ogp-floods-collection",
+    "excluded": null
+   },
+   {
+    "rank": 9,
+    "id": "7f245e4d-76c2-4caa-951a-45d1d2051333",
+    "title": "Canadian Digital Elevation Model, 1945-2011",
+    "popularity": 700798,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Superseded by the Medium Resolution DEM (ogp-mrdem)"
+   },
+   {
+    "rank": 10,
+    "id": "03ccfb5c-a06e-43e3-80fd-09d4f8f69703",
+    "title": "Temporal Series of the National Air Photo Library (NAPL) - Regina, Saskatchewan (1947-1967)",
+    "popularity": 530162,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "One city of the NAPL temporal series (ogp-napl-temporal-series)"
+   },
+   {
+    "rank": 11,
+    "id": "0005301b-624e-4000-8dad-a1a1ac6b46c2",
+    "title": "Land Surface Evapotranspiration for Canada's Landmass",
+    "popularity": 360121,
+    "publisher": "Government of Canada",
+    "entry": "ogp-evapotranspiration",
+    "excluded": null
+   },
+   {
+    "rank": 12,
+    "id": "957782bf-847c-4644-a757-e383c0057995",
+    "title": "High Resolution Digital Elevation Model (HRDEM) - CanElevation Series",
+    "popularity": 341582,
+    "publisher": "Government of Canada",
+    "entry": "ogp-hrdem",
+    "excluded": null
+   },
+   {
+    "rank": 13,
+    "id": "fe83a604-aa5a-4e46-903c-685f8b0cc33c",
+    "title": "Historical Flood Events (HFE)",
+    "popularity": 300241,
+    "publisher": "Government of Canada",
+    "entry": "ogp-historical-flood-events",
+    "excluded": null
+   },
+   {
+    "rank": 14,
+    "id": "11990a35-912e-4002-b197-d57dd88836d7",
+    "title": "Land Cover of Canada - Cartographic Product Collection",
+    "popularity": 270959,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Map-product collection of the land-cover series (ogp-land-cover-2020)"
+   },
+   {
+    "rank": 15,
+    "id": "6c343726-1e92-451a-876a-76e17d398a1c",
+    "title": "Canadian Protected and Conserved Areas Database (CPCAD)",
+    "popularity": 260524,
+    "publisher": "Government of Canada",
+    "entry": "ogp-cpcad",
+    "excluded": null
+   },
+   {
+    "rank": 16,
+    "id": "0206674f-c06b-4664-b36f-414a0cbb224f",
+    "title": "Territories for which a ministerial decree has been published in order to exempt them from the application of the ZIS",
+    "popularity": 240054,
+    "publisher": "Government and Municipalities of Québec",
+    "entry": null,
+    "excluded": "Legal decree layer that complements qc-flood-zones"
+   },
+   {
+    "rank": 17,
+    "id": "21b821cf-0f1c-40ee-8925-eab12d357668",
+    "title": "The Canadian Radiological Monitoring Network – Airborne Radioactivity",
+    "popularity": 220355,
+    "publisher": "Government of Canada",
+    "entry": "ogp-radiological-monitoring",
+    "excluded": null
+   },
+   {
+    "rank": 18,
+    "id": "f129611d-7ca1-418b-8390-ebac5adf958e",
+    "title": "Temporal Series of the National Air Photo Library (NAPL) - Ottawa River, Ontario/Quebec (1950-2001)",
+    "popularity": 210166,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "One area of the NAPL temporal series (ogp-napl-temporal-series)"
+   },
+   {
+    "rank": 19,
+    "id": "3d282116-e556-400c-9306-ca1a3cada77f",
+    "title": "National Road Network - NRN - GeoBase Series",
+    "popularity": 191991,
+    "publisher": "Government of Canada",
+    "entry": "ogp-national-road-network",
+    "excluded": null
+   },
+   {
+    "rank": 20,
+    "id": "5931f6f0-0008-4b0c-94d7-a1ff596182c5",
+    "title": "Federal Electoral Districts - Canada 2019",
+    "popularity": 190189,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Boundaries of the 2013 representation order, replaced for elections from 2025"
+   },
+   {
+    "rank": 21,
+    "id": "560351c7-061f-442f-9539-e38bb453ccbf",
+    "title": "Orthoimages of Canada, 1999-2003",
+    "popularity": 180355,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Earlier edition of the orthoimage series (ogp-orthoimages-2005-2010)"
+   },
+   {
+    "rank": 22,
+    "id": "274ede77-27b9-46b8-96c8-4d7d4a706f08",
+    "title": "Maps of reporting facilities – criteria air contaminants",
+    "popularity": 180162,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Map rendering of NPRI data (ogp-npri-releases)"
+   },
+   {
+    "rank": 23,
+    "id": "0a2e22a2-a7a1-47d4-9249-3eaafe1c815b",
+    "title": "Extreme Weather Indices: Precipitation",
+    "popularity": 170195,
+    "publisher": "Government of Canada",
+    "entry": "ogp-extreme-weather-indices",
+    "excluded": null
+   },
+   {
+    "rank": 24,
+    "id": "085024ac-5a48-427a-a2ea-d62af73f2142",
+    "title": "Canada's National Earthquake Scenario Catalogue",
+    "popularity": 160088,
+    "publisher": "Government of Canada",
+    "entry": "ogp-earthquake-scenarios",
+    "excluded": null
+   },
+   {
+    "rank": 25,
+    "id": "306e5004-534b-4110-9feb-58e3a5c3fd97",
+    "title": "Administrative Boundaries in Canada - CanVec Series - Administrative Features",
+    "popularity": 151295,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "One theme of CanVec (ogp-canvec)"
+   },
+   {
+    "rank": 26,
+    "id": "2bcf34b5-4e9a-431b-9e43-1eace6c873bd",
+    "title": "Inuit Communities Location",
+    "popularity": 140760,
+    "publisher": "Government of Canada",
+    "entry": "ogp-inuit-communities",
+    "excluded": null
+   },
+   {
+    "rank": 27,
+    "id": "4e615eae-b90c-420b-adee-2ca35896caf6",
+    "title": "2015 Land Cover of Canada",
+    "popularity": 130631,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Earlier edition of the land-cover series (ogp-land-cover-2020)"
+   },
+   {
+    "rank": 28,
+    "id": "0a309f2c-4f11-4ddb-bce1-e7ba6f8c20cf",
+    "title": "Stories from the land: Indigenous Place Names in Canada",
+    "popularity": 130483,
+    "publisher": "Government of Canada",
+    "entry": "ogp-indigenous-place-names",
+    "excluded": null
+   },
+   {
+    "rank": 29,
+    "id": "04887d9f-5612-0038-e444-787b5ae0da13",
+    "title": "Groundwater Composition, Groundwater Geoscience Program",
+    "popularity": 130120,
+    "publisher": "Government of Canada",
+    "entry": "ogp-groundwater-composition",
+    "excluded": null
+   },
+   {
+    "rank": 30,
+    "id": "c1861ba4-abb8-4947-b3e5-7f7c4d7257d5",
+    "title": "Natural Resource (NR) Areas",
+    "popularity": 130113,
+    "publisher": "Government of British Columbia",
+    "entry": null,
+    "excluded": "BC administrative region boundaries"
+   },
+   {
+    "rank": 31,
+    "id": "033ac0b8-653c-43b2-a843-171fa1c9ace4",
+    "title": "Canada Wide Vegetation Maps from Medium Resolution Satellite Imagery - Collection",
+    "popularity": 130064,
+    "publisher": "Government of Canada",
+    "entry": "ogp-vegetation-maps",
+    "excluded": null
+   },
+   {
+    "rank": 32,
+    "id": "0ed37cd6-d831-4183-bf43-b05e29570298",
+    "title": "Polling Division Boundaries - Canada 2021",
+    "popularity": 130044,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Polling divisions of the 2013 representation order, replaced for elections from 2025"
+   },
+   {
+    "rank": 33,
+    "id": "010079a8-b93c-4616-984e-c84b7f1c8ae1",
+    "title": "GeoSuite",
+    "popularity": 130024,
+    "publisher": "Government of Canada",
+    "entry": "ogp-geosuite",
+    "excluded": null
+   },
+   {
+    "rank": 34,
+    "id": "230f1f6d-353e-4d02-800b-368f4c48dc86",
+    "title": "Temporal Series of the National Air Photo Library (NAPL) - Markham, Ontario (1960-1974)",
+    "popularity": 120206,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "One city of the NAPL temporal series (ogp-napl-temporal-series)"
+   },
+   {
+    "rank": 35,
+    "id": "02fd8f1b-d5d5-6073-e107-28c038ddcc9c",
+    "title": "MODIS 10-daily composite surface albedo time series of Canada - Revision 0",
+    "popularity": 120167,
+    "publisher": "Government of Canada",
+    "entry": "ogp-modis-albedo",
+    "excluded": null
+   },
+   {
+    "rank": 36,
+    "id": "01612b53-98a2-4c30-bba5-be74adfc0611",
+    "title": "Ministry of Natural Resources Region",
+    "popularity": 120070,
+    "publisher": "Government of Ontario",
+    "entry": null,
+    "excluded": "Ontario ministry administrative regions"
+   },
+   {
+    "rank": 37,
+    "id": "12c51ab4-e22a-4abd-bf90-eaeb274a98c9",
+    "title": "Flood zones",
+    "popularity": 120067,
+    "publisher": "Government and Municipalities of Québec",
+    "entry": "qc-flood-zones",
+    "excluded": null
+   },
+   {
+    "rank": 38,
+    "id": "522b07b9-78e2-4819-b736-ad9208eb1067",
+    "title": "Aboriginal Lands of Canada Legislative Boundaries",
+    "popularity": 111832,
+    "publisher": "Government of Canada",
+    "entry": "ogp-aboriginal-lands",
+    "excluded": null
+   },
+   {
+    "rank": 39,
+    "id": "34c0dbf2-9595-84f3-679c-7d2d7c90ecfe",
+    "title": "Hydrogeological Units, Groundwater Geoscience Program",
+    "popularity": 110143,
+    "publisher": "Government of Canada",
+    "entry": "ogp-hydrogeological-units",
+    "excluded": null
+   },
+   {
+    "rank": 40,
+    "id": "5a316fdc-3237-4ace-831e-67b4ca26a248",
+    "title": "High resolution forest change for Canada  (Change Year) 1985-2011",
+    "popularity": 110103,
+    "publisher": "Government of Canada",
+    "entry": "ogp-forest-change",
+    "excluded": null
+   },
+   {
+    "rank": 41,
+    "id": "000a51f1-3781-a262-35f2-ff83df4898d9",
+    "title": "Licensed Lenders in Nova Scotia",
+    "popularity": 110070,
+    "publisher": "Government of Nova Scotia",
+    "entry": "ns-licensed-lenders",
+    "excluded": null
+   },
+   {
+    "rank": 42,
+    "id": "006771a7-cbe0-f0fc-5aa3-4af1e8d11306",
+    "title": "Wetlands",
+    "popularity": 110022,
+    "publisher": "Government of New Brunswick",
+    "entry": "nb-wetlands",
+    "excluded": null
+   },
+   {
+    "rank": 43,
+    "id": "22b2db8a-dc12-47f2-9737-99d3da921751",
+    "title": "Critical minerals advanced projects, mines and processing facilities in Canada",
+    "popularity": 100140,
+    "publisher": "Government of Canada",
+    "entry": "ogp-critical-minerals",
+    "excluded": null
+   },
+   {
+    "rank": 44,
+    "id": "126ba69b-f646-4f3b-8c2d-6984f2af82d7",
+    "title": "Extreme Flow Statistics",
+    "popularity": 100024,
+    "publisher": "Government of Ontario",
+    "entry": "on-extreme-flow-statistics",
+    "excluded": null
+   },
+   {
+    "rank": 45,
+    "id": "ac26807e-a1e8-49fa-87bf-451175a859b8",
+    "title": "National Railway Network - NRWN - GeoBase Series",
+    "popularity": 91129,
+    "publisher": "Government of Canada",
+    "entry": "ogp-national-railway-network",
+    "excluded": null
+   },
+   {
+    "rank": 46,
+    "id": "3a1eb6ef-6054-4f9d-b1f6-c30322cd7abf",
+    "title": "Airports",
+    "popularity": 90808,
+    "publisher": "Government of Canada",
+    "entry": "ogp-airports",
+    "excluded": null
+   },
+   {
+    "rank": 47,
+    "id": "d2a5bf2b-064c-4baf-b69e-0986ae6922cf",
+    "title": "Acquisition plans of the RADARSAT Constellation Mission",
+    "popularity": 90429,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Operational acquisition schedule; the imagery is in eodms"
+   },
+   {
+    "rank": 48,
+    "id": "0f45b62a-b4f6-4eaa-ad84-2fca80108d0b",
+    "title": "The Canadian Radiological Monitoring Network – Tritium in Drinking Water",
+    "popularity": 90185,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Sibling series of the radiological network (ogp-radiological-monitoring)"
+   },
+   {
+    "rank": 49,
+    "id": "02c0e328-e871-4d05-a672-8faf99ebfc11",
+    "title": "Hydrology: Hydrometric Watershed Boundaries (Historical)",
+    "popularity": 90091,
+    "publisher": "Government of British Columbia",
+    "entry": null,
+    "excluded": "Historical BC watershed boundaries, no longer maintained"
+   },
+   {
+    "rank": 50,
+    "id": "058b74e9-de96-77c5-f196-e679a3d7ea38",
+    "title": "Mineral Occurrence",
+    "popularity": 90051,
+    "publisher": "Government of New Brunswick",
+    "entry": "nb-mineral-occurrence",
+    "excluded": null
+   },
+   {
+    "rank": 51,
+    "id": "0074d598-1866-4d84-8ee3-037211103939",
+    "title": "GeoSearch",
+    "popularity": 90040,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Interactive viewer; the boundaries are in census-2021-boundary-files"
+   },
+   {
+    "rank": 52,
+    "id": "13324e83-3c64-4ea1-8311-387f353cda9d",
+    "title": "Alberta near real-time groundwater level monitoring network",
+    "popularity": 90030,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Regional monitoring feed for Alberta wells only"
+   },
+   {
+    "rank": 53,
+    "id": "005494f2-1848-48d5-abe4-a76a7846f035",
+    "title": "Canadian Weather Energy and Engineering Datasets (CWEEDS)",
+    "popularity": 80235,
+    "publisher": "Government of Canada",
+    "entry": "ogp-cweeds",
+    "excluded": null
+   },
+   {
+    "rank": 54,
+    "id": "13143a81-0313-4152-94d7-7f60dd15fbc8",
+    "title": "Extreme Weather Indices: Heat",
+    "popularity": 80195,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Sibling index of ogp-extreme-weather-indices"
+   },
+   {
+    "rank": 55,
+    "id": "0a2dfadd-57eb-4d64-a56d-ff53c431aaaa",
+    "title": "Canadian Breeding Bird Census Plots",
+    "popularity": 80155,
+    "publisher": "Government of Canada",
+    "entry": "ogp-breeding-bird-census",
+    "excluded": null
+   },
+   {
+    "rank": 56,
+    "id": "02c992bb-9692-4bff-9517-7a92b09676c7",
+    "title": "High-resolution wetland year count for Canada (1984-2016)",
+    "popularity": 80104,
+    "publisher": "Government of Canada",
+    "entry": "ogp-wetland-year-count",
+    "excluded": null
+   },
+   {
+    "rank": 57,
+    "id": "012fae15-282b-44c9-ad82-0978efea211c",
+    "title": "Important Areas for Geography in Strait of Georgia Ecoregion",
+    "popularity": 80090,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Regional DFO ecological layer (Strait of Georgia)"
+   },
+   {
+    "rank": 58,
+    "id": "01e01816-9f08-49eb-a5ac-7480195d90d4",
+    "title": "100 Class - Canadian Ecological Domain Classification from Satellite Data",
+    "popularity": 80046,
+    "publisher": "Government of Canada",
+    "entry": "ogp-ecological-domains",
+    "excluded": null
+   },
+   {
+    "rank": 59,
+    "id": "0040d6dc-fd3f-487d-8929-a15be341046f",
+    "title": "Areas of High Quality Natural Cover in the Lake Simcoe Watershed",
+    "popularity": 80024,
+    "publisher": "Government of Ontario",
+    "entry": null,
+    "excluded": "Local layer for the Lake Simcoe watershed"
+   },
+   {
+    "rank": 60,
+    "id": "055919c2-101e-4329-bfd7-1d0c333c0e62",
+    "title": "Indexes of the National Topographic System of Canada",
+    "popularity": 70397,
+    "publisher": "Government of Canada",
+    "entry": "ogp-nts-indexes",
+    "excluded": null
+   },
+   {
+    "rank": 61,
+    "id": "12b769c8-48b8-4562-80fb-4a2e5ee9b45b",
+    "title": "Electronic Navigational Chart (ENC) Maritime Chart Service DFO",
+    "popularity": 70247,
+    "publisher": "Government of Canada",
+    "entry": "ogp-enc-chart-service",
+    "excluded": null
+   },
+   {
+    "rank": 62,
+    "id": "01f88afc-5002-4dee-9ed9-fd26e32bd643",
+    "title": "Climate Moisture Index for Canada - Long-term (2071-2100) under RCP 2.6",
+    "popularity": 70239,
+    "publisher": "Government of Canada",
+    "entry": "ogp-climate-moisture-index",
+    "excluded": null
+   },
+   {
+    "rank": 63,
+    "id": "1a759d95-3008-4078-87af-5bb1bdf657b3",
+    "title": "Biomass Inventory Mapping and Analysis – Business Data",
+    "popularity": 70231,
+    "publisher": "Government of Canada",
+    "entry": "ogp-bimat-businesses",
+    "excluded": null
+   },
+   {
+    "rank": 64,
+    "id": "65720669-2903-418b-a149-199bba914aad",
+    "title": "Canada Mosaic - RADARSAT-2",
+    "popularity": 70194,
+    "publisher": "Government of Canada",
+    "entry": "ogp-radarsat2-mosaic",
+    "excluded": null
+   },
+   {
+    "rank": 65,
+    "id": "00d88e2a-915c-4253-b023-81da34127219",
+    "title": "Heat wave days for warm season crops (>35°C)",
+    "popularity": 70110,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Sibling agroclimate index of ogp-extreme-weather-indices"
+   },
+   {
+    "rank": 66,
+    "id": "12acd145-626a-49eb-b850-0a59c9bc7506",
+    "title": "The Canadian Radiological Monitoring Network – Strontium-90 in Milk",
+    "popularity": 70103,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Sibling series of the radiological network (ogp-radiological-monitoring)"
+   },
+   {
+    "rank": 67,
+    "id": "199e4ab6-832b-4434-ac39-e4887d7cc4e5",
+    "title": "Annual Crop Inventory 2021",
+    "popularity": 70082,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Single year of the Annual Crop Inventory (ogp-annual-crop-inventory)"
+   },
+   {
+    "rank": 68,
+    "id": "289a0f56-b04d-4742-b1b7-353270e837c0",
+    "title": "Built-Up Area",
+    "popularity": 70024,
+    "publisher": "Government of Ontario",
+    "entry": "on-built-up-area",
+    "excluded": null
+   },
+   {
+    "rank": 69,
+    "id": "b6567c5c-8339-4055-99fa-63f92114d9e4",
+    "title": "First Nations Location",
+    "popularity": 61881,
+    "publisher": "Government of Canada",
+    "entry": "ogp-first-nations-location",
+    "excluded": null
+   },
+   {
+    "rank": 70,
+    "id": "cebc283f-bae1-4eae-a91f-a26480cd4e4a",
+    "title": "Surficial geology index map",
+    "popularity": 60689,
+    "publisher": "Government of Canada",
+    "entry": "ogp-surficial-geology-index",
+    "excluded": null
+   },
+   {
+    "rank": 71,
+    "id": "92dbea79-f644-4a62-b25e-8eb993ca0264",
+    "title": "Mines, Energy and Communication Networks in Canada - CanVec Series - Resources Management Features",
+    "popularity": 60599,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "One theme of CanVec (ogp-canvec)"
+   },
+   {
+    "rank": 72,
+    "id": "0e76433c-7aeb-46dc-a019-11db10ee28dd",
+    "title": "Remote Communities Energy Database",
+    "popularity": 60233,
+    "publisher": "Government of Canada",
+    "entry": "ogp-remote-communities-energy",
+    "excluded": null
+   },
+   {
+    "rank": 73,
+    "id": "3b7dd693-52dc-4e55-828f-37c8172f009b",
+    "title": "Maps of reporting facilities – facility location",
+    "popularity": 60199,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Map rendering of NPRI data (ogp-npri-releases)"
+   },
+   {
+    "rank": 74,
+    "id": "02bf1fca-2fda-11e9-a466-1860247f53e3",
+    "title": "Great Lakes Fish Biodiversity Database",
+    "popularity": 60186,
+    "publisher": "Government of Canada",
+    "entry": "ogp-great-lakes-fish",
+    "excluded": null
+   },
+   {
+    "rank": 75,
+    "id": "7069387e-9986-4297-9f55-0288e9676947",
+    "title": "LiDAR Point Clouds - CanElevation Series",
+    "popularity": 60175,
+    "publisher": "Government of Canada",
+    "entry": "ogp-lidar-point-clouds",
+    "excluded": null
+   },
+   {
+    "rank": 76,
+    "id": "9690384f-9488-4643-90cb-de6bc956b965",
+    "title": "Dams",
+    "popularity": 60134,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Parks Canada asset inventory layer"
+   },
+   {
+    "rank": 77,
+    "id": "4c285144-b303-4791-8d24-94d2586b6623",
+    "title": "Docks",
+    "popularity": 60120,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Parks Canada asset inventory layer"
+   },
+   {
+    "rank": 78,
+    "id": "01779d10-7a9a-4d9c-8b5c-80acc30dda81",
+    "title": "FADM - Designated Areas",
+    "popularity": 60096,
+    "publisher": "Government of British Columbia",
+    "entry": null,
+    "excluded": "BC forestry administrative designations"
+   },
+   {
+    "rank": 79,
+    "id": "58ff6334-4d0a-4459-ac29-f1c39abe3a6c",
+    "title": "Spatial Density of Oilseeds in Canada",
+    "popularity": 60089,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Derived from the Annual Crop Inventory (ogp-annual-crop-inventory)"
+   },
+   {
+    "rank": 80,
+    "id": "004f6b03-ac84-4c7c-90cb-35949e6260bc",
+    "title": "Maps of reporting facilities – virtual globe format",
+    "popularity": 60074,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Map rendering of NPRI data (ogp-npri-releases)"
+   },
+   {
+    "rank": 81,
+    "id": "004de02c-19f1-4da0-9af8-33f893e41972",
+    "title": "Indices of deprivation",
+    "popularity": 60066,
+    "publisher": "Government and Municipalities of Québec",
+    "entry": "qc-deprivation-indices",
+    "excluded": null
+   },
+   {
+    "rank": 82,
+    "id": "16b91c76-2c11-4232-a913-c1b20232132a",
+    "title": "Alberta Ground Cover Classification Mosaic",
+    "popularity": 60026,
+    "publisher": "Government of Alberta",
+    "entry": "ab-ground-cover-mosaic",
+    "excluded": null
+   },
+   {
+    "rank": 83,
+    "id": "2dac78ba-8543-48a6-8f07-faeef56f9895",
+    "title": "Transport Networks in Canada - CanVec Series - Transport Features",
+    "popularity": 50856,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "One theme of CanVec (ogp-canvec)"
+   },
+   {
+    "rank": 84,
+    "id": "e27c6eba-3c5d-4051-9db2-082dc6411c2c",
+    "title": "Canadian Geographical Names - CGN",
+    "popularity": 50497,
+    "publisher": "Government of Canada",
+    "entry": "ogp-geographical-names",
+    "excluded": null
+   },
+   {
+    "rank": 85,
+    "id": "042f4628-94b2-40ac-9bc1-ca3ac2a27d82",
+    "title": "Digital Elevation Model of Canada - Canada3D, 2001",
+    "popularity": 50363,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "2001 elevation model superseded by the Medium Resolution DEM (ogp-mrdem)"
+   },
+   {
+    "rank": 86,
+    "id": "05870f11-a52a-4bf4-bc15-910fd0b8a1a3",
+    "title": "Grain Elevators in Canada",
+    "popularity": 50290,
+    "publisher": "Government of Canada",
+    "entry": "ogp-grain-elevators",
+    "excluded": null
+   },
+   {
+    "rank": 87,
+    "id": "d799c202-603d-4e5c-b1eb-d058803f80f9",
+    "title": "Orthoimages of Canada, 2005-2010",
+    "popularity": 50257,
+    "publisher": "Government of Canada",
+    "entry": "ogp-orthoimages-2005-2010",
+    "excluded": null
+   },
+   {
+    "rank": 88,
+    "id": "049770ef-6cb3-44ee-afc8-5d77d6200a12",
+    "title": "Floating Structures in the Pacific Northwest",
+    "popularity": 50249,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Regional DFO inventory layer (Pacific Northwest)"
+   },
+   {
+    "rank": 89,
+    "id": "16d2f828-96bb-468d-9b7d-1307c81e17b8",
+    "title": "Land Cover for Agricultural Regions of Canada, circa 2000",
+    "popularity": 50234,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "circa-2000 land cover, superseded by ogp-annual-crop-inventory and ogp-land-cover-2020"
+   },
+   {
+    "rank": 90,
+    "id": "f498bb69-3982-4b62-94db-4c0e0065bc17",
+    "title": "Temporal Series of the National Air Photo Library (NAPL) - Salish region, British Columbia (1950-1982)",
+    "popularity": 50229,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "One area of the NAPL temporal series (ogp-napl-temporal-series)"
+   },
+   {
+    "rank": 91,
+    "id": "22b0166b-9db3-46b7-9baf-6584a3acc7b1",
+    "title": "Vegetation Zones of Canada: a Biogeoclimatic Perspective",
+    "popularity": 50222,
+    "publisher": "Government of Canada",
+    "entry": "ogp-vegetation-zones",
+    "excluded": null
+   },
+   {
+    "rank": 92,
+    "id": "114417c3-41a4-4cf7-8acd-2eb9d16c97f3",
+    "title": "Collection of Temporal Series of the National Air Photo Library (NAPL)",
+    "popularity": 50206,
+    "publisher": "Government of Canada",
+    "entry": "ogp-napl-temporal-series",
+    "excluded": null
+   },
+   {
+    "rank": 93,
+    "id": "0b2303be-ef05-49a8-8082-44a3eabcfa57",
+    "title": "Prairie Agricultural Landscapes",
+    "popularity": 50196,
+    "publisher": "Government of Canada",
+    "entry": "ogp-prairie-ag-landscapes",
+    "excluded": null
+   },
+   {
+    "rank": 94,
+    "id": "22abff18-6f9d-4926-b7de-3a80c178bf95",
+    "title": "Maps of reporting facilities – total releases to air (non-CAC)",
+    "popularity": 50162,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Map rendering of NPRI data (ogp-npri-releases)"
+   },
+   {
+    "rank": 95,
+    "id": "91269ac2-edb8-48a8-8a58-16f6db46920b",
+    "title": "Priority Places for Species at Risk (Terrestrial)",
+    "popularity": 50160,
+    "publisher": "Government of Canada",
+    "entry": "ogp-priority-places-sar",
+    "excluded": null
+   },
+   {
+    "rank": 96,
+    "id": "1030ed22-2fa3-42f5-b26f-b27a7b167159",
+    "title": "Diversity, Richness, and Biomass Hotspots",
+    "popularity": 50132,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Regional DFO marine ecology layer"
+   },
+   {
+    "rank": 97,
+    "id": "07fc840d-69de-4d23-af0d-51d6df042d8a",
+    "title": "Crop Stress Index",
+    "popularity": 50127,
+    "publisher": "Government of Canada",
+    "entry": null,
+    "excluded": "Sibling agroclimate index of ogp-extreme-weather-indices"
+   },
+   {
+    "rank": 98,
+    "id": "634ee4e0-c8f7-4971-b4de-12901b0b4be6",
+    "title": "BC Environmental Monitoring Locations",
+    "popularity": 50099,
+    "publisher": "Government of British Columbia",
+    "entry": "bc-env-monitoring-locations",
+    "excluded": null
+   },
+   {
+    "rank": 99,
+    "id": "67e95c68-c1ef-4363-b351-0dfead151122",
+    "title": "Forest Inventory Zones",
+    "popularity": 50095,
+    "publisher": "Government of British Columbia",
+    "entry": null,
+    "excluded": "BC forest inventory administrative zones"
+   },
+   {
+    "rank": 100,
+    "id": "0c25772d-da22-4ac1-b130-c1d97b935f6f",
+    "title": "Radionuclide Releases - Nuclear Processing Facilities / Direct Discharge",
+    "popularity": 50058,
+    "publisher": "Government of Canada",
+    "entry": "ogp-radionuclide-releases",
+    "excluded": null
+   }
+  ],
+  "covered": 58,
+  "excluded": 42,
+  "missing": 0
  }
 }

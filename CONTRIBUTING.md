@@ -10,6 +10,8 @@ This catalogue is a set of structured records in `data/catalog/`. The README, th
 
 Out of scope: commercial data products, scraped mirrors, and copies of a dataset already listed at its original publisher. Add the copy's URL to the original's `also_listed_at` instead.
 
+Geospatial records indexed by [GEO.ca](https://geo.ca/home/) usually share their ID with open.canada.ca. List them at open.canada.ca (with a `source` block) and add the GEO.ca record page, `https://app.geo.ca/en-ca/map-browser/record/<id>`, to `also_listed_at`. `scripts/harvest.py` measures coverage against GEO.ca's 100 most-viewed records.
+
 ## Adding an entry
 
 1. Pick the file for the jurisdiction: `federal.yaml`, `on.yaml` (provincial), `on-municipal.yaml` (cities and regions), and so on.
