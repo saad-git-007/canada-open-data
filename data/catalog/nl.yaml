@@ -433,3 +433,25 @@
     status: ok
     code: 200
     via: http
+- id: nl-boil-water-advisories
+  name: Boil water advisories (Newfoundland and Labrador)
+  description: Boil water advisories in effect for Newfoundland and Labrador public water supplies, as CSV from the provincial open data portal.
+  url: https://opendata.gov.nl.ca/public/opendata/page/?page-id=datasetdetails&id=301
+  type: dataset
+  publisher: Government of Newfoundland and Labrador
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: nl-oglnl
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

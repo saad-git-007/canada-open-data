@@ -479,3 +479,265 @@
     status: ok
     code: 200
     via: http
+- id: mb-boil-water-advisories
+  name: Current boil water advisories for public water systems (Manitoba)
+  description: Current boil water advisories (BWAs) on Manitoba public water systems, with locations, as CSV, GeoJSON, KML and SHP.
+  url: https://geoportal.gov.mb.ca/datasets/manitoba::current-bwapws
+  type: dataset
+  publisher: Manitoba Environment and Climate Change (Office of Drinking Water)
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: mb-omb
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mb-naloxone-distributors
+  name: Naloxone distributors - Take Home Naloxone Program (Manitoba)
+  description: Locations of sites distributing free take-home naloxone kits in Manitoba, for harm reduction service mapping.
+  url: https://geoportal.gov.mb.ca/datasets/manitoba::naloxone-distributors-take-home-program
+  type: dataset
+  publisher: Manitoba Health
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - health_and_safety
+  licence: mb-omb
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mb-rabies-surveillance
+  name: Manitoba rabies surveillance data table
+  description: Animal rabies test results in Manitoba by species and location, supporting human post-exposure risk assessment.
+  url: https://open.canada.ca/data/en/dataset/c2cb9214-e908-2d9e-a722-4d6df148bc2d
+  type: dataset
+  publisher: Government of Manitoba
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+    - agriculture
+  licence: mb-omb
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c2cb9214-e908-2d9e-a722-4d6df148bc2d
+  metadata_modified: '2026-10-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mb-health-annual-statistics
+  name: Manitoba Health Annual Statistics
+  description: Manitoba Health's annual statistical report, in 13 sections, covering population distribution, mortality and use of insured health services.
+  url: https://www.gov.mb.ca/health/annstats/
+  type: dataset
+  publisher: Manitoba Health
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  formats:
+    - PDF
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mb-respiratory-surveillance
+  name: Manitoba respiratory surveillance reports
+  description: Manitoba Health surveillance reports on respiratory virus activity (e.g. influenza and COVID-19) during the respiratory season.
+  url: https://www.gov.mb.ca/health/publichealth/surveillance/influenza/
+  type: dataset
+  publisher: Manitoba Health
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  formats:
+    - HTML
+    - PDF
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mb-wait-times
+  name: Manitoba wait time information
+  description: Wait times for diagnostic tests and surgical treatments in Manitoba by procedure and facility.
+  url: https://www.gov.mb.ca/health/waittime/
+  type: dataset
+  publisher: Manitoba Health
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  formats:
+    - HTML
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mb-overland-flood-alerts
+  name: Manitoba Overland Flood Alerts
+  description: Current overland flood alerts (riverine, wind/wave shoreline, rainfall) issued by Manitoba's Hydrologic Forecast Centre, as GeoJSON, SHP, CSV and KML.
+  url: https://geoportal.gov.mb.ca/datasets/manitoba::overland-flood-alerts
+  type: api
+  publisher: Government of Manitoba (Hydrologic Forecast Centre)
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+    - society_and_culture
+  licence: mb-omb
+  formats:
+    - CSV
+    - GDB
+    - GEOJSON
+    - GPKG
+    - KML
+    - SHP
+    - TXT
+    - XLS
+  frequency: continual
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/8ec189d2-d9c5-ed0b-5773-895200e3e815
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8ec189d2-d9c5-ed0b-5773-895200e3e815
+  metadata_modified: '2026-06-19'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mb-surface-water-quality-data-request
+  name: Manitoba surface water quality monitoring data (by request)
+  description: Long-term water quality data for over 350 Manitoba lakes, rivers and streams since the early 1970s, available on request from the Water Quality Management Section.
+  url: https://www.gov.mb.ca/sd/water/lakes-beaches-rivers/data-request.html
+  type: dataset
+  publisher: Manitoba Environment and Climate Change
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - nature_and_environment
+  licence: restricted
+  openness_note: Not downloadable; provided on request via a data request form with a usage agreement.
+  formats: []
+  frequency: irregular
+  auth: application
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mb-provincial-parks
+  name: Manitoba Parks
+  description: Boundary layer of Manitoba's provincial parks and park reserve (current to June 2017 per metadata) in many GIS formats.
+  url: https://open.canada.ca/data/en/dataset/024277ff-9ed5-515b-aa33-7624d932a13d
+  type: dataset
+  publisher: Government of Manitoba
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - nature_and_environment
+  licence: mb-omb
+  formats:
+    - CSV
+    - ESRI REST
+    - GDB
+    - GEOJSON
+    - GPKG
+    - KML
+    - SHP
+    - TXT
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 024277ff-9ed5-515b-aa33-7624d932a13d
+  metadata_modified: '2025-02-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mb-conservation-data-centre
+  name: Manitoba Conservation Data Centre (MBCDC)
+  description: Manitoba's NatureServe-network data centre for information on the province's plant and animal species and natural plant communities.
+  url: https://www.gov.mb.ca/nrnd/fish-wildlife/cdc/index.html
+  type: portal
+  publisher: Government of Manitoba (Natural Resources and Indigenous Futures)
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: Information pages; no open licence or bulk download seen.
+  formats:
+    - HTML
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

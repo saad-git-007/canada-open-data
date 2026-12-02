@@ -96,9 +96,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
+    status: blocked
     code: 403
-    via: browser
+    via: http
 - id: qc-land-occupation
   name: Cartographie de l’occupation des terres du Québec
   name_fr: Cartographie de l’occupation des terres du Québec
@@ -251,7 +251,7 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: roles-d-evaluation-fonciere-du-quebec
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -1260,8 +1260,7 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: qc-erudit
   name: Érudit
   description: French- and English-language Canadian scholarly journals, books and theses with metadata harvestable via OAI-PMH.
@@ -2022,3 +2021,1181 @@
     code: 200
     via: http
     final_url: https://agrometeo.solutions-mesonet.org/
+- id: qc-ed-cumulative
+  name: Québec emergency department cumulative data file
+  name_fr: Fichier cumulatif des données des urgences
+  description: Cumulative fiscal-year indicators for every Québec emergency department, with the previous four years for comparison; complements the hourly ED file.
+  url: https://www.donneesquebec.ca/recherche/dataset/fichier-cumulatif-des-donnees-des-urgences
+  type: dataset
+  publisher: Ministère de la Santé et des Services sociaux du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: b7e297c3-ff0f-4e11-bc0f-2add3cffdd76
+  metadata_modified: '2026-09-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-med-echo-diagnoses
+  name: 'MED-ÉCHO hospital discharge reports (S01: principal and associated diagnoses)'
+  name_fr: MED-ÉCHO - Rapport S01 - Diagnostics principal et associés selon séjour et sexe
+  description: Hospital discharges, length of stay and diagnoses (ICD-10-CA) from Québec's MED-ÉCHO system; one of a series of S01-S19 hospitalization reports.
+  url: https://www.donneesquebec.ca/recherche/dataset/donnees-sur-les-diagnostics-cim-10-ca-principal-et-associes-selon-le-sejour-et-le-sexe
+  type: dataset
+  publisher: Ministère de la Santé et des Services sociaux du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 103148dd-6efe-4413-9dc7-bb52d9b279e1
+  metadata_modified: '2026-10-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-health-workforce
+  name: Workforce of Québec's health and social services network
+  name_fr: Portrait des effectifs du réseau de la santé et des services sociaux
+  description: Staff of Québec's health and social services network by personnel subcategory, employment status and region, with remuneration information.
+  url: https://www.donneesquebec.ca/recherche/dataset/portrait-des-effectifs-du-reseau-de-la-sante-et-des-services-sociaux
+  type: dataset
+  publisher: Ministère de la Santé et des Services sociaux du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - labour
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 25dabc10-e61a-491c-a0de-98b4d788b4d2
+  metadata_modified: '2026-04-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-m02-facilities
+  name: M02 map files of health and social services facilities and institutions
+  name_fr: Fichiers cartographiques M02 des installations et établissements
+  description: Shapefiles locating the facilities (installations) and institutions (établissements) of Québec's health and social services network, from the M02 registry.
+  url: https://www.donneesquebec.ca/recherche/dataset/fichiers-cartographiques-m02-des-installations-et-etablissements
+  type: dataset
+  publisher: Ministère de la Santé et des Services sociaux du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - SHP
+    - PDF
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 51998b55-7d4c-4381-8c20-0ac1cd9c1b87
+  metadata_modified: '2026-10-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-clinic-appointments
+  name: Daily overview of clinic appointments (Québec)
+  name_fr: Portrait quotidien des rendez-vous en clinique
+  description: Daily number of appointments offered by Québec clinics connected to the provincial appointment orchestrator, for monitoring access to front-line care.
+  url: https://www.donneesquebec.ca/recherche/dataset/portrait-quotidien-des-rendez-vous-en-clinique
+  type: dataset
+  publisher: Ministère de la Santé et des Services sociaux du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 660b82c5-71c0-4b2a-b51f-520bbdf65f74
+  metadata_modified: '2026-08-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-health-spending-by-program
+  name: Québec health and social services spending by program and region
+  name_fr: Contour financier - Dépenses par programme et par région
+  description: Annual spending of Québec's health and social services network by service program and administrative region.
+  url: https://www.donneesquebec.ca/recherche/dataset/contour-financier-depenses-par-programme-et-par-region
+  type: dataset
+  publisher: Ministère de la Santé et des Services sociaux du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 54b2218a-2a94-4b27-9fbf-1b19f70e124c
+  metadata_modified: '2026-04-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-as471-financial-reports
+  name: AS-471 annual financial reports of health and social services institutions
+  name_fr: AS-471 - Rapports financiers annuels des établissements de santé et de services sociaux
+  description: Annual financial reports (AS-471) that Québec health and social services institutions file with the MSSS under the Act respecting health services.
+  url: https://www.donneesquebec.ca/recherche/dataset/as-471-rapports-financiers-annuels-des-etablissements
+  type: dataset
+  publisher: Ministère de la Santé et des Services sociaux du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 116d2518-57eb-415e-8d1f-d958e8fac4df
+  metadata_modified: '2026-04-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-covid19-confirmed-cases
+  name: COVID-19 daily confirmed cases (Québec)
+  name_fr: COVID-19 - Portrait quotidien des cas confirmés
+  description: Historical daily COVID-19 confirmed cases in Québec by region, age and sex; archived series with companion hospitalization and vaccination datasets.
+  url: https://www.donneesquebec.ca/recherche/dataset/covid-19-portrait-quotidien-des-cas-confirmes
+  type: dataset
+  publisher: Ministère de la Santé et des Services sociaux du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: a2073e4a-9426-4946-95b5-c560d43c216e
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-inspq-blacklegged-ticks
+  name: Current and future distribution of Ixodes scapularis ticks in Québec under climate change
+  name_fr: Cartographie de la répartition actuelle et future des tiques Ixodes scapularis au Québec
+  description: Municipalities with established blacklegged tick populations and projected spread under climate scenarios, for Lyme disease risk planning.
+  url: https://www.donneesquebec.ca/recherche/dataset/municipalites-avec-populations-etablies-de-tiques-ixodes-scapularis
+  type: dataset
+  publisher: Institut national de santé publique du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - CSV
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: ee83edb0-771e-4e68-9f97-2a2e736d4112
+  metadata_modified: '2026-07-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-inspq-west-nile
+  name: Current and future distribution of West Nile virus in Québec under climate change
+  name_fr: Cartographie de la répartition actuelle et future du virus du Nil occidental au Québec
+  description: Mapped current and projected West Nile virus risk areas in Québec under climate change scenarios.
+  url: https://www.donneesquebec.ca/recherche/dataset/repartition-actuelle-et-future-du-virus-du-nil-occidental-au-quebec
+  type: dataset
+  publisher: Institut national de santé publique du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - PDF
+    - SHP
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 54ff3620-ef80-47fc-b0da-b67deef3ae7a
+  metadata_modified: '2026-07-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-inspq-food-deserts
+  name: Food desert and food store accessibility indices (Québec)
+  name_fr: Indices de désert alimentaire et d’accessibilité aux commerces d’alimentation
+  description: Dissemination-area indices of access to grocery stores, supermarkets and public markets in Québec, identifying food deserts.
+  url: https://www.donneesquebec.ca/recherche/dataset/indices-de-desert-alimentaire-et-d-accessibilite-aux-commerces-d-alimentation
+  type: dataset
+  publisher: Institut national de santé publique du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - WEB
+    - XLSX
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: c69d8357-061a-4122-b8b9-51bcbc786aa7
+  metadata_modified: '2026-07-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-repentigny-boil-water-advisories
+  name: Boil-water advisories (Repentigny)
+  name_fr: Avis d'ébullition
+  description: Current boil-water advisories issued by the City of Repentigny for its drinking water network, with affected areas, as daily CSV, GeoJSON and SHP.
+  url: https://www.donneesquebec.ca/recherche/dataset/avis-d-ebullition
+  type: dataset
+  publisher: Ville de Repentigny
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - SHP
+    - KML
+    - JSON
+    - GEOJSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: d0f70d65-fc42-4bcc-8f9b-7a9ac8d0127c
+  metadata_modified: '2026-11-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-inspq-opioid-overdose-data
+  name: INSPQ opioid and overdose surveillance data (Québec)
+  name_fr: Données sur les surdoses d'opioïdes (INSPQ)
+  description: Québec surveillance data on suspected drug poisoning deaths and opioid-related hospitalizations published by INSPQ.
+  url: https://www.inspq.qc.ca/substances-psychoactives/opioides/surdose/donnees
+  type: dataset
+  publisher: Institut national de santé publique du Québec
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: blocked
+    code: 403
+    via: http
+- id: qc-stq-ferries-gtfs
+  name: Société des traversiers du Québec ferry GTFS
+  name_fr: GTFS pour les traverses de la Société des traversiers du Québec
+  description: 'Daily GTFS for Québec''s provincial ferry crossings (STQ): routes, terminals and sailing schedules.'
+  url: https://www.donneesquebec.ca/recherche/dataset/stq-gtfs-pour-les-traverses
+  type: bulk
+  publisher: Société des traversiers du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - GTFS
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: stq-gtfs-pour-les-traverses
+  metadata_modified: '2025-12-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mtmd-structures
+  name: Structures on the Québec provincial road network (bridges, culverts, tunnels)
+  name_fr: Structure
+  description: Point inventory of bridges, large culverts, gantries, walls and tunnels managed by the Québec transport ministry, with type and attributes.
+  url: https://www.donneesquebec.ca/recherche/dataset/structure
+  type: dataset
+  publisher: Ministère des Transports et de la Mobilité durable
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - GPKG
+    - WMS
+    - WFS
+    - PDF
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: structure
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mtmd-traffic-cameras
+  name: MTMD traffic cameras
+  name_fr: Caméra de circulation
+  description: Locations and image links of traffic cameras operated by the Québec transport ministry on highways and key roads.
+  url: https://www.donneesquebec.ca/recherche/dataset/camera-de-circulation
+  type: dataset
+  publisher: Ministère des Transports et de la Mobilité durable
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - GPKG
+    - WMS
+    - WFS
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: camera-de-circulation
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mtmd-winter-road-conditions
+  name: Winter road conditions on the Québec provincial network
+  name_fr: Condition routière hivernale du réseau routier
+  description: Continuously updated road segments colour-coded by winter driving condition on highways managed by the Québec transport ministry.
+  url: https://www.donneesquebec.ca/recherche/dataset/condition-routiere-hivernale-du-reseau-routier-mtq
+  type: dataset
+  publisher: Ministère des Transports et de la Mobilité durable
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - GPKG
+    - WMS
+    - WFS
+    - PDF
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: condition-routiere-hivernale-du-reseau-routier-mtq
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mtmd-road-warnings
+  name: Road warnings and closures on the Québec provincial network
+  name_fr: Avertissement routier
+  description: Locations of road and bridge closures and incidents blocking passage on provincial road segments or structures, updated continuously.
+  url: https://www.donneesquebec.ca/recherche/dataset/avertissement-routier
+  type: dataset
+  publisher: Ministère des Transports et de la Mobilité durable
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - GPKG
+    - WMS
+    - WFS
+    - PDF
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: avertissement-routier
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mtmd-cycling-friendliness
+  name: Cycling friendliness of Québec provincial roads
+  name_fr: Convivialité des routes pour les cyclistes
+  description: Rating of how suitable roads managed by the Québec transport ministry are for cyclists, based on shoulder, traffic and speed conditions.
+  url: https://www.donneesquebec.ca/recherche/dataset/convivialite-velo
+  type: dataset
+  publisher: Ministère des Transports et de la Mobilité durable
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - GPKG
+    - WMS
+    - WFS
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: convivialite-velo
+  metadata_modified: '2026-05-22'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-saaq-road-transport-enforcement
+  name: Contrôle routier Québec interventions (heavy vehicle enforcement)
+  name_fr: Interventions de contrôle du transport routier
+  description: Interventions by Contrôle routier Québec on the road and at companies (heavy vehicles, carriers); a companion set lists infraction tickets.
+  url: https://www.donneesquebec.ca/recherche/dataset/interventions-controle-transport-routier
+  type: dataset
+  publisher: Société de l'assurance automobile du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: interventions-controle-transport-routier
+  metadata_modified: '2023-12-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-ghg-inventory
+  name: Inventaire québécois des émissions de gaz à effet de serre
+  name_fr: Inventaire québécois des émissions de gaz à effet de serre
+  description: Quebec's official GHG inventory since 1990 by sector and by gas, plus land use and forestry, as CSV and XLSX.
+  url: https://www.donneesquebec.ca/recherche/dataset/inventaire-quebecois-des-emissions-de-gaz-a-effet-de-serre
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+    - PDF
+    - PBIX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: inventaire-quebecois-des-emissions-de-gaz-a-effet-de-serre
+  metadata_modified: '2026-05-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-rsesq-groundwater
+  name: Réseau de suivi des eaux souterraines du Québec (RSESQ)
+  name_fr: Réseau de suivi des eaux souterraines du Québec
+  description: Locations and water level readings for over 270 Quebec groundwater observation wells, for tracking climate effects on aquifers.
+  url: https://www.donneesquebec.ca/recherche/dataset/rsesq
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - FGDB
+    - GPKG
+    - JSON
+    - PDF
+    - SQLITE
+    - WMS
+    - ESRIREST
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: rsesq
+  metadata_modified: '2026-11-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-rscq-hourly-weather
+  name: RSCQ recent hourly weather data (Quebec climate monitoring network)
+  name_fr: RSCQ - Données météorologiques horaires récentes
+  description: Hourly observations for the last 24 hours and 30 days from Quebec's provincial climate monitoring network (RSCQ) stations, as CSV and GeoJSON.
+  url: https://www.donneesquebec.ca/recherche/dataset/rscq-donnees-meteorologiques-horaires-recentes
+  type: api
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - PARQUET
+  frequency: realtime
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: rscq-donnees-meteorologiques-horaires-recentes
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-hydro-quebec-hydrometeorological
+  name: Hydro-Québec river flows, water levels and weather station data
+  name_fr: Débits fluviaux, niveaux d'eau et données météorologiques d'Hydro-Québec
+  description: Geolocated river flow, water level, precipitation and snow measurements from Hydro-Québec hydrometric and weather stations, as JSON.
+  url: https://www.donneesquebec.ca/recherche/dataset/donnees-hydrometeorologiques
+  type: api
+  publisher: Hydro-Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: Published under CC BY-NC 4.0 (non-commercial use only).
+  formats:
+    - JSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: donnees-hydrometeorologiques
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-atlas-hydroclimatique-2022
+  name: Atlas hydroclimatique du Québec méridional 2022
+  name_fr: Atlas hydroclimatique 2022
+  description: Current and projected future streamflow indicators for river reaches in southern Quebec under climate change, as SHP and GeoJSON by region.
+  url: https://www.donneesquebec.ca/recherche/dataset/atlas-hydroclimatique-2022
+  docs_url: https://www.cehq.gouv.qc.ca/atlas-hydroclimatique
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - ZIP
+    - GEOJSON
+    - CSV
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: atlas-hydroclimatique-2022
+  metadata_modified: '2025-12-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-nordicana-d
+  name: Nordicana D (Centre d'études nordiques data collection)
+  name_fr: Nordicana D
+  description: DOI-indexed longitudinal datasets from northern Quebec and the Arctic (climate stations, permafrost, lakes, snow) published by the Centre for Northern Studies.
+  url: https://nordicana.cen.ulaval.ca/en
+  type: portal
+  publisher: Centre d'études nordiques (Université Laval)
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: terms-of-use
+  licence_url: https://nordicana.cen.ulaval.ca/en/terms-of-use
+  openness_note: Freely accessible; terms of use require citation and point to the CEN data policy, no standard open licence named.
+  formats:
+    - CSV
+    - TXT
+    - ZIP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-protected-areas-register
+  name: Québec register of protected areas and OECMs
+  name_fr: Registre des aires protégées et des AMCE au Québec
+  description: Compilation of Québec's protected areas and other effective area-based conservation measures under their various legal designations.
+  url: https://www.donneesquebec.ca/recherche/dataset/aires-protegees-au-quebec
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - FGDB
+    - PDF
+    - GPKG
+    - WMS
+    - ESRIREST
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: f0250998-eac1-46a8-8e0c-d7278ae85506
+  metadata_modified: '2026-09-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-species-at-risk-occurrences
+  name: Occurrences of species at risk (CDPNQ)
+  name_fr: Occurrences d'espèces en situation précaire
+  description: Plant and animal occurrences of species at risk from Québec's Centre de données sur le patrimoine naturel (CDPNQ).
+  url: https://www.donneesquebec.ca/recherche/dataset/occurrences-especes-en-situation-precaire
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  openness_note: CDPNQ is Québec's conservation data centre; check the record for any withheld or generalized sensitive occurrences.
+  formats:
+    - GPKG
+    - FGDB
+    - XLSX
+    - WMS
+    - ESRIREST
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: d1d4ea08-a533-4447-9144-89e091f02e20
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-potential-wetlands
+  name: Potential wetlands of Québec (CMHPQ 2023)
+  name_fr: Milieux humides potentiels
+  description: Province-wide mapping of potential wetlands (CMHPQ 2023) for screening wetland presence in land-use planning and permitting.
+  url: https://www.donneesquebec.ca/recherche/dataset/milieux-humides-potentiels
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - FGDB
+    - GPKG
+    - WMS
+    - ESRIREST
+    - PDF
+    - SQLITE
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 640ba2cf-e1e1-4618-84d6-874f0d657dd3
+  metadata_modified: '2026-05-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-dui-detailed-wetlands
+  name: Detailed wetland mapping of southern Québec
+  name_fr: Milieux humides cartographie détaillée
+  description: Detailed wetland mapping by Ducks Unlimited Canada and MELCCFP for the St. Lawrence Lowlands, Lac Saint-Jean plain and other southern areas.
+  url: https://www.donneesquebec.ca/recherche/dataset/milieux-humides-du-quebec
+  type: dataset
+  publisher: Canards Illimités Canada (Ducks Unlimited Canada)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - FGDB
+    - PDF
+    - WMS
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: eafec419-d67d-449e-a157-d22230314d36
+  metadata_modified: '2025-05-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-permanent-sample-plots
+  name: Québec permanent forest sample plots
+  name_fr: Placette-échantillon permanente
+  description: 'Québec permanent forest sample plots (400 m2, 12,000+ since 1970, remeasured each decade): species, diameter, defoliation and site data.'
+  url: https://www.donneesquebec.ca/recherche/dataset/placettes-echantillons-permanentes-1970-a-aujourd-hui
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: qc-cc-by
+  formats:
+    - GPKG
+    - PDF
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: adb12ba6-4e55-4e4a-8a63-235c48be7865
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-harvest-silviculture
+  name: Québec harvest and other silvicultural treatments
+  name_fr: Récolte et autres interventions sylvicoles
+  description: Mapped forest harvest and other silvicultural interventions (e.g. reforestation) on Québec public forest, updated annually.
+  url: https://www.donneesquebec.ca/recherche/dataset/recolte-et-reboisement
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - GPKG
+    - FGDB
+    - WMS
+    - PDF
+    - XLSX
+    - ZIP
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 41b6f76b-3682-48a5-bf2b-68e7438281bd
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-insect-outbreaks-windthrow
+  name: Québec insect outbreaks, windthrow and ice storm damage
+  name_fr: Épidémie, chablis et verglas
+  description: Forest areas affected by insect epidemics, windthrow and ice storms (verglas) in Québec, published annually.
+  url: https://www.donneesquebec.ca/recherche/dataset/epidemies-chablis-et-verglas
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - GPKG
+    - FGDB
+    - WMS
+    - PDF
+    - XLSX
+    - ZIP
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 1dad27d7-5111-49bb-8809-a8d3e86ad9ce
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-amp-sanctions-register
+  name: Québec environmental administrative monetary penalties register
+  name_fr: Registre des sanctions administratives pécuniaires
+  description: Register of administrative monetary penalties imposed by Québec's environment ministry under the LQE, pesticides, dam safety, species and other laws.
+  url: https://www.donneesquebec.ca/recherche/dataset/registre-des-sanctions-administratives-pecuniaires
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - law
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P2Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 62e6b027-a79f-48fd-83da-4f82086c4ab8
+  metadata_modified: '2026-09-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sentinelle-invasive-species
+  name: Sentinelle invasive alien species observations
+  name_fr: Sentinelle - Espèces exotiques envahissantes
+  description: Validated observations of invasive alien species reported through the Sentinelle detection tool in Québec.
+  url: https://www.donneesquebec.ca/recherche/dataset/especes-exotiques-envahissantes
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - FGDB
+    - GEOJSON
+    - GPKG
+    - PDF
+    - WMS
+    - ESRIREST
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 31f841b6-a544-47f9-93fb-b111a46fc654
+  metadata_modified: '2026-11-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-aquatic-invasive-fauna
+  name: Aquatic invasive fauna in Québec
+  name_fr: Faune aquatique exotique envahissante au Québec
+  description: Coordinates of observations of invasive exotic fish and invertebrates known to Québec's environment and wildlife ministry.
+  url: https://www.donneesquebec.ca/recherche/dataset/faune-aquatique-exotique-envahissante-au-quebec
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+    - SHP
+    - FGDB
+    - GPKG
+    - GEOJSON
+    - SQLITE
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: b9d09b21-a972-4cb4-89aa-268edd22f659
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-floristic-habitats
+  name: Québec floristic habitats
+  name_fr: Habitats floristiques
+  description: Legally designated floristic habitats protecting threatened or vulnerable plant species under Québec regulation.
+  url: https://www.donneesquebec.ca/recherche/dataset/habitats-floristiques
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - law
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - FGDB
+    - GPKG
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 75eecd68-eb35-42ff-9ca0-ca518845cc9f
+  metadata_modified: '2026-10-14'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-state-contaminated-sites
+  name: Rehabilitation of contaminated sites under Québec government responsibility
+  name_fr: Réhabilitation des sites contaminés sous la responsabilité de l'État
+  description: Contaminated sites under Québec government responsibility, with estimated characterization and rehabilitation costs and follow-up to rehabilitation.
+  url: https://www.donneesquebec.ca/recherche/dataset/rehabilitation-des-sites-contamines-sous-la-responsabilite-de-l-etat
+  type: dataset
+  publisher: Ministère des Finances du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 53d2e529-25e4-4d30-b914-069147ad5402
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-inspq-canopy-six-cmas
+  name: Tree canopy of Québec's six census metropolitan areas 2022
+  name_fr: Canopée des six RMR du Québec 2022
+  description: Tree canopy (vegetation over 2 m) mapped for Québec's six census metropolitan areas in 2022.
+  url: https://www.donneesquebec.ca/recherche/dataset/canopee-des-six-rmr-du-quebec
+  type: dataset
+  publisher: Institut national de santé publique du Québec (INSPQ)
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - FGDB
+    - SHP
+    - CSV
+    - PDF
+    - WEB
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: b90d077d-5df7-47b1-90c7-00c323ac25a4
+  metadata_modified: '2026-07-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

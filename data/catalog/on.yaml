@@ -838,10 +838,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: error
-    code: 406
-    via: browser
-    note: page rendered without content
+    status: ok
+    code: 200
+    via: http
 - id: on-ocj-statistics
   name: Ontario Court of Justice statistics
   description: 'Criminal and family caseload statistics for the Ontario Court of Justice: cases received, disposed, pending and time to disposition, by region and court location.'
@@ -985,10 +984,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: blocked
-    code: 403
-    via: browser
-    note: human verification required
+    status: ok
+    code: 200
+    via: http
 - id: on-ontario-health-performance
   name: Ontario Health system performance reporting
   description: Public indicators on Ontario wait times, ED time, cancer and primary care performance (formerly Health Quality Ontario / CSQI).
@@ -1995,6 +1993,1215 @@
   openness_note: Industry committee site; no open licence stated.
   formats:
     - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-vital-events-monthly
+  name: Vital events data by month (Ontario)
+  name_fr: Données d’état civil par mois
+  description: Monthly counts of births, deaths, marriages and stillbirths registered by Ontario's Registrar General since 1994; recent years preliminary.
+  url: https://data.ontario.ca/dataset/vital-events-data-by-month
+  type: dataset
+  publisher: Ontario Ministry of Public and Business Service Delivery and Procurement
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - health_and_safety
+    - society_and_culture
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: e100b1d5-b7fb-40fd-b7a0-50289d13c574
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-odb-formulary
+  name: Ontario Drug Benefit Formulary / Comparative Drug Index
+  name_fr: Formulaire des médicaments de l’Ontario / Index comparatif des médicaments
+  description: Drug benefit details for products listed on the Ontario Drug Benefit Formulary / Comparative Drug Index, as a monthly XML data extract.
+  url: https://data.ontario.ca/dataset/ontario-drug-benefit-formulary-comparative-drug-index-formularycdi
+  type: dataset
+  publisher: Ontario Ministry of Health
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: f0ce7406-c685-445e-a627-dec40eda4eb6
+  metadata_modified: '2026-06-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-public-drug-programs-narcotics
+  name: Ontario Public Drug Programs - Narcotics Monitoring System data by recipients
+  name_fr: Programmes publics de médicaments de l’Ontario - Système de surveillance des stupéfiants et des substances contrôlées
+  description: Narcotics Monitoring System data on Ontario recipients of narcotics and controlled substances, aggregated by age and sex, with dispenser counts.
+  url: https://data.ontario.ca/dataset/ontario-public-drug-programs-narcotics-monitoring-system-data-by-recipients
+  type: dataset
+  publisher: Ontario Ministry of Health
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Published under Queen's Printer for Ontario terms rather than the Open Government Licence - Ontario.
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: c4f6da5e-9716-4405-9b80-929be5140f29
+  metadata_modified: '2022-03-31'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-land-ambulance-response-times
+  name: Land Ambulance Response Time Standard - response times
+  name_fr: Norme de temps de réaction des ambulances terrestres - temps de réaction
+  description: Percentage of land ambulance calls meeting response time targets by acuity (CTAS) level for each Ontario municipal paramedic service.
+  url: https://data.ontario.ca/dataset/land-ambulance-response-time-standard-response-times
+  type: dataset
+  publisher: Ontario Ministry of Health
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 0c4c8e2d-5e72-4a72-9101-1570e5a28677
+  metadata_modified: '2024-10-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-child-youth-mental-health-services
+  name: Child and youth mental health services (Ontario)
+  name_fr: Services de santé mentale pour les enfants et les jeunes
+  description: Publicly funded child and youth mental health agencies and services across Ontario, such as counselling and crisis intervention.
+  url: https://data.ontario.ca/dataset/child-and-youth-mental-health-services
+  type: dataset
+  publisher: Ontario Ministry of Health
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 5c829a81-9f56-4404-845d-3ea03e457e97
+  metadata_modified: '2026-06-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-moh-service-provider-locations
+  name: Ministry of Health Service Provider Locations (MOHSERLO)
+  name_fr: Coordonnées des fournisseurs de services du ministère de la Santé
+  description: Geospatial dataset of the locations of health service providers in Ontario.
+  url: https://data.ontario.ca/dataset/ministry-of-health-service-provider-locations-mohserlo
+  type: dataset
+  publisher: Ontario Ministry of Health
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: d9e685f0-edc2-4ba7-a4ca-425a9bd8283b
+  metadata_modified: '2025-06-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-general-hospital-locations
+  name: General hospital locations (Ontario)
+  name_fr: Adresses des hôpitaux généraux
+  description: Names, addresses and coordinates of Ontario general hospital sites, as CSV with a data dictionary.
+  url: https://data.ontario.ca/dataset/general-hospital-locations
+  type: dataset
+  publisher: Ontario Ministry of Health
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 10c5ed66-95d1-48c0-b0e0-25920e54b8e8
+  metadata_modified: '2026-11-19'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-public-health-unit-boundaries
+  name: Public health unit boundaries (Ontario)
+  name_fr: Limites des bureaux de santé publique
+  description: Boundaries of Ontario's public health units, for mapping and aggregating local public health data.
+  url: https://data.ontario.ca/dataset/public-health-unit-boundaries
+  type: dataset
+  publisher: Ontario Ministry of Health
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - health_and_safety
+    - government_and_politics
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: da278386-f1d2-4b27-b57e-8d44080f775a
+  metadata_modified: '2023-06-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-rabies-cases
+  name: Rabies cases in Ontario
+  name_fr: Cas de rage en Ontario
+  description: Confirmed animal rabies cases in Ontario by year, species, municipality and variant, for zoonotic disease surveillance.
+  url: https://data.ontario.ca/dataset/rabies-cases-in-ontario
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 9ccc78a3-0418-438c-9d49-d8882fff2c5f
+  metadata_modified: '2026-08-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-covid19-cases-status
+  name: Status of COVID-19 cases in Ontario
+  name_fr: État des cas du COVID-19 en Ontario
+  description: Daily historical Ontario COVID-19 cases, resolutions, deaths, testing and hospital/ICU counts; no longer updated.
+  url: https://data.ontario.ca/dataset/status-of-covid-19-cases-in-ontario
+  type: dataset
+  publisher: Ontario Ministry of Health
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: f4f86e54-872d-43f8-8a86-3892fd3cb5e6
+  metadata_modified: '2024-12-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-pho-substance-use-harms-tool
+  name: Substance Use and Harms Tool (Ontario)
+  name_fr: Outil sur la consommation de substances et ses méfaits
+  description: Ten years of Ontario ED visits, hospitalizations and deaths related to opioids, alcohol, cannabis and other substances by public health unit, age and sex.
+  url: https://www.publichealthontario.ca/en/data-and-analysis/substance-use/substance-use-harms-tool
+  type: dataset
+  publisher: Public Health Ontario
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  formats:
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-pho-wastewater
+  name: COVID-19 Wastewater Surveillance in Ontario
+  name_fr: Surveillance des eaux usées pour la COVID-19 en Ontario
+  description: SARS-CoV-2 wastewater signals for Ontario and sub-regions from the provincial wastewater surveillance program.
+  url: https://www.publichealthontario.ca/en/Data-and-Analysis/Infectious-Disease/COVID-19-Data-Surveillance/Wastewater
+  type: dataset
+  publisher: Public Health Ontario
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  formats:
+    - HTML
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-cco-ontario-cancer-statistics
+  name: Ontario Cancer Statistics (Ontario Health - Cancer Care Ontario)
+  description: Cancer incidence, mortality, survival and prevalence projections for Ontario from the Ontario Cancer Registry.
+  url: https://www.cancercareontario.ca/en/data-research/view-data/statistical-reports/ontario-cancer-statistics
+  type: dataset
+  publisher: Ontario Health (Cancer Care Ontario)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  formats:
+    - HTML
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: blocked
+    code: 403
+    via: http
+- id: on-up-express-gtfs
+  name: UP Express GTFS
+  description: Union Pearson Express rail link GTFS schedule published by Metrolinx alongside the GO Transit feed.
+  url: https://assets.metrolinx.com/raw/upload/Documents/Metrolinx/Open%20Data/UP-GTFS.zip
+  type: bulk
+  publisher: Metrolinx (UP Express)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - transport
+  licence: terms-of-use
+  licence_url: https://www.gotransit.com/en/partner-with-us/software-developers
+  openness_note: Covered by Metrolinx developer terms of use.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ontario-northland-gtfs
+  name: Ontario Northland GTFS
+  description: GTFS for Ontario Northland intercity coach and Polar Bear Express rail services across northern Ontario.
+  url: https://ontarionorthland.tmix.se/gtfs/gtfs.zip
+  type: bulk
+  publisher: Ontario Northland Transportation Commission
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Feed is publicly downloadable; no explicit open licence was confirmed for this feed.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-road-safety-annual-report
+  name: Ontario Road Safety Annual Report (ORSAR) data
+  name_fr: Rapport annuel sur la sécurité routière de l'Ontario (RASRO)
+  description: MTO's annual motor vehicle collision statistics for Ontario required under the Highway Traffic Act, as downloadable tables.
+  url: https://data.ontario.ca/dataset/ontario-road-safety-annual-report
+  type: dataset
+  publisher: Ontario Ministry of Transportation
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - transport
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - ZIP
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: ontario-road-safety-annual-report
+  metadata_modified: '2024-02-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-bridge-conditions
+  name: Ontario provincial bridge conditions
+  name_fr: Renseignements sur l'état des ponts
+  description: Condition ratings of provincially owned bridges from biennial OSIM inspections, for asset and safety analysis.
+  url: https://data.ontario.ca/dataset/bridge-conditions
+  type: dataset
+  publisher: Ontario Ministry of Transportation
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - transport
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: bridge-conditions
+  metadata_modified: '2024-02-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-pavement-condition
+  name: Pavement condition for provincial highways
+  name_fr: État de la chaussée des routes provinciales
+  description: Annual pavement condition of Ontario provincial highways from Automatic Road Analyzer (ARAN) surveys.
+  url: https://data.ontario.ca/dataset/pavement-condition-for-provincial-highways
+  type: dataset
+  publisher: Ontario Ministry of Transportation
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - transport
+  licence: on-oglo
+  formats:
+    - DOCX
+    - XLSX
+    - CSV
+    - XLS
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: pavement-condition-for-provincial-highways
+  metadata_modified: '2026-06-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-commercial-vehicle-survey-od
+  name: Ontario Commercial Vehicle Survey origin and destination data
+  name_fr: Données sur l’origine et la destination des véhicules utilitaires
+  description: Truck trip and commodity flow data on Ontario's provincial highway network and key truck corridors from MTO's Commercial Vehicle Survey.
+  url: https://data.ontario.ca/dataset/commercial-vehicle-origin-and-destination-data
+  type: dataset
+  publisher: Ontario Ministry of Transportation
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - transport
+  licence: on-oglo
+  formats:
+    - ZIP
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: commercial-vehicle-origin-and-destination-data
+  metadata_modified: '2022-01-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-provincial-groundwater-monitoring-network
+  name: Ontario Provincial Groundwater Monitoring Network (PGMN)
+  name_fr: Réseau provincial de contrôle des eaux souterraines
+  description: Ambient groundwater levels, chemistry and precipitation from Ontario's PGMN observation wells, as SHP, XLSX and zipped data.
+  url: https://data.ontario.ca/dataset/provincial-groundwater-monitoring-network
+  type: bulk
+  publisher: Ontario Ministry of the Environment, Conservation and Parks
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - SHP
+    - ZIP
+    - XLSX
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: provincial-groundwater-monitoring-network
+  metadata_modified: '2026-08-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-great-lakes-nearshore-water-chemistry
+  name: Water Chemistry (Great Lakes Nearshore Areas)
+  name_fr: Chimie de l'eau (zones riveraines des Grands Lacs)
+  description: Ontario nearshore Great Lakes water chemistry and light profiles at about 80 index and reference stations, 2000 onward.
+  url: https://data.ontario.ca/dataset/water-chemistry-great-lakes-nearshore-areas
+  type: bulk
+  publisher: Ontario Ministry of the Environment, Conservation and Parks
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - PDF
+    - ZIP
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: water-chemistry-great-lakes-nearshore-areas
+  metadata_modified: '2026-08-14'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-lake-partner
+  name: Ontario Lake Partner Program water quality
+  name_fr: Partenariat pour la protection des lacs ontariens
+  description: Volunteer-collected inland lake water clarity (Secchi), total phosphorus, calcium, chloride and other measurements across Ontario.
+  url: https://data.ontario.ca/dataset/ontario-lake-partner
+  type: bulk
+  publisher: Ontario Ministry of the Environment, Conservation and Parks
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: ontario-lake-partner
+  metadata_modified: '2026-08-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-inland-lakes-streams-water-chemistry
+  name: Ontario Inland Lakes and Streams - Water Chemistry
+  name_fr: Lacs et cours d'eau intérieurs - propriétés chimiques de l'eau
+  description: Water chemistry of Ontario inland lakes and streams since 1976 (major ions, nutrients, chlorophyll, metals) from routine and research monitoring.
+  url: https://data.ontario.ca/dataset/inland-waters-lakes-and-streams-water-chemistry
+  type: bulk
+  publisher: Ontario Ministry of the Environment, Conservation and Parks
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - ZIP
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: inland-waters-lakes-and-streams-water-chemistry
+  metadata_modified: '2026-08-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-fire-disturbance-area
+  name: Ontario Fire Disturbance Area (historical forest fire perimeters)
+  name_fr: Régions touchées par les incendies
+  description: Mapped perimeters of past Ontario forest fires (over 200 ha before 1998, over 40 ha since), via Ontario GeoHub.
+  url: https://data.ontario.ca/dataset/fire-disturbance-area-firedstb
+  docs_url: https://geohub.lio.gov.on.ca/datasets/439675582ff2409ab759c793d85a6a3b_28
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: fire-disturbance-area-firedstb
+  metadata_modified: '2025-11-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-forest-fire-danger-rating
+  name: Ontario Forest Fire Danger Rating
+  name_fr: Indices du risque de feu de forêt
+  description: Daily regional forest fire danger ratings (low to extreme) for Ontario's fire region, via Ontario GeoHub.
+  url: https://data.ontario.ca/dataset/forest-fire-danger-rating
+  docs_url: https://geohub.lio.gov.on.ca/datasets/lio::forest-fire-danger-rating/about
+  type: api
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: forest-fire-danger-rating
+  metadata_modified: '2026-01-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-snow-survey
+  name: Ontario Snow Survey location and data
+  name_fr: Emplacement du relevé des neiges de l'Ontario et données
+  description: Snow course locations and twice-monthly snow measurements (Nov 15 to May 15) from Ontario's Surface Water Monitoring Centre network, for flood forecasting.
+  url: https://data.ontario.ca/dataset/ontario-snow-survey-location-and-data
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - SHP
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: ontario-snow-survey-location-and-data
+  metadata_modified: '2025-02-11'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-lwcb-water-data
+  name: Lake of the Woods Control Board water level and flow data
+  description: Daily and weekly reports and graphs of water levels, flows and precipitation for Lake of the Woods, Rainy, Lac Seul and Winnipeg/English River systems.
+  url: https://www.lwcb.ca/waterflowdata.html
+  type: dataset
+  publisher: Lake of the Woods Control Board
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: No licence stated on the data page; data marked provisional and compiled from WSC, MSC, Ontario and other sources.
+  formats:
+    - HTML
+    - PDF
+    - TXT
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-environmental-compliance-reports
+  name: Environmental Compliance Reports
+  name_fr: Rapports régionaux de conformité environnementale
+  description: Annual MECP report of cases where Ontario facilities exceeded approved limits for regulated wastewater discharges or air emissions.
+  url: https://data.ontario.ca/dataset/environmental-compliance-reports
+  type: dataset
+  publisher: Ontario Ministry of the Environment, Conservation and Parks
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - law
+  licence: on-oglo
+  formats:
+    - PDF
+    - CSV
+    - XLSX
+    - ZIP
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 13cab7d0-4dac-4b44-b102-eaf3ca83684d
+  metadata_modified: '2025-12-19'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-environmental-penalty-annual-report
+  name: Environmental Penalty Annual Report
+  name_fr: Rapport annuel sur les pénalités environnementales
+  description: Environmental penalties issued by MECP each year to plants in 9 industrial sectors and to specified landfill sites.
+  url: https://data.ontario.ca/dataset/environmental-penalty-annual-report
+  type: dataset
+  publisher: Ontario Ministry of the Environment, Conservation and Parks
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - law
+  licence: on-oglo
+  formats:
+    - XLSX
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 0599bcd8-2c9b-497b-8d2d-1b35c7fa7da3
+  metadata_modified: '2026-03-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-forest-management-annual-summary
+  name: 'Report on forest management: annual summary of Ontario''s forest management activities'
+  name_fr: 'Rapport sur l''aménagement forestier : résumé annuel des activités de gestion forestière de l''Ontario'
+  description: Province-wide data consolidated from management unit annual reports on forest management in Ontario's Crown forests (not private land or parks).
+  url: https://data.ontario.ca/dataset/report-on-forest-management-annual-summary-of-ontario-s-forest-management-activities
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - CSV
+    - WEB
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 6889a142-7a14-4998-9095-5332bac40703
+  metadata_modified: '2026-08-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-forest-resources-inventory-t2
+  name: Forest Resources Inventory Term 2 (T2) 2018-2028
+  name_fr: Inventaire des ressources forestières – Période 2 (P2), 2018-2028
+  description: Ontario Forest Resources Inventory (species composition, height, age, density) for management units, 2018-2028; draft packaged products.
+  url: https://data.ontario.ca/dataset/forest-resource-inventory-term-2-t2-2018-2028
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: c4760737-da46-4653-bdf1-b87957260886
+  metadata_modified: '2025-10-22'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-provincial-parks-regulated
+  name: Provincial Park Regulated
+  name_fr: Parcs provinciaux réglementés
+  description: Boundaries and classes (wilderness, nature reserve, waterway, etc.) of Ontario's regulated provincial parks.
+  url: https://data.ontario.ca/dataset/provincial-park-regulated
+  type: dataset
+  publisher: Ontario Ministry of the Environment, Conservation and Parks (Ontario Parks)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - SHP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: f04ea1cf-0821-4d65-8613-8dabfd1e94de
+  metadata_modified: '2024-07-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-conservation-reserves-regulated
+  name: Conservation Reserve Regulated
+  name_fr: Réserve de conservation réglementée
+  description: Areas regulated as conservation reserves protecting representative ecosystems and natural heritage in Ontario.
+  url: https://data.ontario.ca/dataset/conservation-reserve-land
+  type: dataset
+  publisher: Ontario Ministry of the Environment, Conservation and Parks
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - SHP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 5fb7cb08-f91e-4cb5-bd71-4cfd84db91e1
+  metadata_modified: '2025-03-19'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-wetlands
+  name: Ontario Wetlands
+  name_fr: Les terres humides
+  description: Provincial wetland polygons, including evaluated wetlands; note not all wetlands in Ontario have been identified.
+  url: https://data.ontario.ca/dataset/wetlands
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: d8805d53-40d6-4e13-bbc0-93677c0c9c7f
+  metadata_modified: '2025-11-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-forest-insect-damage
+  name: Forest Insect Damage Event
+  name_fr: Dommages causés par des insectes forestiers
+  description: Areas where forest insect pests damaged or killed trees by defoliation, foliage mining or wood boring, from Ontario forest health surveys.
+  url: https://data.ontario.ca/dataset/forest-insect-damage-event
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - WEB
+    - DOCX
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 57ea9ca7-ca04-4ad5-923c-dae250dc316f
+  metadata_modified: '2025-10-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-moose-harvest
+  name: Moose hunting activity and harvests
+  name_fr: Activités de chasse à l'orignal et récoltes
+  description: Estimated moose harvest (bulls, cows, calves) and active hunters by wildlife management unit and year from Ontario hunter surveys.
+  url: https://data.ontario.ca/dataset/moose-hunting-activity-and-harvests
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - XLSX
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: deb6e8be-5b71-4d4e-8d50-1ae08c8dbf3c
+  metadata_modified: '2026-02-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-white-tailed-deer-harvest
+  name: White-tailed deer hunting activity and harvest
+  name_fr: Activités de chasse au cerf de Virginie et récoltes
+  description: Estimated antlered and antlerless deer harvest and hunters by wildlife management unit and year from Ontario hunter surveys.
+  url: https://data.ontario.ca/dataset/white-tailed-deer-hunting-activity-and-harvest
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - XLSX
+    - CSV
+    - WEB
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: d46a91b9-727d-45d6-9e8c-e2b3b265ea5d
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-provincially-tracked-species-grid
+  name: Provincially tracked species (1km grid)
+  name_fr: Espèces suivies en Ontario (grille de 1 km)
+  description: NHIC locations of species of conservation concern (incl. species at risk), plant communities and wildlife concentration areas generalized to 1 km grid.
+  url: https://data.ontario.ca/dataset/provincially-tracked-species-1km-grid
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources (Natural Heritage Information Centre)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: bacdecf7-9476-4de5-9e85-3ac61708a13e
+  metadata_modified: '2025-11-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-solris-land-cover
+  name: Southern Ontario Land Resource Information System (SOLRIS)
+  name_fr: Système d'information sur les ressources terrestres dans le sud de l'Ontario
+  description: Land use and land cover inventory of natural, rural and urban lands in Ecoregions 6E and 7E for biodiversity and source water planning.
+  url: https://data.ontario.ca/dataset/southern-ontario-land-resource-information-system
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: c7c12417-0d5c-40fb-9289-442a9821d04f
+  metadata_modified: '2025-11-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-forest-resources-of-ontario
+  name: Forest Resources of Ontario 2021
+  name_fr: Rapport sur les ressources forestières de l'Ontario 2021
+  description: 'Snapshot of Ontario''s forests: area and volume by forest type, common tree species, and land classes by forest region and ecoregion.'
+  url: https://data.ontario.ca/dataset/forest-resources-of-ontario-2021
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - SHP
+    - CSV
+    - WEB
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 59c91e90-d8e1-4c3b-b653-b24d81565592
+  metadata_modified: '2025-10-22'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-nhic-natural-heritage-information
+  name: Natural Heritage Information Centre (NHIC) data
+  description: 'Ontario''s conservation data centre: lists of 18,000+ species and tracked locations of species of concern, plant communities and wildlife concentration areas.'
+  url: https://www.ontario.ca/page/get-natural-heritage-information
+  type: portal
+  publisher: Ontario Ministry of Natural Resources (Natural Heritage Information Centre)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: mixed
+  openness_note: Species lists and generalized 1 km data are open (OGL-Ontario); detailed sensitive element occurrence data are available only on request.
+  formats:
+    - HTML
+    - CSV
+    - FGDB
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-environmental-registry
+  name: Environmental Registry of Ontario (ERO)
+  description: Ontario registry of environmental policy, act and regulation notices and instruments (permits, approvals, etc.), with comment periods.
+  url: https://ero.ontario.ca/
+  type: portal
+  publisher: Government of Ontario
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - law
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: Searchable web registry; no open-data export or licence found on the pages checked.
+  formats:
+    - HTML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-access-environment
+  name: Access Environment (Ontario environmental approvals search)
+  description: MECP online search for Ontario environmental approvals (per site name; content not confirmed because the site blocked the check).
+  url: https://www.accessenvironment.ene.gov.on.ca/
+  type: portal
+  publisher: Ontario Ministry of the Environment, Conservation and Parks
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - law
+  licence: terms-of-use
+  openness_note: Web search only; licence not confirmed because the site blocked the automated check.
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: blocked
+    code: 200
+    via: http
+- id: on-rpra-resource-recovery-reports
+  name: RPRA Resource Recovery Reports (Blue Box, batteries, electronics, tires, HSP)
+  description: Annual data reported by producers on materials supplied into Ontario and recycling/reuse performance under the Resource Recovery and Circular Economy Act.
+  url: https://rpra.ca/public-reports/resource-recovery-reports/
+  type: dataset
+  publisher: Resource Productivity and Recovery Authority (RPRA)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: terms-of-use
+  openness_note: Published by Ontario's regulator for producer responsibility; no open licence found.
+  formats:
+    - XLSX
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-rpra-hazardous-waste-registry-data
+  name: RPRA Hazardous Waste Program Registry Data
+  description: Annual generator, carrier and receiver data on hazardous and liquid industrial waste handled in Ontario, as reported to the HazTrack registry.
+  url: https://rpra.ca/public-reports/hazardous-waste-program-registry-data/
+  type: dataset
+  publisher: Resource Productivity and Recovery Authority (RPRA)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: No open licence found; reports exclude commercially sensitive and personal information.
+  formats:
+    - XLSX
   frequency: P1Y
   auth: none
   verified:

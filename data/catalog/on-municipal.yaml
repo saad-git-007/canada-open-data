@@ -230,7 +230,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: daily-shelter-overnight-service-occupancy-capacity
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -694,8 +694,8 @@
     endpoint: https://data.trca.ca/api/3/action
   verified:
     date: '2026-12-02'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: on-grand-river-grin
   name: Grand River Information Network (GRIN)
@@ -748,10 +748,9 @@
     endpoint: https://niagaraopendata.ca/api/3/action
   verified:
     date: '2026-12-02'
-    status: blocked
-    code: 403
-    via: browser
-    note: human verification required
+    status: ok
+    code: 200
+    via: http
 - id: markham-open-data
   name: City of Markham Open Data
   description: City of Markham ArcGIS Hub with about 321 items covering planning, property, transportation and municipal services.
@@ -1313,8 +1312,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: on-bike-share-toronto-gbfs
   name: Bike Share Toronto GBFS
@@ -1525,6 +1524,1520 @@
     - CSV
     - GeoJSON
   frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-monthly-communicable-disease
+  name: Toronto monthly communicable disease surveillance data
+  description: Monthly counts of reportable communicable diseases among Toronto residents, from Toronto Public Health surveillance.
+  url: https://open.toronto.ca/dataset/monthly-communicable-disease-surveillance-data/
+  type: dataset
+  publisher: City of Toronto (Toronto Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: ec1f8fbb-0296-4eaf-a10d-c58adc0d4245
+  metadata_modified: '2026-11-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-annual-reportable-diseases
+  name: Toronto annual summary of reportable communicable diseases
+  description: Annual case counts and rates of diseases of public health significance reported in Toronto.
+  url: https://open.toronto.ca/dataset/annual-summary-of-reportable-communicable-diseases/
+  type: dataset
+  publisher: City of Toronto (Toronto Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+    - XLSX
+    - ZIP
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: dcb1299b-6794-4d7e-aca1-e957d7668ce9
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-healthcare-institution-outbreaks
+  name: Outbreaks in Toronto healthcare institutions
+  description: Active and year-to-date outbreaks in Toronto hospitals, long-term care and retirement homes, with setting, causative agent and dates; updated weekly.
+  url: https://open.toronto.ca/dataset/outbreaks-in-toronto-healthcare-institutions/
+  type: dataset
+  publisher: City of Toronto (Toronto Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 80ce0bd7-adb2-4568-b9d7-712f6ba38e4e
+  metadata_modified: '2026-11-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-student-immunization-coverage
+  name: Immunization coverage for students (Toronto)
+  description: Immunization coverage of Toronto elementary and secondary students for diseases designated under Ontario's Immunization of School Pupils Act.
+  url: https://open.toronto.ca/dataset/immunization-coverage-for-students/
+  type: dataset
+  publisher: City of Toronto (Toronto Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+    - CSV
+    - XML
+    - JSON
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 660cd719-f106-436c-b882-f96e5f476aab
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-homelessness-deaths
+  name: Deaths of people experiencing homelessness (Toronto)
+  description: Deaths of people experiencing homelessness in Toronto, compiled by Toronto Public Health with shelter, community and coroner data.
+  url: https://open.toronto.ca/dataset/deaths-of-people-experiencing-homelessness/
+  type: dataset
+  publisher: City of Toronto (Toronto Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 8546b6d9-41ec-48df-895f-09e86784ef26
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-swimsafe
+  name: SwimSafe pool and spa inspections (Toronto)
+  description: Toronto Public Health inspection results for public recreational water facilities and natural swimming areas, with locations.
+  url: https://open.toronto.ca/dataset/swimsafe/
+  type: dataset
+  publisher: City of Toronto (Toronto Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - SHP
+    - GPKG
+    - GEOJSON
+    - JSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: e36df4b9-f772-49ab-a87b-f90b869b7a44
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-bodysafe
+  name: BodySafe personal service settings inspections (Toronto)
+  description: Toronto Public Health inspection results for licensed personal service settings, including hairstyling and barbering establishments.
+  url: https://open.toronto.ca/dataset/bodysafe/
+  type: dataset
+  publisher: City of Toronto (Toronto Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: c4052ff7-a09d-4eaf-84e6-6669519f413d
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-childcaresafe
+  name: ChildCareSafe infection control inspection results (Toronto)
+  description: Toronto Public Health infection prevention and control inspection results for licensed child care centres.
+  url: https://open.toronto.ca/dataset/childcaresafe/
+  type: dataset
+  publisher: City of Toronto (Toronto Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: fe104145-55ca-4c50-87fd-1436d55074f7
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-beaches-water-quality
+  name: Toronto beaches water quality
+  description: Beach water sampling results for Toronto beaches each June-September under Ontario's Beach Management Protocol, to reduce water-borne illness.
+  url: https://open.toronto.ca/dataset/toronto-beaches-water-quality/
+  type: dataset
+  publisher: City of Toronto (Toronto Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - SHP
+    - GPKG
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 92b0de8f-1ada-44a7-84cf-adc04868e990
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-blacklegged-tick-surveillance
+  name: Blacklegged tick surveillance (Toronto)
+  description: Blacklegged tick counts, locations and Lyme disease bacteria results from Toronto's active tick dragging surveillance since 2013.
+  url: https://open.toronto.ca/dataset/blacklegged-tick-surveillance/
+  type: dataset
+  publisher: City of Toronto (Toronto Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - SHP
+    - GPKG
+    - GEOJSON
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 78c88292-5375-4373-a687-788a5ff19077
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-population-health-indicators
+  name: Toronto population health status indicators
+  description: Population health status indicators on health outcomes and behaviours of Toronto residents, used by Toronto Public Health to track health inequities.
+  url: https://open.toronto.ca/dataset/toronto-population-health-status-indicators/
+  type: dataset
+  publisher: City of Toronto (Toronto Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+    - CSV
+    - XML
+    - JSON
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 1f67990f-21b0-4058-b84a-1ba9ba0a2575
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-chemtrac
+  name: Chemical Tracking (ChemTrac) - Toronto
+  description: Facility-level use and release of 25 priority substances reported each year under Toronto's Environmental Reporting and Disclosure By-law.
+  url: https://open.toronto.ca/dataset/chemical-tracking-chemtrac/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+    - WEB
+    - XLS
+    - XLSX
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: ae8eebf8-42fe-426f-b5f8-5baa8ff0bfb8
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-residential-health-hazards
+  name: Highrise residential health hazards (Toronto)
+  description: Health hazard orders issued by Toronto Public Health for highrise residential buildings, for issues such as mould, asbestos or bedbugs.
+  url: https://open.toronto.ca/dataset/residential-health-hazards/
+  type: dataset
+  publisher: City of Toronto (Toronto Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - SHP
+    - GPKG
+    - GEOJSON
+    - XML
+    - JSON
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 3270d20e-ef2f-4ff6-90b8-a9fcffd2afd4
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-covid19-cases
+  name: COVID-19 cases in Toronto
+  description: Anonymized person-level data on COVID-19 cases reported in Toronto since January 2020; discontinued and no longer refreshed.
+  url: https://open.toronto.ca/dataset/covid-19-cases-in-toronto/
+  type: dataset
+  publisher: City of Toronto (Toronto Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 64b54586-6180-4485-83eb-81e8fae3b8fe
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-paramedic-performance
+  name: Pre-hospital emergency care performance metrics (Toronto Paramedic Services)
+  description: Toronto Paramedic Services emergency call volumes, patients transported and 90th percentile response times to life-threatening calls.
+  url: https://open.toronto.ca/dataset/pre-hospital-emergency-care-performance-metrics/
+  type: dataset
+  publisher: City of Toronto (Toronto Paramedic Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 174ace54-bcc7-4885-85c1-76094ab4a0ca
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-dophs-cases
+  name: Diseases of public health significance (DOPHS) cases in Ottawa by month
+  description: Monthly confirmed reports of Ottawa residents with diseases of public health significance (excluding influenza and COVID-19); related tables by quarter, age and sex.
+  url: https://open.ottawa.ca/datasets/ottawa::dophs-cases-in-ottawa-by-month
+  type: dataset
+  publisher: City of Ottawa (Ottawa Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GEOJSON
+    - ESRI REST
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-suspected-overdose-deaths
+  name: Suspected drug overdose deaths in Ottawa
+  description: Weekly number of suspected drug overdose deaths in Ottawa, for early warning on the toxic drug supply; companion tables cover confirmed opioid deaths and ED visits.
+  url: https://open.ottawa.ca/datasets/ottawa::suspected-drug-overdose-deaths-in-ottawa
+  type: dataset
+  publisher: City of Ottawa (Ottawa Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GEOJSON
+    - ESRI REST
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-mental-health-ed-visits
+  name: Confirmed ED visits for mental or substance use health conditions or self-harm (Ottawa)
+  description: Age-standardized and age-specific rates of Ottawa residents' emergency department visits for mental or substance use health conditions and self-harm.
+  url: https://open.ottawa.ca/datasets/ottawa::confirmed-ed-visits-for-any-mental-or-substance-use-health-condition-or-self-harm
+  type: dataset
+  publisher: City of Ottawa (Ottawa Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GEOJSON
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-reportable-outbreaks
+  name: Ongoing and recently closed reportable outbreaks in Ottawa
+  description: Outbreaks in Ottawa institutions and settings with start and end dates, facility type and causative agent.
+  url: https://open.ottawa.ca/datasets/ottawa::ongoing-and-recently-closed-reportable-outbreaks-in-ottawa
+  type: dataset
+  publisher: City of Ottawa (Ottawa Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GEOJSON
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-influenza-positivity
+  name: Influenza percent positivity in Ottawa
+  description: Weekly number of Ottawa residents tested for influenza and percent positive; companion tables cover RSV positivity and respiratory ED visits.
+  url: https://open.ottawa.ca/datasets/ottawa::influenza-percent-positivity-in-ottawa
+  type: dataset
+  publisher: City of Ottawa (Ottawa Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GEOJSON
+    - ESRI REST
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-needle-drop-boxes
+  name: Needle drop box data by month (Ottawa)
+  description: Monthly total weight and estimated number of needles retrieved from Ottawa Public Health needle drop boxes, a harm reduction indicator.
+  url: https://open.ottawa.ca/datasets/ottawa::needle-drop-box-data-by-month
+  type: dataset
+  publisher: City of Ottawa (Ottawa Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GEOJSON
+    - ESRI REST
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-burlington-transit-gtfs
+  name: Burlington Transit GTFS and GTFS-Realtime
+  description: Burlington Transit static GTFS plus GTFS-RT vehicle positions, trip updates and service alerts from the City of Burlington open data server.
+  url: https://opendata.burlington.ca/gtfs-rt/GTFS_Data.zip
+  type: api
+  publisher: City of Burlington (Burlington Transit)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Burlington
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Feed is publicly downloadable; no explicit open licence was confirmed for this feed.
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-oakville-transit-gtfs
+  name: Oakville Transit route and schedule information (GTFS)
+  description: Oakville Transit GTFS schedule published by the Town of Oakville through its ArcGIS open data hub.
+  url: https://www.arcgis.com/home/item.html?id=d78a1c1ad6a940009de8b68839a8f606
+  type: bulk
+  publisher: Town of Oakville (Oakville Transit)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Oakville
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://www.oakville.ca/town-hall/town-studies-plans-projects/town-initiatives/open-data/open-data-licence/
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-niagara-region-transit-gtfs
+  name: Niagara Region Transit GTFS
+  description: GTFS schedule for Niagara Region Transit (St. Catharines, Niagara Falls, Welland and inter-municipal routes).
+  url: http://68.71.24.110/gtfs/GTFSExport.zip
+  type: bulk
+  publisher: Niagara Region Transit
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Niagara Region
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Feed served from a bare IP address with no licence page; MobilityData lists it as official.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-thunder-bay-transit-gtfs
+  name: Thunder Bay Transit GTFS and GTFS-Realtime
+  description: Thunder Bay Transit static GTFS and GTFS-RT vehicle positions, trip updates and alerts via the NextLift platform.
+  url: http://api.nextlift.ca/gtfs.zip
+  type: api
+  publisher: City of Thunder Bay (Thunder Bay Transit)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Thunder Bay
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Feed is publicly downloadable; no explicit open licence was confirmed for this feed.
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-sault-ste-marie-transit-gtfs
+  name: Sault Ste. Marie Transit GTFS
+  description: Sault Ste. Marie Transit GTFS schedule hosted on the Metrolinx-run GTFS server for Ontario municipal agencies.
+  url: https://metrolinx.tmix.se/gtfs/gtfs-saultstemarie.zip
+  type: bulk
+  publisher: City of Sault Ste. Marie
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Sault Ste. Marie
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Feed is publicly downloadable; no explicit open licence was confirmed for this feed.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-sarnia-transit-gtfs
+  name: Sarnia Transit GTFS
+  description: Sarnia Transit GTFS schedule hosted on the Metrolinx-run GTFS server.
+  url: https://metrolinx.tmix.se/gtfs/gtfs-sarnia.zip
+  type: bulk
+  publisher: City of Sarnia
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Sarnia
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Feed is publicly downloadable; no explicit open licence was confirmed for this feed.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-belleville-transit-gtfs
+  name: Belleville Transit GTFS
+  description: Belleville Transit GTFS schedule hosted on the Metrolinx-run GTFS server.
+  url: https://metrolinx.tmix.se/gtfs/gtfs-belleville.zip
+  type: bulk
+  publisher: City of Belleville
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Belleville
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Feed is publicly downloadable; no explicit open licence was confirmed for this feed.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-cornwall-transit-gtfs
+  name: Cornwall Transit GTFS
+  description: Cornwall Transit GTFS schedule hosted on the Metrolinx-run GTFS server.
+  url: https://metrolinx.tmix.se/gtfs/gtfs-cornwall.zip
+  type: bulk
+  publisher: City of Cornwall
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Cornwall
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Feed is publicly downloadable; no explicit open licence was confirmed for this feed.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-north-bay-transit-gtfs
+  name: North Bay Transit GTFS
+  description: North Bay Transit GTFS schedule for trip planning apps.
+  url: https://northbay.tmix.se/gtfs/gtfs.zip
+  type: bulk
+  publisher: City of North Bay
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: North Bay
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Feed is publicly downloadable; no explicit open licence was confirmed for this feed.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-timmins-transit-gtfs
+  name: Timmins Transit GTFS
+  description: Timmins Transit GTFS schedule hosted on the Metrolinx-run GTFS server.
+  url: https://metrolinx.tmix.se/gtfs/gtfs-timmins.zip
+  type: bulk
+  publisher: City of Timmins
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Timmins
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Feed is publicly downloadable; no explicit open licence was confirmed for this feed.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-simcoe-linx-gtfs
+  name: Simcoe County LINX GTFS
+  description: GTFS for Simcoe County LINX inter-community transit routes.
+  url: https://metrolinx.tmix.se/gtfs/gtfs-simcoe.zip
+  type: bulk
+  publisher: County of Simcoe
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Simcoe County
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Feed is publicly downloadable; no explicit open licence was confirmed for this feed.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-quinte-transit-gtfs
+  name: Quinte West Transit GTFS
+  description: Quinte West transit GTFS schedule.
+  url: https://myride.quintetransit.ca/gtfs/google_transit.zip
+  type: bulk
+  publisher: City of Quinte West
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Quinte West
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Feed is publicly downloadable; no explicit open licence was confirmed for this feed.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-ksi-collisions
+  name: Toronto motor vehicle collisions involving killed or seriously injured persons (KSI)
+  description: All traffic collisions in Toronto since 2006 where a person was killed or seriously injured; core Vision Zero dataset.
+  url: https://open.toronto.ca/dataset/motor-vehicle-collisions-involving-killed-or-seriously-injured-persons/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - SHP
+    - GPKG
+    - GEOJSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: motor-vehicle-collisions-involving-killed-or-seriously-injured-persons
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-police-traffic-collisions
+  name: Toronto Police traffic collisions
+  description: All identified motor vehicle collision occurrences in Toronto since 2014, by occurrence date and police division.
+  url: https://open.toronto.ca/dataset/police-annual-statistical-report-traffic-collisions/
+  type: dataset
+  publisher: Toronto Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - SHP
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: police-annual-statistical-report-traffic-collisions
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-turning-movement-counts
+  name: 'Toronto traffic volumes: multimodal intersection turning movement counts'
+  description: 'All available turning movement counts at Toronto intersections: cars, trucks, buses, bicycles and pedestrians by movement and time.'
+  url: https://open.toronto.ca/dataset/traffic-volumes-at-intersections-for-all-modes/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: traffic-volumes-at-intersections-for-all-modes
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-midblock-counts
+  name: 'Toronto traffic volumes: midblock vehicle speed, volume and classification counts'
+  description: Vehicle volumes, speeds and volumes by vehicle type collected at road segments across Toronto.
+  url: https://open.toronto.ca/dataset/traffic-volumes-midblock-vehicle-speed-volume-and-classification-counts/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - PNG
+    - XLSX
+    - XML
+    - JSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: traffic-volumes-midblock-vehicle-speed-volume-and-classification-counts
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-cycling-network
+  name: Toronto cycling network
+  description: 'Toronto''s existing cycling network: cycle tracks, bike lanes, contra-flow lanes, multi-use trails and signed routes.'
+  url: https://open.toronto.ca/dataset/cycling-network/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: cycling-network
+  metadata_modified: '2026-11-16'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-permanent-bicycle-counters
+  name: Toronto permanent bicycle counters
+  description: Bicycle and micromobility volumes from permanent detectors on Toronto streets and multi-use paths.
+  url: https://open.toronto.ca/dataset/permanent-bicycle-counters/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - GEOJSON
+    - XML
+    - JSON
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: permanent-bicycle-counters
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-red-light-cameras
+  name: Toronto red light cameras
+  description: Intersections in Toronto where red light cameras are installed, with activation details.
+  url: https://open.toronto.ca/dataset/red-light-cameras/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: red-light-cameras
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-centreline
+  name: Toronto Centreline (TCL)
+  description: Linear network of Toronto streets, walkways, highways, railways, rivers and boundaries; the city's reference road network.
+  url: https://open.toronto.ca/dataset/toronto-centreline-tcl/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - SHP
+    - CSV
+    - GPKG
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: toronto-centreline-tcl
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-parking-tickets
+  name: Toronto parking tickets
+  description: Non-identifiable record of every parking ticket issued in Toronto each calendar year since 2008.
+  url: https://open.toronto.ca/dataset/parking-tickets/
+  type: dataset
+  publisher: City of Toronto (Revenue Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - ZIP
+    - XLS
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: parking-tickets
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-traffic-cameras
+  name: Toronto traffic cameras
+  description: Locations of City of Toronto traffic cameras with reference URLs to live images.
+  url: https://open.toronto.ca/dataset/traffic-cameras/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - SHP
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: traffic-cameras
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-watch-your-speed
+  name: Toronto Mobile Watch Your Speed Program detailed speed counts
+  description: Hourly observed vehicle speeds in 5 km/h bins at each Mobile Watch Your Speed sign installation in Toronto.
+  url: https://open.toronto.ca/dataset/mobile-watch-your-speed-program-detailed-speed-counts/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+    - ZIP
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: mobile-watch-your-speed-program-detailed-speed-counts
+  metadata_modified: '2026-11-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-traffic-collisions
+  name: Ottawa traffic collisions by location, 2017-2024
+  description: Reportable traffic collisions in Ottawa with location, severity and conditions (2023 excluded); yearly tabular sets also published.
+  url: https://open.ottawa.ca/datasets/710b179eba564aa58fbb3f34d5d599d9_0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.ottawa.ca/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-traffic-volumes
+  name: Ottawa transportation intersection and midblock volumes
+  description: Annual traffic count sets from automatic recorders at Ottawa intersections and midblock sites (2015 onward, 2025 latest).
+  url: https://open.ottawa.ca/datasets/5fa38ff0ae4f4ca3aac68498eb0e9812_0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.ottawa.ca/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-current-future-climate
+  name: Toronto Current and Future Climate projections
+  description: Projections of 53 climate variables for Toronto under SSP2-4.5 and SSP5-8.5 for 2015-2040, 2041-2070 and 2071-2100, prepared by TRCA.
+  url: https://open.toronto.ca/dataset/current-and-future-climate/
+  type: dataset
+  publisher: City of Toronto; Toronto and Region Conservation Authority
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: current-and-future-climate
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ncc-tree-canopy-2017
+  name: NCC Tree Canopy 2017
+  name_fr: Couvert forestier de la CCN 2017
+  description: Tree canopy cover mapped for Canada's Capital Region (Ottawa-Gatineau) by the NCC with both cities; baseline for urban forest change.
+  url: https://open.canada.ca/data/en/dataset/2dedf2a4-d752-4ba4-bed6-85c15237ad2b
+  type: dataset
+  publisher: National Capital Commission
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Canada's Capital Region (Ottawa-Gatineau)
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2dedf2a4-d752-4ba4-bed6-85c15237ad2b
+  metadata_modified: '2024-11-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-street-trees
+  name: Street Tree Data
+  description: City-owned street trees with common and botanical name, diameter, address and location reference.
+  url: https://open.toronto.ca/dataset/street-tree-data/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: street-tree-data
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-green-spaces
+  name: Green Spaces
+  description: Parks and other open green spaces within the City of Toronto as polygons.
+  url: https://open.toronto.ca/dataset/green-spaces/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - nature_and_environment
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - SHP
+    - CSV
+    - GPKG
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: green-spaces
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-environmentally-significant-areas
+  name: Environmentally Significant Areas
+  description: Environmentally Significant Areas designated on Map 12A of Toronto's Official Plan.
+  url: https://open.toronto.ca/dataset/environmentally-significant-areas/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - nature_and_environment
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: environmentally-significant-areas
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-forest-land-cover
+  name: Forest and Land Cover
+  description: High-resolution land cover for the City of Toronto with eight land cover classes.
+  url: https://open.toronto.ca/dataset/forest-and-land-cover/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - ZIP
+    - JPEG
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: forest-and-land-cover
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-tree-inventory
+  name: Tree Inventory (Ottawa)
+  description: Over 300,000 City of Ottawa trees with species, diameter, civic address and location.
+  url: https://open.ottawa.ca/datasets/ottawa::tree-inventory
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mississauga-tree-inventory
+  name: City Owned Tree Inventory (Mississauga)
+  description: Location and attributes of all City-owned trees in Mississauga.
+  url: https://data.mississauga.ca/datasets/mississauga::city-owned-tree-inventory
+  type: dataset
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://mississauga.maps.arcgis.com/sharing/rest/content/items/961c790805c14d8da258ec91bf4117e3/data
+  formats:
+    - ESRI REST
+  frequency: unknown
   auth: none
   verified:
     date: '2026-12-02'

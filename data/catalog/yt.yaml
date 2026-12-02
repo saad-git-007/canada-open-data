@@ -21,8 +21,7 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: yt-511
   name: 511 Yukon developer API
   description: Live road conditions, events and cameras on Yukon highways.
@@ -65,9 +64,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
+    status: blocked
     code: 403
-    via: browser
+    via: http
 - id: yt-geoyukon
   name: GeoYukon
   description: 'Yukon spatial data viewer with downloadable layers: land, mining claims, environment and infrastructure.'
@@ -115,8 +114,7 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: yt-yesab-registry
   name: YESAB Online Registry
   description: Public registry of Yukon environmental and socio-economic assessments - project proposals, documents, comments and recommendations.
@@ -342,4 +340,186 @@
     date: '2026-12-02'
     status: ok
     code: 200
+    via: http
+- id: yt-substance-use-surveillance
+  name: Yukon substance use surveillance reports
+  description: Periodic Government of Yukon surveillance reports on substance use and related harms in the territory, published several times a year.
+  url: https://open.canada.ca/data/en/dataset/0c0c4555-12cb-4155-89af-4c2ecbd1692e
+  type: dataset
+  publisher: Government of Yukon (Health and Social Services)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - health_and_safety
+  licence: yk-oglyk
+  formats:
+    - HTML (links to files)
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 0c0c4555-12cb-4155-89af-4c2ecbd1692e
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: yt-health-status-reports
+  name: Yukon health status reports
+  description: Annual Government of Yukon reports describing the health status of Yukon's population.
+  url: https://open.canada.ca/data/en/dataset/08220a26-2e88-402c-876f-1891456b0c37
+  type: dataset
+  publisher: Government of Yukon (Health and Social Services)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - health_and_safety
+  licence: yk-oglyk
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 08220a26-2e88-402c-876f-1891456b0c37
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: yt-radon-reports
+  name: Yukon radon reports
+  description: Government of Yukon reports on indoor radon testing results in Yukon, with a summary version.
+  url: https://open.canada.ca/data/en/dataset/b8d444d2-eae9-43c0-a731-a8d1ebde6c1c
+  type: dataset
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: yk-oglyk
+  formats:
+    - HTML (links to files)
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b8d444d2-eae9-43c0-a731-a8d1ebde6c1c
+  metadata_modified: '2026-08-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: yt-stbbi-surveillance
+  name: Yukon sexually transmitted and blood-borne infection surveillance reports
+  description: Government of Yukon surveillance reports on sexually transmitted and blood-borne infections (STBBI) in the territory.
+  url: https://open.canada.ca/data/en/dataset/b69f3aa1-22ad-4122-99f7-c0f50617cd16
+  type: dataset
+  publisher: Government of Yukon (Health and Social Services)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - health_and_safety
+  licence: yk-oglyk
+  formats:
+    - HTML (links to files)
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b69f3aa1-22ad-4122-99f7-c0f50617cd16
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: yt-snow-survey-network
+  name: Yukon Snow Survey Network
+  description: Manual snow water equivalent and depth measurements across Yukon and adjacent Alaska and BC since 1958 (early March, April, May), via a water data API.
+  url: https://open.canada.ca/data/en/dataset/a924d5cb-302d-4201-aecb-feefba0f1630
+  docs_url: https://service.yukon.ca/water-data/api/v1/snow-survey/metadata
+  type: api
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: yk-oglyk
+  formats:
+    - ZIP
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a924d5cb-302d-4201-aecb-feefba0f1630
+  metadata_modified: '2026-05-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: yt-fire-history
+  name: Yukon Fire History
+  description: Polygons of large Yukon wildfires from 1946 to present, as shapefiles and an ArcGIS REST layer, for fire regime and habitat analysis.
+  url: https://open.canada.ca/data/en/dataset/b3a3f599-e3fa-4555-8f99-f81db92f6759
+  type: dataset
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - nature_and_environment
+    - society_and_culture
+  licence: yk-oglyk
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b3a3f599-e3fa-4555-8f99-f81db92f6759
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: yt-conservation-data-centre
+  name: Yukon Conservation Data Centre
+  description: Yukon government conservation data centre for species and ecological community status and occurrences in Yukon.
+  url: https://yukon.ca/en/yukon-conservation-data-centre
+  type: portal
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: 'Not verified: the site served a bot check; licence and data offerings unconfirmed.'
+  formats:
+    - HTML
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: blocked
+    code: 403
     via: http

@@ -935,3 +935,698 @@
     code: 200
     via: http
     final_url: https://data.novascotia.ca/Agriculture-and-Agri-business/Nova-Scotia-Agri-food-Exporters/imrd-gftp
+- id: ns-notifiable-diseases
+  name: Notifiable diseases counts and rates (Nova Scotia)
+  description: Annual counts and rates per 100,000 of notifiable diseases reported in Nova Scotia; companion datasets break down by zone, sex and age group.
+  url: https://data.novascotia.ca/d/mdfn-jkdg
+  type: dataset
+  publisher: Nova Scotia Department of Health and Wellness
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: mdfn-jkdg
+  metadata_modified: '2026-06-11'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Health-and-Wellness/Notifiable-Diseases-Counts-and-Rates/mdfn-jkdg
+- id: ns-boil-water-advisories
+  name: Boil water advisories (Nova Scotia)
+  description: 'Boil water advisories for registered public and municipal drinking water supplies: site, county, issue and removal dates, duration and reason.'
+  url: https://data.novascotia.ca/d/7t68-9xmm
+  type: dataset
+  publisher: Nova Scotia Department of Environment and Climate Change
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P3M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 7t68-9xmm
+  metadata_modified: '2026-06-16'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Environment-and-Energy/Boil-Water-Advisories/7t68-9xmm
+- id: ns-drug-toxicity-deaths
+  name: Numbers and rates of substance-related fatalities in Nova Scotia
+  description: Frequencies, rates and proportions of drug toxicity deaths in Nova Scotia over time, by health zone and demographic and contextual characteristics.
+  url: https://data.novascotia.ca/d/iu6y-z4n3
+  type: dataset
+  publisher: Nova Scotia Department of Justice (Medical Examiner Service)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: iu6y-z4n3
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Health-and-Wellness/Numbers-and-rates-of-substance-related-fatalities-/iu6y-z4n3
+- id: ns-deaths-underlying-cause
+  name: NS deaths by underlying cause
+  description: Number of deaths in Nova Scotia by underlying cause of death and sex, from vital statistics.
+  url: https://data.novascotia.ca/d/su9x-3b7j
+  type: dataset
+  publisher: Service Nova Scotia (Vital Statistics)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: su9x-3b7j
+  metadata_modified: '2025-12-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Population-and-Demographics/NS-Deaths-by-Underlying-Cause/su9x-3b7j
+- id: ns-medical-examiner-mortality-mapping
+  name: Mortality mapping by the NS Medical Examiner Service
+  description: Rates of specific causes or types of death investigated by the Nova Scotia Medical Examiner Service, by geographic area, with map formats.
+  url: https://data.novascotia.ca/d/ckkb-a2s5
+  type: dataset
+  publisher: Nova Scotia Department of Justice (Medical Examiner Service)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: ckkb-a2s5
+  metadata_modified: '2025-09-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Health-and-Wellness/Mortality-Mapping-by-the-NS-Medical-Examiner-Servi/ckkb-a2s5
+- id: ns-ed-closure-hours
+  name: Emergency department closure hours (Nova Scotia)
+  description: Temporary and scheduled emergency department closure hours by year, health zone, facility and facility type in Nova Scotia.
+  url: https://data.novascotia.ca/d/75nx-yut7
+  type: dataset
+  publisher: Nova Scotia Department of Health and Wellness
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 75nx-yut7
+  metadata_modified: '2025-06-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Health-and-Wellness/Emergency-Department-Closure-Hours-by-Zone-Facilit/75nx-yut7
+- id: ns-serious-reportable-events
+  name: Serious reportable events (Nova Scotia)
+  description: Quarterly counts of serious reportable patient safety events in Nova Scotia health facilities by category and subcategory.
+  url: https://data.novascotia.ca/d/b3tz-x7f8
+  type: dataset
+  publisher: Nova Scotia Department of Health and Wellness
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P3M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: b3tz-x7f8
+  metadata_modified: '2026-06-11'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Health-and-Wellness/Serious-Reportable-Events/b3tz-x7f8
+- id: ns-clabsi-icu
+  name: Central line associated bloodstream infection (CLABSI) rates in ICUs (Nova Scotia)
+  description: Quarterly central line associated bloodstream infection rates in Nova Scotia intensive care units, a hospital infection control indicator.
+  url: https://data.novascotia.ca/d/c8a3-radc
+  type: dataset
+  publisher: Nova Scotia Department of Health and Wellness
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P3M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: c8a3-radc
+  metadata_modified: '2026-06-11'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Health-and-Wellness/Central-Line-Associated-Bloodstream-Infection-CLAB/c8a3-radc
+- id: ns-physician-payments
+  name: Medical payments to physicians in Nova Scotia
+  description: Annual payments to physicians in Nova Scotia by payment type and subcategory (fee-for-service, alternative payment and others).
+  url: https://data.novascotia.ca/d/xpt9-p9is
+  type: dataset
+  publisher: Nova Scotia Department of Health and Wellness
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: xpt9-p9is
+  metadata_modified: '2026-06-11'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Health-and-Wellness/Medical-Payments-to-Physicians-in-Nova-Scotia/xpt9-p9is
+- id: ns-school-immunization-coverage
+  name: School-based immunization coverage in Nova Scotia
+  description: School-based vaccine coverage by year, health zone and vaccine type, with numbers immunized and eligible and confidence intervals.
+  url: https://data.novascotia.ca/d/eyyu-bwpc
+  type: dataset
+  publisher: Nova Scotia Department of Health and Wellness
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: eyyu-bwpc
+  metadata_modified: '2024-02-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Health-and-Wellness/School-Based-Immunization-Coverage-in-Nova-Scotia/eyyu-bwpc
+- id: ns-hcw-influenza-immunization
+  name: Healthcare worker influenza immunization rates (Nova Scotia)
+  description: Annual influenza immunization rates for healthcare workers in Nova Scotia Health and the IWK Health Centre.
+  url: https://data.novascotia.ca/d/ejsc-tb9w
+  type: dataset
+  publisher: Nova Scotia Department of Health and Wellness
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: ejsc-tb9w
+  metadata_modified: '2026-06-11'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Health-and-Wellness/Healthcare-Worker-Influenza-Immunization-Rates/ejsc-tb9w
+- id: ns-diabetes-prevalence
+  name: Diabetes crude prevalence (Nova Scotia)
+  description: Diabetes crude prevalence by management zone, sex and age group from CCDSS data; sibling datasets cover COPD, asthma, hypertension and AMI.
+  url: https://data.novascotia.ca/d/cumi-sw99
+  type: dataset
+  publisher: Nova Scotia Department of Health and Wellness
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: cumi-sw99
+  metadata_modified: '2024-02-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Health-and-Wellness/Diabetes-Crude-Prevalence/cumi-sw99
+- id: ns-radon-potential
+  name: Potential for radon in indoor air in Nova Scotia
+  description: Map of relative potential for radon in indoor air across Nova Scotia based on geology and measurements, for radon testing and awareness.
+  url: https://data.novascotia.ca/d/tk49-rtq2
+  type: dataset
+  publisher: Nova Scotia Department of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: ns-oglns
+  formats:
+    - SHP
+    - PDF
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Environment-and-Energy/Potential-for-Radon-in-Indoor-Air-in-Nova-Scotia/tk49-rtq2
+- id: ns-long-term-care-facilities
+  name: Long-term care and residential care facilities (Nova Scotia)
+  description: Locations of all long-term care and residential care facilities in Nova Scotia by civic address.
+  url: https://data.novascotia.ca/d/x76a-axw2
+  type: dataset
+  publisher: Nova Scotia Department of Seniors and Long-term Care
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: x76a-axw2
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Health-and-Wellness/Long-term-Care-and-Residential-Care-Facilities/x76a-axw2
+- id: ns-hospitals
+  name: Hospitals (Nova Scotia)
+  description: Geographic locations of all hospitals in Nova Scotia by civic address.
+  url: https://data.novascotia.ca/d/tmfr-3h8a
+  type: dataset
+  publisher: Nova Scotia Department of Health and Wellness
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: tmfr-3h8a
+  metadata_modified: '2026-04-08'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Health-and-Wellness/Hospitals/tmfr-3h8a
+- id: ns-active-driver-licences
+  name: Active driver licences by class and age group, Nova Scotia
+  description: Number of active Nova Scotia driver licences by licence class (1 to 8, learner, etc.) and age range.
+  url: https://data.novascotia.ca/d/evre-g8fr
+  type: dataset
+  publisher: Nova Scotia Department of Public Works
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - transport
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P6M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: evre-g8fr
+  metadata_modified: '2026-07-22'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Roads-Driving-and-Transport/Active-Driver-Licences-by-Class-and-Age-Group/evre-g8fr
+- id: ns-permitted-vehicles-by-plate
+  name: Permitted vehicles by plate type, Nova Scotia
+  description: Point-in-time count of vehicles with unexpired plates by plate type (passenger, motorcycle, commercial, trailer, farm truck, etc.).
+  url: https://data.novascotia.ca/d/4pie-tbhb
+  type: dataset
+  publisher: Nova Scotia Department of Public Works
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - transport
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P6M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 4pie-tbhb
+  metadata_modified: '2026-07-22'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Roads-Driving-and-Transport/Permitted-Vehicles-by-Plate-Type/4pie-tbhb
+- id: ns-road-weight-designations
+  name: Road weight designations, Nova Scotia
+  description: Allowable vehicle weights for all roads owned by the Nova Scotia Department of Public Works, for trucking route planning.
+  url: https://data.novascotia.ca/d/y7tt-edu2
+  type: dataset
+  publisher: Nova Scotia Department of Public Works
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - transport
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: y7tt-edu2
+  metadata_modified: '2026-04-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Roads-Driving-and-Transport/Road-Weight-Designations/y7tt-edu2
+- id: ns-halifax-airport-enplanements
+  name: Halifax Stanfield Airport enplanements
+  description: Number of people boarding aircraft at Halifax Stanfield International Airport, rounded to the nearest thousand.
+  url: https://data.novascotia.ca/d/n65x-28it
+  type: dataset
+  publisher: Tourism Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - transport
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P3M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: n65x-28it
+  metadata_modified: '2026-10-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/Tourism-Nova-Scotia-Halifax-Stanfield-Airport-Enpl/n65x-28it
+- id: ns-motor-vehicle-driver-deaths
+  name: Motor vehicle driver deaths, Nova Scotia
+  description: Frequencies and rates of driver deaths by substances detected in postmortem toxicology, vehicle type, year and demographics.
+  url: https://data.novascotia.ca/d/huvt-4vtx
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - transport
+    - health_and_safety
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: huvt-4vtx
+  metadata_modified: '2026-08-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Population-and-Demographics/Motor-Vehicle-Driver-Deaths/huvt-4vtx
+- id: ns-surface-water-quality-network
+  name: Nova Scotia Surface Water Quality Monitoring Network data
+  description: Grab-sample water quality results from Nova Scotia's provincial surface water monitoring stations; a companion dataset (bkfi-mjgw) holds continuous sonde data.
+  url: https://data.novascotia.ca/d/wncu-ppda
+  type: dataset
+  publisher: Nova Scotia Department of Environment and Climate Change
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: wncu-ppda
+  metadata_modified: '2026-07-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Nature-and-Environment/Surface-Water-Quality-Monitoring-Network-Grab-Samp/wncu-ppda
+- id: ns-well-logs-database
+  name: Nova Scotia Well Logs Database
+  description: Water well construction, location and lithology records for Nova Scotia wells, entered from driller logs, for groundwater and aquifer studies.
+  url: https://data.novascotia.ca/d/eqej-ag64
+  docs_url: https://novascotia.ca/natr/meb/download/dp430.asp
+  type: bulk
+  publisher: Nova Scotia Departments of Natural Resources and Environment and Climate Change
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: eqej-ag64
+  metadata_modified: '2015-12-11'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Mines-and-Minerals/Nova-Scotia-Well-Logs-Database/eqej-ag64
+- id: ns-protected-areas-system
+  name: The Nova Scotia Protected Areas System
+  description: 'Lands in Nova Scotia''s protected areas system: national parks, national wildlife areas, wilderness areas, nature reserves and other protected lands.'
+  url: https://data.novascotia.ca/d/ticv-5du5
+  type: dataset
+  publisher: Nova Scotia Department of Environment and Climate Change
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: ticv-5du5
+  metadata_modified: '2024-04-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Environment-and-Energy/The-Nova-Scotia-Protected-Areas-System/ticv-5du5
+- id: ns-old-growth-forest-policy-layer
+  name: Old Growth Forest Policy Layer
+  description: Forest stands identified under the Nova Scotia Old Growth Forest Policy.
+  url: https://data.novascotia.ca/d/wanf-acts
+  type: dataset
+  publisher: Nova Scotia Department of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: wanf-acts
+  metadata_modified: '2026-08-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Lands-Forests-and-Wildlife/Old-Growth-Forest-Policy-Layer/wanf-acts

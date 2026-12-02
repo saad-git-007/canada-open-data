@@ -289,3 +289,181 @@
     status: ok
     code: 200
     via: http
+- id: mb-brandon-transit-gtfs
+  name: Brandon Transit GTFS
+  description: Brandon Transit GTFS schedule from the City of Brandon open data server.
+  url: https://opendata.brandon.ca/Transit/google_transit.zip
+  type: bulk
+  publisher: City of Brandon
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Brandon
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Feed is publicly downloadable; no explicit open licence was confirmed for this feed.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mb-winnipeg-transit-on-time
+  name: Winnipeg Transit on-time performance
+  description: Raw stop-level departure deviation data logged by every Winnipeg Transit bus's on-board GPS computer; archive set also published.
+  url: https://data.winnipeg.ca/d/gp3k-am4u
+  type: dataset
+  publisher: City of Winnipeg (Winnipeg Transit)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: gp3k-am4u
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Transit/Recent-Transit-On-Time-Performance-Data/gp3k-am4u
+- id: mb-winnipeg-transit-pass-ups
+  name: Winnipeg Transit pass-ups
+  description: Records of buses too full to board passengers, logged by on-board computers, by route and location.
+  url: https://data.winnipeg.ca/d/mer2-irmb
+  type: dataset
+  publisher: City of Winnipeg (Winnipeg Transit)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: mer2-irmb
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Transit/Transit-Pass-ups/mer2-irmb
+- id: mb-winnipeg-traffic-counts
+  name: Winnipeg permanent count station and real-time midblock traffic data
+  description: Directional traffic counts from Winnipeg's permanent radar count stations, plus a 15-minute near-real-time volume and speed feed.
+  url: https://data.winnipeg.ca/d/46sc-6jrs
+  type: api
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: realtime
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: 46sc-6jrs
+  metadata_modified: '2026-10-22'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Transportation-Planning-Traffic-Management/Permanent-Count-Station-Traffic-Counts/46sc-6jrs
+- id: mb-winnipeg-parking-citations
+  name: Winnipeg parking contraventions (citations)
+  description: Monthly parking citations in Winnipeg since 2010 with geolocation where available, bylaw reference and fine amounts.
+  url: https://data.winnipeg.ca/d/bhrt-29rb
+  type: dataset
+  publisher: City of Winnipeg (Winnipeg Parking Authority)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: bhrt-29rb
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Tickets-and-Adjudication/Parking-Contravention-Citations-/bhrt-29rb
+- id: mb-winnipeg-cycling-network
+  name: Winnipeg cycling network
+  description: On- and off-road cycling infrastructure in Winnipeg, including multi-use paths and protected bike lanes.
+  url: https://data.winnipeg.ca/d/kjd9-dvf5
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: irregular
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: kjd9-dvf5
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Transportation-Planning-Traffic-Management/Cycling-Network/kjd9-dvf5

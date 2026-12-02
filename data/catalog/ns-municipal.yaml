@@ -82,3 +82,75 @@
     status: ok
     code: 200
     via: http
+- id: ns-maritime-bus-gtfs
+  name: Maritime Bus GTFS
+  description: GTFS for Maritime Bus intercity coach services across Nova Scotia, New Brunswick and PEI.
+  url: https://data.trilliumtransit.com/gtfs/maritimebus-ca/maritimebus-ca.zip
+  type: bulk
+  publisher: Maritime Bus
+  jurisdiction:
+    level: regional
+    region: NS
+    place: Maritime provinces (intercity)
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Feed is publicly downloadable; no explicit open licence was confirmed for this feed.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-traffic-collisions
+  name: Halifax traffic collisions
+  description: Points for traffic collisions in the HRM road right-of-way from Motor Vehicle Collision Reports; companion vehicle and pedestrian tables.
+  url: https://data-hrm.hub.arcgis.com/datasets/e0293fd4721e41d7be4d7386c3c59c16_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: halifax-public-trees
+  name: Public Trees (Halifax)
+  description: Point locations of tree assets, mainly in the right of way, in Halifax Regional Municipality.
+  url: https://data-hrm.hub.arcgis.com/datasets/HRM::public-trees
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

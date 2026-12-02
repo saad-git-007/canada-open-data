@@ -648,8 +648,7 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: exo-gtfs
   name: exo GTFS feeds
   name_fr: Données ouvertes exo (GTFS)
@@ -1016,6 +1015,487 @@
     - HTML
   frequency: irregular
   auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-food-inspections
+  name: Montréal food inspection activity report
+  name_fr: Rapport sur les activités de l'inspection des aliments
+  description: Monthly report on food inspections carried out by Ville de Montréal across the agglomeration under powers delegated by MAPAQ.
+  url: https://donnees.montreal.ca/dataset/inspection-aliments-bilan
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - health_and_safety
+  licence: cc-by-4.0
+  formats:
+    - WEB
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: fa01965a-6db5-42f9-b889-d39769b046eb
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-lead-service-lines
+  name: Montréal lead service line screening results
+  name_fr: Résultats du dépistage des entrées de service en plomb
+  description: Results of Palintest screening for lead in water service lines at Montréal addresses, for drinking water lead exposure management.
+  url: https://donnees.montreal.ca/dataset/depistage-entrees-service-plomb
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: cc-by-4.0
+  formats:
+    - WEB
+    - CSV
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: 0b871076-93d3-4247-9f04-21495fd2bee4
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-orleans-express-gtfs
+  name: Orléans Express GTFS
+  description: GTFS for Orléans Express intercity coach routes in Québec (Montréal, Québec City, Gaspésie, Bas-Saint-Laurent).
+  url: https://gtfs.keolis.ca/gtfs.zip
+  type: bulk
+  publisher: Keolis Canada (Orléans Express)
+  jurisdiction:
+    level: regional
+    region: QC
+    place: Eastern Québec intercity corridors
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Feed is publicly downloadable; no explicit open licence was confirmed for this feed.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-drummondville-transit-gtfs
+  name: Drummondville transit GTFS
+  description: Ville de Drummondville urban transit GTFS schedule.
+  url: https://geomatique.drummondville.ca/GTFS/GTFS_DMV.zip
+  type: bulk
+  publisher: Ville de Drummondville
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Drummondville
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Feed is publicly downloadable; no explicit open licence was confirmed for this feed.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-transcollines-gtfs
+  name: Transcollines GTFS and GTFS-Realtime
+  description: Transcollines (MRC des Collines-de-l'Outaouais) GTFS, published on GitHub, with GTFS-RT positions and trip updates.
+  url: https://github.com/transcollines/gtfs
+  type: bulk
+  publisher: Régie intermunicipale de transport des Collines (Transcollines)
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: MRC des Collines-de-l'Outaouais
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Feed is publicly downloadable; no explicit open licence was confirmed for this feed.
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-saint-jean-sur-richelieu-gtfs
+  name: Saint-Jean-sur-Richelieu transit GTFS and GTFS-Realtime
+  description: Saint-Jean-sur-Richelieu urban transit GTFS and GTFS-RT feeds via Zenbus.
+  url: https://zenbus.net/gtfs/static/download.zip?dataset=saint-jean-sur-richelieu
+  type: api
+  publisher: Ville de Saint-Jean-sur-Richelieu
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Saint-Jean-sur-Richelieu
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Feed is publicly downloadable; no explicit open licence was confirmed for this feed.
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-locomotion-gbfs
+  name: LocoMotion Montréal GBFS (shared vehicles)
+  description: GBFS 3.0 feed of LocoMotion neighbourhood sharing (cargo bikes, trailers, cars) in Montréal; a Sherbrooke feed also exists.
+  url: https://locomotion.app/api/gbfs/3.0/montreal/gbfs
+  type: api
+  publisher: LocoMotion (Solon)
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  formats:
+    - GBFS
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-cycling-network
+  name: Montréal cycling network
+  name_fr: Réseau cyclable
+  description: Cycling network of the Montréal agglomeration with infrastructure types and four-season accessibility.
+  url: https://donnees.montreal.ca/dataset/pistes-cyclables
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  formats:
+    - WEB
+    - GEOJSON
+    - SHP
+    - PDF
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: pistes-cyclables
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-intersection-counts
+  name: Montréal vehicle, cyclist and pedestrian counts at signalised intersections
+  name_fr: Comptages des véhicules, cyclistes et piétons aux intersections munies de feux de circulation
+  description: Counts of vehicles, cyclists and pedestrians at most signalised Montréal intersections and some candidate locations.
+  url: https://donnees.montreal.ca/dataset/comptage-vehicules-pietons
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - GEOJSON
+    - ZIP
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: comptage-vehicules-pietons
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-geobase
+  name: Montréal Géobase road network
+  name_fr: Géobase - réseau routier
+  description: Montréal's reference street network of named centreline segments (tronçons), updated weekly.
+  url: https://donnees.montreal.ca/dataset/geobase
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - ZIP
+    - GEOJSON
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: geobase
+  metadata_modified: '2026-11-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-parking-signage
+  name: Montréal on-street parking signage
+  name_fr: Signalisation (stationnement sur rue)
+  description: Geolocated signs regulating on-street parking in Montréal, updated daily; basis for parking-availability apps.
+  url: https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - GEOJSON
+    - ZIP
+    - JSON
+    - PDF
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: stationnement-sur-rue-signalisation-courant
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-quebec-city-cycling-network
+  name: Québec City cycling network
+  name_fr: Réseau cyclable
+  description: Mapping of the Ville de Québec cycling network.
+  url: https://www.donneesquebec.ca/recherche/dataset/vque_24
+  type: dataset
+  publisher: Ville de Québec
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Québec
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: vque_24
+  metadata_modified: '2026-02-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-ghg-community
+  name: Montréal community greenhouse gas emissions inventory
+  name_fr: Émissions de gaz à effet de serre de la collectivité montréalaise
+  description: Montréal community-wide GHG emissions by sector (stationary, transport, waste, IPPU, AFOLU), as reported annually to CDP.
+  url: https://donnees.montreal.ca/dataset/emissions-ges-collectivite-montrealaise
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+  licence: cc-by-4.0
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: emissions-ges-collectivite-montrealaise
+  metadata_modified: '2026-05-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-rsqa-multipollutants
+  name: Montréal RSQA continuous multi-pollutant concentrations
+  name_fr: RSQA - Multi-polluants (en continu)
+  description: Hourly concentrations of air pollutants measured continuously at Montréal's RSQA stations, yearly CSV files.
+  url: https://donnees.montreal.ca/dataset/rsqa-polluants-gazeux
+  type: bulk
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: cc-by-4.0
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: rsqa-polluants-gazeux
+  metadata_modified: '2026-06-11'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-rsma-qualo
+  name: Montréal shoreline water quality (QUALO, RSMA)
+  name_fr: Qualité de l'eau en rive (QUALO) du réseau de suivi du milieu aquatique
+  description: Bacteriological shoreline water quality around Montréal Island from the QUALO program, current year and history since 2012, for swimming and water use.
+  url: https://donnees.montreal.ca/dataset/rsma-qualite-de-l-eau-en-rive-qualo
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: cc-by-4.0
+  formats:
+    - WEB
+    - CSV
+    - GEO
+    - GEOJSON
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: rsma-qualite-de-l-eau-en-rive-qualo
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-canopy
+  name: Canopée (Montréal tree canopy)
+  name_fr: Canopée
+  description: Extent of tree canopy (crowns of trees over 3 m) across the City of Montréal, as polygons.
+  url: https://donnees.montreal.ca/dataset/canopee
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+  licence: cc-by-4.0
+  formats:
+    - GEOJSON
+    - SHP
+  frequency: not_planned
+  auth: none
+  also_listed_at:
+    - https://www.donneesquebec.ca/recherche/dataset/vmtl-canopee
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: canopee
+  metadata_modified: '2026-05-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-waste-mass-balance
+  name: Matières résiduelles - bilan massique (Montréal)
+  name_fr: Matières résiduelles - bilan massique
+  description: Annual mass balance of residual materials management for the Montréal agglomeration.
+  url: https://donnees.montreal.ca/dataset/matieres-residuelles-bilan-massique
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - PDF
+  frequency: irregular
+  auth: none
+  also_listed_at:
+    - https://www.donneesquebec.ca/recherche/dataset/vmtl-matieres-residuelles-bilan-massique
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: matieres-residuelles-bilan-massique
+  metadata_modified: '2026-06-19'
   verified:
     date: '2026-12-02'
     status: ok

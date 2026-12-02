@@ -232,7 +232,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 058b74e9-de96-77c5-f196-e679a3d7ea38
-  metadata_modified: '2026-02-18'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -463,6 +463,182 @@
     endpoint: https://open.canada.ca/data/api/action
     id: 3b2d289f-ac63-a822-c5d6-4e7ddd0e875a
   metadata_modified: '2025-01-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nb-food-premises-inspections
+  name: Food premises inspection results (New Brunswick)
+  name_fr: Résultats d'inspection des locaux destinés aux aliments
+  description: Public health inspection results for food premises in New Brunswick, published in the language of the inspection.
+  url: https://gnb.socrata.com/d/hngb-e48s
+  type: dataset
+  publisher: New Brunswick Department of Health
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - health_and_safety
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: unknown
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://gnb.socrata.com
+    id: hngb-e48s
+  metadata_modified: '2017-11-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Health-and-Wellness/Food-Premises-Inspection-Results-R-sultats-d-inspe/hngb-e48s
+- id: nb-tick-data
+  name: Tick data 2019-2025 (New Brunswick)
+  name_fr: Données relatives aux tiques 2019-2025
+  description: Tick collections in New Brunswick with pathogen test results (e.g. Lyme disease bacteria), collected by Geneticks and Mount Allison University.
+  url: https://gnb.socrata.com/d/kwzw-w4dh
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: unknown
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://gnb.socrata.com
+    id: kwzw-w4dh
+  metadata_modified: '2026-09-08'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Health-and-Wellness/Tick-Data-2019-2025-Donn-es-relatives-aux-tiques-2/kwzw-w4dh
+- id: nb-surgical-wait-times
+  name: Surgical wait time - hip (New Brunswick)
+  name_fr: Délais d’attente pour la chirurgie - Hanche
+  description: Wait times for hip surgery in New Brunswick by hospital; a sibling dataset covers knee surgery.
+  url: https://gnb.socrata.com/d/gz4s-mrqt
+  type: dataset
+  publisher: New Brunswick Department of Health
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - health_and_safety
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: unknown
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://gnb.socrata.com
+    id: gz4s-mrqt
+  metadata_modified: '2025-10-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Health-and-Wellness/Surgical-Wait-Time-Hip-D-lais-d-attente-pour-la-ch/gz4s-mrqt
+- id: nb-licensed-nursing-homes
+  name: Licensed nursing homes (New Brunswick)
+  name_fr: Foyers de soins agréés
+  description: Licensed nursing homes in New Brunswick with contact information, location, language and number of beds.
+  url: https://gnb.socrata.com/d/efvh-czff
+  type: dataset
+  publisher: New Brunswick Department of Social Development
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - health_and_safety
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: unknown
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://gnb.socrata.com
+    id: efvh-czff
+  metadata_modified: '2026-01-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Health-and-Wellness/Licensed-Nursing-Homes-Foyers-de-soins-agr-es/efvh-czff
+- id: nb-health-council-data
+  name: New Brunswick Health Council data and indicators
+  name_fr: Données et indicateurs du Conseil de la santé du Nouveau-Brunswick
+  description: Health service quality and population health indicators for New Brunswick by health zone, community and hospital, with data tables and surveys.
+  url: https://nbhc.ca/
+  type: portal
+  publisher: New Brunswick Health Council
+  jurisdiction:
+    level: public-institution
+    region: NB
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nb-highway-aadt-counts
+  name: Average annual daily traffic (AADT) counts on the NB DTI highway network
+  name_fr: Comptages du trafic moyen journalier annuel (TMJA) à des points précis du réseau routier MTI
+  description: AADT counts at point locations on New Brunswick's provincial highway network (2023 collection).
+  url: https://open.canada.ca/data/en/dataset/7d99f548-b36d-3b82-bb7f-36c7fff71baa
+  type: dataset
+  publisher: New Brunswick Department of Transportation and Infrastructure
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - transport
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - KMZ
+    - RSS
+    - SHP
+    - XML
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 7d99f548-b36d-3b82-bb7f-36c7fff71baa
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok

@@ -54,7 +54,7 @@
     platform: opendatasoft
     endpoint: https://opendata.vancouver.ca
     id: issued-building-permits
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -825,3 +825,145 @@
     status: ok
     code: 200
     via: http
+- id: bc-bc-ferries-gtfs
+  name: BC Ferries GTFS
+  description: GTFS schedule for BC Ferries coastal routes, terminals and sailings, for journey planners.
+  url: http://data.trilliumtransit.com/gtfs/bcferries-bc-ca/bcferries-bc-ca.zip
+  type: bulk
+  publisher: BC Ferries (British Columbia Ferry Services Inc.)
+  jurisdiction:
+    level: regional
+    region: BC
+    place: Coastal British Columbia
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Feed is publicly downloadable; no explicit open licence was confirmed for this feed.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-hullo-ferries-gtfs
+  name: Hullo passenger ferry GTFS
+  description: GTFS for Hullo fast passenger ferry service between Vancouver and Nanaimo.
+  url: https://hullo.com/gtfs/gtfs-hullo.zip
+  type: bulk
+  publisher: Hullo Ferries
+  jurisdiction:
+    level: regional
+    region: BC
+    place: Vancouver-Nanaimo
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Feed is publicly downloadable; no explicit open licence was confirmed for this feed.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-vancouver-bikeways
+  name: Vancouver bikeways
+  description: City of Vancouver bikeway network segments with facility type, for cycling route and network analysis.
+  url: https://opendata.vancouver.ca/explore/dataset/bikeways/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: irregular
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: bikeways
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/bikeways/
+- id: bc-vancouver-parking-meters
+  name: Vancouver parking meters
+  description: Block-level parking meter rates and time limits in the City of Vancouver.
+  url: https://opendata.vancouver.ca/explore/dataset/parking-meters/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: irregular
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: parking-meters
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/parking-meters/
+- id: bc-vancouver-parking-tickets
+  name: Vancouver parking tickets
+  description: Parking ticket records from Vancouver Parking Operations and Enforcement; current set covers 2020 onward, older years in separate sets.
+  url: https://opendata.vancouver.ca/explore/dataset/parking-tickets-2020-2025/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: irregular
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: parking-tickets-2020-2025
+  metadata_modified: '2026-06-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/parking-tickets-2020-2025/

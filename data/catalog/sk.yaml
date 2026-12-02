@@ -427,3 +427,26 @@
     status: ok
     code: 200
     via: http
+- id: sk-conservation-data-centre
+  name: Saskatchewan Conservation Data Centre (SKCDC)
+  description: 'Saskatchewan''s conservation data centre: species and invasive species lists and the HABISask map of rare and endangered species occurrences.'
+  url: https://www.biodiversity.sk.ca/
+  type: portal
+  publisher: Government of Saskatchewan (Saskatchewan Conservation Data Centre)
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: Licence for lists and HABISask not confirmed on pages checked.
+  formats:
+    - HTML
+    - XLSX
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

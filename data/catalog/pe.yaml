@@ -46,8 +46,7 @@
     date: '2026-12-02'
     status: blocked
     code: 200
-    via: browser
-    note: human verification required
+    via: http
 - id: pe-gis-data-catalogue
   name: Prince Edward Island GIS data catalogue
   description: Provincial GIS layers for PEI (property parcels, civic addresses, roads, hydrography, land use, orthophotos); some free, some at cost.
@@ -193,6 +192,85 @@
     - GeoJSON
   frequency: P1Y
   auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pe-health-pei-facilities
+  name: Health PEI facility locations (OD0050)
+  description: Locations of Health PEI facilities in Prince Edward Island.
+  url: https://open.canada.ca/data/en/dataset/76cb05f5-ba3a-b91f-4dec-f50217c475f0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - health_and_safety
+  licence: pei-oglpei
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 76cb05f5-ba3a-b91f-4dec-f50217c475f0
+  metadata_modified: '2024-04-22'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pe-motor-vehicle-collisions
+  name: Motor vehicle collisions in PEI since 1980
+  description: Annual total number of motor vehicle collisions on Prince Edward Island from 1980 (PEI open data OD0013).
+  url: https://data.princeedwardisland.ca/datasets/7fec2e84a4ed492a8d58f1b6bbc9ca23_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - transport
+    - health_and_safety
+  licence: pei-oglpei
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8870c600-c424-5eb3-627d-eb185dfd8b4d
+  metadata_modified: '2026-04-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pe-motor-vehicle-registrations
+  name: Motor vehicle registrations in PEI since 1918
+  description: Vehicles with valid licence plates on PEI as of April 1 each year, from 1918 (PEI open data OD0033).
+  url: https://data.princeedwardisland.ca/datasets/1c6e736ebc654048badeeabf1a8d31d2_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - transport
+  licence: pei-oglpei
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d6350c44-d13a-b521-0c2a-690f29c062f9
+  metadata_modified: '2026-04-17'
   verified:
     date: '2026-12-02'
     status: ok

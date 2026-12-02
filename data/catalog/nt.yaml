@@ -68,9 +68,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
+    status: broken
     code: 504
-    via: browser
+    via: http
 - id: nt-discovery-portal
   name: NWT Discovery Portal
   description: GNWT catalogue of environmental monitoring data, reports and traditional knowledge for the NWT, incl. all NWT CIMP project results.
@@ -301,5 +301,84 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 504
-    via: browser
+    code: 200
+    via: http
+- id: nt-fire-history
+  name: NWT Fire History
+  description: Historical wildfire perimeters for the Northwest Territories from NWT Centre for Geomatics, as a zipped download.
+  url: https://open.canada.ca/data/en/dataset/ac108ef2-0095-d5fb-5ce0-e45b214d61c0
+  docs_url: https://www.geomatics.gov.nt.ca/en/fire-history
+  type: dataset
+  publisher: Government of Northwest Territories
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: nwt-tno
+  formats:
+    - ZIP
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: ac108ef2-0095-d5fb-5ce0-e45b214d61c0
+  metadata_modified: '2026-10-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nt-permafrost-database
+  name: Northwest Territories Permafrost Database
+  description: Ground temperature monitoring sites and geotechnical boreholes across the NWT, with a web viewer and bulk ground temperature and borehole downloads.
+  url: https://www.nwtgeoscience.ca/services/northwest-territories-permafrost-database
+  type: dataset
+  publisher: Northwest Territories Geological Survey
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: terms-of-use
+  openness_note: No licence named on the database page.
+  formats:
+    - CSV
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nt-species-at-risk-data
+  name: NWT Species at Risk Data
+  description: GNWT spatial data package (ZIP) of species at risk data for the Northwest Territories; the catalogue record has minimal metadata.
+  url: https://open.canada.ca/data/en/dataset/41c05c4a-b3d7-6750-52fe-8ba22d11b8b9
+  type: dataset
+  publisher: Government of Northwest Territories
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: nwt-tno
+  formats:
+    - ZIP
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 41c05c4a-b3d7-6750-52fe-8ba22d11b8b9
+  metadata_modified: '2026-11-11'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

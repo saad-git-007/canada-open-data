@@ -134,8 +134,7 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: statcan-wds
   name: Statistics Canada Web Data Service (WDS)
   description: 'REST API for every Statistics Canada table: metadata, series by vector or coordinate, and full-table CSV downloads.'
@@ -205,8 +204,7 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: health-infobase
   name: Health Infobase
   description: Interactive public-health data tools (chronic disease, opioids, respiratory virus surveillance) with downloadable tables.
@@ -663,8 +661,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 200
-    via: http
+    code: 403
+    via: manual
 - id: first-nation-profiles
   name: First Nation Profiles
   description: 'Per-First Nation profiles: reserves, registered population, governance, and federal funding.'
@@ -2320,7 +2318,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: c4c5c7f1-bfa6-4ff6-b4a0-c164cb2060f7
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -5455,9 +5453,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
+    status: timeout
     code: null
-    via: browser
+    via: http
 - id: cbsa-border-wait-times
   name: CBSA Current Border Wait Times
   description: Current estimated wait times at Canada–US land border crossings, refreshed continuously as CSV; for trip planning apps and border traffic monitoring.
@@ -5524,8 +5522,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: gac-travel-advisories
   name: Country Travel Advice and Advisories (JSON)
   description: Official Government of Canada travel advisory levels and advice for every country as JSON feeds; for travel apps and risk dashboards.
@@ -5619,10 +5617,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: blocked
+    code: 403
     via: http
-    final_url: http://lop.parl.ca/en/parlinfo
 - id: scc-judgments
   name: Supreme Court of Canada Judgments
   description: Full text of Supreme Court of Canada decisions and leave bulletins with RSS feeds; for legal research and case-law datasets.
@@ -6149,8 +6146,7 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: phac-notifiable-diseases
   name: Notifiable Diseases Online
   description: Annual national counts and rates of nationally notifiable diseases since 1924 by age, sex and province; for infectious disease trend analysis.
@@ -6223,6 +6219,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: eccc-long-term-water-quality
   name: National Long-term Water Quality Monitoring Data
   description: Freshwater quality measurements (nutrients, metals, physical parameters) from federal and federal-provincial river monitoring sites; for water research.
@@ -6386,8 +6383,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: ccg-notmar
   name: Canadian Coast Guard Notices to Mariners (NOTMAR)
@@ -6411,9 +6408,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
+    status: timeout
     code: null
-    via: browser
+    via: http
 - id: aafc-drought-monitor
   name: Canadian Drought Monitor
   description: Monthly drought classification maps (D0–D4) for Canada with downloadable shapefiles and history since 2002; for agriculture and water-risk analysis.
@@ -6486,8 +6483,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: nrc-cadc
   name: Canadian Astronomy Data Centre (CADC)
   description: Archive of astronomical observations (CFHT, JCMT, Gemini, HST and more) with TAP/VO web services and CANFAR cloud; for astronomy research.
@@ -6747,8 +6744,7 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: borealis-dataverse
   name: Borealis, the Canadian Dataverse Repository
   description: Shared Dataverse repository for Canadian universities and research bodies; searchable research datasets with a REST search and access API.
@@ -6999,8 +6995,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: blocked
+    code: 403
     via: http
 - id: polar-data-catalogue
   name: Polar Data Catalogue
@@ -7238,10 +7234,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: blocked
-    code: 403
-    via: browser
-    note: human verification required
+    status: ok
+    code: 200
+    via: http
 - id: cfi-research-facilities-navigator
   name: CFI Research Facilities Navigator
   description: Directory of research facilities, equipment and services at Canadian universities, colleges and hospitals funded by the CFI.
@@ -7260,10 +7255,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: blocked
-    code: 403
-    via: browser
-    note: human verification required
+    status: ok
+    code: 200
+    via: http
 - id: canadiana
   name: Canadiana (CRKN digital collections)
   description: Millions of digitized pages of Canadian historical books, periodicals, government publications and archives, with IIIF image access.
@@ -7471,8 +7465,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: cer-electricity-capacity-generation
   name: Electricity generation and capacity in Canada
@@ -7523,7 +7517,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 5c358f51-bc8c-4565-854d-9d2e35e6b178
-  metadata_modified: '2026-11-02'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -8835,7 +8829,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 0b7bf4b3-423a-45d0-a92b-e69be0b81ce4
-  metadata_modified: '2026-11-04'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -8862,7 +8856,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: d832ac69-b953-4246-84bc-38cb9dccaff2
-  metadata_modified: '2026-11-04'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -8891,7 +8885,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 43c4a4ea-6da8-4b02-8f07-986caafd9223
-  metadata_modified: '2026-11-04'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -8918,7 +8912,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 5c0099e0-7081-404e-a95f-b0541de06630
-  metadata_modified: '2026-11-02'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -8947,7 +8941,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 715015f0-0cf7-4dca-92d3-9b808e6efba6
-  metadata_modified: '2026-11-02'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -9306,7 +9300,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 1c47ebcc-17fd-4954-811f-3cdd0c30bf86
-  metadata_modified: '2026-11-02'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -13922,6 +13916,3550 @@
     - PDF
     - Web map
   frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: phac-opioid-stimulant-harms
+  name: Opioid- and Stimulant-related Harms in Canada
+  name_fr: Méfaits associés aux opioïdes et aux stimulants au Canada
+  description: National surveillance of apparent opioid and stimulant toxicity deaths, hospitalizations, ED visits and EMS responses by province, for tracking the toxic drug crisis.
+  url: https://open.canada.ca/data/en/dataset/1092497d-6c72-4e66-930b-9d6337e64af5
+  docs_url: https://health-infobase.canada.ca/substance-related-harms/opioids-stimulants/
+  type: dataset
+  publisher: Public Health Agency of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - ZIP
+    - CSV
+    - JSON
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1092497d-6c72-4e66-930b-9d6337e64af5
+  metadata_modified: '2026-09-22'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: phac-ccdss
+  name: Canadian Chronic Disease Surveillance System (CCDSS)
+  name_fr: Système canadien de surveillance des maladies chroniques (SCSMC)
+  description: Chronic disease surveillance estimates from linked provincial and territorial health administrative data, with case definitions and the interactive CCDSS Data Tool.
+  url: https://open.canada.ca/data/en/dataset/9525c8c0-554a-461b-a763-f1657acb9c9d
+  docs_url: https://health-infobase.canada.ca/ccdss/data-tool/
+  type: dataset
+  publisher: Public Health Agency of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9525c8c0-554a-461b-a763-f1657acb9c9d
+  metadata_modified: '2024-11-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: phac-ccdi
+  name: Canadian Chronic Disease Indicators (CCDI)
+  name_fr: Indicateurs des maladies chroniques au Canada (IMCC)
+  description: Indicator set on chronic disease outcomes, risk and protective factors and social determinants, by province and sex; CSV open data file plus data tool.
+  url: https://open.canada.ca/data/en/dataset/88567476-f69f-4ed1-bf25-e982cb38f8de
+  docs_url: https://health-infobase.canada.ca/ccdi/
+  type: dataset
+  publisher: Public Health Agency of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 88567476-f69f-4ed1-bf25-e982cb38f8de
+  metadata_modified: '2019-07-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: phac-pmhsif
+  name: Positive Mental Health Surveillance Indicator Framework (PMHSIF)
+  name_fr: Cadre d’indicateurs de surveillance de la santé mentale positive
+  description: Indicators of positive mental health outcomes and their risk and protective factors for Canadian adults and youth, for mental health monitoring and research.
+  url: https://open.canada.ca/data/en/dataset/34f4ad36-f6c9-40de-85d3-eda5c240c080
+  docs_url: https://health-infobase.canada.ca/positive-mental-health/
+  type: dataset
+  publisher: Public Health Agency of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 34f4ad36-f6c9-40de-85d3-eda5c240c080
+  metadata_modified: '2019-07-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: phac-pass-indicators
+  name: Physical Activity, Sedentary Behaviour and Sleep (PASS) Indicators
+  name_fr: Indicateurs de l’activité physique, du comportement sédentaire et du sommeil
+  description: Surveillance indicators on physical activity, sedentary behaviour and sleep for children, youth and adults in Canada, with CSV data file.
+  url: https://open.canada.ca/data/en/dataset/d76f0b1f-fd06-4cab-899b-6d971fd6027a
+  docs_url: https://health-infobase.canada.ca/pass/
+  type: dataset
+  publisher: Public Health Agency of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d76f0b1f-fd06-4cab-899b-6d971fd6027a
+  metadata_modified: '2019-07-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: phac-congenital-anomalies
+  name: Congenital Anomalies in Canada
+  name_fr: Les anomalies congénitales au Canada
+  description: Surveillance data on congenital anomalies in Canada, published as EN/FR CSV with an interactive Health Infobase page.
+  url: https://open.canada.ca/data/en/dataset/e31399e5-5de6-4038-a26d-0d401c9c68b3
+  docs_url: https://health-infobase.canada.ca/congenital-anomalies/
+  type: dataset
+  publisher: Public Health Agency of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e31399e5-5de6-4038-a26d-0d401c9c68b3
+  metadata_modified: '2019-07-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: phac-cancer-young-people
+  name: Cancer in Young People in Canada (CYP-C) Data Tool
+  name_fr: Outils de données pour le cancer chez les jeunes au Canada
+  description: Cancer incidence among children and young people in Canada, 2001-2019, from the Canadian Cancer Registry, as CSV with a data dictionary.
+  url: https://open.canada.ca/data/en/dataset/e00308d5-0581-4769-a92c-e09d2ad4932e
+  type: dataset
+  publisher: Public Health Agency of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e00308d5-0581-4769-a92c-e09d2ad4932e
+  metadata_modified: '2021-09-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: phac-health-of-people-dashboard
+  name: Health of People in Canada Dashboard
+  name_fr: Tableau de bord de la santé des personnes au Canada
+  description: Headline population health indicators with benchmarks, published as CSV/XLSX behind PHAC's 'How healthy are people in Canada' dashboard.
+  url: https://open.canada.ca/data/en/dataset/3632f9e8-22e3-41c6-843f-7ccfaa1128ef
+  docs_url: https://health-infobase.canada.ca/health-of-people-in-canada-dashboard/indicators.html
+  type: dataset
+  publisher: Public Health Agency of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3632f9e8-22e3-41c6-843f-7ccfaa1128ef
+  metadata_modified: '2025-07-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: phac-covid19-data
+  name: Public Health Infobase - Data on COVID-19 in Canada
+  name_fr: Infobase de la santé publique - Données de COVID-19 au Canada
+  description: National COVID-19 cases and deaths by province and report date (covid19-download.csv) with data dictionary, behind PHAC's COVID-19 epidemiology update.
+  url: https://open.canada.ca/data/en/dataset/261c32ab-4cfd-4f81-9dea-7b64065690dc
+  docs_url: https://health-infobase.canada.ca/covid-19/
+  type: dataset
+  publisher: Public Health Agency of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 261c32ab-4cfd-4f81-9dea-7b64065690dc
+  metadata_modified: '2025-11-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: phac-covid19-vaccination-coverage
+  name: COVID-19 vaccination coverage in Canada
+  name_fr: Couverture vaccinale contre la COVID-19 au Canada
+  description: Cumulative number and percent of people in Canada who received COVID-19 vaccine doses, by number of doses, as CSV.
+  url: https://open.canada.ca/data/en/dataset/4a182a2c-9dba-49b0-86e4-ea6c4f8d1929
+  docs_url: https://health-infobase.canada.ca/covid-19/vaccination-coverage/
+  type: dataset
+  publisher: Public Health Agency of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4a182a2c-9dba-49b0-86e4-ea6c4f8d1929
+  metadata_modified: '2025-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: phac-mpox
+  name: Mpox epidemiology update
+  name_fr: Mise à jour épidémiologique sur la mpox
+  description: Canadian mpox case counts and epidemiology by region over time, with wastewater detections and CSV download.
+  url: https://open.canada.ca/data/en/dataset/9bba9b04-4feb-4df6-a8d5-90a809d3c025
+  docs_url: https://health-infobase.canada.ca/mpox/
+  type: dataset
+  publisher: Public Health Agency of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9bba9b04-4feb-4df6-a8d5-90a809d3c025
+  metadata_modified: '2025-11-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: phac-foodbook
+  name: Foodbook 2.0 public use microdata file (2023)
+  name_fr: L’atlas alimentaire 2.0, fichier de microdonnées à grande diffusion
+  description: Population survey microdata on foods eaten in a 7-day period, used as a baseline for foodborne outbreak investigations; CSV with data dictionary and user guide.
+  url: https://open.canada.ca/data/en/dataset/1efcd118-a3df-4cd0-86ae-e4233386b0c6
+  type: dataset
+  publisher: Public Health Agency of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - agriculture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - DOCX
+    - TXT
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1efcd118-a3df-4cd0-86ae-e4233386b0c6
+  metadata_modified: '2025-06-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: phac-epathogen
+  name: ePATHogen Risk Group database
+  name_fr: Base de données ePATHogène sur les groupes de risque
+  description: Risk group classifications of human and animal pathogens from PHAC's laboratory biosafety program, searchable online and via a JSON API.
+  url: https://open.canada.ca/data/en/dataset/58b91414-dfe8-4d66-aa61-0cfbf19983a7
+  docs_url: https://health.canada.ca/en/epathogen/api-guide
+  type: api
+  publisher: Public Health Agency of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - JSON
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 58b91414-dfe8-4d66-aa61-0cfbf19983a7
+  metadata_modified: '2022-02-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: phac-lab-exposure-incidents
+  name: Exposure, non-exposure and other reporting data from licensed facilities in Canada
+  name_fr: Données sur l'exposition, la non-exposition et les autres déclarations provenant d'établissements titulaires de permis au Canada
+  description: Laboratory exposure and incident notifications reported by facilities licensed under the Human Pathogens and Toxins Act, as quarterly CSV.
+  url: https://open.canada.ca/data/en/dataset/c2b10948-097d-4cbf-ab07-8581a77a95d5
+  type: dataset
+  publisher: Public Health Agency of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - TXT
+    - CSV
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c2b10948-097d-4cbf-ab07-8581a77a95d5
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: phac-respiratory-virus-surveillance
+  name: Canadian respiratory virus surveillance report (FluWatch+)
+  name_fr: Rapport de surveillance des virus respiratoires au Canada (ÉpiGrippe+)
+  description: 'Weekly national surveillance of influenza, COVID-19 and RSV: activity levels, lab detections, syndromic data, outbreaks and severe outcomes, with CSV download.'
+  url: https://health-infobase.canada.ca/respiratory-virus-surveillance/
+  type: dataset
+  publisher: Public Health Agency of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - HTML
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: phac-wastewater-nwmp
+  name: National Wastewater Monitoring of Pathogens (NWMP)
+  name_fr: Surveillance nationale des pathogènes dans les eaux usées
+  description: Weekly wastewater viral load and trends for SARS-CoV-2, influenza and RSV at sites across Canada, with aggregate and trend CSV downloads.
+  url: https://health-infobase.canada.ca/wastewater/
+  type: dataset
+  publisher: Public Health Agency of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: phac-carss
+  name: Canadian Antimicrobial Resistance Surveillance System (CARSS)
+  name_fr: Système canadien de surveillance de la résistance aux antimicrobiens (SCSRA)
+  description: Key findings and interactive data from Canada's antimicrobial resistance (AMR) and antimicrobial use (AMU) surveillance across human, animal and other sectors.
+  url: https://health-infobase.canada.ca/carss/
+  type: dataset
+  publisher: Public Health Agency of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hc-radon-cross-canada-survey
+  name: Cross-Canada Survey of Radon Concentrations in Homes
+  name_fr: Enquête pancanadienne sur les concentrations de radon dans les habitations
+  description: Indoor radon concentration results from Health Canada's cross-Canada survey of homes, for radon risk mapping and public health planning.
+  url: https://open.canada.ca/data/en/dataset/b3bad1b0-32d4-4656-8a64-59b43900d482
+  type: dataset
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+    - DOCX
+    - TXT
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b3bad1b0-32d4-4656-8a64-59b43900d482
+  metadata_modified: '2025-11-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hc-radon-thoron-homes
+  name: Radon and Thoron Data from Canadian Homes
+  name_fr: Données du radon et du thoron des maisons canadiennes
+  description: Paired indoor radon and thoron measurements from Canadian homes, for exposure assessment and radiation protection research.
+  url: https://open.canada.ca/data/en/dataset/744d8a3b-b9e0-41b8-be5f-5f869a36a221
+  type: dataset
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+    - DOCX
+    - TXT
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 744d8a3b-b9e0-41b8-be5f-5f869a36a221
+  metadata_modified: '2025-11-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hc-fpsn-dose-data
+  name: Dose Data from the Fixed Point Surveillance Network
+  name_fr: Données sur les doses tirées du Réseau de surveillance en poste fixe
+  description: Ambient gamma dose measurements from Health Canada's Fixed Point Surveillance radiation monitoring stations, published as annual CSV files.
+  url: https://open.canada.ca/data/en/dataset/f7d4c308-83e0-4e07-8f55-64a005c146cc
+  type: dataset
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - TXT
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f7d4c308-83e0-4e07-8f55-64a005c146cc
+  metadata_modified: '2026-11-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hc-airborne-radionuclides
+  name: Airborne Radionuclide Concentrations Dataset
+  name_fr: Ensemble de données sur les concentrations de radionucléides dans l'air
+  description: Radionuclide concentrations in air filters from the Canadian Radiological Monitoring Network, as CSV files with ESRI REST and WMS map services.
+  url: https://open.canada.ca/data/en/dataset/aa698863-f689-4dd6-be12-1a9fa513f04b
+  type: dataset
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - ESRI REST
+    - WMS
+    - TXT
+    - XML
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: aa698863-f689-4dd6-be12-1a9fa513f04b
+  metadata_modified: '2026-09-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hc-crmn-tritium-drinking-water
+  name: Canadian Radiological Monitoring Network - Tritium in Drinking Water
+  name_fr: Réseau canadien de surveillance radiologique - Le tritium dans l'eau potable
+  description: Tritium concentrations in drinking water sampled near nuclear facilities and across Canada, as CSV with ESRI REST/WMS map layers.
+  url: https://open.canada.ca/data/en/dataset/0f45b62a-b4f6-4eaa-ad84-2fca80108d0b
+  type: dataset
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - ESRI REST
+    - WMS
+    - CSV
+    - TXT
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 0f45b62a-b4f6-4eaa-ad84-2fca80108d0b
+  metadata_modified: '2025-11-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hc-fpsn-realtime-radioactivity
+  name: Real-time Environmental Radioactivity Monitoring in Canada
+  name_fr: Surveillance de la radioactivité environnementale en temps réel au Canada
+  description: Map services for Health Canada's Fixed Point Surveillance radiation monitoring network stations across Canada, for environmental radioactivity awareness.
+  url: https://open.canada.ca/data/en/dataset/f0d1c3a9-cf78-4b07-af55-9e8d4303449e
+  type: api
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - ESRI REST
+    - WMS
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f0d1c3a9-cf78-4b07-af55-9e8d4303449e
+  metadata_modified: '2025-11-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hc-cannabis-market-data
+  name: Cannabis Market Data
+  name_fr: Données sur le marché du cannabis
+  description: Licensed cannabis inventory and sales, plus licensed area and employment, compiled by Health Canada as quarterly CSV.
+  url: https://open.canada.ca/data/en/dataset/1f8d838e-f738-4549-8019-edfc0d931cd7
+  type: dataset
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+    - TXT
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1f8d838e-f738-4549-8019-edfc0d931cd7
+  metadata_modified: '2026-10-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hc-medical-cannabis-data
+  name: Data on cannabis for medical purposes
+  name_fr: Données sur le cannabis à des fins médicales
+  description: Client registrations for medical cannabis by province, and health care practitioners authorizing it, from Health Canada's medical access program.
+  url: https://open.canada.ca/data/en/dataset/4744a5e2-a35d-41fc-b4a5-17ea3cfabf49
+  type: dataset
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - TXT
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4744a5e2-a35d-41fc-b4a5-17ea3cfabf49
+  metadata_modified: '2026-11-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hc-csus-pumf
+  name: Canadian Substance Use Survey (CSUS) public use microdata file
+  name_fr: 'Enquête canadienne sur la consommation de substances (ECCS) : fichier de microdonnées à grande diffusion'
+  description: Respondent-level data from Health Canada's Canadian Substance Use Survey (2025 cycle), with bootstrap weights and EN/FR user guides.
+  url: https://open.canada.ca/data/en/dataset/65e2d45e-efc6-4c29-9a9b-db59bc96aa0e
+  type: dataset
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - PDF
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 65e2d45e-efc6-4c29-9a9b-db59bc96aa0e
+  metadata_modified: '2026-10-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hc-csads-pumf
+  name: Canadian Student Alcohol and Drugs Survey (CSADS) public use microdata file
+  name_fr: 'Enquête canadienne sur l''alcool et les drogues chez les élèves (ECADE) : fichier de microdonnées'
+  description: School-based survey microdata on student alcohol, drug, tobacco and vaping use (2021-22 cycle), with bootstrap weights and user guide.
+  url: https://open.canada.ca/data/en/dataset/1f15ca45-8bfd-4f9c-9ec6-2c0c440e69c2
+  type: dataset
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - education_and_training
+  licence: ca-ogl-lgo
+  formats:
+    - DOCX
+    - CSV
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1f15ca45-8bfd-4f9c-9ec6-2c0c440e69c2
+  metadata_modified: '2026-10-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hc-cpads-pumf
+  name: Canadian Postsecondary Education Alcohol and Drug Use Survey (CPADS) public use microdata file
+  name_fr: 'Enquête canadienne sur l’alcool et les drogues dans les établissements d’enseignement postsecondaire (ECADEP) : microdonnées'
+  description: Microdata on alcohol and drug use among postsecondary students in Canada (2021-2022 and 2024 cycles), with user guides.
+  url: https://open.canada.ca/data/en/dataset/736fa9b2-62e4-4e31-aea4-51869605b363
+  type: dataset
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - education_and_training
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 736fa9b2-62e4-4e31-aea4-51869605b363
+  metadata_modified: '2026-10-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hc-ccs-pumf
+  name: Canadian Cannabis Survey (CCS) 2023 public use microdata file
+  name_fr: 'Enquête canadienne sur le cannabis (ECC) de 2023 : microdonnées à grande diffusion'
+  description: Respondent-level data from Health Canada's Canadian Cannabis Survey 2023, with codebook; earlier and later cycles have separate records.
+  url: https://open.canada.ca/data/en/dataset/6c240c79-c857-4fd4-bbd6-b1fd7f04fdbc
+  type: dataset
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - DOCX
+    - CSV
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 6c240c79-c857-4fd4-bbd6-b1fd7f04fdbc
+  metadata_modified: '2026-10-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hc-chms-biomonitoring
+  name: Canadian Health Measures Survey human biomonitoring data for environmental chemicals
+  name_fr: Données de biosurveillance humaine des substances chimiques de l’environnement (ECMS)
+  description: Population levels of environmental chemicals measured in Canadians through the Canadian Health Measures Survey, in Health Canada biomonitoring reports.
+  url: https://open.canada.ca/data/en/dataset/8cc88229-8132-4ccd-a3dd-b456579158c6
+  type: dataset
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8cc88229-8132-4ccd-a3dd-b456579158c6
+  metadata_modified: '2025-10-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hc-total-diet-study-trace-elements
+  name: Canadian Total Diet Study - Trace Elements 1993-2018
+  name_fr: Étude canadienne sur l'alimentation totale - Éléments traces 1993-2018
+  description: Trace element concentrations in Total Diet Study food samples, 1993-2018, for dietary exposure assessment.
+  url: https://open.canada.ca/data/en/dataset/83934503-cfae-4773-b258-e336896c2c53
+  type: dataset
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - agriculture
+  licence: ca-ogl-lgo
+  formats:
+    - TXT
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 83934503-cfae-4773-b258-e336896c2c53
+  metadata_modified: '2025-07-10'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hc-cchs-usual-intakes
+  name: Usual intakes from food for energy, nutrients and other dietary components (2015 CCHS-Nutrition)
+  name_fr: Apports usuels provenant des aliments pour l'énergie, les nutriments et d'autres composants alimentaires
+  description: Usual intakes of energy, nutrients and other dietary components from food, estimated from the 2015 CCHS-Nutrition, for nutrition policy.
+  url: https://open.canada.ca/data/en/dataset/31599960-2c1e-4d90-a9d9-979ad0e1abb4
+  type: dataset
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - agriculture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - PDF
+    - XLSX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 31599960-2c1e-4d90-a9d9-979ad0e1abb4
+  metadata_modified: '2025-01-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hc-hefi-2019
+  name: Healthy Eating Food Index 2019 (HEFI-2019)
+  name_fr: Indice de saine alimentation 2019 (ISA-2019)
+  description: Scoring method, SAS code and food classification data to measure how diets align with Canada's Food Guide 2019.
+  url: https://open.canada.ca/data/en/dataset/29892c85-2ff5-484c-873c-f494ffba6e1b
+  type: dataset
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - agriculture
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - TXT
+    - CSV
+    - SAS
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 29892c85-2ff5-484c-873c-f494ffba6e1b
+  metadata_modified: '2026-01-16'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hc-food-guide-classification
+  name: 2019 Canada's Food Guide - Food Classification System
+  name_fr: Système de classification des aliments du Guide alimentaire canadien 2019
+  description: Canadian Nutrient File foods classified into Canada's Food Guide 2019 categories, as CSV/XLSX for diet quality research.
+  url: https://open.canada.ca/data/en/dataset/da2bebd3-5328-4e9a-a92d-14be67a1a8d3
+  type: dataset
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - agriculture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+    - TXT
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: da2bebd3-5328-4e9a-a92d-14be67a1a8d3
+  metadata_modified: '2025-12-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hc-summary-reports-api
+  name: Health Canada Summary Reports API (Summary Basis of Decision, Regulatory Decision Summaries, Summary Safety Reviews)
+  name_fr: API des rapports sommaires de Santé Canada (SMD, SDR, ESS)
+  description: JSON/XML API of Health Canada's Summary Basis of Decision, Regulatory Decision Summaries and Summary Safety Reviews for drugs and medical devices.
+  url: https://open.canada.ca/data/en/dataset/9e168ff0-ece9-44de-bbec-68878454cbc1
+  type: api
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - JSON
+    - XML
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9e168ff0-ece9-44de-bbec-68878454cbc1
+  metadata_modified: '2026-01-16'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hc-patent-register
+  name: Patent Register Data
+  name_fr: Données pour le registre des brevets
+  description: Bulk extract of Health Canada's Patent Register of patents listed against drugs under the Patented Medicines (Notice of Compliance) Regulations.
+  url: https://open.canada.ca/data/en/dataset/1674baf5-6822-4788-afb3-f8659531d7c0
+  type: dataset
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - law
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1674baf5-6822-4788-afb3-f8659531d7c0
+  metadata_modified: '2026-01-14'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hc-drug-health-product-register
+  name: Drug and Health Product Register (DHPR)
+  name_fr: Registre des médicaments et des produits de santé (RMPS)
+  description: Search portal for authorized drugs, natural health products and medical devices, with product monographs, regulatory decisions and safety reviews.
+  url: https://hpr-rps.hres.ca/
+  type: portal
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Search interface only; bulk data come from the DPD, NOC and summary report APIs.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hc-drug-health-products-portal
+  name: Drug and Health Products Portal (DHPP)
+  name_fr: Portail des médicaments et des produits de santé
+  description: Health Canada portal of information on authorized drug and health products, including inspection and establishment information.
+  url: https://dhpp.hpfb-dgpsa.ca/
+  type: portal
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Web search interface; no bulk download seen on the landing page.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hc-mdel-listing
+  name: Medical Devices Establishment Licence (MDEL) Listing
+  name_fr: Liste des licences d'établissement d'instruments médicaux (LEIM)
+  description: Searchable list of companies holding a Medical Device Establishment Licence to import or distribute devices in Canada; complements the MDALL device listing.
+  url: https://health-products.canada.ca/mdel-leim/
+  type: dataset
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-cancer-incidence
+  name: Number and rates of new cases of primary cancer (13-10-0111-01)
+  name_fr: Nombre et taux de nouveaux cas de cancer primitif (13-10-0111-01)
+  description: New primary cancer cases and rates by cancer type, age group, sex and province from the Canadian Cancer Registry.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310011101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-provisional-weekly-deaths
+  name: Provisional weekly death counts, by age group and sex (13-10-0768-01)
+  name_fr: Nombre provisoire de décès hebdomadaires, selon le groupe d'âge et le sexe (13-10-0768-01)
+  description: Provisional weekly death counts by age group and sex, used for excess mortality monitoring.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310076801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-health-indicators-annual
+  name: Health indicator statistics, annual estimates (13-10-0905-01)
+  name_fr: Statistiques d'indicateurs de santé, estimations annuelles (13-10-0905-01)
+  description: Annual health indicator estimates (self-reported health, conditions, behaviours and health care use) from the Canadian Community Health Survey.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310090501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-fertility-rates
+  name: Crude birth rate, age-specific fertility rates and total fertility rate (13-10-0418-01)
+  name_fr: Taux brut de natalité, taux de fécondité par groupe d'âge et indice synthétique de fécondité (13-10-0418-01)
+  description: Vital statistics birth rates and fertility rates by mother's age group, Canada and provinces.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310041801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-life-expectancy
+  name: Life expectancy and other elements of the complete life table, three-year estimates (13-10-0114-01)
+  name_fr: Espérance de vie et autres éléments de la table complète de mortalité, estimations sur trois ans (13-10-0114-01)
+  description: Complete life tables (life expectancy, death probabilities) by age and sex for Canada and provinces except PEI.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310011401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: cihi-nhex
+  name: National Health Expenditure Trends (NHEX)
+  name_fr: Tendances des dépenses nationales de santé
+  description: Total, public and private health spending in Canada by province and category, with the full NHEX data tables as a ZIP download.
+  url: https://www.cihi.ca/en/national-health-expenditure-trends
+  type: dataset
+  publisher: Canadian Institute for Health Information
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-cihi-icis
+  licence_url: https://www.cihi.ca/en/terms-of-use
+  formats:
+    - XLSX
+    - ZIP
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cihi-nacrs-ed-visits
+  name: NACRS emergency department visits and lengths of stay
+  name_fr: Visites au service d'urgence et durée de séjour (SNISA)
+  description: Emergency department visit volumes and lengths of stay from the National Ambulatory Care Reporting System, with annual XLSX data tables.
+  url: https://www.cihi.ca/en/nacrs-emergency-department-visits-and-lengths-of-stay
+  type: dataset
+  publisher: Canadian Institute for Health Information
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-cihi-icis
+  licence_url: https://www.cihi.ca/en/terms-of-use
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cihi-wait-times
+  name: Wait times in Canada (CIHI series)
+  name_fr: Temps d'attente au Canada (série de l'ICIS)
+  description: CIHI's annual releases on wait times across health system sectors, including priority procedures, with historical XLSX data tables.
+  url: https://www.cihi.ca/en/wait-times-in-canada-series
+  type: dataset
+  publisher: Canadian Institute for Health Information
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-cihi-icis
+  licence_url: https://www.cihi.ca/en/terms-of-use
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cihi-hospital-stays
+  name: Hospital stays in Canada (CIHI series)
+  name_fr: Hospitalisations au Canada (série de l'ICIS)
+  description: Trends in inpatient hospitalizations, surgeries and childbirth in Canada, with analyses, data tables and methodology notes.
+  url: https://www.cihi.ca/en/hospital-stays-in-canada-series
+  type: dataset
+  publisher: Canadian Institute for Health Information
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-cihi-icis
+  licence_url: https://www.cihi.ca/en/terms-of-use
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cihi-health-workforce
+  name: CIHI health workforce data
+  name_fr: Données sur la main-d'oeuvre de la santé de l'ICIS
+  description: Health workforce reports and data tables on Canada's regulated health professionals, including physicians and nurses.
+  url: https://www.cihi.ca/en/topics/health-workforce
+  type: dataset
+  publisher: Canadian Institute for Health Information
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-cihi-icis
+  licence_url: https://www.cihi.ca/en/terms-of-use
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cihi-corr
+  name: Canadian Organ Replacement Register (CORR)
+  name_fr: Registre canadien des insuffisances et des transplantations d'organes (RCITO)
+  description: 'Pan-Canadian register of end-stage organ failure: dialysis, organ transplants and organ donation trends, with annual reports and data tables.'
+  url: https://www.cihi.ca/en/canadian-organ-replacement-register-corr
+  type: dataset
+  publisher: Canadian Institute for Health Information
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-cihi-icis
+  licence_url: https://www.cihi.ca/en/terms-of-use
+  openness_note: Aggregate tables are public; record-level CORR data require a CIHI data request.
+  formats:
+    - XLSX
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ccodwg-covid-timeline-canada
+  name: COVID-19 Canada Open Data Working Group - CovidTimelineCanada
+  description: Harmonized time series of COVID-19 cases, deaths, hospitalizations, tests and vaccinations for Canada, provinces and health regions, compiled from official sources.
+  url: https://github.com/ccodwg/CovidTimelineCanada
+  type: bulk
+  publisher: COVID-19 Canada Open Data Working Group
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - JSON
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: canpath-data
+  name: CanPath - Canadian Partnership for Tomorrow's Health
+  name_fr: CanPath - Partenariat canadien pour la santé de demain
+  description: Pan-Canadian population cohort with questionnaire, physical measures and biosamples to study causes of chronic disease and cancer; data by researcher application.
+  url: https://canpath.ca/
+  type: portal
+  publisher: CanPath (Canadian Partnership for Tomorrow's Health)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: restricted
+  openness_note: Access to cohort data and biosamples requires an approved access application.
+  formats:
+    - CSV
+  frequency: irregular
+  auth: application
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: etick-canada
+  name: eTick - tick identification and monitoring platform
+  description: Public platform where people submit tick photos for identification; maps tick species submissions across Canadian provinces for Lyme disease awareness.
+  url: https://www.etick.ca/
+  type: dataset
+  publisher: eTick (Université de Sherbrooke with provincial public health partners)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: tc-small-commercial-vessel-registry
+  name: Small Commercial Vessel Registry
+  name_fr: Registre des petits bâtiments commerciaux
+  description: Transport Canada register of small non-pleasure vessels (engine 10 hp or more) and commercial river rafts; complements the large vessel register.
+  url: https://open.canada.ca/data/en/dataset/5cb32773-e7b1-4681-b82a-43cc39778c1a
+  type: dataset
+  publisher: Transport Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 5cb32773-e7b1-4681-b82a-43cc39778c1a
+  metadata_modified: '2026-01-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: tc-weekly-rail-system-performance
+  name: Weekly rail system performance indicators
+  name_fr: Indicateurs hebdomadaires de performance du système ferroviaire
+  description: Weekly service and performance indicators for freight rail traffic run by select freight rail carriers operating in Canada.
+  url: https://open.canada.ca/data/en/dataset/69ccf9bb-31c8-4bc8-8b82-914905d72ae7
+  type: dataset
+  publisher: Transport Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 69ccf9bb-31c8-4bc8-8b82-914905d72ae7
+  metadata_modified: '2024-11-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: tc-national-safety-mark-companies
+  name: Companies registered with Transport Canada to affix the National Safety Mark
+  name_fr: Entreprises enregistrées avec Transports Canada pour apposer la Marque nationale de sécurité
+  description: Companies authorised to affix the National Safety Mark on vehicles that meet the Motor Vehicle Safety Act; identifies Canadian vehicle manufacturers.
+  url: https://open.canada.ca/data/en/dataset/71bfc122-cd4c-4526-92e7-b5bd8572c3ab
+  type: dataset
+  publisher: Transport Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - XML
+    - CSV
+    - TXT
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 71bfc122-cd4c-4526-92e7-b5bd8572c3ab
+  metadata_modified: '2024-06-11'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: tc-national-highway-system
+  name: Canada's National Highway System
+  name_fr: Réseau routier national du Canada
+  description: Map layers of the National Highway System as accepted by the Council of Ministers, mapped by Transport Canada (core, feeder and northern routes).
+  url: https://open.canada.ca/data/en/dataset/c5c249c4-dea6-40a6-8fae-188a42030908
+  type: dataset
+  publisher: Transport Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - ESRI REST
+    - WMS
+    - FGDB/GDB
+    - MXD
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c5c249c4-dea6-40a6-8fae-188a42030908
+  metadata_modified: '2021-07-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: tc-wahva-public-record
+  name: Wrecked, Abandoned or Hazardous Vessels Act (WAHVA) public record
+  name_fr: Registre public de la Loi sur les épaves, bâtiments abandonnés ou dangereux (LÉBAD)
+  description: 'Public record kept under section 107 of the Wrecked, Abandoned or Hazardous Vessels Act: vessels of concern, orders and enforcement actions.'
+  url: https://open.canada.ca/data/en/dataset/d272d810-f037-466e-a1ee-23f222ce0a18
+  type: dataset
+  publisher: Transport Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - JSON
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d272d810-f037-466e-a1ee-23f222ce0a18
+  metadata_modified: '2022-04-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: tc-navigation-protection-registry
+  name: Navigation Protection Program Registry
+  name_fr: Registre du Programme de protection de la navigation
+  description: Registry of proposed works on navigable waters under the Canadian Navigable Waters Act, with access to project records and notices.
+  url: https://open.canada.ca/data/en/dataset/8e635868-01a7-457b-9c03-4bf800d44677
+  type: dataset
+  publisher: Transport Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8e635868-01a7-457b-9c03-4bf800d44677
+  metadata_modified: '2019-08-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: tc-imhzev-statistics
+  name: Statistics on the Incentives for Medium- and Heavy-Duty Zero-Emission Vehicles (iMHZEV) Program
+  name_fr: Statistiques sur le Programme d'incitatifs pour les véhicules moyens et lourds zéro émission (iVMLZE)
+  description: Monthly counts and value of federal iMHZEV incentives for medium- and heavy-duty zero-emission trucks and buses, by vehicle class and province.
+  url: https://open.canada.ca/data/en/dataset/d99abc15-afb0-471e-b2a2-8d00d8caac2d
+  type: dataset
+  publisher: Transport Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d99abc15-afb0-471e-b2a2-8d00d8caac2d
+  metadata_modified: '2026-03-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-vessel-density-ais
+  name: Vessel density mapping of AIS data in the Northwest Atlantic (series)
+  name_fr: Cartographie de la densité des navires à partir des données AIS dans l'Atlantique Nord-Ouest (série)
+  description: Annual vessel-traffic density grids derived from satellite and terrestrial AIS ship tracking in the Northwest Atlantic, 2013 onward, by vessel type.
+  url: https://open.canada.ca/data/en/dataset/e60a7e32-5a67-45d6-900d-e6ab6b581a51
+  type: dataset
+  publisher: Fisheries and Oceans Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e60a7e32-5a67-45d6-900d-e6ab6b581a51
+  metadata_modified: '2026-10-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-vessel-traffic-routes
+  name: Vessel traffic routes (routeing measures)
+  name_fr: Voies de circulation des navires
+  description: 'Ship routeing measures in Canadian waters: traffic separation schemes, recommended directions, separation zones and precautionary areas.'
+  url: https://open.canada.ca/data/en/dataset/6ab2803a-aace-4e60-83ed-44a7e0ccd1d8
+  type: dataset
+  publisher: Fisheries and Oceans Canada (Canadian Hydrographic Service)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - ESRI REST
+    - SHP
+    - CSV
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 6ab2803a-aace-4e60-83ed-44a7e0ccd1d8
+  metadata_modified: '2026-08-11'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: infc-canadian-public-transit-systems
+  name: Canadian Public Transit Systems
+  name_fr: Systèmes de transport en commun canadiens
+  description: 'National geospatial compilation of public transit agencies: stops, routes, route types, level of service, wheelchair and bike access.'
+  url: https://open.canada.ca/data/en/dataset/b8241e15-2872-4a63-9d36-3083d03e8474
+  type: dataset
+  publisher: Housing, Infrastructure and Communities Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - XLS
+    - FGDB/GDB
+    - ESRI REST
+    - WMS
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b8241e15-2872-4a63-9d36-3083d03e8474
+  metadata_modified: '2022-09-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cbsa-border-wait-times-air
+  name: Border wait times, air mode
+  name_fr: Temps d'attente à la frontière, mode aérien
+  description: Monthly CBSA border wait times for arriving air travellers, broken down by airport.
+  url: https://open.canada.ca/data/en/dataset/fe8020ad-51a1-4752-a509-b011a48411a8
+  type: dataset
+  publisher: Canada Border Services Agency
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - TXT
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: fe8020ad-51a1-4752-a509-b011a48411a8
+  metadata_modified: '2026-02-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-cbmt-transportation-basemap
+  name: Canada Basemap - Transportation (CBMT) vector tiles
+  name_fr: Carte de base du Canada - Transport (CBCT), tuiles vectorielles
+  description: NRCan vector tile basemap emphasising roads, rail and other transport networks across Canada, for web mapping backdrops.
+  url: https://open.canada.ca/data/en/dataset/7dd22445-fa7f-49f4-ae9a-2cf70af8f875
+  type: api
+  publisher: Natural Resources Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - form_descriptors
+    - government_and_politics
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 7dd22445-fa7f-49f4-ae9a-2cf70af8f875
+  metadata_modified: '2025-10-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-new-motor-vehicle-registrations
+  name: New motor vehicle registrations, quarterly, by geographic level (20-10-0025-01)
+  description: Quarterly new vehicle registrations by fuel type (incl. battery-electric and plug-in hybrid) and vehicle type, by province and selected geographies.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2010002501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-new-motor-vehicle-sales
+  name: New motor vehicle sales, monthly (20-10-0085-01)
+  description: Monthly units and dollar value of new motor vehicle sales in Canada and provinces, by vehicle type and origin of manufacture.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2010008501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-vehicle-registrations-fuel-type
+  name: Vehicle registrations, by type of vehicle and fuel type (23-10-0308-01)
+  description: Annual stock of registered road vehicles by vehicle type and fuel type (gasoline, diesel, electric, hybrid) for Canada and provinces.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310030801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-railway-carloadings
+  name: Railway carloadings statistics, by total tonnage transported, monthly (23-10-0216-01)
+  description: Monthly rail freight tonnage loaded in Canada and received from US connections, by commodity group; core indicator of rail freight activity.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310021601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-rail-commodity-origin-destination
+  name: Rail industry origin and destination of transported commodities (23-10-0062-01)
+  description: Annual tonnage of commodities moved by rail between Canadian regions and the US, by commodity.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310006201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-urban-transit-monthly
+  name: Passenger bus and urban transit statistics, by NAICS, monthly (23-10-0251-01)
+  description: Monthly urban transit ridership (passenger trips) and operating revenues for Canada's passenger bus and urban transit industries.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310025101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-urban-transit-by-agency
+  name: Passenger bus and urban transit statistics, by urban transit agency (23-10-0307-01)
+  description: Monthly ridership and revenue statistics broken out by individual urban transit agency.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310030701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-air-passenger-traffic-airports
+  name: Air passenger traffic at Canadian airports, annual (23-10-0253-01)
+  description: Annual enplaned and deplaned passengers at Canadian airports by sector (domestic, transborder, other international).
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310025301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-air-cargo-traffic-airports
+  name: Air cargo traffic at Canadian airports, annual (23-10-0254-01)
+  description: Annual loaded and unloaded air cargo tonnage at Canadian airports by sector.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310025401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-aircraft-movements-monthly
+  name: Aircraft movements, by class of operation, airports with NAV CANADA services, monthly (23-10-0296-01)
+  description: Monthly itinerant and local aircraft take-offs and landings at airports with NAV CANADA towers or flight service stations, by class of operation.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310029601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-aircraft-movements-weekly
+  name: Domestic and international itinerant aircraft movements, airports with NAV CANADA towers, weekly (23-10-0287-01)
+  description: Weekly domestic and international itinerant aircraft movements across airports with NAV CANADA towers; near-real-time air activity indicator.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310028701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-screened-passengers-airports
+  name: Screened passenger traffic at the largest airports in Canada (23-10-0312-01)
+  description: Monthly counts of passengers screened at Canada's largest airports, a timely proxy for air travel demand.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310031201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-major-airlines-monthly
+  name: Operating and financial statistics for major Canadian airlines, monthly (23-10-0079-01)
+  description: Monthly passengers, passenger-kilometres, available seat-kilometres, load factor and revenue for major Canadian airlines.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310007901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-road-motor-vehicle-fuel-sales
+  name: Sales of fuel used for road motor vehicles, annual (23-10-0066-01)
+  description: Annual net sales of gasoline, diesel and other fuels for road motor vehicles, by province and territory.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310006601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-access-to-public-transport
+  name: Access to public transport by distance and carrying capacity (23-10-0314-01)
+  description: Share of population living within walking distance of public transport stops, by carrying capacity, geography and demographics (SDG 11.2.1).
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310031401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-tc-transportation-activity-indicators
+  name: Transportation activity indicators, Transport Canada (23-10-0269-01)
+  description: Monthly multimodal activity indicators compiled by Transport Canada (air, rail, marine, road) for the Transportation Data and Information Hub.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310026901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-canadian-vehicle-survey
+  name: Canadian vehicle survey, vehicle-kilometres, by type of vehicle, province and territory, annual (23-10-0148-01)
+  description: Archived Canadian Vehicle Survey (2000-2009) estimates of vehicle-kilometres by vehicle type and province; related CVS cubes 23100145-23100152.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310014801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: navcanada-aip-canada
+  name: AIP Canada (Aeronautical Information Publication)
+  name_fr: AIP Canada (Publication d'information aéronautique)
+  description: NAV CANADA's official Canadian aeronautical information publication, with AIP Supplements and Aeronautical Information Circulars.
+  url: https://www.navcanada.ca/en/aeronautical-information/aip-canada.aspx
+  type: dataset
+  publisher: NAV CANADA
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - transport
+  licence: terms-of-use
+  licence_url: https://www.navcanada.ca/en/aeronautical-information/aip-canada.aspx
+  openness_note: Free to view from NAV CANADA, a private non-profit; reuse is governed by NAV CANADA terms, not an open licence.
+  formats:
+    - PDF
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-ahccd
+  name: Adjusted and Homogenized Canadian Climate Data (AHCCD)
+  name_fr: Données climatiques canadiennes ajustées et homogénéisées (DCCAH)
+  description: Homogenized and adjusted station temperature, precipitation and wind series plus trends for long-term climate change analysis; OGC API collections and Datamart files.
+  url: https://open.canada.ca/data/en/dataset/9c4ebc00-3ea4-4fe0-8bf2-66cfe1cddd1d
+  docs_url: https://api.weather.gc.ca/collections/ahccd-monthly
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - WFS
+    - WMS
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9c4ebc00-3ea4-4fe0-8bf2-66cfe1cddd1d
+  metadata_modified: '2026-08-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-cangrd
+  name: Canadian Gridded Temperature and Precipitation Anomalies (CANGRD)
+  name_fr: Anomalies de température et précipitation interpolées pour le Canada (CANGRD)
+  description: Gridded annual, seasonal and monthly temperature and precipitation anomalies interpolated from AHCCD stations; basis of the Climate Trends and Variations Bulletin.
+  url: https://open.canada.ca/data/en/dataset/3d4b68a5-13bc-48bb-ad10-801128aa6604
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - WMS
+    - WCS
+    - PDF
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3d4b68a5-13bc-48bb-ad10-801128aa6604
+  metadata_modified: '2026-08-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-short-duration-idf
+  name: Short-duration Rainfall Intensity-Duration-Frequency (IDF) files
+  name_fr: Intensité-durée-fréquence (IDF) des pluies de courte durée
+  description: Rainfall intensity-duration-frequency tables and graphs for 549 Canadian stations, used for stormwater, culvert and drainage design.
+  url: https://open.canada.ca/data/en/dataset/15aa455c-9f9f-4405-8eee-4445d02fd35c
+  docs_url: https://climate.weather.gc.ca/prods_servs/engineering_e.html
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 15aa455c-9f9f-4405-8eee-4445d02fd35c
+  metadata_modified: '2021-09-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-weather-alerts-cap
+  name: ECCC Weather Alerts (CAP feed)
+  name_fr: Alertes météo d'ECCC (format CAP)
+  description: Public weather warnings, watches and advisories issued by ECCC in Common Alerting Protocol XML, via MSC Datamart, AMQP push and an experimental GeoMet WMS layer.
+  url: https://open.canada.ca/data/en/dataset/79550951-6b17-49a6-9028-8ae1c21274cf
+  docs_url: https://eccc-msc.github.io/open-data/msc-data/alerts/readme_alerts_en/
+  type: api
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - XML
+    - WMS
+  frequency: realtime
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 79550951-6b17-49a6-9028-8ae1c21274cf
+  metadata_modified: '2025-10-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-historical-snow-survey
+  name: Canadian historical snow survey data
+  name_fr: Données relevées nivométriques canadiennes
+  description: Snow water equivalent from manual snow surveys and automated sensors at about 1,000 sites across Canada, for water resource, flood and snow climatology research.
+  url: https://open.canada.ca/data/en/dataset/f57afb37-90c7-4ff0-a757-ba792a4f40a1
+  type: bulk
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - CSV
+    - XML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f57afb37-90c7-4ff0-a757-ba792a4f40a1
+  metadata_modified: '2024-12-19'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-canlead-fwi
+  name: Future Fire Weather Projections (CanLEAD-FWI v1.0)
+  name_fr: Projections de la météo des feux de forêt CanLEAD-FWI version 1.0
+  description: Gridded projections of Canadian Fire Weather Index System indices under climate change scenarios, as NetCDF via PAVICS THREDDS and ClimateData.ca.
+  url: https://open.canada.ca/data/en/dataset/f1060ac1-75d0-45e1-ab3e-0e514a97b6bf
+  docs_url: https://climatedata.ca/fire-weather/
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - NETCDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f1060ac1-75d0-45e1-ab3e-0e514a97b6bf
+  metadata_modified: '2026-02-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-aqhi-observations
+  name: Air Quality Health Index (AQHI) Observations
+  name_fr: Observations de la Cote air santé (CAS)
+  description: Real-time hourly AQHI observations by community from MSC Datamart (CSV, AMQP) and the GeoMet OGC API, for air quality apps and exposure studies.
+  url: https://open.canada.ca/data/en/dataset/28936e1b-681f-4c73-b04a-e86d4b3917c6
+  docs_url: https://eccc-msc.github.io/open-data/msc-data/aqhi/readme_aqhi_en/
+  type: api
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - JSON
+  frequency: realtime
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 28936e1b-681f-4c73-b04a-e86d4b3917c6
+  metadata_modified: '2025-10-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-aqhi-forecasts
+  name: Air Quality Health Index (AQHI) Forecasts
+  name_fr: Prévisions de la Cote air santé (CAS)
+  description: Twice-daily AQHI forecasts by community from MSC Datamart and the GeoMet OGC API, for public health alerts and air quality apps.
+  url: https://open.canada.ca/data/en/dataset/a563e47d-6eb9-4f7f-933c-222ae49fe57f
+  docs_url: https://eccc-msc.github.io/open-data/msc-data/aqhi/readme_aqhi_en/
+  type: api
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - JSON
+    - CSV
+  frequency: realtime
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a563e47d-6eb9-4f7f-933c-222ae49fe57f
+  metadata_modified: '2025-10-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-capmon
+  name: Canadian Air and Precipitation Monitoring Network (CAPMoN)
+  name_fr: Réseau canadien d'échantillonnage des précipitations et de l'air (RCEPA)
+  description: Long-term rural measurements of precipitation chemistry (acid rain ions), ground-level ozone, total gaseous mercury and particulate matter at CAPMoN sites.
+  url: https://open.canada.ca/data/en/dataset/4baa2ee4-a8aa-457a-af26-aa13e96ee2f4
+  type: bulk
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4baa2ee4-a8aa-457a-af26-aa13e96ee2f4
+  metadata_modified: '2026-09-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-great-lakes-water-quality
+  name: Great Lakes Water Quality Monitoring and Surveillance Data
+  name_fr: Données de surveillance et de monitoring de l'eau des Grands Lacs
+  description: ECCC open-lake and tributary water quality and ecosystem health data for the Great Lakes, for trend analysis and Great Lakes Water Quality Agreement reporting.
+  url: https://open.canada.ca/data/en/dataset/cfdafa0c-a644-47cc-ad54-460304facf2e
+  type: bulk
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - TXT
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: cfdafa0c-a644-47cc-ad54-460304facf2e
+  metadata_modified: '2026-04-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-rainy-river-lake-of-the-woods-water-quality
+  name: Rainy River - Lake of the Woods Water Quality Monitoring Data
+  name_fr: Données de monitoring de la qualité de l'eau de la rivière à la Pluie et du lac des Bois
+  description: Long-term nutrients, metals, major ions and physical-chemical water quality data for the Rainy River and Lake of the Woods watershed.
+  url: https://open.canada.ca/data/en/dataset/bf06d4e3-7a57-4ac4-bcfe-d3417e20b8fc
+  type: bulk
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: bf06d4e3-7a57-4ac4-bcfe-d3417e20b8fc
+  metadata_modified: '2026-11-16'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-lake-winnipeg-basin-initiative
+  name: Lake Winnipeg Basin Initiative data
+  name_fr: Initiative du bassin du lac Winnipeg - données
+  description: ECCC Data Mart collection of Lake Winnipeg and basin science data (water quality, temperature, nutrients) gathered under the Lake Winnipeg Basin Initiative.
+  url: https://open.canada.ca/data/en/dataset/6c04f440-54a9-457f-b774-e3847692c78d
+  type: bulk
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 6c04f440-54a9-457f-b774-e3847692c78d
+  metadata_modified: '2021-07-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-cwmpp-pesticides-water
+  name: Canadian Water Monitoring Program for Pesticides (CWMPP) Data
+  name_fr: Données du Programme canadien de surveillance des pesticides dans l'eau (PCSPE)
+  description: Pesticide concentrations in Canadian surface waters sampled by federal, provincial, local and Indigenous partners under the PMRA-led CWMPP.
+  url: https://open.canada.ca/data/en/dataset/b426d8e9-9d77-478b-ba2c-d25eb34ea228
+  type: bulk
+  publisher: Environment and Climate Change Canada; Health Canada (PMRA)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b426d8e9-9d77-478b-ba2c-d25eb34ea228
+  metadata_modified: '2026-06-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-hydrometric-basin-polygons
+  name: National hydrometric network basin polygons
+  name_fr: Polygones des bassins du Réseau hydrométrique national
+  description: Drainage basin boundaries upstream of Water Survey of Canada hydrometric stations, as shapefiles, for watershed delineation and flow analysis.
+  url: https://open.canada.ca/data/en/dataset/0c121878-ac23-46f5-95df-eb9960753375
+  type: dataset
+  publisher: Environment and Climate Change Canada (Water Survey of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - SHP
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 0c121878-ac23-46f5-95df-eb9960753375
+  metadata_modified: '2024-01-08'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-cis-ice-charts
+  name: Canadian Ice Service Ice Charts (daily, regional and image analysis)
+  name_fr: Cartes des glaces du Service canadien des glaces
+  description: Current Canadian Ice Service sea and lake ice charts in Egg Code (daily, regional, image analysis) from the ECCC Data Mart, for marine navigation and ice climatology.
+  url: https://open.canada.ca/data/en/dataset/c80b950d-0a0a-44ed-87cc-53f69354750b
+  type: bulk
+  publisher: Environment and Climate Change Canada (Canadian Ice Service)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - transport
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - SHP
+    - PDF
+    - OTHER
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c80b950d-0a0a-44ed-87cc-53f69354750b
+  metadata_modified: '2022-02-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-canadian-river-ice-database
+  name: Canadian River Ice Database
+  name_fr: Base de données canadienne sur les glaces fluviales
+  description: River ice freeze-up, break-up and ice-affected water level records at Canadian hydrometric stations, for ice jam and flood risk research.
+  url: https://open.canada.ca/data/en/dataset/c5b58ccd-0011-4a80-8f24-034c86cbc14d
+  type: bulk
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c5b58ccd-0011-4a80-8f24-034c86cbc14d
+  metadata_modified: '2026-11-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-argo-canada
+  name: Argo Canada profiling float data
+  name_fr: Argo Canada
+  description: Temperature, salinity and biogeochemical profiles from Canadian Argo floats as NetCDF at the global data centres, plus a DFO map service of float positions.
+  url: https://open.canada.ca/data/en/dataset/91b0c61a-85cf-487c-8389-0baf4bb6d8f9
+  type: dataset
+  publisher: Fisheries and Oceans Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - NETCDF
+    - JSON
+    - WMS
+    - ESRI REST
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 91b0c61a-85cf-487c-8389-0baf4bb6d8f9
+  metadata_modified: '2026-03-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-bc-lightstation-sst
+  name: BC Lightstation Sea-Surface Temperature and Salinity Data, 1914-present
+  name_fr: Données des phares de la Colombie-Britannique (température et salinité de surface de la mer), 1914 à aujourd'hui
+  description: Daily sea surface temperature and salinity measured at BC lightstations since 1914; one of Canada's longest coastal ocean climate records.
+  url: https://open.canada.ca/data/en/dataset/719955f2-bf8e-44f7-bc26-6bd623e82884
+  type: bulk
+  publisher: Fisheries and Oceans Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - DOCX
+    - SHP
+    - ESRI REST
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 719955f2-bf8e-44f7-bc26-6bd623e82884
+  metadata_modified: '2026-11-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-can-ewlat
+  name: Canadian Extreme Water Level Adaptation Tool (CAN-EWLAT)
+  name_fr: Outil canadien d'adaptation aux niveaux d'eau extrêmes (OCANEE)
+  description: Coastal extreme water level statistics and vertical allowances for sea level rise at Canadian sites, for coastal infrastructure and adaptation planning.
+  url: https://open.canada.ca/data/en/dataset/a3edf193-5c56-4b38-bcc5-c8708c60ce38
+  docs_url: https://www.dfo-mpo.gc.ca/science/oceanography-oceanographie/accasp-psaccma/can-ewlat-ocanee/index-eng.html
+  type: dataset
+  publisher: Fisheries and Oceans Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - ESRI REST
+    - PDF
+    - CSV
+    - FGDB/GDB
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a3edf193-5c56-4b38-bcc5-c8708c60ce38
+  metadata_modified: '2026-03-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-ghg-projections
+  name: Canada's Greenhouse Gas Emissions Projections
+  name_fr: Projections canadiennes d'émissions de gaz à effet de serre
+  description: Annual ECCC projections of national and provincial GHG and air pollutant emissions by sector under policy scenarios, for tracking progress on targets.
+  url: https://open.canada.ca/data/en/dataset/7ba5acf6-ebae-45b6-bb14-84ab56ad2055
+  type: bulk
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 7ba5acf6-ebae-45b6-bb14-84ab56ad2055
+  metadata_modified: '2026-08-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: tbs-federal-ghg-inventory
+  name: Government of Canada's Greenhouse Gas Emissions Inventory (federal operations)
+  name_fr: Inventaire des émissions de gaz à effet de serre du gouvernement du Canada
+  description: Energy use and GHG emissions of federal facilities and fleets by department, including individual facilities, under the Greening Government Strategy.
+  url: https://open.canada.ca/data/en/dataset/6bed41cd-9816-4912-a2b8-b0b224909396
+  type: dataset
+  publisher: Treasury Board of Canada Secretariat
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+    - economics_and_industry
+    - society_and_culture
+    - science_and_technology
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - DOCX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 6bed41cd-9816-4912-a2b8-b0b224909396
+  metadata_modified: '2026-04-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-ghg-physical-flow-account
+  name: Physical flow account for greenhouse gas emissions (38-10-0097-01)
+  name_fr: Compte des flux physiques des émissions de gaz à effet de serre (38-10-0097-01)
+  description: GHG emissions in CO2 equivalents by industry (input-output L-level) and households, for linking emissions to economic activity.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810009701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: permafrostnet-erddap
+  name: NSERC PermafrostNet ERDDAP
+  description: ERDDAP server with Canadian permafrost ground temperature and geotechnical datasets from research and government sources, downloadable as CSV, NetCDF and JSON.
+  url: https://data.permafrostnet.ca/erddap/index.html
+  type: api
+  publisher: NSERC PermafrostNet
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: terms-of-use
+  openness_note: Licence varies by dataset; sampled aggregate dataset uses the default ERDDAP free-use and redistribution disclaimer.
+  formats:
+    - CSV
+    - NetCDF
+    - JSON
+    - ERDDAP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-critical-habitat-terrestrial-sar
+  name: Critical Habitat for Species at Risk National Dataset - Canada
+  name_fr: Ensemble de données nationales sur l'habitat essentiel des espèces en péril – Canada
+  description: Locations containing critical habitat for terrestrial SARA Schedule 1 species (guidance, not legal boundaries); for screening development and recovery planning.
+  url: https://open.canada.ca/data/en/dataset/47caa405-be2b-4e9e-8f53-c478ade2ca74
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - law
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - ESRI REST
+    - WMS
+    - FGDB/GDB
+    - XLSX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 47caa405-be2b-4e9e-8f53-c478ade2ca74
+  metadata_modified: '2026-08-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-bbs-population-trends
+  name: 'North American Breeding Bird Survey: Population trends and annual indices for Canada'
+  name_fr: 'Relevé des oiseaux nicheurs de l''Amérique du Nord : Tendances démographiques et indices annuels au Canada'
+  description: Canadian BBS population trend estimates and annual indices for about 300 bird species by province, territory and Bird Conservation Region.
+  url: https://open.canada.ca/data/en/dataset/2cc215a2-f010-4083-bff2-ee9f028a6b69
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2cc215a2-f010-4083-bff2-ee9f028a6b69
+  metadata_modified: '2022-02-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-waterfowl-surveys
+  name: Waterfowl Surveys in Canada
+  name_fr: Suivi de la sauvagine au Canada
+  description: Waterfowl survey datasets collected by ECCC, exported from the QWAC-QSC (Quantifying Waterfowl Across Canada) database, for population monitoring.
+  url: https://open.canada.ca/data/en/dataset/0af7faf5-495c-4074-9cf6-7dc12e6bfe3f
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 0af7faf5-495c-4074-9cf6-7dc12e6bfe3f
+  metadata_modified: '2026-09-10'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-oceans-act-mpas
+  name: Oceans Act Marine Protected Areas
+  name_fr: Zones de protection marines de la Loi sur les océans
+  description: Boundaries of marine protected areas designated by DFO under the Oceans Act, for marine spatial planning and conservation analysis.
+  url: https://open.canada.ca/data/en/dataset/a1e18963-25dd-4219-a33f-1a38c4971250
+  type: dataset
+  publisher: Fisheries and Oceans Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - law
+    - economics_and_industry
+    - form_descriptors
+    - government_and_politics
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - FGDB/GDB
+    - PDF
+    - WMS
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a1e18963-25dd-4219-a33f-1a38c4971250
+  metadata_modified: '2026-03-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-oceans-act-areas-of-interest
+  name: Oceans Act Areas of Interest
+  name_fr: Sites d'intérêt de la Loi sur les océans
+  description: Areas of Interest selected as the first step toward designating new Oceans Act marine protected areas; tracks the MPA pipeline.
+  url: https://open.canada.ca/data/en/dataset/32bf34ea-d51f-46c9-9945-563989dfcc7b
+  type: dataset
+  publisher: Fisheries and Oceans Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+    - form_descriptors
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - ESRI REST
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 32bf34ea-d51f-46c9-9945-563989dfcc7b
+  metadata_modified: '2026-03-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-national-forestry-database
+  name: National Forestry Database
+  name_fr: Base de données nationale sur les forêts
+  description: 'Provincial/territorial forestry statistics: wood supply, forest fires, forest products, silviculture, revenues, insect defoliation and pest control.'
+  url: https://open.canada.ca/data/en/dataset/011ff922-fb26-4edc-9474-f10acf410dbc
+  docs_url: http://nfdp.ccfm.org/
+  type: dataset
+  publisher: Natural Resources Canada (Canadian Council of Forest Ministers)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - ZIP
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 011ff922-fb26-4edc-9474-f10acf410dbc
+  metadata_modified: '2020-12-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-path-fish-habitat-authorizations
+  name: Program Activity Tracking for Habitat (PATH) system
+  name_fr: Système Suivi des activités du programme de l'habitat (SAPH)
+  description: DFO authorization and project data from the PATH system, the data behind the online Fisheries Act Registry and Common Project Search.
+  url: https://open.canada.ca/data/en/dataset/a57d5eef-e482-4c05-bcd5-56a0f15b9f02
+  type: dataset
+  publisher: Fisheries and Oceans Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - law
+    - form_descriptors
+    - government_and_politics
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+    - ESRI REST
+    - CSV
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a57d5eef-e482-4c05-bcd5-56a0f15b9f02
+  metadata_modified: '2026-03-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-fisheries-act-registry
+  name: Fisheries Act Registry
+  name_fr: Registre de la Loi sur les pêches
+  description: 'Public records on fish and fish habitat protection: ministerial agreements and orders, Fisheries Act authorizations, permits and codes of practice.'
+  url: https://open.canada.ca/data/en/dataset/2c09d2fd-9a8e-4d8c-b5af-95747e36eaac
+  type: dataset
+  publisher: Fisheries and Oceans Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - law
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - TXT
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2c09d2fd-9a8e-4d8c-b5af-95747e36eaac
+  metadata_modified: '2026-05-08'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: iaac-ceaa-1992-screenings
+  name: Screening and Class-Screening Assessments under the Canadian Environmental Assessment Act, 1992
+  name_fr: Évaluations par examen préalable et examen préalable type en vertu de la Loi canadienne sur l'évaluation environnementale (1992)
+  description: Archive of projects assessed by screening and class-screening under CEAA 1992, formerly on the Canadian Impact Assessment Registry.
+  url: https://open.canada.ca/data/en/dataset/5f676365-2a0f-4195-b174-40b0b5156579
+  type: dataset
+  publisher: Impact Assessment Agency of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - law
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 5f676365-2a0f-4195-b174-40b0b5156579
+  metadata_modified: '2024-12-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cfia-hemlock-woolly-adelgid-surveillance
+  name: Hemlock Woolly Adelgid (Adelges tsugae) Surveillance Data 2010 to 2023
+  name_fr: Base de données des enquêtes phytosanitaires du puceron lanigère de la pruche (Adelges tsugae) 2010 à 2023
+  description: CFIA survey results for the invasive hemlock woolly adelgid, 2010-2023, for tracking spread of this forest pest in eastern Canada.
+  url: https://open.canada.ca/data/en/dataset/385a21ab-1f9d-4db7-bd11-20221efd20b4
+  type: dataset
+  publisher: Canadian Food Inspection Agency
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - agriculture
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - TXT
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 385a21ab-1f9d-4db7-bd11-20221efd20b4
+  metadata_modified: '2026-04-08'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-marine-wildlife-sightings
+  name: Marine Wildlife Sightings Report (Royal Canadian Navy)
+  name_fr: Rapport d'observation de la faune marine
+  description: Marine wildlife sightings recorded by Royal Canadian Navy ships at sea, 2005-2012; collection has ended.
+  url: https://open.canada.ca/data/en/dataset/aea339af-481f-4639-9792-c23852aa14fe
+  type: dataset
+  publisher: National Defence
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: aea339af-481f-4639-9792-c23852aa14fe
+  metadata_modified: '2024-11-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-aso-marine-mammal-records
+  name: Marine mammal records collected by the At-Sea Observer program (Arctic, Newfoundland and Labrador, Maritimes)
+  name_fr: Données sur les mammifères marins recueillies par le programme des observateurs en mer (Arctique, Terre-Neuve-et-Labrador, Maritimes)
+  description: 5,324 marine mammal sightings logged by fisheries at-sea observers, 1979-2024, across three DFO regions; for cetacean distribution studies.
+  url: https://open.canada.ca/data/en/dataset/faba93b8-b9d4-4181-94cd-44c33a0388e2
+  type: dataset
+  publisher: Fisheries and Oceans Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - ESRI REST
+    - PDF
+    - CSV
+    - FGDB/GDB
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: faba93b8-b9d4-4181-94cd-44c33a0388e2
+  metadata_modified: '2026-05-08'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-steller-sea-lion-haulouts
+  name: Steller Sea Lion Haulout Counts in British Columbia
+  name_fr: Dénombrements et emplacements des échoueries des otaries de Steller en Colombie-Britannique
+  description: Steller sea lion counts at BC rookeries and haul-outs from standardized breeding-season aerial surveys (1971-2021) plus ad-hoc surveys.
+  url: https://open.canada.ca/data/en/dataset/af0296fe-54f6-4c72-9e98-bdf55fafe33c
+  type: dataset
+  publisher: Fisheries and Oceans Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - FGDB/GDB
+    - CSV
+    - ESRI REST
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: af0296fe-54f6-4c72-9e98-bdf55fafe33c
+  metadata_modified: '2026-05-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pc-ecological-integrity-national-parks
+  name: Ecological Integrity of National Parks
+  name_fr: Intégrité écologique des parcs nationaux
+  description: Condition and trend of major ecosystems (forest, freshwater, wetland, etc.) in each national park from Parks Canada monitoring.
+  url: https://open.canada.ca/data/en/dataset/aa2fbc6c-17b6-4ccf-a20c-597ff5037a1b
+  type: dataset
+  publisher: Parks Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: aa2fbc6c-17b6-4ccf-a20c-597ff5037a1b
+  metadata_modified: '2024-12-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-boreal-caribou-disturbance
+  name: Anthropogenic disturbance footprint within boreal caribou ranges across Canada
+  name_fr: L'empreinte des perturbations anthropiques sur les aires de répartition du caribou boréal au Canada
+  description: Human disturbance mapped from 2008-2010 Landsat within boreal caribou ranges (2012 boundaries); basis for caribou critical habitat science.
+  url: https://open.canada.ca/data/en/dataset/890a5d8d-3dbb-4608-b6ce-3b6d4c3b7dce
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - SHP
+    - PDF
+    - XML
+    - TXT
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 890a5d8d-3dbb-4608-b6ce-3b6d4c3b7dce
+  metadata_modified: '2024-10-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-general-status-wild-species
+  name: General status of wild species
+  name_fr: Situation générale d'espèces sauvages
+  description: CESI indicator summarising Wild Species general status ranks by species group and by province/territory; national biodiversity status overview.
+  url: https://open.canada.ca/data/en/dataset/8a12abf2-5411-4c1e-b5be-76117f283083
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8a12abf2-5411-4c1e-b5be-76117f283083
+  metadata_modified: '2023-02-16'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-great-lakes-ais-surveillance
+  name: Great Lakes Aquatic Invasive Species Surveillance Database
+  name_fr: Base de données du programme sur les espèces aquatiques envahissantes des Grands Lacs
+  description: Fish community and habitat data from DFO early-detection surveillance for aquatic invasive species and invasive carp in the Canadian Great Lakes.
+  url: https://open.canada.ca/data/en/dataset/f7b80e27-0b46-42a9-b636-0d9956ed8db7
+  type: dataset
+  publisher: Fisheries and Oceans Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - ESRI REST
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f7b80e27-0b46-42a9-b636-0d9956ed8db7
+  metadata_modified: '2026-09-14'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-disposal-of-waste-by-source
+  name: Disposal of waste, by source (38-10-0032-01)
+  name_fr: Élimination de déchets, selon la source (38-10-0032-01)
+  description: Tonnes of residential and non-residential waste disposed in landfills and incinerators, Canada, provinces and territories, every two years.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810003201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P2Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/0db419b5-7686-49c7-847f-a7456960f8c8
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-waste-materials-diverted
+  name: Waste materials diverted, by type and by source (38-10-0179-01)
+  name_fr: Matières résiduelles récupérées, selon le type et selon la source (38-10-0179-01)
+  description: Tonnes of materials diverted from disposal (paper, organics, plastics, metals, etc.) by residential and non-residential source, by province.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810017901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: irregular
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/190a6a38-1fef-4bfa-8f60-e07a771ea558
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: iaac-impact-assessment-registry
+  name: Canadian Impact Assessment Registry
+  name_fr: Registre canadien d'évaluation d'impact
+  description: 'Federal registry of projects under impact assessment (IAA 2019 and CEAA 2012): notices, documents, decisions and public comment periods.'
+  url: https://iaac-aeic.gc.ca/050/evaluations
+  type: portal
+  publisher: Impact Assessment Agency of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - law
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  openness_note: Searchable public registry; no bulk download or open licence seen on the registry pages.
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-enforcement-notifications
+  name: ECCC environmental enforcement notifications
+  name_fr: Avis d'application de la loi en environnement (ECCC)
+  description: ECCC notices of convictions and enforcement outcomes under CEPA, Fisheries Act pollution provisions and wildlife laws.
+  url: https://www.canada.ca/en/environment-climate-change/services/environmental-enforcement/notifications.html
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - law
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  openness_note: HTML notices on Canada.ca; no machine-readable export found.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-national-forest-inventory
+  name: National Forest Inventory (NFI)
+  name_fr: Inventaire forestier national (IFN)
+  description: 'Canada''s plot-based National Forest Inventory: standard statistical reports (CSV/PDF) on forest area, volume, biomass and land cover; raw plot data on request.'
+  url: https://nfi.nfis.org/en/
+  docs_url: https://nfi.nfis.org/en/standardreports
+  type: portal
+  publisher: Natural Resources Canada (Canadian Forest Service) and provinces/territories
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: terms-of-use
+  openness_note: Standard reports are free CSV/PDF downloads; no licence text found on the pages checked. Raw/plot data need an NFI Data Request Form and are subject to NFI approval.
+  formats:
+    - CSV
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: kba-canada
+  name: Key Biodiversity Areas of Canada
+  name_fr: Zones clés pour la biodiversité du Canada
+  description: Map, site search and downloads of Canada's Key Biodiversity Areas with trigger species and ecosystems, from the KBA Canada Coalition.
+  url: https://kbacanada.org/
+  docs_url: https://kbacanada.org/how-to-access-and-download-data/
+  type: portal
+  publisher: KBA Canada Coalition (Wildlife Conservation Society Canada, NatureServe Canada and partners)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: terms-of-use
+  openness_note: Map viewer has a Download Data button for spatial and attribute data; licence not found on pages checked. Non-government coalition.
+  formats:
+    - SHP
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cwhc-hpai-wildlife-dashboard
+  name: High Pathogenicity Avian Influenza - Wildlife Dashboard
+  name_fr: Tableau de bord sur l'influenza aviaire hautement pathogène chez les animaux de la faune
+  description: Confirmed HPAI infections detected in wild animals in Canada, with map, biweekly reports and outbreak information from the CWHC.
+  url: https://www.cwhc-rcsf.ca/avian_influenza.php
+  type: dataset
+  publisher: Canadian Wildlife Health Cooperative
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Public dashboard and reports; no open licence or bulk download found.
+  formats:
+    - HTML
+    - PDF
+  frequency: P2W
   auth: none
   verified:
     date: '2026-12-02'

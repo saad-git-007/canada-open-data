@@ -1217,3 +1217,446 @@
     status: ok
     code: 200
     via: http
+- id: ab-deaths-cause-gender-age
+  name: Deaths, cause by gender and age (Alberta)
+  description: Alberta deaths by underlying cause, gender and age group from vital statistics, as CSV/XLSX.
+  url: https://open.alberta.ca/opendata/4481915f-aab6-4726-9a4f-9f2c1c457e7c
+  type: dataset
+  publisher: Service Alberta (Vital Statistics)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - health_and_safety
+  licence: ab-ogla
+  formats:
+    - XLSX
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 4481915f-aab6-4726-9a4f-9f2c1c457e7c
+  metadata_modified: '2026-11-19'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://open.alberta.ca/opendata/deaths-cause-by-gender-and-age
+- id: ab-childhood-immunization-coverage
+  name: Childhood Immunization Coverage Rates, 2023 (Alberta)
+  description: Childhood immunization coverage by age two for Alberta local geographic areas, from the Primary Health Care Community Profiles.
+  url: https://open.alberta.ca/opendata/32f9f78d-c21a-46d9-b3df-1735ab4b3bc2
+  type: dataset
+  publisher: Alberta Health
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - health_and_safety
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P2Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 32f9f78d-c21a-46d9-b3df-1735ab4b3bc2
+  metadata_modified: '2026-06-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://open.alberta.ca/opendata/childhood-immunization-coverage-rates-2023
+- id: ab-cyanobacterial-blooms
+  name: Cyanobacterial blooms in Alberta recreational waters
+  description: Blue-green algae (cyanobacteria) bloom indicators from monitored Alberta recreational waters, where some blooms may pose health risks.
+  url: https://open.alberta.ca/opendata/76a54113-1381-4824-b39c-2b32d2dfc652
+  type: dataset
+  publisher: Alberta Health
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 76a54113-1381-4824-b39c-2b32d2dfc652
+  metadata_modified: '2026-11-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://open.alberta.ca/opendata/cyanobacterial-blooms-in-alberta-recreational-waters
+- id: ab-domestic-well-water-quality
+  name: Domestic Well Water Quality in Alberta - Routine Chemistry
+  description: Routine chemistry results from private domestic well water samples submitted for testing in Alberta, for drinking water health risk analysis.
+  url: https://open.alberta.ca/opendata/44dc425c-535f-4dbc-98f7-09fc772a6e95
+  type: dataset
+  publisher: Alberta Health
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 44dc425c-535f-4dbc-98f7-09fc772a6e95
+  metadata_modified: '2026-10-08'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://open.alberta.ca/opendata/domestic-well-water-quality-in-alberta-routine-chemistry
+- id: ab-continuing-care-compliance
+  name: Continuing Care Accommodation Standards compliance reporting (Alberta)
+  description: Compliance results of Alberta continuing care facilities against accommodation standards, by facility, published quarterly.
+  url: https://open.alberta.ca/opendata/2003f13d-33ad-4d3f-865d-0d9488ace84d
+  type: dataset
+  publisher: Alberta Assisted Living and Social Services
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - health_and_safety
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 2003f13d-33ad-4d3f-865d-0d9488ace84d
+  metadata_modified: '2026-10-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://open.alberta.ca/opendata/continuing-care-accommodation-standards-compliance-reporting
+- id: ab-respiratory-virus-dashboard
+  name: Alberta respiratory virus dashboard
+  description: Interactive aggregate data on influenza, COVID-19 and RSV cases, hospitalizations and outbreaks in Alberta.
+  url: https://www.alberta.ca/stats/dashboard/respiratory-virus-dashboard.htm
+  type: dataset
+  publisher: Alberta Health
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  formats:
+    - HTML
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-substance-use-surveillance
+  name: Alberta substance use surveillance data
+  description: Alberta reporting on opioid and fentanyl prescribing, drug poisoning ED visits, overdoses and deaths, for monitoring the toxic drug crisis.
+  url: https://www.alberta.ca/substance-use-surveillance-data
+  type: dataset
+  publisher: Alberta Health
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  formats:
+    - HTML
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-highway-traffic-volumes-links
+  name: Traffic volumes on links in the Alberta highway network
+  description: Annual average daily traffic, vehicle classification, vehicle-km and ESALs on Alberta highway links.
+  url: https://open.alberta.ca/opendata/traffic-volumes-on-links-in-the-highway-network
+  type: dataset
+  publisher: Alberta Transportation and Economic Corridors
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - transport
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: traffic-volumes-on-links-in-the-highway-network
+  metadata_modified: '2026-11-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-highway-traffic-volumes-points
+  name: Traffic volumes at points on the Alberta highway
+  description: Traffic volumes at count points on Alberta provincial highways, used for construction, maintenance and design planning.
+  url: https://open.alberta.ca/opendata/traffic-volumes-at-points-on-the-highway
+  type: dataset
+  publisher: Alberta Transportation and Economic Corridors
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - transport
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: traffic-volumes-at-points-on-the-highway
+  metadata_modified: '2026-11-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-vehicle-registrations-by-municipality
+  name: Motorized vehicle registrations by municipality, Alberta
+  description: Number of motorized vehicles registered through Alberta registry agents, by municipality, year and vehicle type.
+  url: https://open.alberta.ca/opendata/motorized-vehicle-registrations-by-municipality
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - transport
+  licence: ab-ogla
+  formats:
+    - CSV
+    - XLSX
+    - JSON
+    - XML
+    - URI
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: motorized-vehicle-registrations-by-municipality
+  metadata_modified: '2023-06-08'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-operator-licences
+  name: Operator's licences by age, gender and class, Alberta
+  description: Number of driver's (operator's) licences held in Alberta by driver age, gender and licence class.
+  url: https://open.alberta.ca/opendata/operators-licences-by-age-gender-and-operating-class
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - transport
+  licence: ab-ogla
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: operators-licences-by-age-gender-and-operating-class
+  metadata_modified: '2026-04-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-highway-surface-condition
+  name: Physical condition of provincial highway surfaces, Alberta
+  description: Alberta Official Statistic on provincial highway pavement condition measured by the International Roughness Index (IRI).
+  url: https://open.alberta.ca/opendata/physical-condition-of-provincial-highway-surfaces-alberta
+  type: dataset
+  publisher: Alberta Transportation and Economic Corridors
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - transport
+  licence: ab-ogla
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: physical-condition-of-provincial-highway-surfaces-alberta
+  metadata_modified: '2026-06-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-flood-hazard-mapping
+  name: Alberta Flood Hazard Identification Program Mapping
+  description: Provincial flood hazard maps (floodway, flood fringe, inundation) from Alberta flood studies, via an ArcGIS map service and the Flood Awareness Map application.
+  url: https://open.alberta.ca/opendata/gda-2ae32b0d-c6f9-4e1b-81ab-6fdecc728e28
+  docs_url: https://floods.alberta.ca/
+  type: api
+  publisher: Alberta Environment and Protected Areas
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: ab-ogla
+  formats:
+    - XML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: gda-2ae32b0d-c6f9-4e1b-81ab-6fdecc728e28
+  metadata_modified: '2026-10-14'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-water-quality-data-portal
+  name: Alberta Water Quality Data Portal
+  description: Map-based portal for searching, viewing and downloading surface water quality data from Alberta government and partner monitoring stations.
+  url: https://environment.extranet.gov.ab.ca/apps/WaterQuality/dataportal/
+  docs_url: https://www.alberta.ca/surface-water-quality-data
+  type: portal
+  publisher: Alberta Environment and Protected Areas
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: Licence not stated on the portal landing page; check portal terms before reuse.
+  formats:
+    - CSV
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-parks-protected-areas
+  name: Parks and Protected Areas of Alberta
+  description: Boundaries of provincial parks and protected areas administered by Alberta, plus national parks, as web services and KML.
+  url: https://open.canada.ca/data/en/dataset/936b1a57-c7de-4f42-b032-5d97bc541fe6
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+    - society_and_culture
+  licence: ab-ogla
+  formats:
+    - ESRI REST
+    - KML
+    - WMS
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 936b1a57-c7de-4f42-b032-5d97bc541fe6
+  metadata_modified: '2026-08-19'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-acims-element-occurrences
+  name: Alberta Conservation Information Management System (ACIMS) data
+  description: 'Alberta''s conservation data centre: element occurrences of tracked species and ecological communities, as a search map and daily-updated feature services.'
+  url: https://www.alberta.ca/access-acims-data
+  docs_url: https://www.alberta.ca/alberta-conservation-information-management-system
+  type: api
+  publisher: Government of Alberta (Forestry and Parks)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: Feature services for sensitive and non-sensitive EOs; users agree to terms in the service metadata (licence not stated on page). Vertebrate observations are in FWMIS.
+  formats:
+    - ESRI REST
+    - HTML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-environmental-records-viewer
+  name: Alberta Environmental Records Viewer (ERV)
+  description: 'Map viewer of Alberta environmental records: EPEA and Water Act authorizations, reclamation certificates and contaminated sites (replaces ESAR).'
+  url: https://geospatial.alberta.ca/erv/
+  type: portal
+  publisher: Government of Alberta (Environment and Protected Areas)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+    - law
+  licence: terms-of-use
+  openness_note: Web viewer; no open licence or bulk download confirmed.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

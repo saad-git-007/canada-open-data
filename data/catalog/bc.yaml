@@ -483,8 +483,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: error
+    code: null
     via: http
 - id: bc-geographic-names-api
   name: BC Geographic Names Web Service
@@ -672,7 +672,7 @@
     platform: ckan
     endpoint: https://catalogue.data.gov.bc.ca/api/3/action
     id: groundwater-wells
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -1598,9 +1598,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
+    status: timeout
     code: null
-    via: browser
+    via: http
 - id: bc-alc-alr-polygons
   name: ALC Agricultural Land Reserve polygons
   description: Boundaries of BC's Agricultural Land Reserve, land reserved for agriculture based on soil and climate; updated quarterly, via WMS/KML and download.
@@ -1624,7 +1624,7 @@
     platform: ckan
     endpoint: https://catalogue.data.gov.bc.ca/api/3/action
     id: 92e17599-ac8a-47c8-877c-107768cb373c
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -1764,6 +1764,897 @@
     endpoint: https://catalogue.data.gov.bc.ca/api/3/action
     id: 0f07e372-5f8b-4594-a576-8dedfa4a0e3f
   metadata_modified: '2024-05-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-surgical-wait-times
+  name: BC Surgical Wait Times
+  description: Wait times for scheduled elective surgery in BC since fiscal 2009/10, in annual, quarterly and interim quarterly files.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-surgical-wait-times
+  type: dataset
+  publisher: BC Ministry of Health (Health Sector Information Analysis and Reporting)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - health_and_safety
+  licence: bc-oglbc
+  formats:
+    - XLSX
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 7c1bf2a8-96bb-4ad5-888d-a90672eb306e
+  metadata_modified: '2026-08-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-mental-health-substance-use-services
+  name: Mental Health and Substance Use Health Services (BC)
+  description: Locations and details of mental health and substance use services in BC from the HealthLinkBC directory, as CSV, GeoJSON, KML and WMS.
+  url: https://catalogue.data.gov.bc.ca/dataset/mental-health-and-substance-use-health-services
+  type: dataset
+  publisher: HealthLinkBC
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - health_and_safety
+  licence: bc-oglbc
+  formats:
+    - XLSX
+    - PDF
+    - CSV
+    - GEOJSON
+    - KML
+    - MULTIPLE
+    - WMS
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 2e469ff2-dadb-45ea-af9d-f5683a4b9465
+  metadata_modified: '2026-04-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-immunization-services
+  name: Immunization Services in BC
+  description: Locations of immunization clinics and services in BC from the HealthLinkBC directory, as CSV, KML and WMS.
+  url: https://catalogue.data.gov.bc.ca/dataset/immunization-services-in-bc
+  type: dataset
+  publisher: HealthLinkBC
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - health_and_safety
+  licence: bc-oglbc
+  formats:
+    - TXT
+    - CSV
+    - PDF
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: f49ebe46-6faf-4b5d-a21e-c19db5ec69d7
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-health-authority-boundaries
+  name: BC Health Authority Boundaries
+  description: Boundaries of BC's five regional health authorities; related datasets give Health Service Delivery Areas, Local Health Areas and Community Health Service Areas.
+  url: https://catalogue.data.gov.bc.ca/dataset/health-authority-boundaries
+  type: dataset
+  publisher: BC Ministry of Health (Performance, Partnerships and Methodologies)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - health_and_safety
+    - government_and_politics
+  licence: bc-oglbc
+  formats:
+    - WMS
+    - KML
+    - MULTIPLE
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 7bc6018f-bb4f-4e5d-845e-c529e3d1ac3b
+  metadata_modified: '2026-11-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-cannabis-use-survey
+  name: 2025 BC Cannabis Use Survey data tables
+  description: Data tables from the 2025 BC Cannabis Use Survey on cannabis consumption, sources and perceptions among British Columbians.
+  url: https://catalogue.data.gov.bc.ca/dataset/2025-bc-cannabis-use-survey-data-tables
+  type: dataset
+  publisher: BC Liquor and Cannabis Regulation Branch
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Licensed 'Access Only' in the BC Data Catalogue, not the Open Government Licence - BC.
+  formats:
+    - XLSX
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 7c70f72d-5c26-40c4-94e2-43a57dd2155e
+  metadata_modified: '2026-02-19'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-coroners-statistical-reports
+  name: BC Coroners Service statistical reports on deaths
+  description: Statistical reports on unregulated drug deaths, suicide, drowning, motor vehicle and recreational deaths in BC, updated as reports are released.
+  url: https://www2.gov.bc.ca/gov/content/life-events/death/coroners-service/statistical-reports
+  type: dataset
+  publisher: BC Coroners Service
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  formats:
+    - PDF
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-drivebc-highwaycams
+  name: DriveBC HighwayCams
+  description: Locations, image URLs and attributes of BC Ministry of Transportation highway webcams (camera page, image, thumbnail, replay).
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-highwaycams
+  type: dataset
+  publisher: BC Ministry of Transportation and Transit
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-highwaycams
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-mot-road-features-inventory
+  name: BC MoT Road Features Inventory (RFI)
+  description: Spatial layer of all highways the BC Ministry of Transportation maintains, with segment attributes, via WMS/WFS and downloads.
+  url: https://catalogue.data.gov.bc.ca/dataset/ministry-of-transportation-mot-road-features-inventory-rfi
+  type: dataset
+  publisher: BC Ministry of Transportation and Transit
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: ministry-of-transportation-mot-road-features-inventory-rfi
+  metadata_modified: '2026-11-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-traffic-data-program
+  name: BC Traffic Data Program
+  description: BC Ministry of Transportation traffic counts across the provincial highway network, browsable and downloadable via the Traffic Data Map.
+  url: https://www.th.gov.bc.ca/trafficData/
+  type: dataset
+  publisher: BC Ministry of Transportation and Transit
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+  licence: terms-of-use
+  licence_url: https://www2.gov.bc.ca/gov/content?id=1AAACC9C65754E4D89A118B875E0FBDA
+  openness_note: Listed in the BC Data Catalogue under the 'Access Only' licence, not OGL-BC.
+  formats:
+    - HTML
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-coastal-ferry-routes
+  name: BC coastal ferry routes
+  description: Locations of coastal ferry routes in BC, including BC Ferries, barges and water taxis (excludes inland freshwater ferries).
+  url: https://catalogue.data.gov.bc.ca/dataset/coastal-ferry-routes
+  type: dataset
+  publisher: GeoBC
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: coastal-ferry-routes
+  metadata_modified: '2026-01-16'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-airports
+  name: BC Airports
+  description: Locations where aircraft may take off and land in BC (airports, aerodromes, heliports, water aerodromes) with attributes.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-airports
+  type: dataset
+  publisher: GeoBC
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - XLSX
+    - WMS
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-airports
+  metadata_modified: '2025-08-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-ports-and-terminals
+  name: BC Ports and Terminals
+  description: Locations of marine ports, terminals, shipyards and harbours on the BC coast, cross-referenced with government and industry data.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-ports-and-terminals
+  type: dataset
+  publisher: GeoBC
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-ports-and-terminals
+  metadata_modified: '2025-03-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-air-quality-verified-hourly
+  name: BC Air Quality and Climate Monitoring - Verified Hourly Data (1980-)
+  description: Quality-assured hourly air pollutant (1980-2025) and meteorological (1980-2024) readings from BC monitoring stations, plus statistical summaries.
+  url: https://catalogue.data.gov.bc.ca/dataset/air-quality-and-climate-monitoring-verified-hourly-air-quality-and-meteorological-data
+  type: bulk
+  publisher: BC Ministry of Environment and Parks
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: air-quality-and-climate-monitoring-verified-hourly-air-quality-and-meteorological-data
+  metadata_modified: '2026-10-31'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-manual-snow-survey
+  name: BC Manual Snow Survey Data (current season and archive)
+  description: Manual snow course measurements of snow depth and water equivalent across BC, current season and historical archive, for runoff and flood forecasting.
+  url: https://catalogue.data.gov.bc.ca/dataset/current-season-manual-snow-survey-data
+  docs_url: https://catalogue.data.gov.bc.ca/dataset/archive-manual-snow-survey-data
+  type: bulk
+  publisher: BC Ministry of Environment and Parks (River Forecast Centre)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: current-season-manual-snow-survey-data
+  metadata_modified: '2022-04-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-mapped-floodplains
+  name: Mapped Floodplains in BC (Historical)
+  description: Historical 200-year floodplain and alluvial fan boundaries digitized from BC floodplain mapsheets, via WMS, KML and BC Geographic Warehouse download.
+  url: https://catalogue.data.gov.bc.ca/dataset/mapped-floodplains-in-bc-historical
+  type: dataset
+  publisher: BC Ministry of Environment and Parks
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: mapped-floodplains-in-bc-historical
+  metadata_modified: '2023-06-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-wildfire-danger-rating
+  name: BC Wildfire Danger Rating
+  description: Daily fire danger rating polygons for BC from the BC Wildfire Service, via WMS, KML and ArcGIS Online, for fire restrictions and public awareness.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-wildfire-danger-rating
+  type: api
+  publisher: BC Wildfire Service
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: BC catalogue licence is "Access Only" (not OGL-BC); BCGW export not enabled.
+  formats:
+    - ARCGIS_REST
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-wildfire-danger-rating
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-wildfire-weather-stations
+  name: BC Wildfire Service Active Weather Stations and Data
+  description: Locations of BC Wildfire Service hourly automated weather stations plus daily CSVs in the BCWS Weather Datamart, used for fire danger rating and climate monitoring.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-wildfire-active-weather-stations
+  docs_url: https://www.for.gov.bc.ca/ftp/HPR/external/!publish/BCWS_DATA_MART/
+  type: bulk
+  publisher: BC Wildfire Service
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: BC catalogue licence is "Access Only" (not OGL-BC).
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+    - ORACLE_SDE
+    - CSV
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-wildfire-active-weather-stations
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-ghg-provincial-inventory
+  name: British Columbia Greenhouse Gas Emissions (provincial inventory)
+  description: BC provincial GHG inventory from 1990 by IPCC sector, Canadian economic sector and gas, as CSV.
+  url: https://catalogue.data.gov.bc.ca/dataset/british-columbia-greenhouse-gas-emissions
+  type: dataset
+  publisher: BC Climate Action Secretariat
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - TXT
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: british-columbia-greenhouse-gas-emissions
+  metadata_modified: '2024-09-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-hakai-erddap
+  name: Hakai Institute ERDDAP
+  description: Hakai Institute ERDDAP serving BC coastal oceanographic data (CTD profiles, water properties, sensor networks) for download in CSV, NetCDF and JSON.
+  url: https://catalogue.hakai.org/erddap/index.html
+  type: api
+  publisher: Hakai Institute
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: cc-by-4.0
+  openness_note: Licence is per dataset; 9 of 10 sampled datasets declare CC BY 4.0, one carries the default ERDDAP free-use disclaimer.
+  formats:
+    - CSV
+    - NetCDF
+    - JSON
+    - ERDDAP
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-cdc-sar-occurrences
+  name: Species and Ecosystems at Risk - Publicly Available Occurrences - CDC
+  description: BC Conservation Data Centre spatial view of publicly available known locations of species and ecological communities at risk, incl. extirpated/historical layer.
+  url: https://catalogue.data.gov.bc.ca/dataset/species-and-ecosystems-at-risk-publicly-available-occurrences-cdc
+  type: dataset
+  publisher: BC Conservation Data Centre (Ministry of Water, Land and Resource Stewardship)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  openness_note: Occurrences of persecution-sensitive species are withheld or masked in separate restricted datasets.
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+    - ARCGIS_REST
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 0e035e55-f257-458f-9a96-80c01c69d389
+  metadata_modified: '2026-11-11'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-parks-protected-areas
+  name: BC Parks, Ecological Reserves, and Protected Areas
+  description: Boundaries of BC provincial parks, ecological reserves and protected areas (source Tantalis).
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-parks-ecological-reserves-and-protected-areas
+  type: dataset
+  publisher: BC Parks
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - WMS
+    - KML
+    - MULTIPLE
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 1130248f-f1a3-4956-8b2e-38d29d3e4af7
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-wildlife-habitat-areas
+  name: Wildlife Habitat Areas - Approved
+  description: Approved legal boundaries of wildlife habitat areas and specified areas for species at risk and regionally important wildlife in BC.
+  url: https://catalogue.data.gov.bc.ca/dataset/wildlife-habitat-areas-approved
+  type: dataset
+  publisher: Government of British Columbia (Terrestrial Species Recovery)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - law
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: b19ff409-ef71-4476-924e-b3bcf26a0127
+  metadata_modified: '2026-02-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-ungulate-winter-range
+  name: Ungulate Winter Range - Approved
+  description: Approved legal boundaries of ungulate winter ranges and specified areas for ungulate species in BC.
+  url: https://catalogue.data.gov.bc.ca/dataset/ungulate-winter-range-approved
+  type: dataset
+  publisher: Government of British Columbia (Wildlife)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - law
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 712bd887-7763-4ed3-be46-cdaca5640cc1
+  metadata_modified: '2026-09-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-results-openings
+  name: RESULTS - Openings
+  description: 'RESULTS openings: areas harvested with silviculture obligations or disturbed, on BC Crown land, with disturbance dates, status and prior species.'
+  url: https://catalogue.data.gov.bc.ca/dataset/results-openings-svw
+  type: dataset
+  publisher: Government of British Columbia (Forest Science, Planning and Practices Branch)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 53a17fec-e9ad-4ac0-95e6-f5106a97e677
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-pest-infestation-polygons
+  name: Pest Infestation Polygons (Aerial Overview Survey)
+  description: Forest disturbance polygons from BC's annual aerial overview survey, labelled by survey year, damage agent, severity class and host.
+  url: https://catalogue.data.gov.bc.ca/dataset/pest-infestation-polygons
+  type: dataset
+  publisher: Government of British Columbia (Forest Science, Planning and Practices Branch)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - ZIP
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 450b67bb-02d5-4526-8bc0-ac7924125a1e
+  metadata_modified: '2026-06-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-known-fish-observations
+  name: Known BC Fish Observations and BC Fish Distributions
+  description: Regularly updated compilation of fish observations across BC from provincial databases including FISS; the main source on fish presence.
+  url: https://catalogue.data.gov.bc.ca/dataset/known-bc-fish-observations-and-bc-fish-distributions
+  type: dataset
+  publisher: Government of British Columbia (Knowledge Management)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: aca81811-4b08-4382-9af7-204e0b9d2448
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-msw-disposal-rates
+  name: BC Municipal Solid Waste Disposal Rates
+  description: Per-capita municipal solid waste disposed (kg/person) by BC regional district, 1990-2024.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-municipal-solid-waste-disposal-rates
+  type: dataset
+  publisher: Government of British Columbia (Environmental Monitoring and Analysis Branch)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: d21ed158-0ac7-4afd-a03b-ce22df0096bc
+  metadata_modified: '2026-09-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-conservation-lands
+  name: Conservation Lands
+  description: Lands secured for fish, wildlife and habitat conservation in BC, including Wildlife Management Areas designated by Order in Council.
+  url: https://catalogue.data.gov.bc.ca/dataset/conservation-lands
+  type: dataset
+  publisher: Government of British Columbia (Wildlife)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 68327529-c0d5-4fcb-b84e-f8d98a7f8612
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-old-growth-management-areas
+  name: Old Growth Management Areas - Legal - Current
+  description: 'Current legal Old Growth Management Areas: spatially defined old-growth forest set aside through landscape or operational planning in BC.'
+  url: https://catalogue.data.gov.bc.ca/dataset/old-growth-management-areas-legal-current
+  type: dataset
+  publisher: Government of British Columbia
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - law
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 1b30f3bd-0ad0-4128-916b-66c6dd91dea4
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-species-ecosystems-explorer
+  name: BC Species and Ecosystems Explorer
+  description: BC CDC tool for information on species and ecological communities, with lists by area, conservation status and legal designation.
+  url: https://a100.gov.bc.ca/pub/eswp/
+  type: dataset
+  publisher: BC Conservation Data Centre
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: BC catalogue record bc-species-and-ecosystems-explorer carries the Access Only licence; prior-year status ranks are an open CSV compilation (d3651b8c).
+  formats:
+    - HTML
+    - CSV
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://catalogue.data.gov.bc.ca/dataset/bc-species-and-ecosystems-explorer
+  verified:
+    date: '2026-12-02'
+    status: error
+    code: null
+    via: http
+- id: bc-site-registry
+  name: BC Site Registry (contaminated sites)
+  description: Provincial registry of contaminated-site investigations, remediation and certificates under the Environmental Management Act; site locations on iMap.
+  url: https://www2.gov.bc.ca/gov/content/environment/air-land-water/site-remediation/site-information
+  type: dataset
+  publisher: Government of British Columbia (Site Remediation)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - law
+  licence: terms-of-use
+  openness_note: Site locations (Environmental Remediation Sites layer) are free but Access Only licence; Site Details reports are requested through BC Registries and Online Services, with fees except for First Nations governments.
+  formats:
+    - HTML
+    - WMS
+    - KML
+  frequency: continual
+  auth: account
+  also_listed_at:
+    - https://catalogue.data.gov.bc.ca/dataset/environmental-remediation-sites
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-nrced
+  name: Natural Resource Compliance and Enforcement Database (NRCED)
+  description: 'Free search of BC environmental and natural resource enforcement actions: orders, administrative sanctions, tickets and court convictions.'
+  url: https://nrced.gov.bc.ca/
+  type: portal
+  publisher: Government of British Columbia
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - law
+  licence: terms-of-use
+  openness_note: BC catalogue record nrced carries the Access Only licence; web search application, no bulk API found.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  also_listed_at:
+    - https://catalogue.data.gov.bc.ca/dataset/nrced
   verified:
     date: '2026-12-02'
     status: ok
