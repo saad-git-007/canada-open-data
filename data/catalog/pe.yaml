@@ -76,7 +76,7 @@
 - id: pe-elections-results
   name: Elections PEI results
   description: Official PEI provincial election and by-election results by district and poll, with district maps; for electoral analysis.
-  url: https://www.electionspei.ca/results
+  url: https://www.electionspei.ca/
   type: dataset
   publisher: Elections Prince Edward Island
   jurisdiction:
@@ -91,9 +91,3 @@
     - PDF
   frequency: irregular
   auth: none
-  verified:
-    date: '2026-12-02'
-    status: broken
-    code: 200
-    via: browser
-    note: page renders as not found

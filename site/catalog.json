@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-01",
  "links_checked": "2026-12-02",
  "count": 715,
  "subjects": {
@@ -11642,10 +11642,10 @@
   },
   {
    "id": "tsb-occurrence-data",
-   "name": "TSB Occurrence Data (Air, Marine, Rail, Pipeline)",
-   "description": "Record-level transportation occurrence data (accidents and incidents) investigated or reported to the TSB since 1979–1995; for safety analysis by mode.",
-   "url": "https://www.tsb.gc.ca/eng/stats/index.html",
-   "docs_url": "https://open.canada.ca/data/en/dataset/a376864b-18f2-49d8-9b98-1b7268ffb3c0",
+   "name": "TSB air occurrence data (1995 to present)",
+   "name_fr": "Données sur les événements aériens de Janvier 1995 au présent",
+   "description": "Record-level aviation accidents and incidents reported to the TSB since January 1995, updated monthly; marine, rail and pipeline data are separate TSB records.",
+   "url": "https://open.canada.ca/data/en/dataset/a376864b-18f2-49d8-9b98-1b7268ffb3c0",
    "type": "bulk",
    "publisher": "Transportation Safety Board of Canada",
    "jurisdiction": {
@@ -11662,13 +11662,7 @@
    ],
    "frequency": "P1M",
    "auth": "none",
-   "verified": {
-    "date": "2026-12-02",
-    "status": "broken",
-    "code": 403,
-    "via": "browser",
-    "note": "page renders as not found"
-   },
+   "metadata_modified": "2026-03-06",
    "primary_subject": "transport",
    "open_licence": true,
    "licence_name": "Open Government Licence – Canada",
@@ -14881,7 +14875,7 @@
    "id": "pe-elections-results",
    "name": "Elections PEI results",
    "description": "Official PEI provincial election and by-election results by district and poll, with district maps; for electoral analysis.",
-   "url": "https://www.electionspei.ca/results",
+   "url": "https://www.electionspei.ca/",
    "type": "dataset",
    "publisher": "Elections Prince Edward Island",
    "jurisdiction": {
@@ -14899,13 +14893,6 @@
    ],
    "frequency": "irregular",
    "auth": "none",
-   "verified": {
-    "date": "2026-12-02",
-    "status": "broken",
-    "code": 200,
-    "via": "browser",
-    "note": "page renders as not found"
-   },
    "primary_subject": "government_and_politics",
    "open_licence": false,
    "licence_name": "Publisher terms of use (public access; not an open licence)",
@@ -24701,7 +24688,6 @@
     "government_and_politics"
    ],
    "licence": "municipal-ogl",
-   "licence_url": "https://squamish.ca/discover-squamish/maps-and-data/open-data/",
    "formats": [
     "CSV",
     "SHP",
@@ -24711,16 +24697,10 @@
    ],
    "frequency": "continual",
    "auth": "none",
-   "verified": {
-    "date": "2026-12-02",
-    "status": "ok",
-    "code": 200,
-    "via": "http"
-   },
    "primary_subject": "nature_and_environment",
    "open_licence": true,
    "licence_name": "Municipal Open Government Licence (city-specific; see licence_url on the entry)",
-   "licence_link": "https://squamish.ca/discover-squamish/maps-and-data/open-data/",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
    "frequency_label": "Continual"
   },
   {

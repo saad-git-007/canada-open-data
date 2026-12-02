@@ -726,7 +726,6 @@
     - nature_and_environment
     - government_and_politics
   licence: municipal-ogl
-  licence_url: https://squamish.ca/discover-squamish/maps-and-data/open-data/
   formats:
     - CSV
     - SHP
@@ -738,11 +737,6 @@
   harvest:
     platform: arcgis-hub
     endpoint: https://data.squamish.ca
-  verified:
-    date: '2026-12-02'
-    status: ok
-    code: 200
-    via: http
 - id: north-vancouver-district-geoweb
   name: District of North Vancouver GEOweb open data
   description: District of North Vancouver GIS open data downloads (parcels, zoning, utilities, contours, orthophotos) via the GEOweb site.

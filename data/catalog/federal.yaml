@@ -5357,10 +5357,10 @@
     code: 200
     via: http
 - id: tsb-occurrence-data
-  name: TSB Occurrence Data (Air, Marine, Rail, Pipeline)
-  description: Record-level transportation occurrence data (accidents and incidents) investigated or reported to the TSB since 1979–1995; for safety analysis by mode.
-  url: https://www.tsb.gc.ca/eng/stats/index.html
-  docs_url: https://open.canada.ca/data/en/dataset/a376864b-18f2-49d8-9b98-1b7268ffb3c0
+  name: TSB air occurrence data (1995 to present)
+  name_fr: Données sur les événements aériens de Janvier 1995 au présent
+  description: Record-level aviation accidents and incidents reported to the TSB since January 1995, updated monthly; marine, rail and pipeline data are separate TSB records.
+  url: https://open.canada.ca/data/en/dataset/a376864b-18f2-49d8-9b98-1b7268ffb3c0
   type: bulk
   publisher: Transportation Safety Board of Canada
   jurisdiction:
@@ -5374,12 +5374,11 @@
     - CSV
   frequency: P1M
   auth: none
-  verified:
-    date: '2026-12-02'
-    status: broken
-    code: 403
-    via: browser
-    note: page renders as not found
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a376864b-18f2-49d8-9b98-1b7268ffb3c0
+  metadata_modified: '2026-03-06'
 - id: ogp-cer-pipeline-incidents
   name: CER Pipeline Incident Data
   description: Incidents reported on CER-regulated pipelines and facilities since 2008 (fires, releases, injuries) with location and cause; for pipeline safety analysis.

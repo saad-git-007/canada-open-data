@@ -268,7 +268,7 @@ Generated from `data/catalog/`. National sources apply everywhere and are listed
 
 | Name | What it is | Type | Licence | Formats · updates | Link |
 |---|---|---|---|---|---|
-| **[District of Squamish Open Data](https://data.squamish.ca/)** | District of Squamish ArcGIS Hub portal with parcels, zoning, trails, hazards and utility layers. | Portal | [City OGL](https://squamish.ca/discover-squamish/maps-and-data/open-data/) | CSV, SHP, GeoJSON, KML · Continual | ✓ |
+| **[District of Squamish Open Data](https://data.squamish.ca/)** | District of Squamish ArcGIS Hub portal with parcels, zoning, trails, hazards and utility layers. | Portal | [City OGL](https://open.canada.ca/en/open-government-licence-canada) | CSV, SHP, GeoJSON, KML · Continual | – |
 
 #### Surrey
 
@@ -785,7 +785,7 @@ Generated from `data/catalog/`. National sources apply everywhere and are listed
 |---|---|---|---|---|---|
 | **[PEI Statistics Bureau](https://www.princeedwardisland.ca/en/topic/statistics)** | Population, economic and annual statistical review tables for Prince Edward Island. | Portal | [OGL-PE](https://www.princeedwardisland.ca/en/information/finance/open-government-licence-prince-edward-island) | XLSX, PDF · Monthly | ⊘ (browser) |
 | **[Prince Edward Island Open Data](https://data.princeedwardisland.ca/)** | PEI government open data catalogue covering health, environment, transport and finance. | Portal | [OGL-PE](https://www.princeedwardisland.ca/en/information/finance/open-government-licence-prince-edward-island) | CSV, JSON, SHP · Continual | ✓ |
-| **[Elections PEI results](https://www.electionspei.ca/results)** | Official PEI provincial election and by-election results by district and poll, with district maps; for electoral analysis. | Dataset | [Terms of use ⚠](https://open.canada.ca/en/open-government-licence-canada) | HTML, PDF · Irregular | ✗ (browser) |
+| **[Elections PEI results](https://www.electionspei.ca/)** | Official PEI provincial election and by-election results by district and poll, with district maps; for electoral analysis. | Dataset | [Terms of use ⚠](https://open.canada.ca/en/open-government-licence-canada) | HTML, PDF · Irregular | – |
 | **[Prince Edward Island GIS data catalogue](https://www.princeedwardisland.ca/en/information/finance/geographic-information-systems)** ([docs](https://www.princeedwardisland.ca/en/information/finance/gis-products-and-price-list)) | Provincial GIS layers for PEI (property parcels, civic addresses, roads, hydrography, land use, orthophotos); some free, some at cost. | Dataset | [Mixed](https://open.canada.ca/en/open-government-licence-canada) | SHP, PDF · Irregular | ✓ |
 
 ### Municipal and regional
