@@ -3382,6 +3382,7 @@
     platform: ckan
     endpoint: https://data.ontario.ca/api/3/action
     id: 07586958-ffd4-4293-aec0-3b32e0f7de7b
+  metadata_modified: '2026-07-21'
   verified:
     date: '2026-12-02'
     status: ok
@@ -4014,6 +4015,270 @@
     - XLSX
     - DOCX
   frequency: P6M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-oht-ontario-heritage-act-register
+  name: Ontario Heritage Act Register
+  name_fr: Registre de la Loi sur le patrimoine de l'Ontario
+  description: Ontario Heritage Trust register of properties designated under the Ontario Heritage Act, searchable by municipality, with designation by-laws.
+  url: https://www.heritagetrust.on.ca/oha/oha-register
+  type: portal
+  publisher: Ontario Heritage Trust
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: Public search interface with by-law PDFs; no open licence or bulk export.
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-geographic-names-ontario
+  name: Geographic Names Ontario
+  description: Officially named geographic features and unincorporated places in Ontario (Ontario Geographic Names Board), with locations.
+  url: https://geohub.lio.gov.on.ca/datasets/5889a694950944a5b55f1b4cd3e242ac_36
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - language_and_linguistics
+    - history_and_archaeology
+  licence: on-oglo
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-government-art-collection-accessions
+  name: Government of Ontario Art Collection accessions
+  description: Records of artworks newly acquired into the Government of Ontario Art Collection.
+  url: https://data.ontario.ca/dataset/government-of-ontario-art-collections-accessions
+  type: dataset
+  publisher: Government of Ontario (Government and Consumer Services)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - arts_music_literature
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-courthouse-heritage-status
+  name: Ontario courthouse heritage status
+  description: List of Ontario courthouses with their heritage designation status.
+  url: https://data.ontario.ca/dataset/ontario-courthouse-heritage-status
+  type: dataset
+  publisher: Government of Ontario (Attorney General)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - history_and_archaeology
+    - law
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-social-assistance-recipient-subgroups
+  name: Social Assistance Recipient Subgroups and Characteristics, 2019-20 to 2022-23 (Ontario)
+  description: Counts of Ontario Works and ODSP income support cases in selected subgroups (e.g. with children under 6) and selected recipient characteristics.
+  url: https://data.ontario.ca/dataset/social-assistance-recipient-subgroups-and-characteristics-2019-20-to-2022-23
+  type: dataset
+  publisher: Ontario Ministry of Labour, Immigration, Training and Skills Development
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - persons
+  licence: on-oglo
+  formats:
+    - CSV
+    - DOCX
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-population-projections
+  name: Ontario population projections
+  description: Ontario Ministry of Finance annual projections to 2051 by age and gender for Ontario, its 6 regions and 49 census divisions, with scenarios.
+  url: https://data.ontario.ca/dataset/population-projections
+  type: dataset
+  publisher: Ontario Ministry of Finance
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - persons
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-franco-ontarian-statistical-profile
+  name: Franco-Ontarian statistical profile
+  description: Statistics on Ontario's francophone population by year, age, language, parental language, gender, geography, household and family type.
+  url: https://data.ontario.ca/dataset/franco-ontarian-statistical-profile
+  type: dataset
+  publisher: Ontario Ministry of Francophone Affairs
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - language_and_linguistics
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-newcomer-settlement-program
+  name: Newcomer Settlement Program (Ontario)
+  description: Ontario settlement agencies funded under the Newcomer Settlement Program, with locations and grant amounts.
+  url: https://data.ontario.ca/dataset/newcomer-settlement-program
+  type: dataset
+  publisher: Ontario Ministry of Labour, Immigration, Training and Skills Development
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-rom-natural-history-collections
+  name: Royal Ontario Museum natural history collection data (via GBIF)
+  description: ROM specimen records for mammals, fishes, birds, invertebrates, herps, insects, fungi, plants and palaeobiology, about 1.1 million records via the GBIF API.
+  url: https://api.gbif.org/v1/organization/ff418020-1d67-11d9-8435-b8a03c50a862
+  docs_url: https://techdocs.gbif.org/en/openapi/
+  type: api
+  publisher: Royal Ontario Museum
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: mixed
+  openness_note: Most ROM datasets are CC BY 4.0; entomology is CC0; palaeobiology collections are CC BY-NC 4.0.
+  formats:
+    - JSON
+    - Darwin Core Archive
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-drill-hole-database
+  name: Ontario Drill Hole Database
+  name_fr: Base de données sur les trous de forage de l'Ontario
+  description: Index of over 126,000 mineral-exploration drill holes from Ontario assessment files with location, company, orientation, depth and assay flags.
+  url: https://data.ontario.ca/dataset/ontario-drill-hole-database
+  docs_url: https://www.hub.geologyontario.mines.gov.on.ca/pages/drill-holes
+  type: dataset
+  publisher: Ontario Geological Survey (Ministry of Energy and Mines)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.ontario.ca/page/copyright-information
+  openness_note: Published under King's Printer for Ontario copyright terms, not the Open Government Licence - Ontario.
+  formats:
+    - KML
+    - HTML
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-assessment-file-database
+  name: Ontario Assessment File Database
+  name_fr: Base de données de l'Ontario sur les dossiers d'évaluation
+  description: Technical results of mineral exploration work filed in Ontario, with location, ownership, work type, commodities and links to PDF assessment reports.
+  url: https://data.ontario.ca/dataset/assessment-files
+  docs_url: https://www.hub.geologyontario.mines.gov.on.ca/pages/assessment-files
+  type: dataset
+  publisher: Ontario Geological Survey (Ministry of Energy and Mines)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.ontario.ca/page/copyright-information
+  openness_note: Published under King's Printer for Ontario copyright terms, not the Open Government Licence - Ontario.
+  formats:
+    - KML
+    - PDF
+    - HTML
+  frequency: P1M
   auth: none
   verified:
     date: '2026-12-02'

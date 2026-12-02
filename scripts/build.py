@@ -1,4 +1,4 @@
-"""Validate the catalogue and generate README.md, docs/*.md and site/catalog.json.
+"""Validate the catalogue and generate README.md, docs/*.md and site/catalog.json (read by site/index.html).
 
 Validation (exit code 1 on any error):
   * every entry passes schema/entry.schema.json
@@ -26,6 +26,25 @@ FREQS = {f["code"]: f for f in load_vocab("frequencies")}
 LICENCES = {l["id"]: l for l in load_vocab("licences")}
 LEVEL_LABELS = {"federal": "Federal", "provincial": "Provincial", "territorial": "Territorial", "municipal": "Municipal",
                 "regional": "Regional", "indigenous": "Indigenous", "public-institution": "Public institution"}
+FREQ_GROUPS = [  # (key, label, frequency codes, what it means)
+    ("live", "Live and real-time", {"realtime", "continual"}, "streams, live APIs and feeds updated continuously or within minutes"),
+    ("daily", "Daily", {"P1D"}, "refreshed every day"),
+    ("weekly", "Weekly", {"P0.33W", "P0.5W", "P1W", "P2W"}, "refreshed one to three times a week, or every two weeks"),
+    ("monthly", "Monthly", {"P0.5M", "P1M", "P2M"}, "refreshed twice a month, monthly or every two months"),
+    ("quarterly", "Quarterly", {"P3M", "P4M"}, "refreshed every three or four months"),
+    ("yearly", "Yearly", {"P6M", "P1Y"}, "refreshed once or twice a year"),
+    ("multi-year", "Every few years", {"P2Y", "P3Y", "P4Y", "P5Y"}, "surveys and censuses repeated every two to five years"),
+    ("as-needed", "As needed or irregular", {"as_needed", "irregular"}, "updated when the publisher has new data"),
+    ("static", "Not updated", {"not_planned"}, "historical or one-off releases"),
+    ("unknown", "Not stated", {"unknown"}, "the publisher does not state a schedule"),
+]
+SEARCH_URL = "https://saad-git-007.github.io/canada-open-data/"
+
+
+def freq_group(e):
+    return next(g for g in FREQ_GROUPS if e["frequency"] in g[2])
+
+
 STATUS_MARK = {"ok": "✓", "redirected": "↪", "blocked": "⊘", "broken": "✗", "timeout": "…", "error": "!"}
 
 
@@ -212,7 +231,8 @@ def build_readme(cat, cov, link_date):
           f"[![Data: CC0](https://img.shields.io/badge/data-CC0-lightgrey)](data/LICENSE.md) "
           f"[![Code: MIT](https://img.shields.io/badge/code-MIT-lightgrey)](LICENSE)",
           "",
-          "**[Browse by category](#the-catalogue)** · **[By province and territory](docs/by-province.md)** · "
+          f"**[🔎 Search the catalogue]({SEARCH_URL})** · **[Browse by category](#the-catalogue)** · **[By province and territory](docs/by-province.md)** · "
+          "**[By update frequency](docs/by-frequency.md)** · "
           "**[Coverage report](docs/coverage.md)** · **[JSON](site/catalog.json)** · **[Contribute](CONTRIBUTING.md)**",
           "", "</div>", ""]
 
@@ -247,6 +267,17 @@ def build_readme(cat, cov, link_date):
                  f"{sum(e['type'] == 'portal' for e in ents)} | {sum(e['type'] == 'api' for e in ents)} | {link} |")
     L.append(f"| **Canada-wide** | {len(J('CA'))} | {sum(e['type'] == 'portal' for e in J('CA'))} | {sum(e['type'] == 'api' for e in J('CA'))} | "
              "[Open Government Portal](https://open.canada.ca/en/open-data) |")
+    L.append("")
+
+    L += ["## Browse by update frequency", "",
+          f"How often each source is refreshed, as stated in its publisher's own metadata. "
+          f"[Search]({SEARCH_URL}) can filter by keyword and frequency together.", "",
+          "| How often | Entries | APIs | Meaning |", "|---|--:|--:|---|"]
+    for key, label, codes, meaning in FREQ_GROUPS:
+        ents = [e for e in cat if e["frequency"] in codes]
+        if ents:
+            L.append(f"| [**{label}**](docs/by-frequency.md#{anchor(label)}) | {len(ents)} | "
+                     f"{sum(e['type'] == 'api' for e in ents)} | {meaning} · [search]({SEARCH_URL}?freq={key}) |")
     L.append("")
 
     L += ["## How every entry is verified", "",
@@ -311,8 +342,8 @@ def build_readme(cat, cov, link_date):
           "data/generated/      link report and coverage measurements",
           "schema/              JSON Schema for an entry",
           "scripts/             enrich · check_links · browser_check · harvest · build",
-          "docs/                generated province pages and coverage report",
-          "site/catalog.json    the whole catalogue as one JSON file",
+          "docs/                generated province, frequency and coverage pages",
+          "site/                search page (GitHub Pages) and the whole catalogue as catalog.json",
           "```", "",
           "Run it locally:", "",
           "```sh",
@@ -347,6 +378,27 @@ def build_by_province(cat, link_date):
             for place in sorted({e["jurisdiction"]["place"] for e in muni}):
                 group = [e for e in muni if e["jurisdiction"]["place"] == place]
                 L += [f"#### {place}", "", table(group, show_where=False), ""]
+    return "\n".join(L) + "\n"
+
+
+def build_by_frequency(cat, link_date):
+    L = ["# Canada open data by update frequency", "",
+         "Generated from `data/catalog/`. Frequencies come from each publisher's own catalogue record. "
+         f"To combine a frequency with a keyword, province or subject, use the [search page]({SEARCH_URL}).", "",
+         LEGEND.format(date=link_date), ""]
+    groups = [(g, [e for e in cat if e["frequency"] in g[2]]) for g in FREQ_GROUPS]
+    L += ["| How often | Entries | Meaning |", "|---|--:|---|"]
+    L += [f"| [{g[1]}](#{anchor(g[1])}) | {len(ents)} | {g[3]} |" for g, ents in groups if ents]
+    for (key, label, codes, meaning), ents in groups:
+        if not ents:
+            continue
+        L += ["", f"## {label}", "", f"{len(ents)} entries, {meaning}. [Search these]({SEARCH_URL}?freq={key})", ""]
+        by_subject = collections.defaultdict(list)
+        for e in ents:
+            by_subject[e["subjects"][0]].append(e)
+        for code, sub in sorted(by_subject.items(), key=lambda kv: SUBJECTS[kv[0]]["en"]):
+            L += ["<details>", f"<summary><b>{SUBJECTS[code]['en']}</b> · {len(sub)}</summary>", "",
+                  table(sorted(sub, key=sort_key)), "", "</details>", ""]
     return "\n".join(L) + "\n"
 
 
@@ -406,10 +458,12 @@ def build_json(cat, cov, link_date):
         r["licence_name"] = LICENCES[e["licence"]]["name"]
         r["licence_link"] = e.get("licence_url") or LICENCES[e["licence"]]["url"]
         r["frequency_label"] = FREQS[e["frequency"]]["en"]
+        r["update_group"] = freq_group(e)[0]
         out.append(r)
     return {"generated": dt.date.today().isoformat(), "links_checked": link_date, "count": len(out),
             "subjects": SUBJECTS, "regions": {k: {"en": v[0], "fr": v[1]} for k, v in REGIONS.items()},
-            "licences": LICENCES, "coverage": cov, "entries": out}
+            "licences": LICENCES, "update_groups": [{"key": g[0], "label": g[1], "meaning": g[3]} for g in FREQ_GROUPS],
+            "coverage": cov, "entries": out}
 
 
 def main(check_only: bool) -> int:
@@ -430,11 +484,12 @@ def main(check_only: bool) -> int:
     (ROOT / "docs" / "assets").mkdir(parents=True, exist_ok=True)
     (ROOT / "docs" / "assets" / "banner.svg").write_text(build_banner(cat), encoding="utf-8")
     (ROOT / "docs" / "by-province.md").write_text(build_by_province(cat, link_date), encoding="utf-8")
+    (ROOT / "docs" / "by-frequency.md").write_text(build_by_frequency(cat, link_date), encoding="utf-8")
     if cov:
         (ROOT / "docs" / "coverage.md").write_text(build_coverage(cat, cov), encoding="utf-8")
     (ROOT / "site").mkdir(exist_ok=True)
     (ROOT / "site" / "catalog.json").write_text(json.dumps(build_json(cat, cov, link_date), ensure_ascii=False, indent=1), encoding="utf-8")
-    print("wrote README.md, docs/by-province.md, docs/coverage.md, site/catalog.json")
+    print("wrote README.md, docs/by-province.md, docs/by-frequency.md, docs/coverage.md, site/catalog.json")
     return 0
 
 

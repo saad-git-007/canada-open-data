@@ -759,3 +759,173 @@
     status: ok
     code: 200
     via: http
+- id: mb-winnipeg-historical-resources
+  name: Winnipeg Historical Resources
+  description: Winnipeg's historic properties and buildings (past, present and listed) with designation details; map view fai4-sra9.
+  url: https://data.winnipeg.ca/d/ptpx-kgiu
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/City-Planning/Historical-Resources/ptpx-kgiu
+- id: mb-winnipeg-recreation-complexes
+  name: Winnipeg Recreation Complexes
+  description: Locations and amenities of City of Winnipeg recreation complexes; sister datasets cover indoor, outdoor and wading pools.
+  url: https://data.winnipeg.ca/d/bmi4-vvs2
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Recreation/Recreation-Complex/bmi4-vvs2
+- id: winnipeg-election-results
+  name: Winnipeg Election Results
+  description: Archive of City of Winnipeg election results since 1966 for mayor, councillors and school trustees where available.
+  url: https://data.winnipeg.ca/d/7753-3fjc
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Council-Services/Winnipeg-Election-Results/7753-3fjc
+- id: winnipeg-census-values
+  name: Census Values (Winnipeg)
+  description: Census values for Winnipeg census boundaries, broken down by topic, subject and description; used with the Census Boundaries dataset.
+  url: https://data.winnipeg.ca/d/ckim-fid6
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - society_and_culture
+    - persons
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P5Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Census/Census-Values/ckim-fid6
+- id: winnipeg-public-wifi-sites
+  name: Winnipeg Public Wifi Sites
+  description: List of City of Winnipeg public WiFi sites with locations.
+  url: https://data.winnipeg.ca/d/rzm8-wh6x
+  type: dataset
+  publisher: City of Winnipeg (Corporate Support Services)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: rzm8-wh6x
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Recreation/Public-Wifi-Sites/rzm8-wh6x
+- id: winnipeg-open-data-web-analytics
+  name: Winnipeg Open Data portal Web Analytics
+  description: Daily snapshot of web and API usage of each dataset on the Winnipeg Open Data portal, updated weekly.
+  url: https://data.winnipeg.ca/d/k87h-wzbk
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - government_and_politics
+    - information_and_communications
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: k87h-wzbk
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/dataset/Web-Analytics/k87h-wzbk

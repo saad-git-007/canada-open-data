@@ -796,3 +796,31 @@
     status: ok
     code: 200
     via: http
+- id: mb-geographical-names
+  name: Manitoba Geographical Names
+  description: Locations of all officially named geographic features in Manitoba; for gazetteers, mapping and place-name history.
+  url: https://geoportal.gov.mb.ca/datasets/a6f5334d52a345ad9c7e1285995154f1_0
+  type: dataset
+  publisher: Government of Manitoba
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - language_and_linguistics
+    - history_and_archaeology
+  licence: terms-of-use
+  licence_url: https://www.gov.mb.ca/legal/copyright.html
+  openness_note: Item licence text points to the Manitoba copyright notice rather than an open data licence.
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

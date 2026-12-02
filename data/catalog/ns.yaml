@@ -2304,3 +2304,316 @@
     code: 200
     via: http
     final_url: https://data.novascotia.ca/Crime-and-Justice/Number-of-Convictions-Select-MVA-Offences/uvv7-hnbr
+- id: ns-registered-heritage-properties
+  name: Nova Scotia Registered Heritage Properties
+  description: Provincially and municipally registered heritage properties in Nova Scotia with locations; provincial-only list is it3t-2m66.
+  url: https://data.novascotia.ca/d/7pnv-7sdm
+  type: dataset
+  publisher: Government of Nova Scotia (Communities, Culture, Tourism and Heritage)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - history_and_archaeology
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P6M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/Registered-Heritage-Properties/7pnv-7sdm
+- id: ns-marine-heritage-shipwrecks
+  name: Nova Scotia Marine Heritage Shipwrecks Database
+  description: Shipwrecks off Nova Scotia with wreck name, date, event type and approximate location; for maritime history and archaeology.
+  url: https://data.novascotia.ca/d/rq3a-h5hk
+  type: dataset
+  publisher: Government of Nova Scotia (Communities, Culture, Tourism and Heritage)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - history_and_archaeology
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/Marine-Heritage-Shipwrecks-Database/rq3a-h5hk
+- id: ns-culture-survey-2024
+  name: Nova Scotia Culture Survey 2024
+  description: Responses of 1,835 Nova Scotians to a 2024 survey on cultural participation and attitudes; a 2022 edition is ycuj-7yne.
+  url: https://data.novascotia.ca/d/ifwf-mkge
+  type: dataset
+  publisher: Government of Nova Scotia (Communities, Culture, Tourism and Heritage)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - arts_music_literature
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Public-Opinion-Research/Nova-Scotia-Culture-Survey-2024/ifwf-mkge
+- id: ns-gaelic-organizations
+  name: Gaelic language and cultural organizations in Nova Scotia
+  description: Organizations offering or supporting Gaelic language and cultural programming in Nova Scotia, with locations.
+  url: https://data.novascotia.ca/d/vepn-dzr8
+  type: dataset
+  publisher: Government of Nova Scotia (Office of Gaelic Affairs)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - language_and_linguistics
+    - society_and_culture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/Gaelic-language-and-cultural-and-supporting-organi/vepn-dzr8
+- id: ns-ccth-funding-programs
+  name: Nova Scotia Communities, Culture, Tourism and Heritage funding programs and recipients
+  description: Grants from Nova Scotia's culture, heritage, sport and community funding programs, by program and recipient.
+  url: https://data.novascotia.ca/d/kd68-a563
+  type: dataset
+  publisher: Government of Nova Scotia (Communities, Culture, Tourism and Heritage)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - arts_music_literature
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/Communities-Culture-Tourism-and-Heritage-Funding-P/kd68-a563
+- id: ns-museum-locations
+  name: Nova Scotia Museum sites
+  description: Locations of the provincial Nova Scotia Museum family of sites (museums and historic sites).
+  url: https://data.novascotia.ca/d/f84a-3hfv
+  type: dataset
+  publisher: Government of Nova Scotia (Nova Scotia Museum)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/Nova-Scotia-Museum-Locations/f84a-3hfv
+- id: ns-disability-support-program
+  name: Community Living - Disability Support Program (Nova Scotia)
+  description: Number of Nova Scotia Disability Support Program participants and share living in community-based placements, by date.
+  url: https://data.novascotia.ca/d/axmt-riwq
+  type: dataset
+  publisher: Government of Nova Scotia (Opportunities and Social Development)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Community-Services/Community-Living-Disability-Support-Program/axmt-riwq
+- id: ns-immigration-program-allocations
+  name: Annual Allocations for Immigration Programs (Nova Scotia)
+  description: Yearly federal allocation of approvals to Nova Scotia under the Provincial Nominee Program and Atlantic Immigration Program.
+  url: https://data.novascotia.ca/d/8rf7-hw2p
+  type: dataset
+  publisher: Government of Nova Scotia (Labour, Skills and Immigration)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Immigration-and-Migration/Annual-Allocations-for-Immigration-Programs/8rf7-hw2p
+- id: ns-immigration-eoi-inventory
+  name: Inventory of Immigration Expressions of Interest by Program and Occupational Code (Nova Scotia)
+  description: Quarterly counts of expressions of interest by program (NSNP, AIP) and NOC occupation code for Nova Scotia immigration candidates.
+  url: https://data.novascotia.ca/d/aezx-2h5c
+  type: dataset
+  publisher: Government of Nova Scotia (Labour, Skills and Immigration)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - labour
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Immigration-and-Migration/Inventory-of-Immigration-Expressions-of-Interest-b/aezx-2h5c
+- id: ns-invest-ns-venture-capital
+  name: Invest Nova Scotia Venture Capital Investments
+  description: Venture capital investments by Invest Nova Scotia in early-stage Nova Scotia companies, with company, sector and amounts.
+  url: https://data.novascotia.ca/d/qbpb-7r4c
+  type: dataset
+  publisher: Invest Nova Scotia (Province of Nova Scotia)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: qbpb-7r4c
+  metadata_modified: '2023-06-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/Invest-Nova-Scotia-Venture-Capital-Investments/qbpb-7r4c
+- id: ns-venture-capital-tax-credit
+  name: Nova Scotia Venture Capital Tax Credit – tax credits issued
+  description: Corporations raising capital under the Nova Scotia Venture Capital Tax Credit program, with tax credits issued per raise.
+  url: https://data.novascotia.ca/d/usky-cwe7
+  type: dataset
+  publisher: Nova Scotia Department of Finance and Treasury Board
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: usky-cwe7
+  metadata_modified: '2026-09-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Government-Administration/Venture-Capital-Tax-Credit-Tax-Credit-Issued/usky-cwe7
+- id: ns-invest-ns-startup-acceleration
+  name: Invest Nova Scotia Start-Up Acceleration Initiative Awards
+  description: Awards to Nova Scotia start-ups under Invest Nova Scotia acceleration programs, with recipients and amounts.
+  url: https://data.novascotia.ca/d/m9jf-b8v6
+  type: dataset
+  publisher: Invest Nova Scotia (Province of Nova Scotia)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: m9jf-b8v6
+  metadata_modified: '2023-06-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/Invest-Nova-Scotia-Start-Up-Acceleration-Initiativ/m9jf-b8v6

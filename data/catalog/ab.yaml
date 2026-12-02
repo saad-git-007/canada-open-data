@@ -2065,3 +2065,236 @@
     status: ok
     code: 200
     via: http
+- id: ab-hermis-register-historic-places
+  name: Alberta Register of Historic Places (HeRMIS)
+  name_fr: Registre des lieux historiques de l'Alberta (HeRMIS)
+  description: Alberta's register of provincially and municipally designated historic resources with statements of significance and photos.
+  url: https://hermis.alberta.ca/ARHP/
+  type: portal
+  publisher: Government of Alberta (Historic Resources Management Branch)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: Public search application; no bulk export or open licence stated.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-listing-historic-resources
+  name: Alberta Listing of Historic Resources
+  description: Lands containing or believed to contain archaeological, palaeontological, Indigenous traditional-use or historic sites, with HRV values.
+  url: https://open.alberta.ca/opendata/listing-of-historic-resources
+  type: dataset
+  publisher: Government of Alberta (Tourism and Sport)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - history_and_archaeology
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P6M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-afa-funding-recipients
+  name: Alberta Foundation for the Arts funding recipients
+  description: All successful Alberta Foundation for the Arts grant recipients by fiscal year, program and amount.
+  url: https://open.alberta.ca/opendata/funding-recipients
+  type: dataset
+  publisher: Government of Alberta (Alberta Foundation for the Arts)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - arts_music_literature
+    - government_and_politics
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-recreation-survey
+  name: Alberta Recreation Survey
+  description: Survey series (since 1981, about every four years) on Albertans' recreation and sport participation and barriers.
+  url: https://open.alberta.ca/opendata/alberta-recreation-survey
+  type: dataset
+  publisher: Government of Alberta (Tourism and Sport)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P4Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-emergency-shelters-occupancy
+  name: Emergency shelters daily occupancy (Alberta)
+  description: Aggregated daily counts of individuals using provincially funded adult emergency shelters in Alberta since 2013, by shelter and city.
+  url: https://open.alberta.ca/opendata/funded-emergency-shelters-daily-occupancy-ab
+  type: dataset
+  publisher: Government of Alberta (Mental Health and Addiction)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ab-ogla
+  formats:
+    - CSV
+    - XLSX
+    - PDF
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-income-support-caseload
+  name: Income Support Caseload (Alberta)
+  description: Monthly Alberta Income Support caseload for Expected to Work and Barriers to Full Employment client groups.
+  url: https://open.alberta.ca/opendata/income-support-caseload-alberta
+  type: dataset
+  publisher: Government of Alberta (Assisted Living and Social Services)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ab-ogla
+  formats:
+    - CSV
+    - XLSX
+    - PDF
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aish-caseload
+  name: Assured Income for the Severely Handicapped (AISH) Caseload
+  description: Monthly caseload of Alberta's AISH disability income program, for tracking disability income support over time.
+  url: https://open.alberta.ca/opendata/assured-income-for-the-severely-handicapped-aish-caseload-alberta
+  type: dataset
+  publisher: Government of Alberta (Assisted Living and Social Services)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ab-ogla
+  formats:
+    - CSV
+    - XLSX
+    - PDF
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-population-projections
+  name: Alberta population projections, 2026-2051 (Alberta and local geographic areas)
+  description: Long-term Alberta population projections by single year of age and gender for the province and local geographic areas, under three scenarios.
+  url: https://open.alberta.ca/opendata/alberta-population-projections-2026-2051
+  type: dataset
+  publisher: Government of Alberta (Treasury Board and Finance)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-municipal-affairs-population-list
+  name: Alberta Municipal Affairs population list
+  description: Official population counts for Alberta municipalities, Métis Settlements and First Nations communities used for grant allocations, from 1913 on.
+  url: https://open.alberta.ca/opendata/alberta-municipal-affairs-population-list
+  type: dataset
+  publisher: Government of Alberta (Municipal Affairs)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: ab-ogla
+  formats:
+    - XLS
+    - XLSX
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/8dae0ffd-dbb7-46f7-89eb-efa64b2ce385
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-metis-settlements
+  name: Metis Settlement (Alberta boundaries)
+  description: Polygons of the lands of the eight Metis Settlements in Alberta, set apart by provincial legislation for their members.
+  url: https://open.alberta.ca/opendata/gda-1199d1a2-63df-4a7d-bc30-69da04a8f114
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - form_descriptors
+  licence: ab-ogla
+  formats:
+    - ESRI REST
+    - WMS
+  frequency: irregular
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/0a469551-8e68-41b8-8a00-20d708d5d3a2
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

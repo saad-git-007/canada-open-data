@@ -3862,3 +3862,787 @@
     status: ok
     code: 200
     via: http
+- id: on-toronto-public-art
+  name: Toronto public art
+  description: Map inventory of 400+ public artworks from Toronto's Public Art & Monuments Collection and Percent for Public Art program.
+  url: https://open.toronto.ca/dataset/public-art/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - GeoJSON
+    - GPKG
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-heritage-register
+  name: Toronto Heritage Register
+  description: Properties listed or designated by Toronto City Council under Parts IV and V of the Ontario Heritage Act.
+  url: https://open.toronto.ca/dataset/heritage-register/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - SHP
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-heritage-conservation-districts
+  name: Toronto Heritage Conservation Districts
+  description: Boundaries of Toronto's Heritage Conservation Districts designated under Part V of the Ontario Heritage Act.
+  url: https://open.toronto.ca/dataset/heritage-conservation-districts/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - SHP
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-festivals-events
+  name: Toronto Festivals & Events
+  description: Live feed of festivals, special events and exhibits on the City of Toronto events calendar, with dates and venues.
+  url: https://open.toronto.ca/dataset/festivals-events/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - JSON
+    - XML
+    - XLS
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-museums-cultural-centres
+  name: Toronto History Museums and Cultural Centres
+  description: Locations and information for Toronto History Museum sites and city cultural centres, including washroom accessibility.
+  url: https://open.toronto.ca/dataset/museums-and-cultural-centres/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-parks-recreation-facilities
+  name: Toronto Parks and Recreation Facilities
+  description: Toronto parks and community recreation centres with locations and amenities (pools, rinks, sports fields, playgrounds).
+  url: https://open.toronto.ca/dataset/parks-and-recreation-facilities/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - GeoJSON
+    - GPKG
+    - SHP
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-recreation-programs
+  name: Toronto registered recreation programs and drop-in courses
+  description: Weekly list of City of Toronto recreation programs and drop-in courses (swimming, skating, fitness, arts) with times and locations.
+  url: https://open.toronto.ca/dataset/registered-programs-and-drop-in-courses-offering/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - JSON
+    - XLSX
+    - XML
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-cultural-spaces-inventory
+  name: Ottawa Cultural Spaces Inventory
+  description: Inventory of cultural spaces in Ottawa (venues, studios, galleries, museums) with locations; from the City's cultural mapping work.
+  url: https://open.ottawa.ca/datasets/83dbe7491a7f44eda944ce6d15ac8d18_0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.ottawa.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - JSON
+    - ESRI REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-cultural-organizations
+  name: Ottawa Cultural Organizations and Groups
+  description: Location, contact and key information about Ottawa's arts, heritage and cultural organizations.
+  url: https://open.ottawa.ca/datasets/13e292ff5e4446ad8083a5c84331ecd6_0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.ottawa.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - JSON
+    - ESRI REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-mississauga-heritage-properties
+  name: Mississauga Heritage Properties
+  description: All Mississauga properties listed or designated under the Ontario Heritage Act, with locations.
+  url: https://data.mississauga.ca/datasets/a32dbe48193b44d09033c15b4b4b9f39_0
+  type: dataset
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://mississauga.maps.arcgis.com/sharing/rest/content/items/961c790805c14d8da258ec91bf4117e3/data
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-mississauga-public-art
+  name: Mississauga Public Art Locations - Permanent
+  description: Permanent public artworks in Mississauga with type, location, medium and artist; temporary works are a sister layer.
+  url: https://data.mississauga.ca/datasets/80ffb9ed6cdb4c4382b43c7401c4d888_0
+  type: dataset
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://mississauga.maps.arcgis.com/sharing/rest/content/items/961c790805c14d8da258ec91bf4117e3/data
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-london-heritage-parcels
+  name: London (Ontario) Heritage Parcels
+  description: Boundaries of heritage-listed and designated properties in the City of London, Ontario; heritage conservation districts are a sister layer.
+  url: https://opendata.london.ca/datasets/ac8425f044e1477b849c53f37df11eff_7
+  type: dataset
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - history_and_archaeology
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-london-public-art
+  name: London (Ontario) Public Art
+  description: Locations of public art installations in the City of London, Ontario.
+  url: https://opendata.london.ca/datasets/ff7c7d0cb468473daa95f4cb5753aacc_17
+  type: dataset
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-heritage-properties
+  name: Kitchener Heritage Properties
+  description: Heritage properties (listed and designated) in the City of Kitchener, updated daily from the City's GIS.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/806af22b0cf94dacaecece52a4f96ada_0
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - history_and_archaeology
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-shelter-system-flow
+  name: Toronto Shelter System Flow
+  description: Monthly counts of people entering, exiting and actively experiencing homelessness in Toronto's shelter system, by population group.
+  url: https://open.toronto.ca/dataset/toronto-shelter-system-flow/
+  type: dataset
+  publisher: City of Toronto (Toronto Shelter and Support Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - persons
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-central-intake-calls
+  name: Central Intake calls (Toronto)
+  description: Monthly statistics on calls to Toronto's Central Intake service, which provides referrals to emergency shelter and other overnight accommodation.
+  url: https://open.toronto.ca/dataset/central-intake-calls/
+  type: dataset
+  publisher: City of Toronto (Toronto Shelter and Support Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - persons
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-street-needs-assessment-2021
+  name: 2021 Street Needs Assessment Results (Toronto)
+  description: Summary of responses to Toronto's 2021 Street Needs Assessment survey of people experiencing homelessness (34 core questions).
+  url: https://open.toronto.ca/dataset/2021-street-needs-assessment-results/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - persons
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-election-results-official
+  name: Elections – Official Results (Toronto)
+  description: Official poll-by-poll results data for several Toronto municipal elections.
+  url: https://open.toronto.ca/dataset/election-results-official/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - ZIP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-ward-profiles
+  name: Ward Profiles (25-Ward Model), Toronto
+  description: Demographic, social and economic information for each of Toronto's 25 wards, based on census data.
+  url: https://open.toronto.ca/dataset/ward-profiles-25-ward-model/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - persons
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-community-housing-data
+  name: Toronto Community Housing Data
+  description: List of Toronto Community Housing buildings and developments with location and additional building data.
+  url: https://open.toronto.ca/dataset/toronto-community-housing-data/
+  type: dataset
+  publisher: City of Toronto (Toronto Community Housing)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - GPKG
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-social-housing-waiting-list
+  name: Centralized Waiting List Activity for Social Housing (Toronto)
+  description: Activity of Toronto's Centralized Waiting List of applicants for social (rent-geared-to-income) housing, quarterly.
+  url: https://open.toronto.ca/dataset/centralized-waiting-list-activity-for-social-housing/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - persons
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-association-community-centres
+  name: Association of Community Centres (Toronto)
+  description: Geographic locations of City-owned Association of Community Centres (AOCCs), with the registered organization running each centre.
+  url: https://open.toronto.ca/dataset/association-of-community-centres/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - GPKG
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-neighbourhood-equity-index
+  name: Ottawa Neighbourhood Equity Index (NEI) 2024
+  description: Polygon map of Ottawa neighbourhoods with Neighbourhood Equity Index characteristics, for equity-focused planning; 2019 edition also available.
+  url: https://open.ottawa.ca/datasets/ottawa::ottawa-neighbourhood-equity-index-nei-2024
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - ESRI REST
+    - CSV
+    - GEOJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-2021-long-form-census-wards
+  name: 2021 Long Form Census - Ward Data (Ottawa)
+  description: 2021 Census long-form questionnaire data tabulated by City of Ottawa ward.
+  url: https://open.ottawa.ca/datasets/ottawa::2021-long-form-census-ward-data
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+    - persons
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-employment-social-services-centres
+  name: Employment and Social Services Centres (Ottawa)
+  description: Locations of City of Ottawa Employment and Social Services centres.
+  url: https://open.ottawa.ca/datasets/ottawa::employment-and-social-services-centres
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-free-public-wifi
+  name: City of Toronto Free Public WiFi locations
+  description: Locations and descriptions of all City of Toronto free public WiFi sites (civic centres, libraries, community centres).
+  url: https://open.toronto.ca/dataset/city-of-toronto-free-public-wifi/
+  type: dataset
+  publisher: City of Toronto (Information & Technology)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: city-of-toronto-free-public-wifi
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-web-analytics
+  name: City of Toronto Web Analytics (toronto.ca)
+  description: Weekly web analytics on visitor use of toronto.ca pages, for measuring City digital service usage.
+  url: https://open.toronto.ca/dataset/web-analytics/
+  type: dataset
+  publisher: City of Toronto (Information & Technology)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - information_and_communications
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLS
+    - ZIP
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: web-analytics
+  metadata_modified: '2026-11-22'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-open-data-portal-usage
+  name: City of Toronto Open Data Portal Usage
+  description: Monthly usage of the Toronto Open Data Portal (page views and dataset downloads), for open data programme metrics.
+  url: https://open.toronto.ca/dataset/open-data-web-analytics/
+  type: dataset
+  publisher: City of Toronto (Information & Technology)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - information_and_communications
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+    - ZIP
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: open-data-web-analytics
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-public-wifi-locations
+  name: Ottawa Public Wi-Fi Locations
+  description: City of Ottawa public Wi-Fi locations (facilities offering free wireless access) as an ArcGIS feature service.
+  url: https://open.ottawa.ca/datasets/6cacd74475fe4520b7fed51a2da8858b_0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mississauga-public-wifi-locations
+  name: Mississauga City Public WiFi Locations
+  description: City of Mississauga public WiFi locations where Wireless Mississauga is available.
+  url: https://data.mississauga.ca/datasets/d10b0d579fa04b98a04bf834f059d04f_0
+  type: dataset
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: http://www5.mississauga.ca/research_catalogue/CityofMississauga_TermsofUse.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

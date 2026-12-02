@@ -528,3 +528,30 @@
     status: ok
     code: 200
     via: http
+- id: yt-open-government-portal-metrics
+  name: Yukon open government portal metrics
+  description: 'Monthly metrics for open.yukon.ca: dataset and resource counts from the CKAN API plus usage statistics, for open data programme monitoring.'
+  url: https://open.canada.ca/data/en/dataset/5785bce6-9cb8-458e-8441-e8f02edc6a0c
+  type: dataset
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - government_and_politics
+    - information_and_communications
+  licence: yk-oglyk
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 5785bce6-9cb8-458e-8441-e8f02edc6a0c
+  metadata_modified: '2026-08-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

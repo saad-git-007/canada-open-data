@@ -990,7 +990,7 @@
   auth: none
   source:
     platform: opendatasoft
-    endpoint: https://opendata.vancouver.ca/api/explore/v2.1
+    endpoint: https://opendata.vancouver.ca
     id: schools
   verified:
     date: '2026-12-02'
@@ -1293,3 +1293,244 @@
     status: ok
     code: 200
     via: http
+- id: bc-vancouver-public-art
+  name: Vancouver public art
+  description: Locations, descriptions and artists of public artworks in Vancouver; a companion dataset lists artists.
+  url: https://opendata.vancouver.ca/explore/dataset/public-art/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GeoJSON
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/public-art/
+- id: bc-vancouver-cultural-spaces
+  name: Vancouver cultural spaces
+  description: Locations and attributes (type, ownership, size) of cultural spaces such as theatres, studios, galleries and museums in Vancouver.
+  url: https://opendata.vancouver.ca/explore/dataset/cultural-spaces/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/cultural-spaces/
+- id: bc-vancouver-heritage-sites
+  name: Vancouver heritage sites
+  description: Buildings, streetscapes, landscapes and monuments on the Vancouver Heritage Register with evaluation category.
+  url: https://opendata.vancouver.ca/explore/dataset/heritage-sites/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/heritage-sites/
+- id: bc-vancouver-community-centres
+  name: Vancouver community centres
+  description: Names and addresses of Vancouver Park Board community centres; for recreation access mapping.
+  url: https://opendata.vancouver.ca/explore/dataset/community-centres/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/community-centres/
+- id: bc-victoria-heritage-properties
+  name: Victoria Heritage Properties
+  description: Heritage-registered and designated properties in the City of Victoria, BC.
+  url: https://opendata.victoria.ca/datasets/fd332e32dd774be182858e64650f4b96_10
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-public-art-monuments
+  name: Victoria Public Art, Monuments, Memorials and Plaques
+  description: Public art, monuments, memorials and plaques in the City of Victoria, updated by staff as needed.
+  url: https://opendata.victoria.ca/datasets/12f130943db54a67a97530270e5e4836_1
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - arts_music_literature
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: vancouver-homeless-shelter-locations
+  name: Homeless shelter locations (Vancouver)
+  description: Locations of homeless shelters in Vancouver with category, phone and whether meals, pets and carts are accommodated.
+  url: https://opendata.vancouver.ca/explore/dataset/homeless-shelter-locations/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - JSON
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/homeless-shelter-locations/
+- id: vancouver-municipal-election-results
+  name: Municipal election results (Vancouver)
+  description: Official results of each Vancouver municipal election since 1996, plus plebiscites, with CSV and XLS files per election.
+  url: https://opendata.vancouver.ca/explore/dataset/municipal-election-results/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - XLS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/municipal-election-results/
+- id: vancouver-census-local-area-profiles-2016
+  name: Census local area profiles 2016 (Vancouver)
+  description: 2016 Census profile data (population, families, language, income, immigration, housing, Indigenous peoples, labour) for Vancouver local areas.
+  url: https://opendata.vancouver.ca/explore/dataset/census-local-area-profiles-2016/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - society_and_culture
+    - persons
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/census-local-area-profiles-2016/

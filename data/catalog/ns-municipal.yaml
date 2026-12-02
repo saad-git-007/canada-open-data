@@ -231,3 +231,30 @@
     status: ok
     code: 200
     via: http
+- id: ns-halifax-heritage-properties
+  name: Halifax Registered Heritage Properties
+  description: Polygons of municipally registered heritage properties in the Halifax Regional Municipality.
+  url: https://catalogue-hrm.opendata.arcgis.com/datasets/fac03a356faa4a02bda2fe1740060190_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

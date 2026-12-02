@@ -1598,8 +1598,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: bc-alc-alr-polygons
   name: ALC Agricultural Land Reserve polygons
@@ -3616,7 +3616,7 @@
     platform: ckan
     endpoint: https://catalogue.data.gov.bc.ca/api/3/action
     id: non-market-housing-2025-
-  metadata_modified: '2026-11-02'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -3728,6 +3728,505 @@
   formats:
     - CSV
   frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-stop-of-interest-signs
+  name: BC Stop of Interest signs
+  description: Locations and text of BC's roadside Stop of Interest historical signs (program since 1958).
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-stop-of-interest-signs
+  type: dataset
+  publisher: Government of British Columbia (Transportation)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - history_and_archaeology
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-heritage-conservation-areas
+  name: Heritage Conservation Areas of BC
+  description: Spatial data for local-government Heritage Conservation Areas in British Columbia tracked by the BC Heritage Branch.
+  url: https://catalogue.data.gov.bc.ca/dataset/heritage-conservation-areas-of-bc
+  type: dataset
+  publisher: Government of British Columbia (Heritage Branch)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - history_and_archaeology
+  licence: bc-oglbc
+  formats:
+    - KML
+    - WMS
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-historic-places-spatial-layer
+  name: BC Historic Places Spatial Layer (Public View) / BC Register of Historic Places
+  description: Polygons and attributes of officially recognized post-1846 historic places on the BC Register of Historic Places.
+  url: https://catalogue.data.gov.bc.ca/dataset/historic_places_public_view
+  type: dataset
+  publisher: Government of British Columbia (Heritage Branch)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - history_and_archaeology
+  licence: terms-of-use
+  openness_note: 'Catalogue licence is ''Access Only'': viewable via WMS/KML but not released under the BC Open Government Licence.'
+  formats:
+    - KML
+    - WMS
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-homeless-population-estimates
+  name: Annual Estimates of the Homeless Population in B.C.
+  description: BC Stats aggregated estimates of the homeless population in B.C., derived from administrative data with housing and social development partners.
+  url: https://catalogue.data.gov.bc.ca/dataset/annual-estimates-of-the-homeless-population-in-b-c-
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - persons
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - PDF
+  frequency: irregular
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/fbb1584f-7f93-47e7-8001-16e3087bddea
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-employment-assistance-caseload
+  name: BC Employment and Assistance Program
+  description: 'Monthly BC income and disability assistance caseload since 1995: cases, recipients and dependent children by program designation and family type.'
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-employment-and-assistance-program
+  type: dataset
+  publisher: Government of British Columbia (Social Development and Poverty Reduction)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - persons
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-sub-provincial-population-estimates-projections
+  name: BC Sub-Provincial Population Estimates and Projections
+  description: BC Stats population estimates and projections by age and gender for a range of sub-provincial region types; companion to BC Stats Population App.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-sub-provincial-population-estimates-and-projections
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - persons
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-indigenous-population-estimates-projections
+  name: Sub-provincial Estimates and Projection for the Indigenous Population of B.C.
+  description: Estimated and projected Indigenous population of B.C. by identity, age and gender for health, child welfare and other sub-provincial regions.
+  url: https://catalogue.data.gov.bc.ca/dataset/sub-provincial-estimates-and-projection-for-the-indigenous-population-of-b-c-
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - persons
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-guide-indigenous-organizations-services
+  name: Guide to Indigenous Organizations and Services in BC
+  description: Provincial listing of about 800 community-based services and organizations, most Indigenous-controlled non-profits, in about 1,000 entries.
+  url: https://catalogue.data.gov.bc.ca/dataset/guide-to-indigenous-organizations-and-services-in-bc
+  type: dataset
+  publisher: Government of British Columbia
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - XLSX
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/260844d8-be60-44bf-8ce4-1f98b522ec27
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-west-coast-marine-seismic-repository
+  name: West Coast Canadian National Marine Seismic Data Repository
+  name_fr: Répertoire de données sismiques maritimes nationales de la côte ouest
+  description: Scanned analog marine seismic, sidescan and sounder field records from Canada's west coast converted to JPEG2000, with KMZ track indexes.
+  url: https://open.canada.ca/data/en/dataset/b9400595-b5b6-4a76-b34e-b437178adb45
+  type: dataset
+  publisher: Natural Resources Canada (Geological Survey of Canada)
+  jurisdiction:
+    level: federal
+    region: BC
+  subjects:
+    - science_and_technology
+    - form_descriptors
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - KMZ
+    - XLS
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b9400595-b5b6-4a76-b34e-b437178adb45
+  metadata_modified: '2022-02-22'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-bc-seabird-colony-inventory
+  name: British Columbia Seabird Colony Inventory
+  name_fr: Inventaire des colonies d'oiseaux de mer, Colombie-Britannique
+  description: Locations of known BC coastal seabird colonies with breeding population estimates since 1980 and some earlier historical counts.
+  url: https://open.canada.ca/data/en/dataset/cc3c0551-1bf7-47cf-9510-f2df2de55730
+  type: dataset
+  publisher: Environment and Climate Change Canada (Canadian Wildlife Service)
+  jurisdiction:
+    level: federal
+    region: BC
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - ESRI REST
+    - WMS
+    - FGDB/GDB
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: cc3c0551-1bf7-47cf-9510-f2df2de55730
+  metadata_modified: '2025-07-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-pacific-groundfish-synoptic-trawl
+  name: Groundfish Synoptic Bottom Trawl Surveys (Pacific)
+  name_fr: Relevé synoptique au chalut de fond des poissons démersaux
+  description: Catch, effort, location, abundance indices and biological data from DFO multi-species bottom trawl surveys in Hecate Strait, QCS, WCVI, WCHG and Strait of Georgia.
+  url: https://open.canada.ca/data/en/dataset/a278d1af-d567-4964-a109-ae1e84cbd24a
+  type: dataset
+  publisher: Fisheries and Oceans Canada (Pacific Region)
+  jurisdiction:
+    level: federal
+    region: BC
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a278d1af-d567-4964-a109-ae1e84cbd24a
+  metadata_modified: '2026-07-10'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-ios-zooplankton-database
+  name: IOS Zooplankton Database (Pacific)
+  name_fr: Base de données du zooplancton
+  description: Zooplankton and ichthyoplankton biomass by major taxa from vertical net hauls in BC oceanic and coastal waters, 1980-2018, from the Institute of Ocean Sciences.
+  url: https://open.canada.ca/data/en/dataset/9447ecf8-a7f7-4904-8ab0-3c597c534c4b
+  type: dataset
+  publisher: Fisheries and Oceans Canada (Institute of Ocean Sciences)
+  jurisdiction:
+    level: federal
+    region: BC
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9447ecf8-a7f7-4904-8ab0-3c597c534c4b
+  metadata_modified: '2026-03-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-rbcm-natural-history-collections
+  name: Royal BC Museum natural history collection data (via GBIF)
+  description: Royal BC Museum herbarium, invertebrate, ornithology and herpetology specimen records (about 308,000) available through the GBIF API.
+  url: https://api.gbif.org/v1/organization/cc6110c7-f75c-47c8-8931-f7dd3f324777
+  docs_url: https://techdocs.gbif.org/en/openapi/
+  type: api
+  publisher: Royal British Columbia Museum
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: cc-by-4.0
+  formats:
+    - JSON
+    - Darwin Core Archive
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-regional-geochemical-survey-data
+  name: BC Regional Geochemical Survey (RGS) data
+  description: Provincial database of stream sediment, water and other multi-media geochemical samples from the federal-provincial Regional Geochemical Surveys in BC since 1976.
+  url: https://catalogue.data.gov.bc.ca/dataset/regional-geochemical-survey-data
+  type: dataset
+  publisher: BC Geological Survey
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - XLSX
+    - KML
+    - WMS
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-digital-geology-bedrock
+  name: BC Digital Geology - Bedrock Geology
+  description: Seamless province-wide bedrock geology of British Columbia compiled from 1:50,000-1:250,000 mapping with standardized stratigraphic coding.
+  url: https://catalogue.data.gov.bc.ca/dataset/bedrock-geology
+  type: dataset
+  publisher: BC Geological Survey
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - SHP
+    - KML
+    - WMS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-aris-assessment-reports
+  name: BC Assessment Report Indexing System (ARIS)
+  description: Index and PDFs of 39,600+ BC mineral exploration assessment reports since 1947 covering geology, geophysics, geochemistry and drilling.
+  url: https://catalogue.data.gov.bc.ca/dataset/assessment-report-index-system-aris-database
+  docs_url: https://www2.gov.bc.ca/gov/content/industry/mineral-exploration-mining/british-columbia-geological-survey/assessmentreports
+  type: dataset
+  publisher: BC Geological Survey
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www2.gov.bc.ca/gov/content/home/copyright
+  openness_note: BC catalogue marks this "Access Only" (not OGL-BC); reports are released after a confidentiality period.
+  formats:
+    - KML
+    - WMS
+    - PDF
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-mapplace
+  name: MapPlace (BC Geological Survey geoscience map services)
+  description: Database-driven geospatial web services for viewing, analysing and downloading BC geoscience and mineral resource data and maps.
+  url: https://www2.gov.bc.ca/gov/content/industry/mineral-exploration-mining/british-columbia-geological-survey/mapplace
+  type: portal
+  publisher: BC Geological Survey
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+  licence: mixed
+  openness_note: Layers draw on OGL-BC and Access Only datasets from the BC Geological Survey.
+  formats:
+    - HTML
+    - WMS
+    - KML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-network-connectivity
+  name: BC Network Connectivity (broadband coverage hexagons)
+  description: Internet coverage by technology for existing broadband providers, mapped to hexagons across British Columbia, for connectivity gap analysis.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-network-connectivity
+  type: dataset
+  publisher: Government of British Columbia (Connected Communities Branch)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - information_and_communications
+    - science_and_technology
+  licence: terms-of-use
+  licence_url: https://www2.gov.bc.ca/gov/content?id=1AAACC9C65754E4D89A118B875E0FBDA
+  openness_note: Licensed 'Access Only' in the BC Data Catalogue, not the Open Government Licence - BC.
+  formats:
+    - WMS
+    - KML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-connectivity-infrastructure-projects
+  name: BC Connectivity Infrastructure Projects (Connecting British Columbia)
+  description: Communities with connectivity infrastructure projects funded by the Connecting British Columbia program, with project details.
+  url: https://catalogue.data.gov.bc.ca/dataset/connectivity-infrastructure-projects
+  type: dataset
+  publisher: Government of British Columbia (Connected Communities Branch)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - information_and_communications
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www2.gov.bc.ca/gov/content?id=1AAACC9C65754E4D89A118B875E0FBDA
+  openness_note: Licensed 'Access Only' in the BC Data Catalogue, not the Open Government Licence - BC.
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-highways-without-cell-service
+  name: BC Highways without Cell Service
+  description: Modelled gaps in cellular coverage along BC highways and where power may be available, to support cellular expansion planning.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-highways-without-cell-service
+  type: dataset
+  publisher: Government of British Columbia (Connected Communities Branch)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - information_and_communications
+    - transport
+  licence: terms-of-use
+  licence_url: https://www2.gov.bc.ca/gov/content?id=1AAACC9C65754E4D89A118B875E0FBDA
+  openness_note: Licensed 'Access Only' in the BC Data Catalogue, not the Open Government Licence - BC.
+  formats:
+    - KMZ
+    - PDF
+  frequency: as_needed
   auth: none
   verified:
     date: '2026-12-02'

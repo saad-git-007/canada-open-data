@@ -1846,3 +1846,273 @@
     status: ok
     code: 200
     via: http
+- id: qc-montreal-public-art
+  name: Montréal municipal public art collection
+  name_fr: Art public - Information sur les oeuvres de la collection municipale
+  description: 'Works in Montréal''s municipal public art collection: title, artist, date, category, materials and location.'
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-art-public-information-sur-les-oeuvres-de-la-collection-municipale
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - arts_music_literature
+  licence: qc-cc-by
+  formats:
+    - JSON
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-cultural-venues
+  name: Montréal municipal cultural venues
+  name_fr: Lieux culturels municipaux de Montréal
+  description: Montréal's libraries, museums, maisons de la culture, performance and exhibition halls with addresses.
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-lieux-culturels
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - arts_music_literature
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-protected-heritage-sites
+  name: Montréal sites and buildings protected under the Cultural Heritage Act
+  name_fr: Sites et immeubles protégés en vertu de la Loi sur le patrimoine culturel
+  description: Polygons and descriptions of buildings and sites in Montréal protected under Québec's Cultural Heritage Act.
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-sites-immeubles-proteges-lpc
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - history_and_archaeology
+  licence: qc-cc-by
+  formats:
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-pre1940-heritage-inventory
+  name: Montréal inventories of heritage buildings built before 1940
+  name_fr: Inventaires des immeubles patrimoniaux construits avant 1940
+  description: Montréal's legally required inventory of pre-1940 heritage buildings under the 2021 Cultural Heritage Act amendments.
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-inventaires-des-immeubles-patrimoniaux-construits-avant-1940
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - history_and_archaeology
+  licence: qc-cc-by
+  formats:
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-outdoor-recreation-facilities
+  name: Montréal outdoor recreational, sports and cultural facilities
+  name_fr: Installations récréatives, sportives et culturelles extérieures
+  description: 3,300+ outdoor facilities in Montréal (pools, wading pools, splash pads, sports fields, rinks) with locations.
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-installations-recreatives-sportives-et-culturelles
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - JSON
+    - ZIP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-election-results-detailed
+  name: Élections municipales - Résultats détaillés (Montréal)
+  description: Detailed results of Montréal municipal general elections; related election datasets (polling sections, districts) are on the portal.
+  url: https://donnees.montreal.ca/dataset/resultats-detailles
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - government_and_politics
+  licence: cc-by-4.0
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-mtlwifi-hotspots
+  name: MTLWiFi public wireless network access points (Montréal)
+  name_fr: Bornes du réseau sans fil MTLWiFi
+  description: Locations of MTLWiFi outdoor coverage zones and indoor hotspots in City of Montréal public buildings.
+  url: https://donnees.montreal.ca/dataset/couverture-du-reseau-wifi-mtlwifi
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - WEB
+    - CSV
+    - GEOJSON
+    - GPKG
+    - SHP
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: 08f12925-c6b2-405f-bd01-744674d97bff
+  metadata_modified: '2026-11-16'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-website-usage-stats
+  name: Montréal.ca website usage statistics
+  name_fr: Statistiques d'utilisation du site web de la Ville de Montréal (montreal.ca)
+  description: Daily visitors and page views for the montreal.ca city portal, for digital service performance analysis.
+  url: https://donnees.montreal.ca/dataset/statistiques-utilisation-site-web-ville-de-montreal
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - information_and_communications
+    - government_and_politics
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - CSV
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: 91ec9195-19b2-4cc5-a3c7-8e295a30ad68
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-open-data-portal-traffic
+  name: Montréal open data portal traffic
+  name_fr: Fréquentation du portail de données ouvertes
+  description: Daily visitors and page views of the Montréal open data portal, updated quarterly.
+  url: https://donnees.montreal.ca/dataset/frequentation-du-portail-de-donnees-ouvertes
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - information_and_communications
+    - government_and_politics
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - CSV
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: b9871478-b6e9-44a7-8d4e-0a5eb9e5c36f
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: quebec-city-zap-wifi
+  name: ZAP public wireless Internet access zones (Ville de Québec)
+  name_fr: ZAP - Zones d'accès public à Internet sans fil
+  description: Map data of ZAP public wireless Internet access points in Québec City.
+  url: https://www.donneesquebec.ca/recherche/dataset/vque_29
+  type: dataset
+  publisher: Ville de Québec
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Québec
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - KML
+    - GEOJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: c9e4874f-395b-49d5-8292-54d6c4d5fd9d
+  metadata_modified: '2026-08-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

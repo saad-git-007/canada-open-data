@@ -2255,3 +2255,438 @@
     status: ok
     code: 200
     via: http
+- id: ab-calgary-public-art
+  name: Calgary Public Art collection
+  description: Artworks in The City of Calgary Public Art Collection with titles, artists, descriptions and locations.
+  url: https://data.calgary.ca/d/2kp2-hsy7
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Recreation-and-Culture/Public-Art/2kp2-hsy7
+- id: ab-calgary-historic-resources
+  name: Calgary Inventory of Historic Resources
+  description: Buildings, structures, archaeological sites and landscapes on Calgary's historic resources inventory, with designation status.
+  url: https://data.calgary.ca/d/99yf-6c5u
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Recreation-and-Culture/Historic-Resource/99yf-6c5u
+- id: ab-calgary-recreation-facilities
+  name: Calgary Recreation Facilities
+  description: Names, addresses and available amenities of City of Calgary recreation facilities.
+  url: https://data.calgary.ca/d/hxfu-6d96
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Recreation-and-Culture/Recreation-Facilities/hxfu-6d96
+- id: ab-edmonton-public-art
+  name: Edmonton Arts Council - Public Art
+  description: Works in Edmonton's public art collection managed by the Edmonton Arts Council, with artists and locations.
+  url: https://data.edmonton.ca/d/3j8x-xkfh
+  type: dataset
+  publisher: City of Edmonton (Edmonton Arts Council)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Externally-Sourced-Datasets/Edmonton-Arts-Council-Public-Art/3j8x-xkfh
+- id: ab-edmonton-historic-resources
+  name: Register and Inventory of Historic Resources in Edmonton
+  description: Edmonton's Register of designated historic resources and Inventory of structures meriting conservation, with locations.
+  url: https://data.edmonton.ca/d/jgsn-dhai
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Historic-Resource/The-Register-and-Inventory-of-Historic-Resources-i/jgsn-dhai
+- id: ab-edmonton-public-events
+  name: Edmonton Public Events Calendar Listings
+  description: Machine-readable version of the City of Edmonton festivals and events calendar; for event apps and planning.
+  url: https://data.edmonton.ca/d/64u3-c7bh
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Events/Public-Events-Calendar-Listings/64u3-c7bh
+- id: ab-edmonton-recreation-facilities
+  name: Edmonton Recreation Facilities
+  description: City of Edmonton owned, operated or funded recreation facilities with locations and amenities.
+  url: https://data.edmonton.ca/d/nz3t-vyg3
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/dataset/Recreation-Facilities/nz3t-vyg3
+- id: ab-edmonton-arenas
+  name: Edmonton Arenas
+  description: 'Edmonton arena operations data: names, ice surface sizes and amenities; for sport facility planning.'
+  url: https://data.edmonton.ca/d/bsfu-a7sm
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Facilities-and-Structures/Arenas/bsfu-a7sm
+- id: calgary-election-results-2025
+  name: Official Results General Election 2025 (Calgary)
+  description: Final 2025 Calgary municipal election results for mayor, councillors and school boards by ward and voting station.
+  url: https://data.calgary.ca/d/gqvk-p23x
+  type: dataset
+  publisher: City of Calgary (Elections Calgary)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Government/Official-Results-General-Election-Result-2025/gqvk-p23x
+- id: edmonton-election-results-2025-by-station
+  name: 2025 Official Edmonton Election Results by Voting Station
+  description: Official 2025 Edmonton municipal and school board election results for each candidate, race and voting station.
+  url: https://data.edmonton.ca/d/32te-6grv
+  type: dataset
+  publisher: City of Edmonton (Election and Census Office)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Elected-Officials/2025-Official-Edmonton-Election-Results-by-Voting-/32te-6grv
+- id: calgary-equity-index
+  name: Calgary Equity Index Matrix
+  description: 'Calgary Equity Index: decision-making tool measuring equity across Calgary communities using a social determinants of health framework.'
+  url: https://data.calgary.ca/d/xeek-u7v8
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Help-and-Information/Calgary-Equity-Index-Matrix/xeek-u7v8
+- id: calgary-civic-census-results
+  name: Civic Census Results 1958-2019 (Calgary)
+  description: Citywide and ward-level dwelling and resident counts from Calgary's annual Civic Census, 1958 to 2019.
+  url: https://data.calgary.ca/d/rmai-qvzh
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - society_and_culture
+    - persons
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Demographics/Civic-Census-Results-1958-2019/rmai-qvzh
+- id: calgary-2021-census-by-community
+  name: 2021 Federal Census Population and Dwellings by Community (Calgary)
+  description: 2021 Census population in private households by age and gender for each Calgary community (neighbourhood).
+  url: https://data.calgary.ca/d/f9wk-wej9
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - society_and_culture
+    - persons
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Demographics/2021-Federal-Census-Population-and-Dwellings-by-Co/f9wk-wej9
+- id: calgary-community-services-locations
+  name: Community Services (Calgary)
+  description: 'Locations of community amenities in Calgary: community centres, social development centres, libraries, clinics, internet access and more.'
+  url: https://data.calgary.ca/d/x34e-bcjz
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - XML
+    - GEOJSON
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Services-and-Amenities/Community-Services/x34e-bcjz
+- id: edmonton-open-city-wifi
+  name: Edmonton Open City Wi-Fi Locations
+  description: Locations of City of Edmonton Open City Wi-Fi free public Internet access points.
+  url: https://data.edmonton.ca/d/vbxz-36ag
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: vbxz-36ag
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Facilities-and-Structures/Open-City-Wi-Fi-Locations/vbxz-36ag
+- id: edmonton-open-data-dataset-quality
+  name: Edmonton Open Data Dataset Quality scores
+  description: Daily quality scores for each dataset on Edmonton's open data platform (accessibility, completeness, freshness, metadata, usability).
+  url: https://data.edmonton.ca/d/v3sd-nzjz
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - government_and_politics
+    - information_and_communications
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: v3sd-nzjz
+  metadata_modified: '2026-11-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Indicators/Dataset-Quality/v3sd-nzjz

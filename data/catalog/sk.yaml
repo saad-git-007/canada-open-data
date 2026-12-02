@@ -450,3 +450,105 @@
     status: ok
     code: 200
     via: http
+- id: sk-geochronology
+  name: Saskatchewan Geochronology (Precambrian rock ages)
+  description: Compilation of geochronological ages for selected Precambrian rocks in Saskatchewan from the Saskatchewan Geological Survey, as CSV, GeoJSON, SHP and REST.
+  url: https://open.canada.ca/data/en/dataset/1bc35a0c-ebcd-688d-e8b1-f9510fa9ae9e
+  docs_url: https://geohub.saskatchewan.ca/datasets/c76cd53b0aff4cafae5eabb9b75fd10a_5
+  type: dataset
+  publisher: Government of Saskatchewan (Saskatchewan Geological Survey)
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - science_and_technology
+    - form_descriptors
+    - nature_and_environment
+  licence: sk-suudl
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1bc35a0c-ebcd-688d-e8b1-f9510fa9ae9e
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: sk-mineral-quaternary-drillholes
+  name: Saskatchewan Minerals and Quaternary Drillhole Compilation
+  description: Compilation of mineral exploration (uranium, metallic, industrial) and Quaternary/surficial sediment drillholes in Saskatchewan with downloadable attributes.
+  url: https://open.canada.ca/data/en/dataset/678ded85-b716-9031-3ed0-778a2d8096fd
+  docs_url: https://geohub.saskatchewan.ca/datasets/5f130690279d4949a22c64caab1bd94d_2
+  type: dataset
+  publisher: Government of Saskatchewan (Saskatchewan Geological Survey)
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+    - form_descriptors
+    - nature_and_environment
+  licence: sk-suudl
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+    - ZIP
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 678ded85-b716-9031-3ed0-778a2d8096fd
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: sk-lithogeochemistry
+  name: Saskatchewan Lithogeochemistry Analyses
+  description: Province-wide compilation of lithogeochemical analysis results for Saskatchewan from the Saskatchewan Geological Survey.
+  url: https://open.canada.ca/data/en/dataset/4a14470a-aea7-7cc7-38f1-a5290b635507
+  docs_url: https://geohub.saskatchewan.ca/datasets/1ca747e114624b399b4827e2edd04962_3
+  type: dataset
+  publisher: Government of Saskatchewan (Saskatchewan Geological Survey)
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+    - form_descriptors
+    - nature_and_environment
+  licence: sk-suudl
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4a14470a-aea7-7cc7-38f1-a5290b635507
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

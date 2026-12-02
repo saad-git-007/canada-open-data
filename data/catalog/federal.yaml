@@ -5640,8 +5640,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: fc-decisions
   name: Federal Court Decisions
@@ -6482,8 +6482,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: nrc-cadc
   name: Canadian Astronomy Data Centre (CADC)
@@ -10016,8 +10016,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: broken
-    code: 500
+    status: ok
+    code: 200
     via: http
 - id: csa-mopitt
   name: MOPITT (Measurements of Pollution in the Troposphere) data archive
@@ -13354,8 +13354,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: eccc-shellfish-harvest-area-classification
   name: Shellfish Water Classification Program (SWCP) – Shellfish Harvest Area Classification in Canada
@@ -17439,8 +17439,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: broken
+    code: 522
     via: http
 - id: cwhc-hpai-wildlife-dashboard
   name: High Pathogenicity Avian Influenza - Wildlife Dashboard
@@ -18388,8 +18388,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: cfi-funded-projects-dashboard
   name: CFI funded projects dashboard and dataset
@@ -18439,9 +18439,10 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: timeout
-    code: null
+    status: redirected
+    code: 200
     via: http
+    final_url: http://www.outil.ost.uqam.ca/CRSH/RechProj.aspx?vLangue=Anglais
 - id: ircc-designated-learning-institutions
   name: Designated learning institutions list
   name_fr: Liste des établissements d'enseignement désignés
@@ -18466,7 +18467,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: cicic-directory-educational-institutions
   name: Directory of Educational Institutions in Canada (CICIC)
   name_fr: Répertoire des établissements d’enseignement au Canada (CICDI)
@@ -19825,8 +19825,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: cbsa-sima-measures-in-force
   name: CBSA anti-dumping and countervailing duty measures in force (SIMA)
@@ -19850,8 +19850,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: gac-trade-investment-agreements
   name: Canada's international trade and investment agreements (Global Affairs Canada)
@@ -21925,8 +21925,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: fc-statistics
   name: Federal Court statistics (quarterly)
@@ -21994,8 +21994,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: rcmp-ncmpur-fast-facts
   name: RCMP missing persons statistics (NCMPUR Fast Fact Sheets)
@@ -22064,6 +22064,4467 @@
   formats:
     - HTML
   frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pch-cptc-certified-productions
+  name: Canadian Film or Video Production Tax Credit (CPTC) - Certified Productions
+  name_fr: Crédit d'impôt pour production cinématographique ou magnétoscopique canadienne (CIPC) - Productions certifiées
+  description: Titles of Canadian film and TV productions issued a CPTC Part A certificate, with the producing taxpayer; for screen-sector and CanCon research.
+  url: https://open.canada.ca/data/en/dataset/43a63c4f-b08e-4c53-99bb-20b90b83c6c0
+  type: dataset
+  publisher: Canadian Heritage (Canadian Audio-Visual Certification Office)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 43a63c4f-b08e-4c53-99bb-20b90b83c6c0
+  metadata_modified: '2026-10-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pch-museum-collections-online-landscape
+  name: Landscape of museum collections online
+  name_fr: Panorama des collections muséales en ligne
+  description: CHIN survey of Canadian museums and heritage institutions and how (and whether) their collections are published online; for digital-heritage research.
+  url: https://open.canada.ca/data/en/dataset/a01d8483-04d4-4428-8ad4-16949f91fe75
+  type: dataset
+  publisher: Canadian Heritage (Canadian Heritage Information Network)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+    - arts_music_literature
+    - information_and_communications
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - TXT
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a01d8483-04d4-4428-8ad4-16949f91fe75
+  metadata_modified: '2026-10-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pch-capf-funding
+  name: Canada Arts Presentation Fund (CAPF) funding data, 2018-2019
+  name_fr: Données relatives au financement accordé en 2018-2019 par le Fonds du Canada pour la présentation des arts
+  description: Recipients and amounts of Canada Arts Presentation Fund grants to arts festivals and performing-arts presenters (2018-19; 2016-18 in a sister record).
+  url: https://open.canada.ca/data/en/dataset/e2d041cc-d6e7-4117-bc43-5bd7c3bce0be
+  type: dataset
+  publisher: Canadian Heritage
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e2d041cc-d6e7-4117-bc43-5bd7c3bce0be
+  metadata_modified: '2024-11-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pch-ccsf-funding
+  name: Canada Cultural Spaces Fund (CCSF) funding data, 2018-2019
+  name_fr: Données relatives au financement accordé en 2018-2019 par le Fonds du Canada pour les espaces culturels
+  description: Recipients and amounts of Canada Cultural Spaces Fund grants for arts and heritage facility construction, renovation and equipment (2018-19).
+  url: https://open.canada.ca/data/en/dataset/8d7aaf21-0576-4c8f-bb9b-f3142b31257c
+  type: dataset
+  publisher: Canadian Heritage
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8d7aaf21-0576-4c8f-bb9b-f3142b31257c
+  metadata_modified: '2024-11-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pch-olsp-funded-organisations
+  name: Organisations Funded by Official Language Support Programs (OLSP)
+  name_fr: Organisations financées par les Programmes d'appui aux langues officielles (PALO)
+  description: Geocoded list of official-language community organisations funded by Canadian Heritage OLSP, coded by sector and population segment.
+  url: https://open.canada.ca/data/en/dataset/14248413-5a73-4ddc-8a58-c5518aefff4b
+  type: dataset
+  publisher: Canadian Heritage
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - language_and_linguistics
+    - society_and_culture
+    - education_and_training
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 14248413-5a73-4ddc-8a58-c5518aefff4b
+  metadata_modified: '2024-11-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pch-official-language-minority-schools
+  name: Official Languages Minority Schools in Canada
+  name_fr: Écoles des minorités de langues officielles au Canada
+  description: Geocoded list and characteristics of schools teaching in the minority official language (French outside Quebec, English in Quebec).
+  url: https://open.canada.ca/data/en/dataset/340649e1-385a-45de-9b6c-753d0b54868c
+  type: dataset
+  publisher: Canadian Heritage
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - language_and_linguistics
+    - education_and_training
+    - government_and_politics
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 340649e1-385a-45de-9b6c-753d0b54868c
+  metadata_modified: '2024-11-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pch-second-language-immersion-schools
+  name: Second Language Immersion Schools in Canada
+  name_fr: Écoles d'immersion en langue seconde au Canada
+  description: Geocoded list and characteristics of Canadian schools offering French immersion programs; for official-languages and education planning.
+  url: https://open.canada.ca/data/en/dataset/2bfebd29-1a98-4c57-9134-93f1b18190ea
+  type: dataset
+  publisher: Canadian Heritage
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - language_and_linguistics
+    - education_and_training
+    - government_and_politics
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2bfebd29-1a98-4c57-9134-93f1b18190ea
+  metadata_modified: '2024-11-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pch-olmc-dashboard
+  name: Official Language Minority Communities Dashboard
+  name_fr: Tableau de bord des communautés de langue officielle en situation minoritaire
+  description: 2016 Census indicators on official language minority communities (population, education, minority-language schooling) by geography.
+  url: https://open.canada.ca/data/en/dataset/e42c2a4b-516f-42e0-bb2c-9ba18e054ca8
+  type: dataset
+  publisher: Canadian Heritage
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - language_and_linguistics
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e42c2a4b-516f-42e0-bb2c-9ba18e054ca8
+  metadata_modified: '2021-10-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pch-arts-heritage-access-survey-2021
+  name: Arts and Heritage Access and Availability Survey 2021
+  name_fr: Sondage 2021 sur l'accès aux arts et au patrimoine et leur disponibilité
+  description: Environics survey microdata tables on Canadians' attendance, attitudes and values toward arts, culture and heritage (2021).
+  url: https://open.canada.ca/data/en/dataset/d9f0cc12-8f12-4355-91d4-6ba7fcd8c6ec
+  type: dataset
+  publisher: Canadian Heritage
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d9f0cc12-8f12-4355-91d4-6ba7fcd8c6ec
+  metadata_modified: '2024-11-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pch-english-french-bilingualism
+  name: English-French Bilingualism by different levels of geographies
+  name_fr: Bilinguisme français-anglais selon les différents niveaux de géographie
+  description: Census counts of people able to converse in both English and French, at several levels of geography; for official-languages planning.
+  url: https://open.canada.ca/data/en/dataset/a0bff264-1c80-41ee-aef9-e7da347c5158
+  type: dataset
+  publisher: Canadian Heritage
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - language_and_linguistics
+    - society_and_culture
+    - education_and_training
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a0bff264-1c80-41ee-aef9-e7da347c5158
+  metadata_modified: '2024-11-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cca-grant-recipients
+  name: Canada Council for the Arts grant recipients (Key Funding Data)
+  name_fr: Données clés du financement du Conseil des arts du Canada
+  description: Every Canada Council grant since 2013-14 by recipient, program, discipline, community and federal riding; for arts-funding analysis.
+  url: https://open.canada.ca/data/en/dataset/3b041a9c-9136-4949-bceb-a491a653e262
+  docs_url: https://canadacouncil.ca/research/data-tables
+  type: dataset
+  publisher: Canada Council for the Arts
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3b041a9c-9136-4949-bceb-a491a653e262
+  metadata_modified: '2023-02-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cca-art-bank-collection
+  name: Canada Council Art Bank collection
+  name_fr: La collection de la Banque d'œuvres d'art
+  description: Catalogue of the Canada Council Art Bank's contemporary Canadian artworks (artist, title, medium, date); for art-history and collections research.
+  url: https://open.canada.ca/data/en/dataset/bb905c07-36ba-4df7-ad46-2fd6e2c15b23
+  docs_url: https://canadacouncil.ca/research/data-tables
+  type: dataset
+  publisher: Canada Council for the Arts
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - history_and_archaeology
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: bb905c07-36ba-4df7-ad46-2fd6e2c15b23
+  metadata_modified: '2023-02-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: lac-core-subject-thesaurus
+  name: Government of Canada Core Subject Thesaurus
+  name_fr: Thésaurus des sujets de base du gouvernement du Canada
+  description: Bilingual controlled vocabulary (about 5,000 terms each in English and French) for describing Government of Canada information resources.
+  url: https://open.canada.ca/data/en/dataset/d4a0e406-eea9-41a7-bcae-28c31f3b9c65
+  type: dataset
+  publisher: Library and Archives Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - language_and_linguistics
+    - information_and_communications
+    - history_and_archaeology
+  licence: ca-ogl-lgo
+  formats:
+    - RDF
+    - XML
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d4a0e406-eea9-41a7-bcae-28c31f3b9c65
+  metadata_modified: '2026-04-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nfb-production-information-records
+  name: Information records of works produced by the National Film Board
+  name_fr: Fiches techniques des œuvres produites par l'Office national du film
+  description: Technical records of NFB-produced films (titles, directors, year, duration, language); for film-history and filmography research.
+  url: https://open.canada.ca/data/en/dataset/b75af755-b08b-4235-b259-41856217c652
+  type: dataset
+  publisher: National Film Board of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - history_and_archaeology
+  licence: ca-ogl-lgo
+  formats:
+    - TXT
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b75af755-b08b-4235-b259-41856217c652
+  metadata_modified: '2026-10-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nfb-online-video-content
+  name: National Film Board video content published online
+  name_fr: Contenus vidéo de l'Office national du film publiés en ligne
+  description: List of NFB titles published for online streaming, including rights-restricted ones; for building film catalogues and links.
+  url: https://open.canada.ca/data/en/dataset/deeaddd4-fa52-4fd7-9668-d66940280493
+  type: dataset
+  publisher: National Film Board of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - information_and_communications
+    - agriculture
+    - economics_and_industry
+    - education_and_training
+    - government_and_politics
+    - health_and_safety
+    - history_and_archaeology
+    - labour
+    - language_and_linguistics
+    - law
+    - military
+    - nature_and_environment
+    - persons
+    - processes
+    - society_and_culture
+    - science_and_technology
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - TXT
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: deeaddd4-fa52-4fd7-9668-d66940280493
+  metadata_modified: '2026-10-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nfb-festivals-awards
+  name: Works of the National Film Board presented to festivals and awards won
+  name_fr: Œuvres de l'Office national du film présentées à des festivals et prix remportés
+  description: Festival screenings and awards won by NFB films; for film-history and cultural-impact research.
+  url: https://open.canada.ca/data/en/dataset/f65ce192-0752-489a-bc2f-dcd0a9fe0d01
+  type: dataset
+  publisher: National Film Board of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - history_and_archaeology
+  licence: ca-ogl-lgo
+  formats:
+    - TXT
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f65ce192-0752-489a-bc2f-dcd0a9fe0d01
+  metadata_modified: '2026-10-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nfb-completed-productions
+  name: National Film Board completed productions by year
+  name_fr: Productions de l'Office national du film complétées par année
+  description: NFB production projects completed each year with key production attributes; for tracking public film output.
+  url: https://open.canada.ca/data/en/dataset/4066a19d-f185-4b0d-9d9c-91997fe40acd
+  type: dataset
+  publisher: National Film Board of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+    - education_and_training
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - TXT
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4066a19d-f185-4b0d-9d9c-91997fe40acd
+  metadata_modified: '2026-10-14'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nfb-marc21-bibliographic-records
+  name: Bibliographic records (MARC21) for NFB works published online
+  name_fr: Notices bibliographiques des œuvres de l'Office national du film publiées en ligne
+  description: MARC21 catalogue records for NFB works on NFB.ca and CAMPUS; ready to load into library catalogues.
+  url: https://open.canada.ca/data/en/dataset/1a9e3222-d446-4d35-865a-ae3522e18c31
+  type: dataset
+  publisher: National Film Board of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - information_and_communications
+  licence: ca-ogl-lgo
+  formats:
+    - TXT
+    - ZIP
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1a9e3222-d446-4d35-865a-ae3522e18c31
+  metadata_modified: '2026-10-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: crtc-canadian-music-selections
+  name: CRTC Canadian Music Selections Database
+  name_fr: Base de données des sélections musicales canadiennes du CRTC
+  description: Music selections with their Canadian-content (MAPL) and French vocal music status, used to check radio CanCon quotas.
+  url: https://open.canada.ca/data/en/dataset/086cf10b-d8d3-4c11-8bc2-60b4769d50db
+  type: dataset
+  publisher: Canadian Radio-television and Telecommunications Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - information_and_communications
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - CSV
+    - XLSX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 086cf10b-d8d3-4c11-8bc2-60b4769d50db
+  metadata_modified: '2026-11-08'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: crtc-canadian-program-certification
+  name: CRTC Canadian Program Certification list
+  name_fr: Certification des émissions canadiennes du CRTC
+  description: Television programs certified as Canadian by the CRTC (CAVCO-independent productions); for CanCon compliance and production research.
+  url: https://open.canada.ca/data/en/dataset/fc8f65ee-9782-4e92-933a-4064d3db60f2
+  type: dataset
+  publisher: Canadian Radio-television and Telecommunications Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - information_and_communications
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: fc8f65ee-9782-4e92-933a-4064d3db60f2
+  metadata_modified: '2018-11-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: crtc-broadcasting-sector-cmr
+  name: Broadcasting Sector – Communications Market Reports (2013-2024)
+  name_fr: Secteur de la radiodiffusion – RMC (2013 à 2024)
+  description: Revenues, expenses and Canadian programming spending of radio, TV, BDU and online broadcasting in Canada, 2013-2024.
+  url: https://open.canada.ca/data/en/dataset/97954e19-9671-40fc-808a-9ca0579069b5
+  type: dataset
+  publisher: Canadian Radio-television and Telecommunications Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - arts_music_literature
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+    - CSV
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 97954e19-9671-40fc-808a-9ca0579069b5
+  metadata_modified: '2025-08-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: crtc-radio-sector-cmr
+  name: Radio Sector – Communications Market Reports (2013-2024)
+  name_fr: Secteur de la radio – RMC (2013 à 2024)
+  description: Radio audiences, revenues, Canadian content development contributions and online audio services in Canada, 2013-2024.
+  url: https://open.canada.ca/data/en/dataset/3d54f3bc-0763-4016-b1d7-d6ce14c9457f
+  type: dataset
+  publisher: Canadian Radio-television and Telecommunications Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - arts_music_literature
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+    - CSV
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3d54f3bc-0763-4016-b1d7-d6ce14c9457f
+  metadata_modified: '2025-08-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: crtc-television-sector-cmr
+  name: Television Sector – Communications Market Reports (2013-2024)
+  name_fr: Secteur de la télévision – RMC (2013 à 2024)
+  description: 'Conventional, discretionary, on-demand and online video services in Canada: revenues, programming spending and availability, 2013-2024.'
+  url: https://open.canada.ca/data/en/dataset/69f8d82a-bc22-4071-9e9f-0ed66fa7940a
+  type: dataset
+  publisher: Canadian Radio-television and Telecommunications Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - arts_music_literature
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+    - CSV
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 69f8d82a-bc22-4071-9e9f-0ed66fa7940a
+  metadata_modified: '2025-08-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: crtc-olmc-broadcasting
+  name: Official Language Minority Communities (OLMC) broadcasting sector (2016-2024)
+  name_fr: Secteur CLOSM - (2016 à 2024)
+  description: 'Broadcasting indicators for official language minority communities: services, programming and spending, 2016-2024.'
+  url: https://open.canada.ca/data/en/dataset/72a4d4aa-db9e-48e7-aada-d5c6404234aa
+  type: dataset
+  publisher: Canadian Radio-television and Telecommunications Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - language_and_linguistics
+    - information_and_communications
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 72a4d4aa-db9e-48e7-aada-d5c6404234aa
+  metadata_modified: '2026-04-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: crtc-broadcasting-financial-summaries
+  name: Statistical and Financial Summaries for Broadcasting Sector 2024
+  name_fr: Relevés statistiques et financiers concernant le secteur de la radiodiffusion 2024
+  description: Five-year statistical and financial summaries of Canadian radio, TV and discretionary services (2019-20 to 2023-24); earlier years in sister records.
+  url: https://open.canada.ca/data/en/dataset/08e03066-0542-47ab-b64e-679072bcd7be
+  type: dataset
+  publisher: Canadian Radio-television and Telecommunications Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - XLSX
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 08e03066-0542-47ab-b64e-679072bcd7be
+  metadata_modified: '2025-07-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: crtc-audience-measurement
+  name: CRTC Audience Measurement - Current Trends
+  name_fr: Mesure de l'auditoire - tendances actuelles
+  description: Quarterly TV and radio tuning data (Numeris) for the five measured markets behind the CRTC audience dashboard.
+  url: https://open.canada.ca/data/en/dataset/3793028e-96ff-43cc-9281-bfcd83a114a8
+  type: dataset
+  publisher: Canadian Radio-television and Telecommunications Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - arts_music_literature
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+    - PDF
+    - CSV
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3793028e-96ff-43cc-9281-bfcd83a114a8
+  metadata_modified: '2026-04-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pc-place-names
+  name: Parks Canada Place Names
+  name_fr: Noms de lieux de Parcs Canada
+  description: Point layer of named places within Parks Canada areas, including Indigenous and historical names; for park maps and toponymy.
+  url: https://open.canada.ca/data/en/dataset/8e27e2d0-b265-47d0-8fa5-3237854c7a08
+  type: dataset
+  publisher: Parks Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - language_and_linguistics
+    - history_and_archaeology
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - SHP
+    - ESRI REST
+    - CSV
+    - KML
+    - GEOJSON
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8e27e2d0-b265-47d0-8fa5-3237854c7a08
+  metadata_modified: '2026-07-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: vac-canadian-virtual-war-memorial
+  name: Canadian Virtual War Memorial (CVWM) API
+  name_fr: Mémorial virtuel de guerre du Canada
+  description: JSON API of the 118,000+ Canadians and Newfoundlanders who died in military service, with names and dates of death; for genealogy and history.
+  url: https://open.canada.ca/data/en/dataset/089fc8e5-1340-4e8a-a7e4-f6eb320a5b6e
+  docs_url: https://www.veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial
+  type: api
+  publisher: Veterans Affairs Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - military
+    - information_and_communications
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - JSON
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 089fc8e5-1340-4e8a-a7e4-f6eb320a5b6e
+  metadata_modified: '2026-03-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: vac-national-inventory-military-memorials
+  name: National Inventory of Canadian Military Memorials
+  name_fr: L'inventaire national des monuments commémoratifs militaires canadiens
+  description: Inventory of military memorials, cenotaphs and plaques across Canada and abroad with locations and descriptions; for heritage research.
+  url: https://open.canada.ca/data/en/dataset/8c9de07b-9ae0-41df-9895-6bb6d2f804ed
+  type: dataset
+  publisher: Veterans Affairs Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - military
+  licence: ca-ogl-lgo
+  formats:
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8c9de07b-9ae0-41df-9895-6bb6d2f804ed
+  metadata_modified: '2025-11-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-national-culture-sport-indicators
+  name: National culture and sport indicators by domain and sub-domain (36-10-0652-01)
+  name_fr: Indicateurs nationaux de la culture et du sport par domaine et sous-domaine (36-10-0652-01)
+  description: Quarterly culture and sport GDP, output and jobs by domain (heritage, live performance, audio-visual, sport...) from the Culture Satellite Account.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610065201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P3M
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/72543650-4d91-4b9c-ba0e-09c81fa6aa87
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-provincial-culture-sport-indicators-product
+  name: Culture and sport indicators by domain and sub-domain, by province and territory, product perspective (36-10-0452-01)
+  name_fr: Les indicateurs de la culture et du sport par domaine et sous-domaine, par province et territoire, perspective des produits (36-10-0452-01)
+  description: Provincial culture and sport GDP, output and jobs by domain, product perspective (Provincial and Territorial Culture Indicators).
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610045201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/585cdbe3-bc47-4f12-8b8c-e2cc9ce1acfb
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-provincial-culture-sport-indicators-industry
+  name: Culture and sport indicators by domain and sub-domain, by province and territory, industry perspective (36-10-0453-01)
+  name_fr: Les indicateurs de la culture et du sport par domaine et sous-domaine, par province et territoire, perspective de l'industrie (36-10-0453-01)
+  description: Provincial culture and sport GDP, output and jobs by domain, industry perspective; companion to the product-perspective table.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610045301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/86ac4b30-c367-4235-83eb-b6cbd951cb1d
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-performing-arts-summary
+  name: Performing arts, summary statistics (21-10-0182-01)
+  name_fr: Arts de la scène, statistiques sommaires (21-10-0182-01)
+  description: Revenue, expenses, salaries and operating profit of performing-arts companies and presenters, by province; biennial survey.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110018201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P2Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/08f838b1-910b-4e63-8ddf-7d6809181933
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-book-publishers-summary
+  name: Book publishers, summary statistics (21-10-0200-01)
+  name_fr: Éditeurs de livres, statistiques sommaires (21-10-0200-01)
+  description: Revenue, expenses, salaries and profit of Canadian book publishers by province; biennial survey.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110020001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P2Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/6c590dda-517c-4136-8d05-bb27af4d2786
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-sound-recording-summary
+  name: Sound recording and music publishing, summary statistics (21-10-0055-01)
+  name_fr: Enregistrement sonore et édition de musique, statistiques sommaires (21-10-0055-01)
+  description: Revenue, expenses and profit of record labels, music publishers and recording studios in Canada; biennial survey.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110005501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P2Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/59a2eebc-1d92-43c4-9212-944045dc25b6
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-film-tv-production-summary
+  name: Film, television and video production, summary statistics (21-10-0059-01)
+  name_fr: Production cinématographique, télévisuelle et vidéo, statistiques sommaires (21-10-0059-01)
+  description: Revenue, expenses and profit of Canadian film, television and video production companies by province; biennial survey.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110005901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P2Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/f4638068-c8b1-45d4-83cd-da15abc124c8
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-sport-participation
+  name: Regular participation in sports by sex and other demographic characteristics (13-10-0602-01)
+  name_fr: Participation régulière à des sports selon le sexe et autres caractéristiques démographiques (13-10-0602-01)
+  description: Share of Canadians who regularly participate in sport, by sex, age, income and other characteristics (General Social Survey 2016).
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310060201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: irregular
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/2c3ed092-61bc-4f14-90ec-8ee642470140
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-indigenous-mother-tongue-2021
+  name: Indigenous mother tongue, Indigenous language spoken most often at home and other Indigenous language(s) spoken regularly at home (98-10-0230-01)
+  name_fr: Langue maternelle autochtone, langue autochtone parlée le plus souvent à la maison et autre(s) langue(s) autochtone(s) parlée(s) régulièrement à la maison (98-10-0230-01)
+  description: 2021 Census counts of speakers of each Indigenous language as mother tongue and home language; for language revitalization planning.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810023001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - language_and_linguistics
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/d39ad418-11aa-42d2-b7d5-c907e39279d1
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-first-official-language-spoken-1971-2021
+  name: Population by first official language spoken and geography, 1971 to 2021 (15-10-0032-01)
+  name_fr: Population selon la première langue officielle parlée et la géographie, 1971 à 2021 (15-10-0032-01)
+  description: Census time series of population by first official language spoken (English, French) from 1971 to 2021 by geography.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1510003201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - language_and_linguistics
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/bb3a35ec-ff1b-4f8c-b3bd-83ed1fdf575e
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-knowledge-official-languages-1951-2021
+  name: Population by knowledge of official languages and geography, 1951 to 2021 (15-10-0004-01)
+  name_fr: Population selon la connaissance des langues officielles et la géographie, 1951 à 2021 (15-10-0004-01)
+  description: Seventy-year Census series of people speaking English only, French only, both or neither, by geography.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1510000401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - language_and_linguistics
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/ca075a79-5962-4fc0-9a51-7439f659ea62
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-home-language-1971-2021
+  name: Population by language spoken most often at home and geography, 1971 to 2021 (15-10-0033-01)
+  name_fr: Population selon la langue parlée le plus souvent à la maison et la géographie, 1971 à 2021 (15-10-0033-01)
+  description: Census time series of population by language spoken most often at home (English, French, other) from 1971 to 2021.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1510003301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - language_and_linguistics
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/2a1145d3-1f56-40aa-be8f-5f531f114a3b
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: cmh-collections-search
+  name: Canadian Museum of History collections search
+  name_fr: Recherche dans les collections du Musée canadien de l'histoire
+  description: Online catalogue of the Canadian Museum of History and Canadian War Museum artifacts, archives and images; for history and material-culture research.
+  url: https://www.historymuseum.ca/collections/
+  type: portal
+  publisher: Canadian Museum of History
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: Searchable public catalogue; no bulk download or open licence; images subject to museum terms.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ircc-permanent-residents-adhoc
+  name: Permanent Residents – Ad Hoc IRCC (Specialized Datasets)
+  name_fr: Résidents permanents – Ad Hoc IRCC (Ensembles de données spécialisées)
+  description: IRCC specialized tables on people granted permanent resident status, beyond the monthly PR series, with figures rounded or suppressed for privacy.
+  url: https://open.canada.ca/data/en/dataset/ad975a26-df23-456a-8ada-756191a23695
+  type: dataset
+  publisher: Immigration, Refugees and Citizenship Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - XLS
+    - CSV
+    - XLSX
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: ad975a26-df23-456a-8ada-756191a23695
+  metadata_modified: '2024-11-22'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ircc-temporary-resident-research-datasets
+  name: 'Specialized Research Datasets: Temporary Resident – Ad Hoc IRCC'
+  name_fr: 'Ensemble de données de recherches spécialisées : Résidents temporaires – Ad Hoc IRCC'
+  description: IRCC customized research datasets on temporary residents, published as a series of CSV tables for researchers.
+  url: https://open.canada.ca/data/en/dataset/31ef4cab-d2b3-4dba-8e91-48fe64211ec5
+  type: dataset
+  publisher: Immigration, Refugees and Citizenship Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 31ef4cab-d2b3-4dba-8e91-48fe64211ec5
+  metadata_modified: '2024-11-22'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ircc-resettled-refugees-adhoc
+  name: Resettled Refugees – Ad Hoc IRCC (Specialized Datasets)
+  name_fr: Réfugiés réinstallés – Ad Hoc IRCC (Ensemble de données spécialisées)
+  description: Resettled refugees admitted under the Government of Canada's Refugee and Humanitarian Resettlement Program, including Syrian refugee admissions.
+  url: https://open.canada.ca/data/en/dataset/ad75d3d5-dc9a-464d-aa48-db441a204308
+  type: dataset
+  publisher: Immigration, Refugees and Citizenship Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+    - CSV
+    - XLS
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: ad75d3d5-dc9a-464d-aa48-db441a204308
+  metadata_modified: '2024-11-22'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ircc-settlement-program-initiatives
+  name: IRCC Settlement Program Initiatives
+  name_fr: Initiatives du Programme d’établissement d’IRCC
+  description: Specialized initiatives funded under IRCC's Settlement Program to support newcomers' settlement and integration (latest file covers Q3 2020-2021).
+  url: https://open.canada.ca/data/en/dataset/0f249746-7337-4ef7-8ecd-a5f9db4c8b62
+  type: dataset
+  publisher: Immigration, Refugees and Citizenship Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - government_and_politics
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 0f249746-7337-4ef7-8ecd-a5f9db4c8b62
+  metadata_modified: '2024-11-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ircc-statistics-open-data-hub
+  name: IRCC statistics and open data hub
+  description: 'IRCC landing page for statistics: links to IRCC datasets on the Open Data Portal, key monthly numbers, settlement data and historical reports.'
+  url: https://www.canada.ca/en/immigration-refugees-citizenship/corporate/reports-statistics/statistics-open-data.html
+  type: portal
+  publisher: Immigration, Refugees and Citizenship Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+    - HTML
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-population-estimates-csd
+  name: Population estimates, July 1, by census subdivision, 2021 boundaries (17-10-0155-01)
+  name_fr: Estimations de la population, 1er juillet, selon la subdivision de recensement, limites de 2021 (17-10-0155-01)
+  description: Annual July 1 population estimates for every census subdivision (municipality) in Canada, 2021 boundaries; the standard intercensal municipal series.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710015501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-population-age-gender-annual
+  name: Population estimates on July 1, by age and gender (17-10-0005-01)
+  name_fr: Estimations de la population au 1er juillet, par âge et genre (17-10-0005-01)
+  description: Annual population estimates by single year of age and gender for Canada, provinces and territories since 1971.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-components-demographic-growth
+  name: Estimates of the components of demographic growth, annual (17-10-0008-01)
+  name_fr: Estimations des composantes de l'accroissement démographique, annuelles (17-10-0008-01)
+  description: Annual estimates of the components of demographic growth (births, deaths and migration) for Canada, provinces and territories since 1971.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-non-permanent-residents-quarterly
+  name: Estimates of the number of non-permanent residents by type, quarterly (17-10-0121-01)
+  name_fr: Estimations du nombre de résidents non permanents par type, trimestrielles (17-10-0121-01)
+  description: Quarterly estimates of the number of non-permanent residents in Canada by type, since July 2021.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710012101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-international-migration-components
+  name: Estimates of the components of international migration, by age and gender, annual (17-10-0014-01)
+  name_fr: Estimations des composantes de la migration internationale, par âge et genre, annuelles (17-10-0014-01)
+  description: Annual estimates of the components of international migration by age and gender for Canada, provinces and territories since 1971.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710001401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-interprovincial-migrants-od
+  name: Estimates of interprovincial migrants by province or territory of origin and destination, annual (17-10-0022-01)
+  name_fr: Estimations des migrants interprovinciaux selon la province ou territoire d'origine et de destination, annuelles (17-10-0022-01)
+  description: Origin-destination matrix of interprovincial migrants each year, for analysing population movement between provinces and territories.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710002201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-deaths-by-month
+  name: Deaths, by month (13-10-0708-01)
+  name_fr: Décès, selon le mois (13-10-0708-01)
+  description: Vital statistics death counts by month of death, Canada, provinces and territories, from the Canadian Vital Statistics Death Database.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310070801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-live-births-by-month
+  name: Live births, by month (13-10-0415-01)
+  name_fr: Naissances vivantes, selon le mois (13-10-0415-01)
+  description: Number and percentage of live births by month of birth, 1991 to the most recent year, from Canadian vital statistics.
+  url: https://open.canada.ca/data/en/dataset/d412e6d0-879d-4632-baed-9b8cb25a94b7
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d412e6d0-879d-4632-baed-9b8cb25a94b7
+  metadata_modified: '2026-09-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-live-births-age-of-mother
+  name: Live births, by age of mother (13-10-0416-01)
+  name_fr: Naissances vivantes, selon l'âge de la mère (13-10-0416-01)
+  description: Vital statistics live births by age group of mother, Canada, provinces and territories; useful for fertility and family research.
+  url: https://open.canada.ca/data/en/dataset/5441dd55-0c1f-4774-94a5-f641f47eaf22
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 5441dd55-0c1f-4774-94a5-f641f47eaf22
+  metadata_modified: '2026-09-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-population-projections
+  name: Projected population, by projection scenario, age and gender, as of July 1 (17-10-0057-01)
+  name_fr: Population projetée, selon le scénario de projection, l’âge et le genre, au 1er juillet (17-10-0057-01)
+  description: Statistics Canada population projections under multiple growth scenarios by age and gender, Canada, provinces and territories.
+  url: https://open.canada.ca/data/en/dataset/552cd8ea-8855-4986-b9c1-55328c14ef88
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 552cd8ea-8855-4986-b9c1-55328c14ef88
+  metadata_modified: '2026-01-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-population-projections-cd-csd
+  name: Projected population for census divisions and census subdivisions, 2021 boundaries (17-10-0162-01)
+  name_fr: Population projetée pour les divisions et subdivisions de recensement, limites de 2021 (17-10-0162-01)
+  description: Sub-provincial population projections for census divisions and municipalities by scenario, age and gender, for local planning.
+  url: https://open.canada.ca/data/en/dataset/3822228b-2eeb-4b83-9c1c-868039884346
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3822228b-2eeb-4b83-9c1c-868039884346
+  metadata_modified: '2026-02-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-indigenous-population-projections
+  name: Projected population by Indigenous identity, age group, sex and area of residence (17-10-0144-01)
+  name_fr: Population projetée selon l'identité autochtone, le groupe d'âge, le sexe et la région de résidence (17-10-0144-01)
+  description: Projections of First Nations, Métis and Inuit populations to 2041 under three scenarios, by age, sex, province and on/off reserve residence.
+  url: https://open.canada.ca/data/en/dataset/3a3d85b5-7fcf-4f1e-9a76-f3664169ef4f
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3a3d85b5-7fcf-4f1e-9a76-f3664169ef4f
+  metadata_modified: '2023-05-11'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-census-profile-sdmx-api
+  name: Census Profile 2021 SDMX web data service
+  name_fr: Service de données Web SDMX du Profil du recensement de 2021
+  description: SDMX REST API serving 2021 Census Profile characteristics for geographies from province down to dissemination area, FSA and 2023 federal ridings.
+  url: https://api.statcan.gc.ca/census-recensement/profile/sdmx/rest/dataflow/STC_CP/all
+  docs_url: https://www12.statcan.gc.ca/wds-sdw/2021profile-profil2021-eng.cfm
+  type: api
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - SDMX
+    - XML
+    - JSON
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-gdis-hub
+  name: Gender, Diversity and Inclusion Statistics Hub
+  name_fr: Carrefour de statistiques sur le genre, la diversité et l'inclusion
+  description: 'StatCan platform for disaggregated gender, diversity and inclusion data: searchable GDIS catalogue and Gender Results Framework dashboards.'
+  url: https://www.statcan.gc.ca/hub-carrefour/gdis-sgdi/index-eng.htm
+  type: portal
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - HTML
+    - CSV
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-oas-monthly-statistics
+  name: Old Age Security Monthly Statistics
+  name_fr: Statistiques mensuelles de la Sécurité de la vieillesse
+  description: Monthly beneficiary counts and benefit amounts for the OAS pension, Guaranteed Income Supplement and Allowances, from April 2025.
+  url: https://open.canada.ca/data/en/dataset/7ca30e18-619a-457a-8ee2-b9cc78938cad
+  type: dataset
+  publisher: Employment and Social Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - RTF
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 7ca30e18-619a-457a-8ee2-b9cc78938cad
+  metadata_modified: '2026-11-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-cpp-oas-annual-statistics
+  name: Canada Pension Plan (CPP) and Old Age Security (OAS) - Annual Statistics Tables
+  name_fr: Régime de pensions du Canada (RPC) et Sécurité de la vieillesse (SV) - Statistiques annuelles
+  description: 'Historical CPP and OAS annual statistics: beneficiaries, average monthly benefits and net payments by benefit type and fiscal year.'
+  url: https://open.canada.ca/data/en/dataset/f064a144-b4e0-4e9b-9970-e0fc2f84d1a8
+  type: dataset
+  publisher: Employment and Social Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f064a144-b4e0-4e9b-9970-e0fc2f84d1a8
+  metadata_modified: '2026-11-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-cpp-contributors
+  name: Canada Pension Plan (CPP) - Contributors Tables
+  name_fr: Régime de pensions du Canada (RPC) - Tableaux des cotisants
+  description: Annual counts of CPP contributors by province of residence and distribution of contributors by earnings level.
+  url: https://open.canada.ca/data/en/dataset/f8ec9eb8-62d1-487b-83ff-4c407b6cb227
+  type: dataset
+  publisher: Employment and Social Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f8ec9eb8-62d1-487b-83ff-4c407b6cb227
+  metadata_modified: '2026-10-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-cppd-applications
+  name: Canada Pension Plan Disability (CPPD) Benefit Applications
+  name_fr: Demandes de prestations d'invalidité du Régime de pensions du Canada (PIRPC)
+  description: CPP Disability applications received, granted and denied since 2010 by age group, gender and province/territory.
+  url: https://open.canada.ca/data/en/dataset/0afa67e7-2aae-4827-a038-d988e90db7af
+  type: dataset
+  publisher: Employment and Social Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 0afa67e7-2aae-4827-a038-d988e90db7af
+  metadata_modified: '2026-04-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-disability-savings-program-statistics
+  name: Canada Disability Savings Program (CDSP) Statistics
+  name_fr: Programme canadien pour l’épargne-invalidité (PCEI) - Statistiques
+  description: RDSP beneficiaries, take-up rates and Canada Disability Savings Grant and Bond payments, for disability and financial inclusion analysis.
+  url: https://open.canada.ca/data/en/dataset/c2c23a59-7e4a-4bcd-8491-fcf6da3c4590
+  type: dataset
+  publisher: Employment and Social Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - government_and_politics
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c2c23a59-7e4a-4bcd-8491-fcf6da3c4590
+  metadata_modified: '2026-04-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-ei-claims-monthly
+  name: Employment insurance claims received by province and territory, monthly, seasonally adjusted (14-10-0005-01)
+  name_fr: Demandes d'assurance-emploi reçues par province et territoire, données mensuelles désaisonnalisées (14-10-0005-01)
+  description: Number of Employment Insurance claims received by province and territory, monthly and seasonally adjusted; a timely indicator of job loss.
+  url: https://open.canada.ca/data/en/dataset/eb509e2e-6ddd-465a-9e7d-7578367ed9f7
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: eb509e2e-6ddd-465a-9e7d-7578367ed9f7
+  metadata_modified: '2026-11-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-low-income-statistics
+  name: Low income statistics by age, gender and economic family type (11-10-0135-01)
+  name_fr: Statistiques du faible revenu selon l'âge, le genre et le type de famille économique (11-10-0135-01)
+  description: Number and rate of persons in low income by age, gender and economic family type, 1976 to latest year; core series for poverty analysis.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110013501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-mbm-thresholds-reference-family
+  name: Market Basket Measure (MBM) thresholds for the reference family by MBM region, component and base year (11-10-0066-01)
+  name_fr: Seuils de la mesure du panier de consommation (MPC) pour la famille de référence selon la région, la composante et l'année de base (11-10-0066-01)
+  description: Market Basket Measure poverty-line thresholds for the reference family by MBM region, basket component and base year.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110006601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-mbm-thresholds-family-size
+  name: Market Basket Measure thresholds by MBM region and family size, in current dollars (11-10-0104-01)
+  name_fr: Seuils de la mesure du panier de consommation selon la région et la taille de la famille, en dollars courants (11-10-0104-01)
+  description: Total MBM poverty thresholds for each MBM region by economic family size, annual, for setting and comparing poverty lines.
+  url: https://open.canada.ca/data/en/dataset/d3af93c1-2080-4411-b2cb-51a136e3ea53
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d3af93c1-2080-4411-b2cb-51a136e3ea53
+  metadata_modified: '2026-04-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-census-mbm-poverty-status
+  name: Individual Market Basket Measure poverty status by demographic and economic family characteristics, 2021 Census (98-10-0112-01)
+  name_fr: Situation de pauvreté selon la Mesure du panier de consommation, selon les caractéristiques démographiques et familiales, Recensement de 2021 (98-10-0112-01)
+  description: 2021 Census MBM poverty status by family type and presence of children down to CMA/CA level, for local poverty analysis.
+  url: https://open.canada.ca/data/en/dataset/49b21ead-1403-4829-8510-0d3e08be3f75
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 49b21ead-1403-4829-8510-0d3e08be3f75
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-food-insecurity-family-type
+  name: Food insecurity by economic family type (13-10-0834-01)
+  name_fr: Insécurité alimentaire selon le type de famille économique (13-10-0834-01)
+  description: Number and percentage of persons by household food security status and economic family type, Canada and provinces, 2018 onward.
+  url: https://open.canada.ca/data/en/dataset/a98ab5ae-c484-41d0-815c-b71562ed0704
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a98ab5ae-c484-41d0-815c-b71562ed0704
+  metadata_modified: '2026-04-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hicc-shelter-capacity-statcan
+  name: Homeless Shelter Capacity in Canada, 2016 to 2025 (14-10-0353-01)
+  name_fr: Capacité d'hébergement en matière d’itinérance au Canada, 2016 à 2025 (14-10-0353-01)
+  description: Emergency shelter, transitional housing and domestic violence shelter beds and facilities by target population and geography, from HICC data.
+  url: https://open.canada.ca/data/en/dataset/1ae08707-1581-47e7-8798-da27906cf9b9
+  type: dataset
+  publisher: Statistics Canada; Housing, Infrastructure and Communities Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - labour
+    - law
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1ae08707-1581-47e7-8798-da27906cf9b9
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: hicc-national-service-provider-list
+  name: The National Service Provider List (NSPL)
+  name_fr: La Liste nationale des fournisseurs de services (LNFS)
+  description: Annual list of permanent emergency shelters and transitional housing in Canada with bed capacity, target population and location.
+  url: https://open.canada.ca/data/en/dataset/7e0189e3-8595-4e62-a4e9-4fed6f265e10
+  type: dataset
+  publisher: Housing, Infrastructure and Communities Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 7e0189e3-8595-4e62-a4e9-4fed6f265e10
+  metadata_modified: '2026-10-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: isc-registered-population-indian-act
+  name: 'Population Registered under the Indian Act by Gender and Residence: Data Series from 2023'
+  name_fr: 'Population inscrite en vertu de la Loi sur les Indiens selon le genre et la résidence : série de données à partir de 2023'
+  description: Indian Register counts of registered First Nations people by First Nation, gender and residence on/off reserve, from ISC's Indian Registration System.
+  url: https://open.canada.ca/data/en/dataset/b1b8433a-47c8-4427-94d9-0b051b17d108
+  type: dataset
+  publisher: Indigenous Services Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b1b8433a-47c8-4427-94d9-0b051b17d108
+  metadata_modified: '2025-12-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cirnac-atris
+  name: Aboriginal and Treaty Rights Information System (ATRIS)
+  name_fr: Système d'information sur les droits ancestraux et issus de traités (SIDAIT)
+  description: CIRNAC web map application presenting Aboriginal and treaty rights information associated with Indigenous communities, used for consultation.
+  url: https://sidait-atris.rcaanc-cirnac.gc.ca/SIDAIT-GEO-ATRIS/
+  type: portal
+  publisher: Crown-Indigenous Relations and Northern Affairs Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - law
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  openness_note: Interactive lookup tool; no bulk download or open licence stated for the compiled information.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-inuit-land-claims-enrollment
+  name: Enrollment under an Inuit land claims agreement by residence inside or outside Inuit Nunangat, 2021 Census (98-10-0269-01)
+  name_fr: Inscription en vertu d'un accord sur les revendications territoriales des Inuits selon la résidence à l'intérieur ou à l'extérieur de l'Inuit Nunangat (98-10-0269-01)
+  description: 2021 Census counts of Inuit land claims beneficiaries living inside or outside Inuit Nunangat, by Indigenous identity, age and gender.
+  url: https://open.canada.ca/data/en/dataset/191a905b-57ad-43e1-96e4-65190b707b27
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 191a905b-57ad-43e1-96e4-65190b707b27
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-2slgbtq-socioeconomic
+  name: Socioeconomic characteristics of the 2SLGBTQ+ population, 2019 to 2021 (13-10-0874-01)
+  name_fr: Caractéristiques socioéconomiques de la population 2ELGBTQ+, 2019 à 2021 (13-10-0874-01)
+  description: Marital status, education, employment, income and other characteristics of the 2SLGBTQ+ population aged 15+, by gender, age and region.
+  url: https://open.canada.ca/data/en/dataset/56d3f1d5-7ea2-48b3-aafc-609f4b23313c
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 56d3f1d5-7ea2-48b3-aafc-609f4b23313c
+  metadata_modified: '2024-01-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-volunteer-rate-gender
+  name: Volunteer rate and average annual volunteer hours, by definition of volunteering and gender
+  name_fr: Taux de bénévolat et heures annuelles moyennes de bénévolat, selon la définition du bénévolat et le genre
+  description: Volunteer rate and distribution of volunteer hours for people 15+, by definition of volunteering and gender, Canada and provinces.
+  url: https://open.canada.ca/data/en/dataset/20249f48-b0d3-4e5d-86f3-83646ba59868
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 20249f48-b0d3-4e5d-86f3-83646ba59868
+  metadata_modified: '2025-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cra-charities-listings-search
+  name: CRA Charities Listings (search)
+  name_fr: Liste des organismes de bienfaisance de l'ARC (recherche)
+  description: Canada Revenue Agency online search of registered charities (Charities Listings), a JavaScript web application.
+  url: https://apps.cra-arc.gc.ca/ebci/hacc/srch/pub/dsplyBscSrch?request_locale=en
+  type: portal
+  publisher: Canada Revenue Agency
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  openness_note: Search interface under Canada.ca terms; bulk annual extracts are on open.canada.ca as the List of charities (already catalogued).
+  formats:
+    - HTML
+    - CSV
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pspc-por-data-extracts
+  name: Data Extracts from Annual Reports on Government of Canada Public Opinion Research Activities
+  name_fr: Extraits de données des rapports annuels sur les activités de recherche sur l’opinion publique du gouvernement du Canada
+  description: Federal public opinion research projects and money invested by department and fiscal year, extracted from PSPC annual POR reports.
+  url: https://open.canada.ca/data/en/dataset/543297c5-b7f7-46da-8fcd-7ba03c77b088
+  type: dataset
+  publisher: Public Services and Procurement Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+    - society_and_culture
+    - information_and_communications
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 543297c5-b7f7-46da-8fcd-7ba03c77b088
+  metadata_modified: '2026-06-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: elections-canada-poll-by-poll-44
+  name: Poll-by-Poll Results - 44th General Election
+  name_fr: Résultats par bureau de scrutin - 44e élection générale
+  description: Votes for each candidate at every polling station in the 2021 federal election, by electoral district; sibling records cover the 38th to 43rd elections.
+  url: https://open.canada.ca/data/en/dataset/d5512235-cfb2-4ccf-a886-547913f4aa52
+  type: dataset
+  publisher: Elections Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d5512235-cfb2-4ccf-a886-547913f4aa52
+  metadata_modified: '2022-09-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: elections-canada-transposition-2023-ro
+  name: Transposition of the Vote from the 44th General Election to the 2023 Representation Orders
+  name_fr: Transposition des votes de la 44e élection générale selon les décrets de représentation de 2023
+  description: 2021 federal election votes transposed onto the federal electoral districts of the 2023 Representation Orders, for comparison across redistribution.
+  url: https://open.canada.ca/data/en/dataset/08c4ffbc-c513-41a4-b741-d35b41b50c22
+  type: dataset
+  publisher: Elections Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - DOCX
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 08c4ffbc-c513-41a4-b741-d35b41b50c22
+  metadata_modified: '2025-04-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: elections-canada-electoral-geography
+  name: Elections Canada Maps Corner (federal electoral district maps)
+  description: 'Elections Canada Maps Corner: maps and boundary descriptions of federal electoral districts.'
+  url: https://www.elections.ca/content.aspx?section=res&dir=cir/maps2&document=index&lang=e
+  type: dataset
+  publisher: Elections Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+    - form_descriptors
+  licence: terms-of-use
+  openness_note: Elections Canada terms of use apply to files downloaded from elections.ca.
+  formats:
+    - PDF
+    - HTML
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: elections-canada-voter-turnout
+  name: Elections Canada voter turnout at federal elections and referendums
+  description: Voter turnout at federal elections and referendums since Confederation, with a visualization of turnout by age group (2004+) and gender (2008+).
+  url: https://www.elections.ca/content.aspx?section=ele&dir=turn&document=index&lang=e
+  type: dataset
+  publisher: Elections Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: Elections Canada terms of use; HTML tables, no open licence stated.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: lunaris-research-data-discovery
+  name: Lunaris - Canadian research data discovery service
+  name_fr: Lunaris - Découvrez les données de recherche canadiennes
+  description: National bilingual discovery service indexing research datasets from over 150 Canadian academic, government and research repositories, with keyword and map search.
+  url: https://www.lunaris.ca/
+  type: portal
+  publisher: Lunaris (Digital Research Alliance of Canada / FRDR)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - science_and_technology
+    - education_and_training
+  licence: mixed
+  openness_note: Discovery index only; each dataset keeps the licence and access terms of its source repository.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nrc-publications-archive
+  name: NRC Publications Archive (OAI-PMH)
+  name_fr: Archives des publications du CNRC
+  description: Repository of NRC-authored technical reports, conference papers, articles and corporate publications, harvestable as Dublin Core metadata over OAI-PMH.
+  url: https://open.canada.ca/data/en/dataset/21e9e429-951e-47c8-a0f3-49ba2b2ef66b
+  docs_url: https://oai-pmh.nrc-cnrc.gc.ca/ctrl?verb=Identify
+  type: api
+  publisher: National Research Council Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - information_and_communications
+  licence: ca-ogl-lgo
+  formats:
+    - XML
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 21e9e429-951e-47c8-a0f3-49ba2b2ef66b
+  metadata_modified: '2022-01-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: csp-crossref-metadata
+  name: Canadian Science Publishing article metadata (Crossref REST API, member 155)
+  description: Bibliographic metadata for about 206,000 DOIs from Canadian Science Publishing journals via the open Crossref REST API.
+  url: https://api.crossref.org/members/155
+  docs_url: https://www.crossref.org/documentation/retrieve-metadata/rest-api/
+  type: api
+  publisher: Canadian Science Publishing (via Crossref)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - science_and_technology
+  licence: mixed
+  openness_note: Crossref states bibliographic metadata are facts (public domain/CC0); abstracts remain under publisher or author copyright.
+  formats:
+    - JSON
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nrc-cadc-cfht-archive
+  name: CADC Canada-France-Hawaii Telescope (CFHT) Science Archive
+  name_fr: Archives scientifiques du télescope Canada-France-Hawaii (TCFH) au CCDA
+  description: Raw and processed CFHT observations held by the Canadian Astronomy Data Centre, searchable and downloadable through CADC services.
+  url: https://open.canada.ca/data/en/dataset/c5b69291-40b9-47bb-926b-46f7434b6088
+  docs_url: https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/cfht/
+  type: dataset
+  publisher: National Research Council Canada (Canadian Astronomy Data Centre)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+  licence: ca-ogl-lgo
+  openness_note: Recent observations may be under proprietary period before public release.
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c5b69291-40b9-47bb-926b-46f7434b6088
+  metadata_modified: '2023-08-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nrc-cadc-jcmt-archive
+  name: CADC James Clerk Maxwell Telescope (JCMT) data
+  name_fr: Données du télescope James Clerk Maxwell (TJCM) au CCDA
+  description: Submillimetre observations from the James Clerk Maxwell Telescope on Mauna Kea archived at the Canadian Astronomy Data Centre.
+  url: https://open.canada.ca/data/en/dataset/afe7dd7d-9bc6-430b-a089-c4e3565eae8e
+  docs_url: https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/jcmt/
+  type: dataset
+  publisher: National Research Council Canada (Canadian Astronomy Data Centre)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: afe7dd7d-9bc6-430b-a089-c4e3565eae8e
+  metadata_modified: '2021-08-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nrc-cadc-cgps
+  name: CADC Canadian Galactic Plane Survey (CGPS)
+  name_fr: Relevé canadien du plan galactique (RCPG) au CCDA
+  description: Canadian Galactic Plane Survey radio and infrared data products of the Milky Way plane, held and served by the Canadian Astronomy Data Centre.
+  url: https://open.canada.ca/data/en/dataset/4b0350bb-fbf7-4e8e-b5bf-360eb63ea9d7
+  docs_url: https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/cgps/
+  type: dataset
+  publisher: National Research Council Canada (Canadian Astronomy Data Centre)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4b0350bb-fbf7-4e8e-b5bf-360eb63ea9d7
+  metadata_modified: '2023-08-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nrc-cadc-dao-plate-archive
+  name: CADC Dominion Astrophysical Observatory (DAO) Spectroscopic Plate Archive
+  name_fr: Archive des spectres photographiques numérisés de l'Observatoire fédéral d'astrophysique (OFA)
+  description: Digitized historical spectroscopic photographic plates from the Dominion Astrophysical Observatory in Victoria, served by the Canadian Astronomy Data Centre.
+  url: https://open.canada.ca/data/en/dataset/924eebfe-ea89-4f0d-a19b-5888822ca63f
+  docs_url: https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/dao/
+  type: dataset
+  publisher: National Research Council Canada (Canadian Astronomy Data Centre)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - history_and_archaeology
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 924eebfe-ea89-4f0d-a19b-5888822ca63f
+  metadata_modified: '2021-08-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-cnsn-fdsn-web-services
+  name: Canadian National Seismograph Network FDSN web services (event, station, dataselect)
+  name_fr: Service web FDSNWS du Réseau national sismologique canadien
+  description: Standard FDSN web services from Earthquakes Canada for earthquake events, station metadata (StationXML) and seismic waveform time series (miniSEED).
+  url: https://www.earthquakescanada.nrcan.gc.ca/fdsnws/
+  docs_url: https://www.fdsn.org/webservices/
+  type: api
+  publisher: Natural Resources Canada (Earthquakes Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - miniSEED
+    - StationXML
+    - QuakeML
+    - TXT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-canadian-database-geochemical-surveys
+  name: Canadian Database of Geochemical Surveys (CDoGS)
+  name_fr: Banque de données de levés géochimiques du Canada
+  description: Catalogue of 1,600+ regional geochemical surveys across Canada since the 1950s, with standardised raw sample and analytical data for about 290 surveys.
+  url: https://open.canada.ca/data/en/dataset/b174e9f5-e8ea-f99a-9bc9-f8162650c024
+  docs_url: https://geochem.nrcan.gc.ca/cdogs/content/main/home_en.htm
+  type: dataset
+  publisher: Natural Resources Canada (Geological Survey of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+    - form_descriptors
+  licence: ca-ogl-lgo
+  formats:
+    - WMS
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b174e9f5-e8ea-f99a-9bc9-f8162650c024
+  metadata_modified: '2022-04-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-canadian-geochronology-knowledgebase
+  name: Canadian Geochronology Knowledgebase
+  name_fr: Base nationale des données géochronologiques
+  description: Compilation of published radiometric rock ages for Canada from government reports, theses and journals, with map viewer, WMS and ESRI REST services.
+  url: https://open.canada.ca/data/en/dataset/4422f4db-99c6-b758-e43d-33c12f082684
+  type: dataset
+  publisher: Natural Resources Canada (Geological Survey of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - form_descriptors
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - WMS
+    - ESRI REST
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4422f4db-99c6-b758-e43d-33c12f082684
+  metadata_modified: '2022-02-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-geological-map-canada-5m
+  name: Geological map of Canada, 1:5 000 000
+  name_fr: Carte géologique du Canada, 1:5 000 000
+  description: National bedrock geology map of onshore and offshore Canada grouped by age and composition, as file geodatabase plus WMS and ESRI REST services.
+  url: https://open.canada.ca/data/en/dataset/4c9f59d6-667f-8285-a75d-25ac73d61e9b
+  type: dataset
+  publisher: Natural Resources Canada (Geological Survey of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+    - form_descriptors
+  licence: ca-ogl-lgo
+  formats:
+    - WMS
+    - ESRI REST
+    - FGDB/GDB
+    - MXD
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4c9f59d6-667f-8285-a75d-25ac73d61e9b
+  metadata_modified: '2024-12-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-aeromagnetic-compilation-200m
+  name: Canadian aeromagnetic data compilation, 200 m grid (CAGDB)
+  name_fr: BDGAC - Compilation - Canada - Mag -- 200 m
+  description: National total-field magnetic anomaly grid compiled from airborne surveys flown 1947-2010, from the Canadian Aeromagnetic Data Base in the Geoscience Data Repository.
+  url: https://open.canada.ca/data/en/dataset/ea2eff97-269f-56c6-b12f-b751245c124e
+  type: dataset
+  publisher: Natural Resources Canada (Geological Survey of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - form_descriptors
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - GRID
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: ea2eff97-269f-56c6-b12f-b751245c124e
+  metadata_modified: '2017-01-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-radiometric-compilation-250m
+  name: Canadian airborne gamma-ray (radiometric) compilation, 250 m grid (CAGDB)
+  name_fr: BDGAC - Compilation - Canada - Rad -- 250 m
+  description: National airborne radiometric (gamma-ray) survey compilation gridded at 250 m, from the Geoscience Data Repository.
+  url: https://open.canada.ca/data/en/dataset/c1e55149-a7e8-5d58-870b-1270c41c65c5
+  type: dataset
+  publisher: Natural Resources Canada (Geological Survey of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - form_descriptors
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - GRID
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c1e55149-a7e8-5d58-870b-1270c41c65c5
+  metadata_modified: '2017-01-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-nbc-seismic-hazard-tool
+  name: National Building Code of Canada 2020/2025 Seismic Hazard Tool
+  name_fr: Outil sur les aléas sismiques du Code national du bâtiment du Canada 2025 - 2020
+  description: Interactive tool returning site-specific seismic hazard design values for any Canadian location under NBC 2020 and 2025, from the national seismic hazard model.
+  url: https://open.canada.ca/data/en/dataset/b1bd3cf0-0672-47f4-8bfa-290ae75fde9b
+  docs_url: https://earthquakescanada.nrcan.gc.ca/hazard-alea/interpolat/nbc-cnb-en.php
+  type: dataset
+  publisher: Natural Resources Canada (Geological Survey of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b1bd3cf0-0672-47f4-8bfa-290ae75fde9b
+  metadata_modified: '2025-12-22'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-probabilistic-seismic-risk-model
+  name: Probabilistic Seismic Risk Model for Canada
+  name_fr: Le modèle des risques sismiques probabilistes pour le Canada
+  description: Neighbourhood-scale earthquake risk indicators (building damage, collapse, casualties, economic loss) for Canada as GeoPackage, XLSX and map services.
+  url: https://open.canada.ca/data/en/dataset/7590d295-5c17-44c8-ad2e-2e8f1a4b6054
+  type: dataset
+  publisher: Natural Resources Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - health_and_safety
+    - economics_and_industry
+    - form_descriptors
+    - nature_and_environment
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - ESRI REST
+    - WMS
+    - XLSX
+    - GPKG
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 7590d295-5c17-44c8-ad2e-2e8f1a4b6054
+  metadata_modified: '2023-06-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-earth-conductivity-map
+  name: Earth conductivity map for Canada
+  name_fr: Carte de la conductivité terrestre pour le Canada
+  description: Over 70 layered earth conductivity models for Canadian provinces derived from published magnetotelluric (MT) survey results.
+  url: https://open.canada.ca/data/en/dataset/c00bfd49-6023-4b15-ab39-3913ed5bdde0
+  type: dataset
+  publisher: Natural Resources Canada (Canadian Hazards Information Service)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - form_descriptors
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c00bfd49-6023-4b15-ab39-3913ed5bdde0
+  metadata_modified: '2017-12-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-topic-plant-traits
+  name: Traits of Plants in Canada (TOPIC) open access database
+  name_fr: Traits des plantes au Canada (TOPIC) - Données ouvertes
+  description: Canadian Forest Service plant functional trait database with a literature-review module and empirical trait datasets (leaf, seed, root traits) for Canadian flora.
+  url: https://open.canada.ca/data/en/dataset/bb14c6bf-75f7-4ff2-b97e-689fa768905c
+  type: dataset
+  publisher: Natural Resources Canada (Canadian Forest Service)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: bb14c6bf-75f7-4ff2-b97e-689fa768905c
+  metadata_modified: '2024-06-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-lake-ice-database
+  name: Lake Ice Database (ECCC)
+  name_fr: Base de données sur la glace lacustre
+  description: Springtime multi-point lake ice thickness, composition and on-ice snow depth surveys at up to 15 Northern Hemisphere lake sites since 2009.
+  url: https://open.canada.ca/data/en/dataset/05d08819-75b8-4f77-8688-aca5e7cce8ad
+  type: dataset
+  publisher: Environment and Climate Change Canada (Watershed Hydrology and Ecosystems Research Division)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 05d08819-75b8-4f77-8688-aca5e7cce8ad
+  metadata_modified: '2026-09-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-great-lakes-sediment-archive
+  name: Great Lakes Sediment Archive Database (1960-1975)
+  name_fr: Base de données des sédiments Archive des Grands Lacs (1960-1975)
+  description: NWRI archive of historical sediment chemistry and properties for the Great Lakes, connecting channels and St. Lawrence River collected 1960-1975.
+  url: https://open.canada.ca/data/en/dataset/67393512-584f-442b-ae9c-52be0f2aede1
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 67393512-584f-442b-ae9c-52be0f2aede1
+  metadata_modified: '2024-05-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-mercury-lake-sediment-cores
+  name: Mercury in lake sediment cores of eastern and northern Canada
+  name_fr: Le mercure dans les carottes de sédiments du lac de l'est et du Nord du Canada
+  description: Dated sediment cores from 50 lakes from mid-latitudes to the High Arctic giving historical mercury concentrations and deposition fluxes.
+  url: https://open.canada.ca/data/en/dataset/6ce0234f-f67c-4680-84a1-24f24498bf5f
+  type: dataset
+  publisher: Environment and Climate Change Canada (Northern Contaminants Program)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 6ce0234f-f67c-4680-84a1-24f24498bf5f
+  metadata_modified: '2022-02-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-maritimes-research-vessel-surveys
+  name: Maritimes Research Vessel Surveys (DFO ecosystem trawl surveys)
+  name_fr: Relevés des navires de recherche dans les Maritimes
+  description: Annual DFO Maritimes spring, summer, fall and 4VSW ecosystem trawl surveys giving species distribution, abundance and biological condition data.
+  url: https://open.canada.ca/data/en/dataset/8ddcaeea-b806-4958-a79f-ba9ab645f53b
+  type: dataset
+  publisher: Fisheries and Oceans Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8ddcaeea-b806-4958-a79f-ba9ab645f53b
+  metadata_modified: '2026-05-08'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-obis-canada
+  name: OBIS Canada (Canadian node of the Ocean Biogeographic Information System)
+  description: Canadian marine species occurrence records (about 13 million records, 311 datasets) published through OBIS, queryable via the OBIS v3 API.
+  url: https://obis.org/node/7dfb2d90-9317-434d-8d4e-64adf324579a
+  docs_url: https://api.obis.org/
+  type: api
+  publisher: OBIS Canada (Fisheries and Oceans Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: mixed
+  openness_note: Datasets carry their own Creative Commons licences (CC0, CC BY or CC BY-NC).
+  formats:
+    - JSON
+    - CSV
+    - Darwin Core
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: gbif-canada-occurrences
+  name: GBIF occurrence API - records from Canada
+  description: Over 213 million species occurrence records located in Canada (country=CA) from museums, surveys and citizen science, via the GBIF occurrence search and download API.
+  url: https://api.gbif.org/v1/occurrence/search?country=CA
+  docs_url: https://techdocs.gbif.org/en/openapi/
+  type: api
+  publisher: GBIF (Canada participant node - Canada Biodiversity Information Facility)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: mixed
+  openness_note: Each dataset is CC0, CC BY 4.0 or CC BY-NC 4.0; downloads need a free GBIF account, search API does not.
+  formats:
+    - JSON
+    - Darwin Core Archive
+    - CSV
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: inaturalist-canada
+  name: iNaturalist Canada observations
+  description: Citizen-science species observations in Canada (about 28.7 million records) on iNaturalist.ca, accessible through the iNaturalist API; research-grade records flow to GBIF.
+  url: https://inaturalist.ca/
+  docs_url: https://api.inaturalist.org/v1/docs/
+  type: api
+  publisher: iNaturalist Canada
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: mixed
+  openness_note: Licence set per observation and photo by each observer; the GBIF research-grade export is CC BY-NC 4.0. API has rate limits.
+  formats:
+    - JSON
+    - CSV
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: blocked
+    code: 403
+    via: http
+- id: cmn-natural-history-collections
+  name: Canadian Museum of Nature natural history collection data (IPT)
+  description: Specimen records from the national natural history collections (herbarium, insects, fishes, birds, mammals, fossils, molluscs and more) published as Darwin Core.
+  url: https://ipt.nature.ca/
+  docs_url: https://api.gbif.org/v1/organization/a41250f0-7c3e-11d8-a19c-b8a03c50a862/publishedDataset
+  type: bulk
+  publisher: Canadian Museum of Nature
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: cc-by-4.0
+  formats:
+    - Darwin Core Archive
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: aafc-national-mycological-herbarium
+  name: Canadian National Mycological Herbarium (DAOM) specimen data
+  description: About 263,000 fungal specimen records from AAFC's national mycological herbarium (DAOM), published to GBIF as Darwin Core.
+  url: https://api.gbif.org/v1/dataset/695cef75-b65f-4776-b2ed-74565eebb16e
+  docs_url: https://techdocs.gbif.org/en/openapi/
+  type: dataset
+  publisher: Agriculture and Agri-Food Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: cc-by-4.0
+  formats:
+    - Darwin Core Archive
+    - JSON
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: genome-canada-virusseq-portal
+  name: Canadian VirusSeq / iMicroSeq Data Portal
+  description: Open portal of Canadian SARS-CoV-2 genome sequences with contextual metadata, now expanded to wastewater and other microbial data; release bundles as TSV plus FASTA.
+  url: https://imicroseq-dataportal.ca/virusseq
+  type: bulk
+  publisher: Canadian VirusSeq Data Portal / iMicroSeq (funded by Genome Canada)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - science_and_technology
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://imicroseq-dataportal.ca/policies
+  openness_note: Open access at no cost; users must acknowledge VirusSeq, CPHLN and submitters and must not attempt re-identification.
+  formats:
+    - TSV
+    - FASTA
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-gerd-funder-performer
+  name: Gross domestic expenditures on R&D by science type, funder and performer (27-10-0273-01)
+  name_fr: Dépenses intérieures brutes en recherche et développement, selon le type de science et le secteur de financement et d'exécution
+  description: Canada's GERD by funding and performing sector and by science type, nationally and by province, annual from 1963.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2710027301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-berd-industry
+  name: Business enterprise in-house R&D expenditures by industry, country of control and expenditure type (27-10-0333-01)
+  name_fr: Dépenses au titre de la recherche et développement intra-muros des entreprises, selon le groupe d'industries (SCIAN), le pays de contrôle et le type de dépenses
+  description: Business R&D (BERD) spending by NAICS industry group, Canadian vs foreign control and expenditure type, annual from 2014.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2710033301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-federal-st-expenditures
+  name: Federal expenditures on science and technology, current and constant dollars (27-10-0005-01)
+  name_fr: Dépenses de l'administration fédérale en sciences et technologie en dollars courants et constants
+  description: Total federal government spending on science and technology in current and constant dollars, annual from 1995.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2710000501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - government_and_politics
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-federal-st-by-department
+  name: Federal expenditures on science and technology by major departments and agencies - Intentions (27-10-0026-01)
+  name_fr: Dépenses de l'administration fédérale en activités scientifiques et technologiques, selon les principaux ministères et organismes - Perspectives
+  description: Federal spending on science and technology components and activities broken down by major department and agency, annual from 2000.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2710002601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - government_and_politics
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-herd-estimates
+  name: Higher Education Research and Development estimates by funding sector and type of science (27-10-0025-01)
+  name_fr: Estimation des dépenses au titre de la recherche et développement en enseignement supérieur, selon le secteur de financement et le type de science
+  description: University and college R&D spending (HERD) by funding sector and type of science, Canada and provinces, annual from 2000.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2710002501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - education_and_training
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-gerd-percent-gdp-provinces
+  name: Domestic R&D expenditures as a percentage of GDP, Canada and provinces (27-10-0359-01)
+  name_fr: Dépenses intérieures totales au titre de la recherche et développement en pourcentage du produit intérieur brut, Canada et provinces
+  description: R&D intensity (GERD as a share of GDP) for Canada and each province, annual from 2000, for comparing research effort across regions.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2710035901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-rd-personnel
+  name: Personnel engaged in research and development by geography (27-10-0023-01)
+  name_fr: Personnel affecté à la recherche et développement selon la géographie
+  description: Number of R&D personnel (researchers, technicians, support staff) by performing sector for Canada and provinces, annual from 2000.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2710002301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - labour
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-federal-st-personnel
+  name: Federal personnel engaged in science and technology by geography (27-10-0011-01)
+  name_fr: Personnel de l'administration fédérale affecté aux sciences et à la technologie selon la géographie
+  description: Federal government S&T personnel by activity, type of science and occupational category, Canada and provinces, annual from 2000.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2710001101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - labour
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-glacier-mass-balance
+  name: Selected glaciers' mass balance (38-10-0089-01)
+  name_fr: Bilan massique de certains glaciers
+  description: Annual mass balance measurements for selected Canadian glaciers, 1960-2007, useful for long-term cryosphere and climate change analysis.
+  url: https://open.canada.ca/data/en/dataset/57ba3e50-2024-4570-8acf-4b99544fb689
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 57ba3e50-2024-4570-8acf-4b99544fb689
+  metadata_modified: '2025-12-22'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: crtc-cmr-telecommunications-sector
+  name: CRTC Telecommunications Sector data – Communications Market Reports (CMR)
+  name_fr: Secteur des services de télécommunications – RMC
+  description: CRTC Communications Market Reports data on telecom service providers, revenues by sector, subscribers and complaints, for telecom market and competition analysis.
+  url: https://open.canada.ca/data/en/dataset/bd41f23a-6dbc-45ee-9419-422153aff567
+  type: dataset
+  publisher: Canadian Radio-television and Telecommunications Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - DOCX
+    - CSV
+    - XLSX
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: bd41f23a-6dbc-45ee-9419-422153aff567
+  metadata_modified: '2025-12-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: crtc-cmr-retail-mobile
+  name: CRTC Retail Mobile Sector data – CMR (2013-2022)
+  name_fr: Secteur des services mobiles de détail – RMC (2013 à 2022)
+  description: Retail mobile revenues, subscribers, market shares of the top 3 carriers vs others, and coverage metrics from the CRTC Communications Market Reports, 2013-2022.
+  url: https://open.canada.ca/data/en/dataset/09a45d61-4cd5-4fce-bc06-affb722b7f10
+  type: dataset
+  publisher: Canadian Radio-television and Telecommunications Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - DOCX
+    - CSV
+    - XLSX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 09a45d61-4cd5-4fce-bc06-affb722b7f10
+  metadata_modified: '2023-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: crtc-cmr-retail-fixed-internet
+  name: CRTC Retail Fixed Internet Sector and broadband availability data – CMR (2013-2022)
+  name_fr: Secteur des services Internet fixes de détail – RMC (2013 à 2022)
+  description: Retail fixed Internet revenues and subscriptions plus broadband availability by speed and region from CRTC monitoring, 2013-2022, for digital divide analysis.
+  url: https://open.canada.ca/data/en/dataset/8a80c08b-ba7e-4a72-869e-f7fcdc6eb6e3
+  type: dataset
+  publisher: Canadian Radio-television and Telecommunications Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - CSV
+    - XLSX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8a80c08b-ba7e-4a72-869e-f7fcdc6eb6e3
+  metadata_modified: '2023-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: crtc-cmr-communications-industry
+  name: CRTC Communications Industry overview data – CMR (2013-2019)
+  name_fr: L’industrie des communications - RSC (2013 à 2019)
+  description: Revenue trends and key characteristics of the Canadian communications industry (broadcasting and telecom combined) from the CRTC Communications Monitoring Report.
+  url: https://open.canada.ca/data/en/dataset/a6ddd775-8ed4-4174-93d2-1366f3f14025
+  type: dataset
+  publisher: Canadian Radio-television and Telecommunications Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - DOCX
+    - CSV
+    - XLSX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a6ddd775-8ed4-4174-93d2-1366f3f14025
+  metadata_modified: '2024-11-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: crtc-retail-telecom-bdu-quarterly-2018
+  name: CRTC quarterly results for retail telecom sectors and broadcasting distribution (to Q4 2017)
+  name_fr: Résultats trimestriels des secteurs de télécommunication au détail et de la distribution de radiodiffusion
+  description: Quarterly retail telecom revenues by sector, BDU revenues, lines and subscribers and growth rates (wholesale excluded); historical CRTC series.
+  url: https://open.canada.ca/data/en/dataset/f92a9711-fe13-421c-bbfb-38c93d7807e5
+  type: dataset
+  publisher: Canadian Radio-television and Telecommunications Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - TXT
+    - XLSX
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f92a9711-fe13-421c-bbfb-38c93d7807e5
+  metadata_modified: '2018-08-14'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: crtc-npas-implementation
+  name: National Public Alerting System – last-mile distributor implementation summary
+  name_fr: Système national d'alertes au public – Sommaire de mise en œuvre
+  description: CRTC summary of wireless, TV distribution and broadcaster (last-mile distributor) participation in the National Public Alerting System (Alert Ready).
+  url: https://open.canada.ca/data/en/dataset/b3373df5-691a-46c7-bb62-adcc61da4d5f
+  type: dataset
+  publisher: Canadian Radio-television and Telecommunications Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - health_and_safety
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - XLSX
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b3373df5-691a-46c7-bb62-adcc61da4d5f
+  metadata_modified: '2026-08-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: crtc-household-communications-services
+  name: 'Communications Services in Canadian Households: subscriptions and expenditures'
+  name_fr: 'Services de communications dans les ménages canadiens : abonnements et dépenses'
+  description: Household subscription rates and spending on landline, mobile, Internet and TV distribution by region and age group over five years (CRTC).
+  url: https://open.canada.ca/data/en/dataset/f7aea609-4a2c-4e20-ba1a-08e0ad2789d1
+  type: dataset
+  publisher: Canadian Radio-television and Telecommunications Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+    - CSV
+    - TXT
+    - DOCX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f7aea609-4a2c-4e20-ba1a-08e0ad2789d1
+  metadata_modified: '2018-08-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ised-radiocommunication-areas
+  name: ISED Radiocommunication Areas (urban/rural map for spectrum fees)
+  name_fr: Régions de radiocommunication
+  description: ISED delineation of urban and rural radiocommunication areas used in the point-to-point spectrum licence fee model, as KMZ and GIS files.
+  url: https://open.canada.ca/data/en/dataset/a3371d23-f8f9-41ed-9aaa-11b6db5e54a9
+  type: dataset
+  publisher: Innovation, Science and Economic Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - science_and_technology
+    - economics_and_industry
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - KMZ
+    - ZIP
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a3371d23-f8f9-41ed-9aaa-11b6db5e54a9
+  metadata_modified: '2024-11-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ised-hexagonal-grid-canada
+  name: Hexagonal Grid of Canada (ISED 25 km2 broadband reporting grid)
+  name_fr: Grille hexagonale du Canada
+  description: Grid of about 516,000 hexagons of ~25 km2 covering Canada, used by ISED for broadband coverage mapping and program eligibility.
+  url: https://open.canada.ca/data/en/dataset/4129e42c-bfa6-40f1-9b2a-19dc04136bb4
+  type: dataset
+  publisher: Innovation, Science and Economic Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - science_and_technology
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - ZIP
+    - TAB
+    - TXT
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4129e42c-bfa6-40f1-9b2a-19dc04136bb4
+  metadata_modified: '2024-06-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ised-vcap-vcci-results
+  name: 'Venture Capital Action Plan and Venture Capital Catalyst Initiative: results and impacts'
+  name_fr: 'Plan d''action sur le capital de risque (PACR) et Initiative de catalyse du capital de risque (ICCR) : résultats et répercussions'
+  description: 'ISED performance metrics on VCAP and VCCI fund-of-funds: investments, portfolio companies, sectors and regions, as of December 31, 2024.'
+  url: https://open.canada.ca/data/en/dataset/1e1ad733-43b8-4d21-944f-0520d16e3cb8
+  type: dataset
+  publisher: Innovation, Science and Economic Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1e1ad733-43b8-4d21-944f-0520d16e3cb8
+  metadata_modified: '2026-04-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ised-business-benefits-finder
+  name: 'Innovation Canada Business Benefits Finder: programs and services inventory'
+  name_fr: Outil de recherche d'aide aux entreprises
+  description: Descriptions and eligibility attributes of federal, provincial and territorial business support programs listed on the Innovation Canada platform.
+  url: https://open.canada.ca/data/en/dataset/4e75337e-70d0-4ed7-92d1-3b85192ec6b1
+  type: dataset
+  publisher: Innovation, Science and Economic Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4e75337e-70d0-4ed7-92d1-3b85192ec6b1
+  metadata_modified: '2025-07-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cipo-ip-awareness-use-survey
+  name: Survey of Intellectual Property Awareness and Use – data tables
+  name_fr: Enquête sur la connaissance et l'utilisation de la propriété intellectuelle – Tableaux de données
+  description: CIPO survey results on business awareness of intellectual property and how firms protect IP (patents, trademarks, trade secrets), by size and sector.
+  url: https://open.canada.ca/data/en/dataset/9e44d142-9062-4f96-be50-c613fe504585
+  type: dataset
+  publisher: Canadian Intellectual Property Office (ISED)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+    - law
+    - arts_music_literature
+    - agriculture
+    - health_and_safety
+    - information_and_communications
+    - nature_and_environment
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+    - CSV
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9e44d142-9062-4f96-be50-c613fe504585
+  metadata_modified: '2021-07-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cipo-ip-statistics
+  name: CIPO intellectual property statistics (applications, grants, finances)
+  name_fr: Statistiques sur la propriété intellectuelle au Canada (OPIC)
+  description: CIPO fiscal-year statistics on patent, trademark, industrial design and copyright applications and registrations, plus monthly production and financial data.
+  url: https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/canadian-intellectual-property-statistics
+  type: dataset
+  publisher: Canadian Intellectual Property Office (ISED)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+    - law
+  licence: terms-of-use
+  licence_url: https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/terms-and-conditions
+  openness_note: Published as HTML tables under Canada.ca terms and conditions, not an explicit open licence; bulk IP records are in the CIPO researcher datasets.
+  formats:
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cipo-trademarks-database-search
+  name: Canadian Trademarks Database (CIPO search)
+  name_fr: Base de données sur les marques de commerce canadiennes
+  description: CIPO public search of Canadian trademark applications and registrations with status, owners, goods/services and history.
+  url: https://ised-isde.canada.ca/cipo/trademark-search/srch
+  type: portal
+  publisher: Canadian Intellectual Property Office (ISED)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - science_and_technology
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/terms-and-conditions
+  openness_note: Interactive search tool under site terms; for bulk reuse use the CIPO trademark researcher datasets (ogp-cipo-trademark-data).
+  formats:
+    - HTML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ised-radio-equipment-list
+  name: ISED Radio Equipment List (REL) search
+  name_fr: Liste du matériel radio (LMR)
+  description: ISED list of radio equipment certified for use in Canada (Technical Acceptance Certificates), searchable by company, model, certification number and frequency.
+  url: https://www.ised-isde.canada.ca/site/certification-engineering-bureau/en/wireless-program/radio-equipment-list-rel
+  docs_url: https://sms-sgs.ic.gc.ca/equipmentSearch/searchRadioEquipments?lang=en
+  type: portal
+  publisher: Innovation, Science and Economic Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - science_and_technology
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  openness_note: Search interface only; no bulk REL download was found on the page.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: timeout
+    code: null
+    via: http
+- id: cra-sred-statistics
+  name: T2 Corporate SR&ED statistics (2015-2021 tax years)
+  name_fr: Déclarations T2 — Statistiques sur la recherche scientifique et le développement expérimental (RS&DE) des sociétés (années d’imposition 2015 à 2021)
+  description: 'CRA tables on corporations claiming Scientific Research and Experimental Development tax credits: claimants, expenditures and credits by size, industry and province.'
+  url: https://open.canada.ca/data/en/dataset/1ee2ed13-e01e-44d9-8208-3e15233c8288
+  type: dataset
+  publisher: Canada Revenue Agency
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1ee2ed13-e01e-44d9-8208-3e15233c8288
+  metadata_modified: '2024-09-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nrc-irap-grants-contributions
+  name: NRC and IRAP grants and contributions to Canadian firms (2025-26)
+  name_fr: Subventions et contributions 2025-26
+  description: Grants and contributions to Canadian firms by the National Research Council and its Industrial Research Assistance Program (IRAP), with recipient locations; one record per fiscal year.
+  url: https://open.canada.ca/data/en/dataset/a828eab4-5449-4ae5-a92f-e33b09da6934
+  type: dataset
+  publisher: National Research Council Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - ESRI REST
+    - WMS
+    - CSV
+    - FGDB/GDB
+    - MXD
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a828eab4-5449-4ae5-a92f-e33b09da6934
+  metadata_modified: '2025-11-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: tbs-horizontal-innovation-review-tables
+  name: Horizontal business innovation and clean technology review statistical tables
+  name_fr: Les tableaux statistiques utilisés dans le cadre de l’examen de l’innovation horizontale des entreprises et de la technologie propre
+  description: StatCan-produced tables for TBS linking federal innovation and clean-tech program data to firm outcomes, from the 2017 horizontal review.
+  url: https://open.canada.ca/data/en/dataset/4112e654-b080-4ce0-a4e4-d739e8f274f7
+  type: dataset
+  publisher: Treasury Board of Canada Secretariat
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+    - government_and_politics
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - DOCX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4112e654-b080-4ce0-a4e4-d739e8f274f7
+  metadata_modified: '2018-01-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-canada-ca-analytics
+  name: Canada.ca analytics (monthly web usage)
+  name_fr: Analytique pour Canada.ca
+  description: Monthly Canada.ca usage data (visits, page views, top pages and search terms) over the past 36 months, for digital service performance analysis.
+  url: https://open.canada.ca/data/en/dataset/477da0bc-a3f8-4054-b7be-3a27a575f413
+  type: dataset
+  publisher: Employment and Social Development Canada (Principal Publisher)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 477da0bc-a3f8-4054-b7be-3a27a575f413
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: gc-open-resource-exchange
+  name: 'Open Resource Exchange: Government of Canada open source code inventory'
+  name_fr: 'Échange de ressources ouvertes : code source ouvert du gouvernement du Canada'
+  description: Inventory of open source code released by federal, provincial and municipal public administrations, with repositories, licences and metadata as code.json.
+  url: https://code.open.canada.ca/en/open-source-codes.html
+  docs_url: https://github.com/canada-ca/ore-ero
+  type: dataset
+  publisher: Treasury Board of Canada Secretariat
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - science_and_technology
+    - government_and_politics
+  licence: mixed
+  openness_note: Inventory metadata is maintained openly on GitHub (canada-ca/ore-ero); each listed project carries its own open source licence.
+  formats:
+    - JSON
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cds-gc-notify-activity
+  name: GC Notify activity dashboard and data
+  name_fr: Activité de Notification GC
+  description: Monthly counts of emails and text messages sent through GC Notify and number of government services using it since November 2019, with CSV download.
+  url: https://notification.canada.ca/activity
+  type: dataset
+  publisher: Canadian Digital Service (Employment and Social Development Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://notification.canada.ca/terms
+  openness_note: Published on the GC Notify site; no explicit open licence stated on the dashboard.
+  formats:
+    - CSV
+    - HTML
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: cccs-alerts-advisories-feed
+  name: Canadian Centre for Cyber Security alerts and advisories feed
+  name_fr: Alertes et avis du Centre canadien pour la cybersécurité (fil)
+  description: Atom/RSS feed of Cyber Centre alerts and vendor security advisories (AV numbers) for patch management and threat monitoring.
+  url: https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en
+  docs_url: https://www.cyber.gc.ca/en/alerts-advisories
+  type: api
+  publisher: Communications Security Establishment Canada (Canadian Centre for Cyber Security)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - science_and_technology
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  openness_note: Public feed under Cyber Centre site terms; no explicit open licence.
+  formats:
+    - Atom
+    - RSS
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://www.cyber.gc.ca/api/cccs/atom/v1/get?feed=alerts_advisories&lang=en
+- id: tbs-algorithmic-impact-assessments
+  name: Algorithmic Impact Assessment results (Open Government collection)
+  name_fr: Résultats de l'évaluation de l'incidence algorithmique
+  description: Published Algorithmic Impact Assessment results for federal automated decision systems under the Directive on Automated Decision-Making, as open.canada.ca records.
+  url: https://search.open.canada.ca/opendata/?collection=aia
+  docs_url: https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/automated-decision-making/algorithmic-impact-assessment.html
+  type: dataset
+  publisher: Treasury Board of Canada Secretariat (multiple departments)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+    - information_and_communications
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - JSON
+    - PDF
+    - HTML
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-cius-pumf
+  name: Canadian Internet Use Survey – Public Use Microdata File
+  name_fr: Enquête canadienne sur l'utilisation d'Internet - Fichier de microdonnées à grande diffusion
+  description: Person-level CIUS microdata on adoption and use of digital technologies and online behaviour of Canadians 15+, with SAS/SPSS/Stata layouts.
+  url: https://open.canada.ca/data/en/dataset/7e9fe4e5-d311-43d9-a385-57603ef1de1b
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - society_and_culture
+    - economics_and_industry
+    - persons
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - SAS
+    - TXT
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 7e9fe4e5-d311-43d9-a385-57603ef1de1b
+  metadata_modified: '2021-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-federal-st-by-objective
+  name: Federal expenditures on science and technology, by socio-economic objectives (27-10-0014-01)
+  name_fr: Dépenses de l'administration fédérale en sciences et technologie, selon l'objectif socio-économique
+  description: Federal S&T spending classified by socio-economic objective (health, environment, industry, defence, etc.) for science policy analysis.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2710001401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - government_and_politics
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-telecom-industry-statistics
+  name: Telecommunications statistics, by operating and financial detail and NAICS (22-10-0003-01)
+  name_fr: Statistiques de télécommunications, selon le détail d'exploitation et financier et le Système de classification des industries de l'Amérique du Nord (SCIAN)
+  description: Revenues, expenses, employment and operating detail of wired, wireless, satellite and other telecom industries in Canada, annual.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2210000301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-cius-home-internet-access
+  name: Access to the Internet at home by geography (Canadian Internet Use Survey) (22-10-0134-01)
+  name_fr: Accès à Internet à la maison par géographie
+  description: CIUS estimates of households and persons with home Internet access by province and CMA, 2018-2022.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2210013401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-cius-internet-use
+  name: Internet use by province and age group (Canadian Internet Use Survey) (22-10-0135-01)
+  name_fr: Utilisation d'Internet, par province et par groupe d'âge
+  description: Share of Canadians using the Internet by province and age group from the Canadian Internet Use Survey, 2018-2022.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2210013501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-sdtu-ict-used
+  name: Information and communication technologies used by industry and size of enterprise (22-10-0117-01)
+  name_fr: Technologies de l’information et des communications utilisées par industrie et taille d’entreprise
+  description: 'Survey of Digital Technology and Internet Use: enterprise use of ICTs (cloud, websites, software, etc.) by industry and size, 2019-2023.'
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2210011701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - economics_and_industry
+    - science_and_technology
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-ccsic-cyber-measures
+  name: Cyber security measures enterprises have in place by industry and size of enterprise (22-10-0001-01)
+  name_fr: Mesures de cybersécurité mises en place par les entreprises par industrie et taille de l’entreprise
+  description: 'Canadian Survey of Cyber Security and Cybercrime: security measures used by businesses by industry and size, 2017-2025.'
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2210000101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - science_and_technology
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P2Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-ccsic-cyber-incidents
+  name: Types of cyber security incidents that impact enterprises by industry and size of enterprise (22-10-0076-01)
+  name_fr: Types d’incidents de cybersécurité touchant les entreprises par industrie et taille de l’entreprise
+  description: 'Canadian Survey of Cyber Security and Cybercrime: types of cyber incidents (ransomware, fraud, data theft, etc.) affecting businesses, 2017-2025.'
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2210007601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - law
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P2Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-advanced-technology-use
+  name: Use of advanced technologies, by industry and enterprise size (27-10-0397-01)
+  name_fr: Utilisation des technologies de pointe, selon l'industrie et la taille de l'entreprise
+  description: 'Survey of Advanced Technologies 2022: enterprise use of advanced technologies (AI, robotics, IoT, clean tech, etc.) by industry and size.'
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2710039701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-ai-applications-enterprises
+  name: Applications related to artificial intelligence technologies, by industry and enterprise size (27-10-0375-01)
+  name_fr: Applications liées à la technologie d'intelligence artificielle, selon l'industrie et la taille de l'entreprise
+  description: 'Survey of Advanced Technologies 2022: AI applications (machine learning, NLP, vision, etc.) used by enterprises, by industry and size.'
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2710037501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+    - information_and_communications
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-cscb-ai-use
+  name: Use of artificial intelligence by businesses in producing goods or delivering services, second quarter of 2026 (33-10-1167-01)
+  name_fr: Recours à l’intelligence artificielle par les entreprises ou les organismes pour produire des biens ou fournir des services au cours des 12 derniers mois, deuxième trimestre de 2026
+  description: 'Canadian Survey on Business Conditions: share of businesses using AI in the last 12 months, by industry, size and region (Q2 2026; earlier quarters in sibling tables).'
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310116701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-sibs-innovation-activities
+  name: Innovation activities conducted, by industry and enterprise size (33-10-0184-01)
+  name_fr: Activités d’innovation menées, selon l'industrie et la taille de l’entreprise
+  description: 'Survey of Innovation and Business Strategy: share of enterprises doing R&D, design, IP, software and other innovation activities, 2017-2022.'
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310018401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-bigs-innovation-support
+  name: Enterprises with business innovation and growth support (BIGS) by employment size and year (33-10-0219-01)
+  name_fr: Entreprises (bénéficiaire ultime) avec soutien de la croissance et de l'innovation en entreprise par taille de l'emploi et par année
+  description: Counts and value of federal business innovation and growth support (grants, contributions, tax credits, loans) to enterprises by employment size, 2007-2023.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310021901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+    - government_and_politics
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-software-computer-services
+  name: Software development and computer services, summary statistics (22-10-0087-01)
+  name_fr: Développement de logiciels et les services informatiques, statistiques sommaires
+  description: Operating revenue, expenses, salaries and profit margins of software publishers and computer systems design services in Canada, annual.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2210008701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: nrcan-sentinel-ca-mirror
+  name: Sentinel Near Real-time Canada Mirror
+  name_fr: Miroir Sentinel temps quasi réel du Canada
+  description: NRCan's public mirror of Copernicus Sentinel-1, -2 and -3 products over Canada on AWS S3 (ca-central-1), with a STAC search API; Sentinel-1 arrives within 90 minutes of downlink.
+  url: https://registry.opendata.aws/sentinel-products-ca-mirror/
+  docs_url: https://eodms-sgdot.nrcan-rncan.gc.ca/search/collections
+  type: bulk
+  publisher: Natural Resources Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice
+  openness_note: Free, full and open use under the Copernicus Sentinel Data Legal Notice, which requires attribution.
+  formats:
+    - SAFE (ZIP)
+    - STAC API
+    - S3
+  frequency: realtime
   auth: none
   verified:
     date: '2026-12-02'

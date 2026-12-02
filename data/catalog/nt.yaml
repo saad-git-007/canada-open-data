@@ -45,8 +45,9 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 504
-    via: manual
+    code: 200
+    via: http
+    final_url: https://www.statsnwt.ca/en
 - id: nt-geomatics
   name: NWT Centre for Geomatics
   description: 'Territorial spatial data and imagery: base maps, permafrost, fire history and land administration.'
@@ -118,8 +119,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: broken
-    code: 504
+    status: ok
+    code: 200
     via: http
 - id: nt-mvlwb-registry
   name: Mackenzie Valley Land and Water Board public registry
@@ -300,8 +301,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: broken
-    code: 504
+    status: ok
+    code: 200
     via: http
 - id: nt-fire-history
   name: NWT Fire History
@@ -352,8 +353,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: broken
-    code: 504
+    status: ok
+    code: 200
     via: http
 - id: nt-species-at-risk-data
   name: NWT Species at Risk Data

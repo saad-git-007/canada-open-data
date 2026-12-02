@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canada Open Data Search</title>
+<meta name="description" content="Search a curated, link-checked catalogue of Canadian public data by keyword, update frequency, province, subject, type and licence.">
+<style>
+:root {
+  --bg: #f6f8fa; --panel: #ffffff; --ink: #13242e; --muted: #57666f; --line: #d8e0e5;
+  --accent: #0b6e8a; --accent-ink: #ffffff; --chip: #eaf3f6; --chip-ink: #0f4a5c;
+  --warn: #8a5a00; --warn-bg: #fff4dc; --ok: #1a7f37; --bad: #b42318; --focus: #1f6feb;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1a20; --panel: #16242c; --ink: #e6eef2; --muted: #9db0ba; --line: #2a3b45;
+    --accent: #5cc3dd; --accent-ink: #0f1a20; --chip: #1e3440; --chip-ink: #bfe3ee;
+    --warn: #f0c060; --warn-bg: #3a2d10; --ok: #57c27a; --bad: #ff7b72; --focus: #58a6ff;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+a { color: var(--accent); }
+header { background: linear-gradient(135deg, #0f2a36, #13242e); color: #fff; padding: 28px 16px 22px; }
+header .wrap, main { max-width: 1100px; margin: 0 auto; }
+header h1 { margin: 0 0 4px; font-size: 28px; letter-spacing: -0.5px; }
+header p { margin: 0; color: #bfe3ee; }
+header a { color: #bfe3ee; }
+main { padding: 18px 16px 48px; }
+.search { display: flex; gap: 8px; margin-bottom: 12px; }
+.search input { flex: 1; min-width: 0; font: inherit; font-size: 17px; padding: 11px 14px; border-radius: 10px;
+  border: 1px solid var(--line); background: var(--panel); color: var(--ink); }
+input:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.filters { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 8px; margin-bottom: 10px; }
+.filters label { display: flex; flex-direction: column; font-size: 12px; color: var(--muted); gap: 3px; }
+select { font: inherit; padding: 7px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); width: 100%; }
+.toggles { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; font-size: 14px; margin-bottom: 14px; }
+.toggles label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+button { font: inherit; border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 8px; padding: 7px 12px; cursor: pointer; }
+button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.groups { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.groups button { border-radius: 999px; padding: 4px 12px; font-size: 13px; }
+.groups button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.summary { color: var(--muted); margin: 6px 0 12px; font-size: 14px; }
+ol.results { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+.card h2 { font-size: 16px; margin: 0 0 4px; line-height: 1.35; overflow-wrap: anywhere; }
+.card h2 a { text-decoration: none; }
+.card h2 a:hover { text-decoration: underline; }
+.card .fr { color: var(--muted); font-size: 13px; margin: -2px 0 6px; }
+.card p { margin: 0 0 8px; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; font-size: 12px; }
+.chip { background: var(--chip); color: var(--chip-ink); border-radius: 999px; padding: 2px 9px; max-width: 100%; overflow-wrap: anywhere; }
+.chip.live { background: var(--accent); color: var(--accent-ink); font-weight: 600; }
+.chip.warn { background: var(--warn-bg); color: var(--warn); }
+.chip.st-ok { color: var(--ok); } .chip.st-bad { color: var(--bad); }
+.pub { color: var(--muted); font-size: 13px; margin-bottom: 6px; }
+mark { background: #ffe58a; color: #13242e; border-radius: 3px; padding: 0 1px; }
+.more { display: flex; justify-content: center; margin-top: 16px; }
+.empty { padding: 30px; text-align: center; color: var(--muted); }
+footer { color: var(--muted); font-size: 13px; text-align: center; padding: 0 16px 30px; }
+@media (max-width: 560px) { header h1 { font-size: 23px; } .search button { display: none; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Canada Open Data</h1>
+    <p>Search <span id="total">the</span> curated, link-checked sources from every level of government ·
+      <a href="https://github.com/saad-git-007/canada-open-data">GitHub</a></p>
+  </div>
+</header>
+<main>
+  <form class="search" role="search" onsubmit="return false">
+    <label for="q" class="sr" style="position:absolute;left:-9999px">Keyword</label>
+    <input id="q" type="search" placeholder="Try: transit, wildfire, census, school enrolment, Montréal…" autocomplete="off" autofocus>
+    <button type="button" id="reset">Clear</button>
+  </form>
+  <div class="groups" id="groups" aria-label="Update frequency"></div>
+  <div class="filters">
+    <label>Province or territory<select id="region"></select></label>
+    <label>Level<select id="level"></select></label>
+    <label>Subject<select id="subject"></select></label>
+    <label>Type<select id="type"></select></label>
+    <label>Sort<select id="sort">
+      <option value="relevance">Relevance</option><option value="name">Name A–Z</option>
+      <option value="updated">Recently updated record</option></select></label>
+  </div>
+  <div class="toggles">
+    <label><input type="checkbox" id="open"> Open licence only</label>
+    <label><input type="checkbox" id="nokey"> No key or account needed</label>
+    <label><input type="checkbox" id="working"> Link confirmed working</label>
+  </div>
+  <div class="summary" id="summary" aria-live="polite">Loading the catalogue…</div>
+  <ol class="results" id="results"></ol>
+  <div class="more"><button class="primary" id="more" hidden>Show more</button></div>
+</main>
+<footer>Catalogue records are CC0. Each source keeps its own licence; check it before reuse. <span id="checked"></span></footer>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const PAGE = 40;
+  let DATA = null, rows = [], shown = 0;
+  const TYPE = { portal: "Portal", dataset: "Dataset", api: "API", bulk: "Bulk download" };
+  const LEVEL = { federal: "Federal", provincial: "Provincial", territorial: "Territorial", municipal: "Municipal",
+    regional: "Regional", indigenous: "Indigenous", "public-institution": "Public institution" };
+  const norm = s => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "#";
+
+  function opt(sel, pairs, all) {
+    sel.innerHTML = `<option value="">${all}</option>` + pairs.map(([v, l, n]) =>
+      `<option value="${esc(v)}">${esc(l)}${n != null ? ` (${n})` : ""}</option>`).join("");
+  }
+
+  function readState() {
+    const p = new URLSearchParams(location.search);
+    $("q").value = p.get("q") || "";
+    for (const k of ["region", "level", "subject", "type", "sort"]) if (p.get(k)) $(k).value = p.get(k);
+    for (const k of ["open", "nokey", "working"]) $(k).checked = p.get(k) === "1";
+    setGroup(p.get("freq") || "");
+  }
+  function writeState() {
+    const p = new URLSearchParams();
+    if ($("q").value.trim()) p.set("q", $("q").value.trim());
+    if (currentGroup) p.set("freq", currentGroup);
+    for (const k of ["region", "level", "subject", "type"]) if ($(k).value) p.set(k, $(k).value);
+    if ($("sort").value !== "relevance") p.set("sort", $("sort").value);
+    for (const k of ["open", "nokey", "working"]) if ($(k).checked) p.set(k, "1");
+    const qs = p.toString();
+    history.replaceState(null, "", qs ? "?" + qs : location.pathname);
+  }
+
+  let currentGroup = "";
+  function setGroup(key) {
+    currentGroup = key;
+    for (const b of $("groups").querySelectorAll("button")) b.setAttribute("aria-pressed", String(b.dataset.key === key));
+  }
+
+  function score(e, terms) {
+    if (!terms.length) return 1;
+    let s = 0;
+    for (const t of terms) {
+      const inName = e._name.includes(t), inText = e._text.includes(t);
+      if (!inName && !inText) return 0;
+      s += inName ? 5 : 1;
+      if (e._name.startsWith(t)) s += 2;
+    }
+    return s;
+  }
+
+  function highlight(text, terms) {
+    let out = esc(text);
+    if (!terms.length) return out;
+    const n = norm(text);
+    const marks = [];
+    for (const t of terms) { let i = n.indexOf(t); while (i >= 0) { marks.push([i, i + t.length]); i = n.indexOf(t, i + t.length); } }
+    if (!marks.length) return out;
+    marks.sort((a, b) => a[0] - b[0]);
+    let res = "", pos = 0;
+    for (const [a, b] of marks) { if (a < pos) continue; res += esc(text.slice(pos, a)) + "<mark>" + esc(text.slice(a, b)) + "</mark>"; pos = b; }
+    return res + esc(text.slice(pos));
+  }
+
+  function run() {
+    const terms = norm($("q").value).split(/\s+/).filter(Boolean);
+    const f = { region: $("region").value, level: $("level").value, subject: $("subject").value, type: $("type").value };
+    rows = [];
+    for (const e of DATA.entries) {
+      if (currentGroup && e.update_group !== currentGroup) continue;
+      if (f.region && e.jurisdiction.region !== f.region) continue;
+      if (f.level && e.jurisdiction.level !== f.level) continue;
+      if (f.subject && !e.subjects.includes(f.subject)) continue;
+      if (f.type && e.type !== f.type) continue;
+      if ($("open").checked && !e.open_licence) continue;
+      if ($("nokey").checked && e.auth !== "none") continue;
+      if ($("working").checked && !(e.verified && e.verified.status === "ok")) continue;
+      const s = score(e, terms);
+      if (s) rows.push([s, e]);
+    }
+    const sort = $("sort").value;
+    if (sort === "name") rows.sort((a, b) => a[1].name.localeCompare(b[1].name));
+    else if (sort === "updated") rows.sort((a, b) => (b[1].metadata_modified || "").localeCompare(a[1].metadata_modified || ""));
+    else if (terms.length) rows.sort((a, b) => b[0] - a[0]);
+    shown = 0;
+    $("results").innerHTML = "";
+    $("summary").textContent = `${rows.length.toLocaleString()} of ${DATA.entries.length.toLocaleString()} sources`;
+    if (!rows.length) $("results").innerHTML = `<li class="empty">No sources match. Try fewer words or clear a filter.</li>`;
+    render(terms);
+    writeState();
+  }
+
+  function render(terms) {
+    terms = terms || norm($("q").value).split(/\s+/).filter(Boolean);
+    const html = rows.slice(shown, shown + PAGE).map(([, e]) => {
+      const j = e.jurisdiction;
+      const where = j.place ? `${j.place}${j.region !== "CA" ? ", " + j.region : ""}` : (j.region === "CA" ? "Canada" : DATA.regions[j.region].en);
+      const st = e.verified ? e.verified.status : null;
+      const stLabel = { ok: "✓ link checked", redirected: "↪ redirects", blocked: "⊘ needs a person to open", broken: "✗ broken link", timeout: "… timed out", error: "! connection error" }[st];
+      const auth = { "free-key": "free key", account: "account", application: "application" }[e.auth];
+      return `<li class="card">
+        <h2><a href="${esc(safeUrl(e.url))}" rel="noopener">${highlight(e.name, terms)}</a></h2>
+        ${e.name_fr && e.name_fr !== e.name ? `<div class="fr" lang="fr">${highlight(e.name_fr, terms)}</div>` : ""}
+        <div class="pub">${highlight(e.publisher, terms)} · ${esc(where)}</div>
+        <p>${highlight(e.description, terms)}</p>
+        <div class="meta">
+          <span class="chip${e.update_group === "live" ? " live" : ""}">${esc(e.frequency_label)}</span>
+          <span class="chip">${esc(TYPE[e.type])}</span>
+          <span class="chip">${esc(DATA.subjects[e.primary_subject].en)}</span>
+          <a class="chip${e.open_licence ? "" : " warn"}" href="${esc(safeUrl(e.licence_link))}" rel="noopener">${esc(e.licence_name)}${e.open_licence ? "" : " ⚠"}</a>
+          ${e.formats.length ? `<span class="chip">${esc(e.formats.slice(0, 4).join(", "))}</span>` : ""}
+          ${auth ? `<span class="chip warn">${auth}</span>` : ""}
+          ${e.docs_url ? `<a class="chip" href="${esc(safeUrl(e.docs_url))}" rel="noopener">docs</a>` : ""}
+          ${stLabel ? `<span class="chip ${st === "ok" ? "st-ok" : st === "broken" ? "st-bad" : ""}" title="checked ${esc(e.verified.date)}">${stLabel}</span>` : ""}
+        </div></li>`;
+    }).join("");
+    $("results").insertAdjacentHTML("beforeend", html);
+    shown += PAGE;
+    $("more").hidden = shown >= rows.length;
+  }
+
+  async function init() {
+    try {
+      const r = await fetch("catalog.json", { cache: "no-cache" });
+      DATA = await r.json();
+    } catch (err) {
+      $("summary").textContent = "The catalogue could not be loaded. Browse it on GitHub instead.";
+      return;
+    }
+    for (const e of DATA.entries) {
+      e._name = norm(e.name + " " + (e.name_fr || ""));
+      e._text = norm([e.description, e.publisher, e.jurisdiction.place, e.id, (e.formats || []).join(" "),
+        DATA.regions[e.jurisdiction.region].en, (e.subjects || []).map(s => DATA.subjects[s] ? DATA.subjects[s].en : s).join(" ")].join(" "));
+    }
+    $("total").textContent = DATA.entries.length.toLocaleString();
+    $("checked").textContent = `Links checked ${DATA.links_checked}.`;
+    const count = key => DATA.entries.reduce((m, e) => (m[key(e)] = (m[key(e)] || 0) + 1, m), {});
+    const g = count(e => e.update_group);
+    $("groups").innerHTML = `<button type="button" data-key="" aria-pressed="true">Any frequency</button>` +
+      DATA.update_groups.filter(x => g[x.key]).map(x =>
+        `<button type="button" data-key="${esc(x.key)}" aria-pressed="false" title="${esc(x.meaning)}">${esc(x.label)} · ${g[x.key]}</button>`).join("");
+    const rc = count(e => e.jurisdiction.region);
+    opt($("region"), Object.entries(DATA.regions).filter(([k]) => rc[k]).map(([k, v]) => [k, k === "CA" ? "Canada-wide" : v.en, rc[k]]), "All of Canada");
+    const lc = count(e => e.jurisdiction.level);
+    opt($("level"), Object.entries(LEVEL).filter(([k]) => lc[k]).map(([k, v]) => [k, v, lc[k]]), "Any level");
+    const sc = {}; for (const e of DATA.entries) for (const s of e.subjects) sc[s] = (sc[s] || 0) + 1;
+    opt($("subject"), Object.entries(DATA.subjects).filter(([k]) => sc[k]).sort((a, b) => a[1].en.localeCompare(b[1].en)).map(([k, v]) => [k, v.en, sc[k]]), "Any subject");
+    const tc = count(e => e.type);
+    opt($("type"), Object.entries(TYPE).filter(([k]) => tc[k]).map(([k, v]) => [k, v, tc[k]]), "Any type");
+    readState();
+
+    let timer;
+    $("q").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(run, 120); });
+    for (const k of ["region", "level", "subject", "type", "sort", "open", "nokey", "working"]) $(k).addEventListener("change", run);
+    $("groups").addEventListener("click", ev => { const b = ev.target.closest("button"); if (b) { setGroup(b.dataset.key); run(); } });
+    $("more").addEventListener("click", () => render());
+    $("reset").addEventListener("click", () => {
+      $("q").value = ""; for (const k of ["region", "level", "subject", "type"]) $(k).value = "";
+      $("sort").value = "relevance"; for (const k of ["open", "nokey", "working"]) $(k).checked = false;
+      setGroup(""); run(); $("q").focus();
+    });
+    run();
+  }
+  init();
+})();
+</script>
+</body>
+</html>
