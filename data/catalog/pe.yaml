@@ -46,7 +46,8 @@
     date: '2026-12-02'
     status: blocked
     code: 200
-    via: http
+    via: browser
+    note: human verification required
 - id: pe-gis-data-catalogue
   name: Prince Edward Island GIS data catalogue
   description: Provincial GIS layers for PEI (property parcels, civic addresses, roads, hydrography, land use, orthophotos); some free, some at cost.

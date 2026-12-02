@@ -167,7 +167,7 @@
    "filter": "",
    "featured": 0,
    "datasets": 156,
-   "publishers": 2
+   "publishers": 1
   },
   {
    "id": "prince-george-open-data",
@@ -286,7 +286,7 @@
    "api": "https://open.canada.ca/data/api/action",
    "filter": "",
    "featured": 487,
-   "datasets": 48492,
+   "datasets": 48495,
    "publishers": 133
   },
   {
@@ -298,7 +298,7 @@
    "api": "https://geocore.api.geo.ca/geo",
    "filter": "",
    "featured": 57,
-   "datasets": 103543,
+   "datasets": 103544,
    "publishers": null
   },
   {
@@ -526,8 +526,8 @@
    "api": "https://niagaraopendata.ca/api/3/action",
    "filter": "",
    "featured": 0,
-   "datasets": 549,
-   "publishers": 11
+   "datasets": null,
+   "publishers": null
   },
   {
    "id": "markham-open-data",
@@ -646,7 +646,7 @@
    "api": "https://data.ontario.ca/api/3/action",
    "filter": "access_level:open",
    "featured": 87,
-   "datasets": 1148,
+   "datasets": 1150,
    "publishers": 28
   },
   {
@@ -854,9 +854,11 @@
    "publishers": 6
   }
  ],
- "errors": [],
+ "errors": [
+  "on-niagara-open-data: Expecting value: line 1 column 1 (char 0)"
+ ],
  "ogp_jurisdictions": {
-  "provincial": 11876,
+  "provincial": 11878,
   "municipal": 286,
   "federal": 36331
  },
@@ -923,7 +925,7 @@
   },
   {
    "org": "Government of Nova Scotia",
-   "records": 755,
+   "records": 757,
    "catalog_entries": 14
   },
   {

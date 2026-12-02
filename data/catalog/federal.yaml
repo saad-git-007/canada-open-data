@@ -134,7 +134,8 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: statcan-wds
   name: Statistics Canada Web Data Service (WDS)
   description: 'REST API for every Statistics Canada table: metadata, series by vector or coordinate, and full-table CSV downloads.'
@@ -204,7 +205,8 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: health-infobase
   name: Health Infobase
   description: Interactive public-health data tools (chronic disease, opioids, respiratory virus surveillance) with downloadable tables.
@@ -661,8 +663,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 403
-    via: manual
+    code: 200
+    via: http
 - id: first-nation-profiles
   name: First Nation Profiles
   description: 'Per-First Nation profiles: reserves, registered population, governance, and federal funding.'
@@ -843,9 +845,10 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
-    via: statcan-wds
+    status: blocked
+    code: null
+    via: browser
+    note: human verification required
 - id: statcan-housing-price-index
   name: New Housing Price Index, monthly (18-10-0205-01)
   description: Contractors' selling prices of new homes, split into house and land, for 27 metropolitan areas.
@@ -5453,9 +5456,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: timeout
+    status: ok
     code: null
-    via: http
+    via: browser
 - id: cbsa-border-wait-times
   name: CBSA Current Border Wait Times
   description: Current estimated wait times at Canada–US land border crossings, refreshed continuously as CSV; for trip planning apps and border traffic monitoring.
@@ -5475,9 +5478,10 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
-    via: http
+    status: broken
+    code: null
+    via: browser
+    note: page renders as not found
 - id: ogp-cbsa-traveller-volumes
   name: CBSA Traveller Volumes by Port of Entry
   description: Monthly counts of travellers processed at each Canadian port of entry by mode; for tourism, border operations and cross-border traffic analysis.
@@ -5522,8 +5526,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 200
-    via: http
+    code: null
+    via: browser
 - id: gac-travel-advisories
   name: Country Travel Advice and Advisories (JSON)
   description: Official Government of Canada travel advisory levels and advice for every country as JSON feeds; for travel apps and risk dashboards.
@@ -5617,9 +5621,10 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: blocked
-    code: 403
+    status: ok
+    code: 200
     via: http
+    final_url: http://lop.parl.ca/en/parlinfo
 - id: scc-judgments
   name: Supreme Court of Canada Judgments
   description: Full text of Supreme Court of Canada decisions and leave bulletins with RSS feeds; for legal research and case-law datasets.
@@ -6146,7 +6151,8 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: phac-notifiable-diseases
   name: Notifiable Diseases Online
   description: Annual national counts and rates of nationally notifiable diseases since 1924 by age, sex and province; for infectious disease trend analysis.
@@ -6264,6 +6270,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: eccc-species-at-risk-registry
   name: Species at Risk Public Registry
   description: Official registry of species listed under SARA with status, COSEWIC assessments, recovery documents and critical habitat; for conservation work.
@@ -6383,9 +6390,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: timeout
+    status: ok
     code: null
-    via: http
+    via: browser
 - id: ccg-notmar
   name: Canadian Coast Guard Notices to Mariners (NOTMAR)
   description: Official notices to mariners and navigational warnings correcting charts and publications for Canadian waters; for navigation safety tools.
@@ -6408,9 +6415,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: timeout
+    status: ok
     code: null
-    via: http
+    via: browser
 - id: aafc-drought-monitor
   name: Canadian Drought Monitor
   description: Monthly drought classification maps (D0–D4) for Canada with downloadable shapefiles and history since 2002; for agriculture and water-risk analysis.
@@ -6483,8 +6490,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 200
-    via: http
+    code: null
+    via: browser
 - id: nrc-cadc
   name: Canadian Astronomy Data Centre (CADC)
   description: Archive of astronomical observations (CFHT, JCMT, Gemini, HST and more) with TAP/VO web services and CANFAR cloud; for astronomy research.
@@ -6508,8 +6515,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 200
-    via: http
+    code: null
+    via: browser
 - id: ogp-ingenium-artifacts
   name: Ingenium Artifact Collection Open Data
   description: Catalogue records for all artifacts of the Canada Science and Technology, Aviation and Space, and Agriculture and Food museums; for heritage and digital humanities.
@@ -6744,7 +6751,8 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: borealis-dataverse
   name: Borealis, the Canadian Dataverse Repository
   description: Shared Dataverse repository for Canadian universities and research bodies; searchable research datasets with a REST search and access API.
@@ -6995,8 +7003,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: blocked
-    code: 403
+    status: ok
+    code: 200
     via: http
 - id: polar-data-catalogue
   name: Polar Data Catalogue
@@ -7234,9 +7242,10 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
-    via: http
+    status: blocked
+    code: 403
+    via: browser
+    note: human verification required
 - id: cfi-research-facilities-navigator
   name: CFI Research Facilities Navigator
   description: Directory of research facilities, equipment and services at Canadian universities, colleges and hospitals funded by the CFI.
@@ -7255,9 +7264,10 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
-    via: http
+    status: blocked
+    code: 403
+    via: browser
+    note: human verification required
 - id: canadiana
   name: Canadiana (CRKN digital collections)
   description: Millions of digitized pages of Canadian historical books, periodicals, government publications and archives, with IIIF image access.
@@ -7465,9 +7475,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: timeout
+    status: ok
     code: null
-    via: http
+    via: browser
 - id: cer-electricity-capacity-generation
   name: Electricity generation and capacity in Canada
   name_fr: Capacité et génération d’électricité au Canada
@@ -13355,8 +13365,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 200
-    via: http
+    code: null
+    via: browser
 - id: eccc-shellfish-harvest-area-classification
   name: Shellfish Water Classification Program (SWCP) – Shellfish Harvest Area Classification in Canada
   name_fr: Programme de classification des eaux coquillières (PCEC) – Classification des secteurs coquilliers au Canada

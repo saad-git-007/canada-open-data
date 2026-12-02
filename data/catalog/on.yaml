@@ -519,8 +519,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-hydro-network
   name: Ontario Hydro Network - Watercourse
   description: Province-wide watercourse lines (rivers, streams) of the Ontario Hydro Network; base hydrography for mapping and watershed modelling.
@@ -722,8 +722,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-municipal-election-results
   name: Municipal election results
   description: Results of Ontario municipal and school board elections reported by each municipality, including candidates, votes and turnout.
@@ -984,9 +984,10 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
-    via: http
+    status: blocked
+    code: 403
+    via: browser
+    note: human verification required
 - id: on-ontario-health-performance
   name: Ontario Health system performance reporting
   description: Public indicators on Ontario wait times, ED time, cancer and primary care performance (formerly Health Quality Ontario / CSQI).
@@ -1641,8 +1642,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-satellite-disturbance-mapping
   name: Ontario provincial satellite-derived disturbance mapping
   description: Satellite-mapped areas of vegetation disturbance in Ontario (burns, harvest cuts, weather, infrastructure, pests and disease) for forest management.
@@ -1803,8 +1804,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-livestock-prices
   name: Ontario livestock prices
   name_fr: Prix du bétail en Ontario
@@ -1834,8 +1835,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-fruit-production
   name: Ontario fruit production and farm value
   name_fr: Production actuelle et valeur à la ferme des fruits
@@ -2081,8 +2082,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-land-ambulance-response-times
   name: Land Ambulance Response Time Standard - response times
   name_fr: Norme de temps de réaction des ambulances terrestres - temps de réaction
@@ -2339,9 +2340,10 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: blocked
+    status: broken
     code: 403
-    via: http
+    via: browser
+    note: page renders as not found
 - id: on-up-express-gtfs
   name: UP Express GTFS
   description: Union Pearson Express rail link GTFS schedule published by Metrolinx alongside the GO Transit feed.
@@ -3159,9 +3161,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: blocked
-    code: 200
-    via: http
+    status: ok
+    code: 403
+    via: browser
 - id: on-rpra-resource-recovery-reports
   name: RPRA Resource Recovery Reports (Blue Box, batteries, electronics, tires, HSP)
   description: Annual data reported by producers on materials supplied into Ontario and recycling/reuse performance under the Resource Recovery and Circular Economy Act.

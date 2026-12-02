@@ -52,9 +52,14 @@
    "used_by": [
     "sudbury-open-data:licence_url"
    ],
-   "status": "redirected",
-   "code": 200,
-   "final_url": "https://www.greatersudbury.ca:443/city-hall/open-government/open-data/policy/"
+   "status": "error",
+   "code": null,
+   "final_url": "http://www.greatersudbury.ca/inside-city-hall/open-data/policy/",
+   "http_status": "timeout",
+   "via": "browser",
+   "note": "page rendered without content",
+   "title": "",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "http://www.snb.ca/e/2000/data-E.html",
@@ -124,10 +129,9 @@
    "used_by": [
     "bc-species-ecosystems-explorer:url"
    ],
-   "status": "error",
-   "code": null,
-   "final_url": "https://a100.gov.bc.ca/pub/eswp/",
-   "detail": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://a100.gov.bc.ca/pub/eswp/"
   },
   {
    "url": "https://abmi.ca/abmi-home/data-resources/data-portal-main/data-portal.html",
@@ -242,9 +246,14 @@
    "used_by": [
     "datastream:docs_url"
    ],
-   "status": "blocked",
+   "status": "error",
    "code": 401,
-   "final_url": "https://api.datastream.org/"
+   "final_url": "https://api.datastream.org/",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "page rendered without content",
+   "title": "api.datastream.org",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://api.ised-isde.canada.ca/",
@@ -315,396 +324,572 @@
    "used_by": [
     "ogp-mineral-areas-900a:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/000183ed-8864-42f0-ae43-c4313a860720"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/000183ed-8864-42f0-ae43-c4313a860720",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Principal Mineral Areas, Producing Mines, and Oil and Gas Fields (900A)",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/0005301b-624e-4000-8dad-a1a1ac6b46c2",
    "used_by": [
     "ogp-evapotranspiration:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/0005301b-624e-4000-8dad-a1a1ac6b46c2"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/0005301b-624e-4000-8dad-a1a1ac6b46c2",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Land Surface Evapotranspiration for Canada's Landmass",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/000a51f1-3781-a262-35f2-ff83df4898d9",
    "used_by": [
     "ns-licensed-lenders:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/000a51f1-3781-a262-35f2-ff83df4898d9"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/000a51f1-3781-a262-35f2-ff83df4898d9",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Licensed Lenders in Nova Scotia",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/004de02c-19f1-4da0-9af8-33f893e41972",
    "used_by": [
     "qc-deprivation-indices:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/004de02c-19f1-4da0-9af8-33f893e41972"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/004de02c-19f1-4da0-9af8-33f893e41972",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Indices of deprivation",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/005494f2-1848-48d5-abe4-a76a7846f035",
    "used_by": [
     "ogp-cweeds:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/005494f2-1848-48d5-abe4-a76a7846f035"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/005494f2-1848-48d5-abe4-a76a7846f035",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Canadian Weather Energy and Engineering Datasets (CWEEDS)",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/006771a7-cbe0-f0fc-5aa3-4af1e8d11306",
    "used_by": [
     "nb-wetlands:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/006771a7-cbe0-f0fc-5aa3-4af1e8d11306"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/006771a7-cbe0-f0fc-5aa3-4af1e8d11306",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Wetlands",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/010079a8-b93c-4616-984e-c84b7f1c8ae1",
    "used_by": [
     "ogp-geosuite:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/010079a8-b93c-4616-984e-c84b7f1c8ae1"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/010079a8-b93c-4616-984e-c84b7f1c8ae1",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "GeoSuite",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/01e01816-9f08-49eb-a5ac-7480195d90d4",
    "used_by": [
     "ogp-ecological-domains:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/01e01816-9f08-49eb-a5ac-7480195d90d4"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/01e01816-9f08-49eb-a5ac-7480195d90d4",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "100 Class - Canadian Ecological Domain Classification from Satellite Data",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/01f88afc-5002-4dee-9ed9-fd26e32bd643",
    "used_by": [
     "ogp-climate-moisture-index:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/01f88afc-5002-4dee-9ed9-fd26e32bd643"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/01f88afc-5002-4dee-9ed9-fd26e32bd643",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Climate Moisture Index for Canada - Long-term (2071-2100) under RCP 2.6",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/02bf1fca-2fda-11e9-a466-1860247f53e3",
    "used_by": [
     "ogp-great-lakes-fish:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/02bf1fca-2fda-11e9-a466-1860247f53e3"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/02bf1fca-2fda-11e9-a466-1860247f53e3",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Great Lakes Fish Biodiversity Database",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/02c992bb-9692-4bff-9517-7a92b09676c7",
    "used_by": [
     "ogp-wetland-year-count:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/02c992bb-9692-4bff-9517-7a92b09676c7"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/02c992bb-9692-4bff-9517-7a92b09676c7",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "High-resolution wetland year count for Canada (1984-2016)",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/02fd8f1b-d5d5-6073-e107-28c038ddcc9c",
    "used_by": [
     "ogp-modis-albedo:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/02fd8f1b-d5d5-6073-e107-28c038ddcc9c"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/02fd8f1b-d5d5-6073-e107-28c038ddcc9c",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "MODIS 10-daily composite surface albedo time series of Canada - Revision 0",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/033ac0b8-653c-43b2-a843-171fa1c9ace4",
    "used_by": [
     "ogp-vegetation-maps:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/033ac0b8-653c-43b2-a843-171fa1c9ace4"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/033ac0b8-653c-43b2-a843-171fa1c9ace4",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Canada Wide Vegetation Maps from Medium Resolution Satellite Imagery - Collection",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/04887d9f-5612-0038-e444-787b5ae0da13",
    "used_by": [
     "ogp-groundwater-composition:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/04887d9f-5612-0038-e444-787b5ae0da13"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/04887d9f-5612-0038-e444-787b5ae0da13",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Groundwater Composition, Groundwater Geoscience Program",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/055919c2-101e-4329-bfd7-1d0c333c0e62",
    "used_by": [
     "ogp-nts-indexes:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/055919c2-101e-4329-bfd7-1d0c333c0e62"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/055919c2-101e-4329-bfd7-1d0c333c0e62",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Indexes of the National Topographic System of Canada",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/05870f11-a52a-4bf4-bc15-910fd0b8a1a3",
    "used_by": [
     "ogp-grain-elevators:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/05870f11-a52a-4bf4-bc15-910fd0b8a1a3"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/05870f11-a52a-4bf4-bc15-910fd0b8a1a3",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Grain Elevators in Canada",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/058b74e9-de96-77c5-f196-e679a3d7ea38",
    "used_by": [
     "nb-mineral-occurrence:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/058b74e9-de96-77c5-f196-e679a3d7ea38"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/058b74e9-de96-77c5-f196-e679a3d7ea38",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Mineral Occurrence",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/085024ac-5a48-427a-a2ea-d62af73f2142",
    "used_by": [
     "ogp-earthquake-scenarios:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/085024ac-5a48-427a-a2ea-d62af73f2142"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/085024ac-5a48-427a-a2ea-d62af73f2142",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Canada's National Earthquake Scenario Catalogue",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/08b810c2-7c81-40f1-adb1-c32c8a2c9f50",
    "used_by": [
     "ogp-floods-collection:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/08b810c2-7c81-40f1-adb1-c32c8a2c9f50"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/08b810c2-7c81-40f1-adb1-c32c8a2c9f50",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Floods in Canada - Cartographic Product Collection",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/0a2dfadd-57eb-4d64-a56d-ff53c431aaaa",
    "used_by": [
     "ogp-breeding-bird-census:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/0a2dfadd-57eb-4d64-a56d-ff53c431aaaa"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/0a2dfadd-57eb-4d64-a56d-ff53c431aaaa",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Canadian Breeding Bird Census Plots",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/0a2e22a2-a7a1-47d4-9249-3eaafe1c815b",
    "used_by": [
     "ogp-extreme-weather-indices:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/0a2e22a2-a7a1-47d4-9249-3eaafe1c815b"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/0a2e22a2-a7a1-47d4-9249-3eaafe1c815b",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Extreme Weather Indices: Precipitation",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/0a309f2c-4f11-4ddb-bce1-e7ba6f8c20cf",
    "used_by": [
     "ogp-indigenous-place-names:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/0a309f2c-4f11-4ddb-bce1-e7ba6f8c20cf"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/0a309f2c-4f11-4ddb-bce1-e7ba6f8c20cf",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Stories from the land: Indigenous Place Names in Canada",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/0b2303be-ef05-49a8-8082-44a3eabcfa57",
    "used_by": [
     "ogp-prairie-ag-landscapes:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/0b2303be-ef05-49a8-8082-44a3eabcfa57"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/0b2303be-ef05-49a8-8082-44a3eabcfa57",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Prairie Agricultural Landscapes",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/0c25772d-da22-4ac1-b130-c1d97b935f6f",
    "used_by": [
     "ogp-radionuclide-releases:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/0c25772d-da22-4ac1-b130-c1d97b935f6f"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/0c25772d-da22-4ac1-b130-c1d97b935f6f",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Radionuclide Releases - Nuclear Processing Facilities / Direct Discharge",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/0e76433c-7aeb-46dc-a019-11db10ee28dd",
    "used_by": [
     "ogp-remote-communities-energy:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/0e76433c-7aeb-46dc-a019-11db10ee28dd"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/0e76433c-7aeb-46dc-a019-11db10ee28dd",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Remote Communities Energy Database",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/0fe65119-e96e-4a57-8bfe-9d9245fba06b",
    "used_by": [
     "ogp-hrdem-mosaic:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/0fe65119-e96e-4a57-8bfe-9d9245fba06b"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/0fe65119-e96e-4a57-8bfe-9d9245fba06b",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "High Resolution Digital Elevation Model Mosaic (HRDEM Mosaic) - CanElevation Series",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/114417c3-41a4-4cf7-8acd-2eb9d16c97f3",
    "used_by": [
     "ogp-napl-temporal-series:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/114417c3-41a4-4cf7-8acd-2eb9d16c97f3"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/114417c3-41a4-4cf7-8acd-2eb9d16c97f3",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Collection of Temporal Series of the National Air Photo Library (NAPL)",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/126ba69b-f646-4f3b-8c2d-6984f2af82d7",
    "used_by": [
     "on-extreme-flow-statistics:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/126ba69b-f646-4f3b-8c2d-6984f2af82d7"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/126ba69b-f646-4f3b-8c2d-6984f2af82d7",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Extreme Flow Statistics",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/12b769c8-48b8-4562-80fb-4a2e5ee9b45b",
    "used_by": [
     "ogp-enc-chart-service:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/12b769c8-48b8-4562-80fb-4a2e5ee9b45b"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/12b769c8-48b8-4562-80fb-4a2e5ee9b45b",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Electronic Navigational Chart (ENC) Maritime Chart Service DFO",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/12c51ab4-e22a-4abd-bf90-eaeb274a98c9",
    "used_by": [
     "qc-flood-zones:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/12c51ab4-e22a-4abd-bf90-eaeb274a98c9"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/12c51ab4-e22a-4abd-bf90-eaeb274a98c9",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Flood zones",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/16b91c76-2c11-4232-a913-c1b20232132a",
    "used_by": [
     "ab-ground-cover-mosaic:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/16b91c76-2c11-4232-a913-c1b20232132a"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/16b91c76-2c11-4232-a913-c1b20232132a",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Alberta Ground Cover Classification Mosaic",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/1a759d95-3008-4078-87af-5bb1bdf657b3",
    "used_by": [
     "ogp-bimat-businesses:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/1a759d95-3008-4078-87af-5bb1bdf657b3"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/1a759d95-3008-4078-87af-5bb1bdf657b3",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Biomass Inventory Mapping and Analysis – Business Data",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/21b821cf-0f1c-40ee-8925-eab12d357668",
    "used_by": [
     "ogp-radiological-monitoring:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/21b821cf-0f1c-40ee-8925-eab12d357668"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/21b821cf-0f1c-40ee-8925-eab12d357668",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "The Canadian Radiological Monitoring Network – Airborne Radioactivity",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/22b0166b-9db3-46b7-9baf-6584a3acc7b1",
    "used_by": [
     "ogp-vegetation-zones:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/22b0166b-9db3-46b7-9baf-6584a3acc7b1"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/22b0166b-9db3-46b7-9baf-6584a3acc7b1",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Vegetation Zones of Canada: a Biogeoclimatic Perspective",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/22b2db8a-dc12-47f2-9737-99d3da921751",
    "used_by": [
     "ogp-critical-minerals:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/22b2db8a-dc12-47f2-9737-99d3da921751"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/22b2db8a-dc12-47f2-9737-99d3da921751",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Critical minerals advanced projects, mines and processing facilities in Canada",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/289a0f56-b04d-4742-b1b7-353270e837c0",
    "used_by": [
     "on-built-up-area:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/289a0f56-b04d-4742-b1b7-353270e837c0"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/289a0f56-b04d-4742-b1b7-353270e837c0",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Built-Up Area",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/2bcf34b5-4e9a-431b-9e43-1eace6c873bd",
    "used_by": [
     "ogp-inuit-communities:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/2bcf34b5-4e9a-431b-9e43-1eace6c873bd"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/2bcf34b5-4e9a-431b-9e43-1eace6c873bd",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Inuit Communities Location",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/34c0dbf2-9595-84f3-679c-7d2d7c90ecfe",
    "used_by": [
     "ogp-hydrogeological-units:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/34c0dbf2-9595-84f3-679c-7d2d7c90ecfe"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/34c0dbf2-9595-84f3-679c-7d2d7c90ecfe",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Hydrogeological Units, Groundwater Geoscience Program",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/3a1eb6ef-6054-4f9d-b1f6-c30322cd7abf",
    "used_by": [
     "ogp-airports:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/3a1eb6ef-6054-4f9d-b1f6-c30322cd7abf"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/3a1eb6ef-6054-4f9d-b1f6-c30322cd7abf",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Airports",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/3d282116-e556-400c-9306-ca1a3cada77f",
    "used_by": [
     "ogp-national-road-network:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/3d282116-e556-400c-9306-ca1a3cada77f"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/3d282116-e556-400c-9306-ca1a3cada77f",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "National Road Network - NRN - GeoBase Series",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/522b07b9-78e2-4819-b736-ad9208eb1067",
    "used_by": [
     "ogp-aboriginal-lands:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/522b07b9-78e2-4819-b736-ad9208eb1067"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/522b07b9-78e2-4819-b736-ad9208eb1067",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Aboriginal Lands of Canada Legislative Boundaries",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/5a316fdc-3237-4ace-831e-67b4ca26a248",
    "used_by": [
     "ogp-forest-change:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/5a316fdc-3237-4ace-831e-67b4ca26a248"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/5a316fdc-3237-4ace-831e-67b4ca26a248",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "High resolution forest change for Canada (Change Year) 1985-2011",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/634ee4e0-c8f7-4971-b4de-12901b0b4be6",
    "used_by": [
     "bc-env-monitoring-locations:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/634ee4e0-c8f7-4971-b4de-12901b0b4be6"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/634ee4e0-c8f7-4971-b4de-12901b0b4be6",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "BC Environmental Monitoring Locations",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/65720669-2903-418b-a149-199bba914aad",
    "used_by": [
     "ogp-radarsat2-mosaic:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/65720669-2903-418b-a149-199bba914aad"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/65720669-2903-418b-a149-199bba914aad",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Canada Mosaic - RADARSAT-2",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/6c343726-1e92-451a-876a-76e17d398a1c",
@@ -723,99 +908,143 @@
    "used_by": [
     "ogp-lidar-point-clouds:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/7069387e-9986-4297-9f55-0288e9676947"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/7069387e-9986-4297-9f55-0288e9676947",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "LiDAR Point Clouds - CanElevation Series",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/7a5cda52-c7df-427f-9ced-26f19a8a64d6",
    "used_by": [
     "ogp-automated-buildings:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/7a5cda52-c7df-427f-9ced-26f19a8a64d6"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/7a5cda52-c7df-427f-9ced-26f19a8a64d6",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Automatically Extracted Buildings",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/8ba2aa2a-7bb9-4448-b4d7-f164409fe056",
    "used_by": [
     "ogp-canvec:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/8ba2aa2a-7bb9-4448-b4d7-f164409fe056"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/8ba2aa2a-7bb9-4448-b4d7-f164409fe056",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Topographic Data of Canada - CanVec Series",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/91269ac2-edb8-48a8-8a58-16f6db46920b",
    "used_by": [
     "ogp-priority-places-sar:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/91269ac2-edb8-48a8-8a58-16f6db46920b"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/91269ac2-edb8-48a8-8a58-16f6db46920b",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Priority Places for Species at Risk (Terrestrial)",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/957782bf-847c-4644-a757-e383c0057995",
    "used_by": [
     "ogp-hrdem:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/957782bf-847c-4644-a757-e383c0057995"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/957782bf-847c-4644-a757-e383c0057995",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "High Resolution Digital Elevation Model (HRDEM) - CanElevation Series",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/a4b190fe-e090-4e6d-881e-b87956c07977",
    "used_by": [
     "ogp-national-hydro-network:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/a4b190fe-e090-4e6d-881e-b87956c07977"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/a4b190fe-e090-4e6d-881e-b87956c07977",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "National Hydro Network - NHN - GeoBase Series",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/ac26807e-a1e8-49fa-87bf-451175a859b8",
    "used_by": [
     "ogp-national-railway-network:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/ac26807e-a1e8-49fa-87bf-451175a859b8"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/ac26807e-a1e8-49fa-87bf-451175a859b8",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "National Railway Network - NRWN - GeoBase Series",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/b6567c5c-8339-4055-99fa-63f92114d9e4",
    "used_by": [
     "ogp-first-nations-location:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/b6567c5c-8339-4055-99fa-63f92114d9e4"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/b6567c5c-8339-4055-99fa-63f92114d9e4",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "First Nations Location",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/cebc283f-bae1-4eae-a91f-a26480cd4e4a",
    "used_by": [
     "ogp-surficial-geology-index:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/cebc283f-bae1-4eae-a91f-a26480cd4e4a"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/cebc283f-bae1-4eae-a91f-a26480cd4e4a",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Surficial geology index map",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/d799c202-603d-4e5c-b1eb-d058803f80f9",
    "used_by": [
     "ogp-orthoimages-2005-2010:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/d799c202-603d-4e5c-b1eb-d058803f80f9"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/d799c202-603d-4e5c-b1eb-d058803f80f9",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Orthoimages of Canada, 2005-2010",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/e27c6eba-3c5d-4051-9db2-082dc6411c2c",
    "used_by": [
     "ogp-geographical-names:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/e27c6eba-3c5d-4051-9db2-082dc6411c2c"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/e27c6eba-3c5d-4051-9db2-082dc6411c2c",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Canadian Geographical Names - CGN",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/eodms-rcm-ard",
@@ -834,18 +1063,26 @@
    "used_by": [
     "eodms:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/eodms-sentinel-1"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/eodms-sentinel-1",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Collection - Sentinel-1",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://app.geo.ca/en-ca/map-browser/record/fe83a604-aa5a-4e46-903c-685f8b0cc33c",
    "used_by": [
     "ogp-historical-flood-events:also_listed_at"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 405,
-   "final_url": "https://app.geo.ca/en-ca/map-browser/record/fe83a604-aa5a-4e46-903c-685f8b0cc33c"
+   "final_url": "https://app.geo.ca/en-ca/map-browser/record/fe83a604-aa5a-4e46-903c-685f8b0cc33c",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Historical Flood Events (HFE)",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://apps.cer-rec.gc.ca/PPS/en/pipeline-profiles",
@@ -879,10 +1116,9 @@
    "used_by": [
     "bc-groundwater-wells:docs_url"
    ],
-   "status": "error",
-   "code": null,
-   "final_url": "https://apps.nrs.gov.bc.ca/gwells/",
-   "detail": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://apps.nrs.gov.bc.ca/gwells/"
   },
   {
    "url": "https://apps5.saskatoon.ca/data/gtfs/google_transit.zip",
@@ -1016,8 +1252,8 @@
    "used_by": [
     "cioos-national-catalogue:url"
    ],
-   "status": "blocked",
-   "code": 403,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://catalogue.cioos.ca/"
   },
   {
@@ -2416,7 +2652,12 @@
    ],
    "status": "blocked",
    "code": 403,
-   "final_url": "https://data.geology.gov.yk.ca/"
+   "final_url": "https://data.geology.gov.yk.ca/",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://data.grandriver.ca/",
@@ -3315,8 +3556,12 @@
     "on-livestock-inventories:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://data.ontario.ca/dataset/ontario-livestock-counts"
+   "code": 429,
+   "final_url": "https://data.ontario.ca/dataset/ontario-livestock-counts",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Ontario livestock inventories - Dataset - Ontario Data Catalogue",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://data.ontario.ca/dataset/ontario-livestock-prices",
@@ -3324,8 +3569,12 @@
     "on-livestock-prices:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://data.ontario.ca/dataset/ontario-livestock-prices"
+   "code": 429,
+   "final_url": "https://data.ontario.ca/dataset/ontario-livestock-prices",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Ontario livestock prices - Dataset - Ontario Data Catalogue",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://data.ontario.ca/dataset/ontario-public-drug-programs-narcotics-monitoring-system-data-by-recipients",
@@ -3333,8 +3582,12 @@
     "on-public-drug-programs-narcotics:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://data.ontario.ca/dataset/ontario-public-drug-programs-narcotics-monitoring-system-data-by-recipients"
+   "code": 429,
+   "final_url": "https://data.ontario.ca/dataset/ontario-public-drug-programs-narcotics-monitoring-system-data-by-recipients",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Ontario Public Drug Programs Narcotics Monitoring System data by recipients - Dataset - Ontario Data Catalogue",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://data.ontario.ca/dataset/ontario-public-library-statistics-all-population-groups",
@@ -3342,8 +3595,12 @@
     "on-public-library-statistics:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://data.ontario.ca/dataset/ontario-public-library-statistics-all-population-groups"
+   "code": 429,
+   "final_url": "https://data.ontario.ca/dataset/ontario-public-library-statistics-all-population-groups",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Ontario public library statistics (All population groups) - Dataset - Ontario Data Catalogue",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://data.ontario.ca/dataset/ontario-radar-digital-surface-model",
@@ -3351,8 +3608,12 @@
     "on-radar-dsm:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://data.ontario.ca/dataset/ontario-radar-digital-surface-model"
+   "code": 429,
+   "final_url": "https://data.ontario.ca/dataset/ontario-radar-digital-surface-model",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Ontario radar digital surface model - Dataset - Ontario Data Catalogue",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://data.ontario.ca/dataset/ontario-road-network-road-net-element",
@@ -3360,8 +3621,12 @@
     "on-road-network:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://data.ontario.ca/dataset/ontario-road-network-road-net-element"
+   "code": 429,
+   "final_url": "https://data.ontario.ca/dataset/ontario-road-network-road-net-element",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Ontario Road Network: Road Net Element - Dataset - Ontario Data Catalogue",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://data.ontario.ca/dataset/ontario-road-safety-annual-report",
@@ -4430,8 +4695,12 @@
     "ab-economic-dashboard:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://economicdashboard.alberta.ca/"
+   "code": 403,
+   "final_url": "https://economicdashboard.alberta.ca/",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Alberta Economic Dashboard | Alberta Economic Dashboard",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://elections.bc.ca/resources/maps/gis-spatial-data/",
@@ -4547,19 +4816,16 @@
     "fnigc-data:url"
    ],
    "status": "ok",
-   "code": 403,
-   "final_url": "https://fnigc.ca/",
-   "http_status": "blocked",
-   "via": "manual",
-   "detail": "stealth Firefox (browser-use MCP) on 2026-12-01: Renders \"Home - The First Nations Information Governance Centre\"."
+   "code": 200,
+   "final_url": "https://fnigc.ca/"
   },
   {
    "url": "https://fnigc.ca/ocap-training/",
    "used_by": [
     "licence:restricted"
    ],
-   "status": "blocked",
-   "code": 403,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://fnigc.ca/ocap-training/"
   },
   {
@@ -5264,7 +5530,12 @@
    ],
    "status": "blocked",
    "code": 403,
-   "final_url": "https://healthproductshortages.ca/"
+   "final_url": "https://healthproductshortages.ca/",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://hotline.gov.sk.ca/",
@@ -5316,9 +5587,13 @@
    "used_by": [
     "ogp-ingenium-artifacts:docs_url"
    ],
-   "status": "blocked",
-   "code": 403,
-   "final_url": "https://ingeniumcanada.org/ingenium/collection-research/open-data.php"
+   "status": "ok",
+   "code": 525,
+   "final_url": "https://ingeniumcanada.org/ingenium/collection-research/open-data.php",
+   "http_status": "broken",
+   "via": "browser",
+   "title": "ingeniumcanada.org | 525: SSL handshake failed",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://insights-york.opendata.arcgis.com/",
@@ -5407,8 +5682,8 @@
    "used_by": [
     "kba-canada:docs_url"
    ],
-   "status": "broken",
-   "code": 522,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://kbacanada.org/how-to-access-and-download-data/"
   },
   {
@@ -5436,7 +5711,12 @@
    ],
    "status": "blocked",
    "code": 403,
-   "final_url": "https://lobbycanada.gc.ca/en/open-data/open-data-licence-agreement/"
+   "final_url": "https://lobbycanada.gc.ca/en/open-data/open-data-licence-agreement/",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://locomotion.app/api/gbfs/3.0/montreal/gbfs",
@@ -5452,9 +5732,9 @@
    "used_by": [
     "parlinfo:url"
    ],
-   "status": "blocked",
-   "code": 403,
-   "final_url": "https://lop.parl.ca/sites/ParlInfo/default/en_CA/"
+   "status": "ok",
+   "code": 200,
+   "final_url": "http://lop.parl.ca/en/parlinfo"
   },
   {
    "url": "https://lupit.nunavut.ca/portal/registry.php",
@@ -5651,10 +5931,9 @@
    "used_by": [
     "bc-minfile:url"
    ],
-   "status": "error",
-   "code": null,
-   "final_url": "https://minfile.gov.bc.ca/",
-   "detail": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://minfile.gov.bc.ca/"
   },
   {
    "url": "https://mississauga.maps.arcgis.com/sharing/rest/content/items/961c790805c14d8da258ec91bf4117e3/data",
@@ -5724,9 +6003,14 @@
    "used_by": [
     "cfi-research-facilities-navigator:url"
    ],
-   "status": "ok",
-   "code": 200,
-   "final_url": "https://navigator.innovation.ca/en"
+   "status": "blocked",
+   "code": 403,
+   "final_url": "https://navigator.innovation.ca/en",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://nbhc.ca/",
@@ -5769,18 +6053,28 @@
    "used_by": [
     "on-niagara-open-data:url"
    ],
-   "status": "ok",
-   "code": 200,
-   "final_url": "https://niagaraopendata.ca/"
+   "status": "blocked",
+   "code": 403,
+   "final_url": "https://niagaraopendata.ca/",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://niagaraopendata.ca/pages/open-government-license-2-0-niagara-region",
    "used_by": [
     "on-niagara-open-data:licence_url"
    ],
-   "status": "ok",
-   "code": 200,
-   "final_url": "https://niagaraopendata.ca/pages/open-government-license-2-0-niagara-region"
+   "status": "blocked",
+   "code": 403,
+   "final_url": "https://niagaraopendata.ca/pages/open-government-license-2-0-niagara-region",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://nl.communityaccounts.ca/",
@@ -5937,7 +6231,12 @@
    ],
    "status": "blocked",
    "code": 403,
-   "final_url": "https://observatoire.cmm.qc.ca/"
+   "final_url": "https://observatoire.cmm.qc.ca/",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://odesi.ca/",
@@ -6026,8 +6325,12 @@
     "ab-alberta-crop-report:docs_url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/dataset/2830245"
+   "code": null,
+   "final_url": "https://open.alberta.ca/dataset/2830245",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Alberta crop report [2026] - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/dataset/3479492",
@@ -6035,8 +6338,12 @@
     "ab-weekly-crop-market-review:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/dataset/3479492"
+   "code": null,
+   "final_url": "https://open.alberta.ca/dataset/3479492",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Weekly crop market review [2026] - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/dataset/agrasid-version-1",
@@ -6044,8 +6351,12 @@
     "ab-agrasid-soil-viewer:docs_url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/dataset/agrasid-version-1"
+   "code": null,
+   "final_url": "https://open.alberta.ca/dataset/agrasid-version-1",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Agricultural Region of Alberta Soil Inventory Database (AGRASID). Version 1.0 - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/licence",
@@ -6055,8 +6366,12 @@
     "licence:ab-ogla"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/licence"
+   "code": 502,
+   "final_url": "https://open.alberta.ca/licence",
+   "http_status": "broken",
+   "via": "browser",
+   "title": "Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata",
@@ -6064,8 +6379,12 @@
     "ab-open-government-portal:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "opendata - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/2003f13d-33ad-4d3f-865d-0d9488ace84d",
@@ -6073,8 +6392,12 @@
     "ab-continuing-care-compliance:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/continuing-care-accommodation-standards-compliance-reporting"
+   "code": 502,
+   "final_url": "https://open.alberta.ca/opendata/2003f13d-33ad-4d3f-865d-0d9488ace84d",
+   "http_status": "broken",
+   "via": "browser",
+   "title": "Continuing Care Accommodation Standards compliance reporting - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/32f9f78d-c21a-46d9-b3df-1735ab4b3bc2",
@@ -6082,8 +6405,12 @@
     "ab-childhood-immunization-coverage:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/childhood-immunization-coverage-rates-2023"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/32f9f78d-c21a-46d9-b3df-1735ab4b3bc2",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Childhood Immunization Coverage Rates, 2023 - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/3c0cb956-8068-41c6-bf1d-2a86ad2a4cc1",
@@ -6091,8 +6418,12 @@
     "ab-high-precision-network:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/nad83-csrsv7_e2010_cgvd2013_provincial_hpn_data-xlsx"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/3c0cb956-8068-41c6-bf1d-2a86ad2a4cc1",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Alberta Provincial High Precision Network data - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/4481915f-aab6-4726-9a4f-9f2c1c457e7c",
@@ -6100,8 +6431,12 @@
     "ab-deaths-cause-gender-age:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/deaths-cause-by-gender-and-age"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/4481915f-aab6-4726-9a4f-9f2c1c457e7c",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Deaths, cause by gender and age - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/44dc425c-535f-4dbc-98f7-09fc772a6e95",
@@ -6109,8 +6444,12 @@
     "ab-domestic-well-water-quality:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/domestic-well-water-quality-in-alberta-routine-chemistry"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/44dc425c-535f-4dbc-98f7-09fc772a6e95",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Domestic Well Water Quality in Alberta - Routine Chemistry - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/76a54113-1381-4824-b39c-2b32d2dfc652",
@@ -6118,8 +6457,12 @@
     "ab-cyanobacterial-blooms:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/cyanobacterial-blooms-in-alberta-recreational-waters"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/76a54113-1381-4824-b39c-2b32d2dfc652",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Cyanobacterial blooms in Alberta recreational waters - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/achievement-exam-results-school",
@@ -6127,8 +6470,12 @@
     "ab-pat-results-school:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/achievement-exam-results-school"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/achievement-exam-results-school",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Provincial Achievement Test results (school) - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/alberta-energy-industry-activity-reports",
@@ -6136,8 +6483,12 @@
     "ab-energy-industry-activity-reports:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/alberta-energy-industry-activity-reports"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/alberta-energy-industry-activity-reports",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Alberta Energy Industry Activity reports - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/alberta-oil-sands-greenhouse-gas-emission-intensity-analysis",
@@ -6145,8 +6496,12 @@
     "ab-oil-sands-ghg-intensity:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/alberta-oil-sands-greenhouse-gas-emission-intensity-analysis"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/alberta-oil-sands-greenhouse-gas-emission-intensity-analysis",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Alberta Oil Sands Greenhouse Gas Emission Intensity Analysis - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/alberta-oil-sands-royalty-data1",
@@ -6154,8 +6509,12 @@
     "ab-oil-sands-royalty-data:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/alberta-oil-sands-royalty-data1"
+   "code": 502,
+   "final_url": "https://open.alberta.ca/opendata/alberta-oil-sands-royalty-data1",
+   "http_status": "broken",
+   "via": "browser",
+   "title": "Alberta oil sands royalty data - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/area-fugitive-emissions-from-oil-sands-mines",
@@ -6163,8 +6522,12 @@
     "ab-oil-sands-fugitive-emissions:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/area-fugitive-emissions-from-oil-sands-mines"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/area-fugitive-emissions-from-oil-sands-mines",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Area fugitive emissions from oil sands mines - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/bitumen-assay-program-bap-aggregate-assay-information",
@@ -6172,8 +6535,12 @@
     "ab-bitumen-assay-program:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/bitumen-assay-program-bap-aggregate-assay-information"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/bitumen-assay-program-bap-aggregate-assay-information",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Bitumen Assay Program (BAP) Aggregate Assay Information - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/dec76d3c-e636-427a-b741-77af6f3add33",
@@ -6181,8 +6548,12 @@
     "ab-ascm-nad83csrs-v7:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/nad83-csrs-v7_e2010_cgvd2013_data-xlsx"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/dec76d3c-e636-427a-b741-77af6f3add33",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "NAD83(CSRS)v7 Epoch 2010 ASCM - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/energy-prices",
@@ -6190,8 +6561,12 @@
     "ab-energy-prices:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/energy-prices"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/energy-prices",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Energy Prices - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/fish-stocking-list",
@@ -6199,8 +6574,12 @@
     "ab-fish-stocking:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/fish-stocking-list"
+   "code": 502,
+   "final_url": "https://open.alberta.ca/opendata/fish-stocking-list",
+   "http_status": "broken",
+   "via": "browser",
+   "title": "Fish stocking report - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/frequency-and-ranking-of-baby-names-by-year-and-gender",
@@ -6208,8 +6587,12 @@
     "ab-baby-names:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/frequency-and-ranking-of-baby-names-by-year-and-gender"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/frequency-and-ranking-of-baby-names-by-year-and-gender",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Frequency and ranking of baby names by year and gender - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/gda-2ae32b0d-c6f9-4e1b-81ab-6fdecc728e28",
@@ -6217,8 +6600,12 @@
     "ab-flood-hazard-mapping:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/gda-2ae32b0d-c6f9-4e1b-81ab-6fdecc728e28"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/gda-2ae32b0d-c6f9-4e1b-81ab-6fdecc728e28",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Alberta Flood Hazard Identification Program Mapping - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/historical-royalty-revenue",
@@ -6226,8 +6613,12 @@
     "ab-historical-royalty-revenue:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/historical-royalty-revenue"
+   "code": 502,
+   "final_url": "https://open.alberta.ca/opendata/historical-royalty-revenue",
+   "http_status": "broken",
+   "via": "browser",
+   "title": "Historical royalty revenue - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/motorized-vehicle-registrations-by-municipality",
@@ -6235,8 +6626,12 @@
     "ab-vehicle-registrations-by-municipality:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/motorized-vehicle-registrations-by-municipality"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/motorized-vehicle-registrations-by-municipality",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Motorized vehicle registrations by municipality - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/natural-gas-reference-price-alberta",
@@ -6244,8 +6639,12 @@
     "ab-natural-gas-reference-price:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/natural-gas-reference-price-alberta"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/natural-gas-reference-price-alberta",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Natural Gas Reference Price, Alberta - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/oil-sands-public-offerings-and-results",
@@ -6253,8 +6652,12 @@
     "ab-oil-sands-public-offerings:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/oil-sands-public-offerings-and-results"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/oil-sands-public-offerings-and-results",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Oil sands public offerings and results - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/operators-licences-by-age-gender-and-operating-class",
@@ -6262,8 +6665,12 @@
     "ab-operator-licences:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/operators-licences-by-age-gender-and-operating-class"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/operators-licences-by-age-gender-and-operating-class",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Operators Licences by Age, Gender and Operating Class - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/petroleum-and-natural-gas-public-offerings-and-sales-results",
@@ -6271,8 +6678,12 @@
     "ab-png-public-offerings:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/petroleum-and-natural-gas-public-offerings-and-sales-results"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/petroleum-and-natural-gas-public-offerings-and-sales-results",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Petroleum and Natural Gas Public Offerings and results - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/physical-condition-of-provincial-highway-surfaces-alberta",
@@ -6280,8 +6691,12 @@
     "ab-highway-surface-condition:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/physical-condition-of-provincial-highway-surfaces-alberta"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/physical-condition-of-provincial-highway-surfaces-alberta",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Physical Condition of Provincial Highway Surfaces, Alberta - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/public-disclosure-of-salary-and-severance",
@@ -6289,8 +6704,12 @@
     "ab-salary-disclosure:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/public-disclosure-of-salary-and-severance"
+   "code": 502,
+   "final_url": "https://open.alberta.ca/opendata/public-disclosure-of-salary-and-severance",
+   "http_status": "broken",
+   "via": "browser",
+   "title": "Public disclosure of salary and severance - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/specified-gas-reporting-regulation-summary",
@@ -6298,8 +6717,12 @@
     "ab-specified-gas-reporting-summary:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/specified-gas-reporting-regulation-summary"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/specified-gas-reporting-regulation-summary",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Specified Gas Reporting Regulation Summary - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/traffic-volumes-at-points-on-the-highway",
@@ -6307,8 +6730,12 @@
     "ab-highway-traffic-volumes-points:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/traffic-volumes-at-points-on-the-highway"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/traffic-volumes-at-points-on-the-highway",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Traffic volumes at points on the highway - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/traffic-volumes-on-links-in-the-highway-network",
@@ -6316,8 +6743,12 @@
     "ab-highway-traffic-volumes-links:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/traffic-volumes-on-links-in-the-highway-network"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/traffic-volumes-on-links-in-the-highway-network",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Traffic volumes on links in the highway network - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/utilities-consumer-advocate-historic-rates-information",
@@ -6325,8 +6756,12 @@
     "ab-uca-historic-utility-rates:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/utilities-consumer-advocate-historic-rates-information"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/utilities-consumer-advocate-historic-rates-information",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Utilities Consumer Advocate Historic Utility Rates Information - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/opendata/wildfire-data",
@@ -6334,8 +6769,12 @@
     "ab-wildfire-historical:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/opendata/wildfire-data"
+   "code": null,
+   "final_url": "https://open.alberta.ca/opendata/wildfire-data",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Historical wildfire data : 2006 to 2025 - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.alberta.ca/publications/quest-carbon-capture-and-storage-project-annual-report-2025",
@@ -6343,8 +6782,12 @@
     "ab-quest-ccs-reports:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://open.alberta.ca/publications/quest-carbon-capture-and-storage-project-annual-report-2025"
+   "code": null,
+   "final_url": "https://open.alberta.ca/publications/quest-carbon-capture-and-storage-project-annual-report-2025",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Quest Carbon Capture and Storage project : annual report, 2025 - Open Government",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.canada.ca/data/api/action/package_search?rows=0",
@@ -11621,7 +12064,12 @@
    ],
    "status": "broken",
    "code": 404,
-   "final_url": "https://open.toronto.ca/open-data-license/"
+   "final_url": "https://open.toronto.ca/open-data-license/",
+   "http_status": "broken",
+   "via": "browser",
+   "note": "page renders as not found",
+   "title": "403/404 Error",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.yukon.ca/data",
@@ -11630,16 +12078,25 @@
    ],
    "status": "blocked",
    "code": 403,
-   "final_url": "https://open.yukon.ca/data"
+   "final_url": "https://open.yukon.ca/data",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://open.yukon.ca/open-government-licence-yukon",
    "used_by": [
     "licence:yk-oglyk"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 403,
-   "final_url": "https://open.yukon.ca/open-government-licence-yukon"
+   "final_url": "https://open.yukon.ca/open-government-licence-yukon",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Open Government Licence – Yukon | Yukon.ca",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://openapi.data.uwaterloo.ca/api-docs/index.html",
@@ -12116,9 +12573,13 @@
     "ottawa-needle-drop-boxes:licence_url",
     "ottawa-tree-inventory:licence_url"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 403,
-   "final_url": "https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0"
+   "final_url": "https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "About Open Data - Open Data | City of Ottawa",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://ottawa.ca/en/city-hall/open-transparent-and-accountable-government/open-data",
@@ -12191,9 +12652,14 @@
    "used_by": [
     "on-bold-systems:url"
    ],
-   "status": "ok",
-   "code": 200,
-   "final_url": "https://portal.boldsystems.org/"
+   "status": "blocked",
+   "code": 403,
+   "final_url": "https://portal.boldsystems.org/",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://portal.conp.ca/",
@@ -12257,7 +12723,12 @@
    ],
    "status": "blocked",
    "code": 403,
-   "final_url": "https://recherche-collection-search.bac-lac.gc.ca/eng/"
+   "final_url": "https://recherche-collection-search.bac-lac.gc.ca/eng/",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://regionaldashboard.alberta.ca/",
@@ -12265,8 +12736,12 @@
     "ab-regional-dashboard:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://regionaldashboard.alberta.ca/"
+   "code": 403,
+   "final_url": "https://regionaldashboard.alberta.ca/",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Alberta Regional Dashboard & Site Selector",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://reports-public.ieso.ca/public/",
@@ -12373,9 +12848,14 @@
    "used_by": [
     "yt-snow-survey-network:docs_url"
    ],
-   "status": "blocked",
+   "status": "error",
    "code": 401,
-   "final_url": "https://service.yukon.ca/water-data/api/v1/snow-survey/metadata"
+   "final_url": "https://service.yukon.ca/water-data/api/v1/snow-survey/metadata",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "page rendered without content",
+   "title": "",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://services.arcgis.com/mMUesHYPkXjaFGfS/arcgis/rest/services/Soil_Survey_MB/FeatureServer",
@@ -12392,8 +12872,12 @@
     "qc-sigeom:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://sigeom.mines.gouv.qc.ca/signet/classes/I1102_indexAccueil?l=F"
+   "code": 504,
+   "final_url": "https://sigeom.mines.gouv.qc.ca/",
+   "http_status": "broken",
+   "via": "browser",
+   "title": "SIGÉOM | Système d'information géominière | Page d'accueil",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://sis.agr.gc.ca/cansis/",
@@ -12591,9 +13075,14 @@
    "used_by": [
     "on-bold-systems:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
-   "final_url": "https://v4.boldsystems.org/index.php/api_home"
+   "status": "error",
+   "code": 403,
+   "final_url": "https://v4.boldsystems.org/index.php/api_home",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "page rendered without content",
+   "title": "403 Forbidden",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://w05.international.gc.ca/projectbrowser-banqueprojets/",
@@ -12699,9 +13188,13 @@
    "used_by": [
     "on-access-environment:url"
    ],
-   "status": "blocked",
-   "code": 200,
-   "final_url": "https://validate.perfdrive.com/93ef4a4a4d78a81dd47b71ab834364b0/?ssa=5531f07d-0e2d-426d-9ee4-d7792198807b&ssb=30090252396&ssc=https%3A%2F%2Fwww.accessenvironment.ene.gov.on.ca%2F&ssi=53c6458d-diwa-42f5-8042-f44827dabfaf&ssk=botmanager_support@radware.com&ssm=78971226601184001105766769905191&ssn=28f0d5ccec034f7718fe1dae7330bed2f5624d9756a1-34e4-4715-98cf76&sso=0f610e32-d891496bf371f1fd6bec273292f82674583e1480b7c22362&ssp=52824015891796208385179626654017866&ssq=74592233088730451679230887385736937410398&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA0ZDk3NTZhMS0zNGU0LTQ3MTUtOWUzMi1kODkxNDk2YmYzNzExLTE3OTYyMzA4ODcwMTMwLTAwNGEyYWUwZjdjNDA2MzYyYTgxMCJ9"
+   "status": "ok",
+   "code": 403,
+   "final_url": "https://www.accessenvironment.ene.gov.on.ca/",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "403 – Sorry, you don’t have permission to access the requested resource. | Vous n’avez pas la permission d'accéder à la ",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.aer.ca/copyright-disclaimer",
@@ -12991,8 +13484,12 @@
     "nrc-cadc:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/"
+   "code": null,
+   "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Canadian Astronomy Data Centre - Canadian Astronomy Data Centre",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/doc/tap/",
@@ -13000,8 +13497,12 @@
     "nrc-cadc:docs_url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/doc/tap/"
+   "code": null,
+   "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/doc/tap/",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Table Access Protocol (TAP) - Canadian Astronomy Data Centre",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/most/",
@@ -13009,8 +13510,12 @@
     "csa-most-science-archive:docs_url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/most/"
+   "code": null,
+   "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/most/",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Microvariability and Oscillations of Stars (MOST) - Canadian Astronomy Data Centre",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.canada.ca/en/environment-climate-change/services/climate-change/greenhouse-gas-emissions/inventory.html",
@@ -13037,7 +13542,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.canada.ca/en/environment-climate-change/services/environmental-indicators.html"
+   "final_url": "https://www.canada.ca/errors/404.html"
   },
   {
    "url": "https://www.canada.ca/en/environment-climate-change/services/water-overview/quantity/monitoring/survey/data-products-services/national-archive-hydat.html",
@@ -13101,9 +13606,14 @@
    "used_by": [
     "on-cco-ontario-cancer-statistics:url"
    ],
-   "status": "blocked",
+   "status": "broken",
    "code": 403,
-   "final_url": "https://www.cancercareontario.ca/en/data-research/view-data/statistical-reports/ontario-cancer-statistics"
+   "final_url": "https://www.cancercareontario.ca/en/data-research/view-data/statistical-reports/ontario-cancer-statistics",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "page renders as not found",
+   "title": "Page not found | Cancer Care Ontario",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.canuedata.ca/",
@@ -13137,18 +13647,28 @@
    "used_by": [
     "cbsa-border-wait-times:url"
    ],
-   "status": "ok",
-   "code": 200,
-   "final_url": "https://www.cbsa-asfc.gc.ca/bwt-taf/bwt-eng.csv"
+   "status": "broken",
+   "code": null,
+   "final_url": "https://www.cbsa-asfc.gc.ca/bwt-taf/bwt-eng.csv",
+   "http_status": "timeout",
+   "via": "browser",
+   "note": "page renders as not found",
+   "title": "Page not found | Cancer Care Ontario",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.cda-amc.ca/find-reports",
    "used_by": [
     "cda-amc-reports:url"
    ],
-   "status": "ok",
-   "code": 200,
-   "final_url": "https://www.cda-amc.ca/find-reports"
+   "status": "blocked",
+   "code": 403,
+   "final_url": "https://www.cda-amc.ca/find-reports",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.cehq.gouv.qc.ca/atlas-hydroclimatique",
@@ -13165,8 +13685,12 @@
     "ogp-cer-pipeline-incidents:docs_url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://www.cer-rec.gc.ca/en/safety-environment/industry-performance/interactive-pipeline/"
+   "code": null,
+   "final_url": "https://www.cer-rec.gc.ca/en/safety-environment/industry-performance/interactive-pipeline/",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "CER – Interactive Pipeline Map",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.cer-rec.gc.ca/en/terms-conditions.html",
@@ -13174,8 +13698,12 @@
     "cer-pipeline-profiles:licence_url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://www.cer-rec.gc.ca/en/terms-conditions.html"
+   "code": null,
+   "final_url": "https://www.cer-rec.gc.ca/en/terms-conditions.html",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "CER – Terms and conditions",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.cihi.ca/en/access-data-and-reports",
@@ -13325,8 +13853,12 @@
     "dfo-can-ewlat:docs_url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://www.dfo-mpo.gc.ca/science/oceanography-oceanographie/accasp-psaccma/can-ewlat-ocanee/index-eng.html"
+   "code": null,
+   "final_url": "https://www.dfo-mpo.gc.ca/science/oceanography-oceanographie/accasp-psaccma/can-ewlat-ocanee/index-eng.html",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Canadian Extreme Water Level Adaptation Tool (CAN-EWLAT)",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.dfo-mpo.gc.ca/stats/stats-eng.htm",
@@ -13334,8 +13866,12 @@
     "dfo-fisheries-statistics:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://www.dfo-mpo.gc.ca/stats/stats-eng.htm"
+   "code": null,
+   "final_url": "https://www.dfo-mpo.gc.ca/stats/stats-eng.htm",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Statistics | Fisheries and Oceans Canada",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.donneesquebec.ca/",
@@ -14666,18 +15202,26 @@
    "used_by": [
     "nt-geomatics:url"
    ],
-   "status": "broken",
+   "status": "ok",
    "code": 504,
-   "final_url": "https://www.geomatics.gov.nt.ca/"
+   "final_url": "https://www.geomatics.gov.nt.ca/",
+   "http_status": "broken",
+   "via": "browser",
+   "title": "Network Error",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.geomatics.gov.nt.ca/en/fire-history",
    "used_by": [
     "nt-fire-history:docs_url"
    ],
-   "status": "broken",
+   "status": "ok",
    "code": 504,
-   "final_url": "https://www.geomatics.gov.nt.ca/en/fire-history"
+   "final_url": "https://www.geomatics.gov.nt.ca/en/fire-history",
+   "http_status": "broken",
+   "via": "browser",
+   "title": "Network Error",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.gnb.ca/en/campaign/geonb.html",
@@ -14911,7 +15455,12 @@
    ],
    "status": "blocked",
    "code": 403,
-   "final_url": "https://www.gov.nu.ca/copyright"
+   "final_url": "https://www.gov.nu.ca/copyright",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.gov.nu.ca/en/nunavummit-kiglisiniartiit-nunavut-bureau-statistics",
@@ -14920,24 +15469,33 @@
    ],
    "status": "blocked",
    "code": 403,
-   "final_url": "https://www.gov.nu.ca/en/nunavummit-kiglisiniartiit-nunavut-bureau-statistics"
+   "final_url": "https://www.gov.nu.ca/en/nunavummit-kiglisiniartiit-nunavut-bureau-statistics",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.grainscanada.gc.ca/en/grain-research/statistics/grain-statistics-weekly/",
    "used_by": [
     "ogp-cgc-grain-statistics-weekly:docs_url"
    ],
-   "status": "timeout",
+   "status": "ok",
    "code": null,
-   "final_url": "https://www.grainscanada.gc.ca/en/grain-research/statistics/grain-statistics-weekly/"
+   "final_url": "https://www.grainscanada.gc.ca/en/grain-research/statistics/grain-statistics-weekly/",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Grain Statistics Weekly - Canada.ca",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.greatersudbury.ca/city-hall/open-government/open-data/",
    "used_by": [
     "on-sudbury-transit-gtfs:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.greatersudbury.ca/city-hall/open-government/open-data/"
   },
   {
@@ -14945,8 +15503,8 @@
    "used_by": [
     "on-sudbury-transit-gtfs:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.greatersudbury.ca/image/opendata/gtfs.zip"
   },
   {
@@ -15008,9 +15566,13 @@
    "used_by": [
     "ogp-crhp:docs_url"
    ],
-   "status": "timeout",
+   "status": "ok",
    "code": null,
-   "final_url": "https://www.historicplaces.ca/en/home-accueil.aspx"
+   "final_url": "https://www.historicplaces.ca/en/home-accueil.aspx",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "HistoricPlaces.ca - Home",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.icbc.com/about-icbc/newsroom/Statistics",
@@ -15062,18 +15624,26 @@
    "used_by": [
     "qc-inspq-santescope:url"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 403,
-   "final_url": "https://www.inspq.qc.ca/santescope"
+   "final_url": "https://www.inspq.qc.ca/santescope",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "L'Indicateur de santé publique | Institut national de santé publique du Québec",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.inspq.qc.ca/substances-psychoactives/opioides/surdose/donnees",
    "used_by": [
     "qc-inspq-opioid-overdose-data:url"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 403,
-   "final_url": "https://www.inspq.qc.ca/substances-psychoactives/opioides/surdose/donnees"
+   "final_url": "https://www.inspq.qc.ca/substances-psychoactives/opioides/surdose/donnees",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Page non trouvée | Institut national de santé publique du Québec",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.international.gc.ca/world-monde/assets/office_docs/international_relations-relations_internationales/sanctions/sema-lmes.xml",
@@ -15081,8 +15651,12 @@
     "gac-sanctions-list:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://www.international.gc.ca/world-monde/assets/office_docs/international_relations-relations_internationales/sanctions/sema-lmes.xml"
+   "code": null,
+   "final_url": "https://www.international.gc.ca/world-monde/assets/office_docs/international_relations-relations_internationales/sanctions/sema-lmes.xml",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.isrp.ca/",
@@ -15173,18 +15747,26 @@
    "used_by": [
     "dfo-meds-ocean-data:url"
    ],
-   "status": "timeout",
+   "status": "ok",
    "code": null,
-   "final_url": "https://www.meds-sdmm.dfo-mpo.gc.ca/isdm-gdsi/index-eng.html"
+   "final_url": "https://www.meds-sdmm.dfo-mpo.gc.ca/isdm-gdsi/index-eng.html",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Marine environmental data",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.meds-sdmm.dfo-mpo.gc.ca/isdm-gdsi/waves-vagues/index-eng.htm",
    "used_by": [
     "dfo-meds-wave-data:url"
    ],
-   "status": "timeout",
+   "status": "ok",
    "code": null,
-   "final_url": "https://www.meds-sdmm.dfo-mpo.gc.ca/isdm-gdsi/waves-vagues/index-eng.htm"
+   "final_url": "https://www.meds-sdmm.dfo-mpo.gc.ca/isdm-gdsi/waves-vagues/index-eng.htm",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Canadian Wave Data",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.mississauga.ca/miway-transit/developer-download/",
@@ -15237,9 +15819,13 @@
    "used_by": [
     "ccg-notmar:url"
    ],
-   "status": "timeout",
+   "status": "ok",
    "code": null,
-   "final_url": "https://www.notmar.gc.ca/index-en.php"
+   "final_url": "https://www.notmar.gc.ca/index-en.php",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Canadian Coast Guard - Notices to Mariners - NOTMAR",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.novascotia.ca/search-business-or-non-profit-information-filed-registry-joint-stock-companies",
@@ -15436,9 +16022,13 @@
    "used_by": [
     "dfo-pacific-shellfish-closures:url"
    ],
-   "status": "timeout",
+   "status": "ok",
    "code": null,
-   "final_url": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/index-eng.html"
+   "final_url": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/index-eng.html",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Bivalve shellfish contamination closures in BC | Pacific Region | Fisheries and Oceans Canada",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.parl.ca/legisinfo/en/about",
@@ -15508,18 +16098,26 @@
    "used_by": [
     "pe-gis-data-catalogue:docs_url"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 200,
-   "final_url": "https://validate.perfdrive.com/?ssa=d1a0d276-67c3-4611-b9ee-bbde09c838e5&ssb=13804244485&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Finformation%2Ffinance%2Fgis-products-and-price-list&ssi=21c6e772-cbnf-42bb-938b-0d91b886ab67&ssk=botmanager_support@radware.com&ssm=68941917296120086100127122920905&ssn=c1899af84667996f03c1c3b7fff20ee066f9aa03433c-acf1-4178-9f73f6&sso=da2070be-838c94e19062a505a9c914d373b811220f3aac20c5591efb&ssp=25149110091796202143179626428695572&ssq=09596113107184209194631071101616969225961&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwYTMyMDc4ODgtMjYwOC00OWY0LTg4ZWYtNzY4MGE0MjBlMzE0MS0xNzk2MjMxMDcxMTExMC0wMTAyMzAyMzRjZWEzNGFlYmE4MTAiLCJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsIl9fdXptZiI6IjdmOTAwMGFhMDM0MzNjLWFjZjEtNDE3OC05MGJlLTgzOGM5NGUxOTA2MjEtMTc5NjIzMTA3MTExMTAtMDA1ZjhmYWFmMjk0MDQzZGIzNzEwIn0="
+   "final_url": "https://validate.perfdrive.com/?ssa=7c7c78c6-86d5-4cf0-80ad-13f5030c43bd&ssb=24451280606&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Finformation%2Ffinance%2Fgis-products-and-price-list&ssi=45d30d0f-cbnf-4afc-a8ff-8a81765173ba&ssk=botmanager_support@radware.com&ssm=03469277499120003104644794501234&ssn=5c35e0d16e1832a7498044a5d09d8338920cb6f479d1-df7a-4f79-a0259e&sso=e30c441a-61ab8cd20d4096fe90456ff3cd2ae574c7818d619f6f7085&ssp=91445933961796293931179624197332648&ssq=00158863400660243840134006397732486256938&ssr=MTcyLjE2OS4yMzguMTk5&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsInV6bXgiOiI3ZmMwMDBiYzNlZjM0My0yNjBlLTRkMjgtODc1Yy0zZjM0MDRmMDFkMmExLTE3OTYyMzQwMDY0MDUwLTAxMDEyMjg4NjUyM2FmNGI0OTQxMCIsIl9fdXptZiI6IjdmOTAwMGI2ZjQ3OWQxLWRmN2EtNGY3OS1hNDFhLTYxYWI4Y2QyMGQ0MDEtMTc5NjIzNDAwNjQwNTAtMDA1MjI1ZWJhZWEyMzAzN2JlYzEwIn0=",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "GIS Products and Price List | Government of Prince Edward Island",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.princeedwardisland.ca/en/information/finance/open-government-licence-prince-edward-island",
    "used_by": [
     "licence:pei-oglpei"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 200,
-   "final_url": "https://validate.perfdrive.com/?ssa=96648552-c8c5-4dcb-a975-d9e1b034b9f8&ssb=93829269862&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Finformation%2Ffinance%2Fopen-government-licence-prince-edward-island&ssi=9625414a-cbnf-4457-9e7b-1b0027895ff4&ssk=botmanager_support@radware.com&ssm=80037987444459439105021722476243&ssn=ae195a7d1796f5dfa32c2d9beefea4ef9ceac79a5f72-32ca-4103-941efa&sso=18e94179-99352965a6387a9dd03bea280108c4040c294937859a92f6&ssp=45660862431796211131179627669881510&ssq=02015783107297856112931072856471765327888&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsIl9fdXptZiI6IjdmOTAwMGM3OWE1ZjcyLTMyY2EtNDEwMy05MTc5LTk5MzUyOTY1YTYzODEtMTc5NjIzMTA3MjA5NTAtMDA1NzMxMzM0YWM2OTYyMjI3NzEwIiwidXpteCI6IjdmYzAwMDJmNmUwZTkyLWM5MTItNGI5Yy04OWY1LTBiODRlZjI2MjBhMzEtMTc5NjIzMTA3MjA5NTAtMDEwNzk0MmVlNGU1ZDUzNWNlMjEwIn0="
+   "final_url": "https://validate.perfdrive.com/?ssa=17d85649-313e-4dbb-98f0-aaeb7f18b59d&ssb=24451280606&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Finformation%2Ffinance%2Fopen-government-licence-prince-edward-island&ssi=02e2e580-cbnf-4b55-a444-cd9e3ff1cf23&ssk=botmanager_support@radware.com&ssm=03469277499120003134644794501234&ssn=5c35e0d1fb07d36727be08df0ea98338920c644340d4-e79b-4daf-80259e&sso=e30c4d12-25e479338a5196fe904597ea61525dc44f6569c99f6f7085&ssp=91445933961796293931179624197332648&ssq=00158863400660243840134004397732486256938&ssr=MTcyLjE2OS4yMzguMTk5&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsIl9fdXptZiI6IjdmOTAwMDY0NDM0MGQ0LWU3OWItNGRhZi04ZDEyLTI1ZTQ3OTMzOGE1MTEtMTc5NjIzNDAwNDcwODIyNzQtMDA1Y2ZkMWE5YmRjZTk3YmNjMTEzIiwidXpteCI6IjdmYzAwMGIzY2NmOGM4LWE5ODctNDg4Ni1hNDllLTUzNzAyNjc0ZmQ5ZDEtMTc5NjIzNDAwNDcwODIyNzMtMDEwNzE3NTY0NTY5MjFkOGQxZTEzIn0=",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Open Government Licence - Prince Edward Island | Government of Prince Edward Island",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.princeedwardisland.ca/en/topic/statistics",
@@ -15528,7 +16126,12 @@
    ],
    "status": "blocked",
    "code": 200,
-   "final_url": "https://validate.perfdrive.com/?ssa=a88bfd65-9727-485b-9bf0-5fc275126166&ssb=59100285764&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Ftopic%2Fstatistics&ssi=815ab91a-cbnf-47ae-9d4c-d8f5b67707d7&ssk=botmanager_support@radware.com&ssm=18962259474649614108037505632691&ssn=99d3089a731369271a0bbd7ba987c37c1f13bc63706e-43aa-4ea9-a9c1fd&sso=169dd1bd-80736cbd707acc50374d44263c827df7bfb9b997424951c0&ssp=51301817761796230565179626180259391&ssq=35230193107361628903331073668477356761235&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwODU5OTExMGItNzk3MS00YjRlLWJjN2YtYzRkMTIxYjdlODQ1MS0xNzk2MjMxMDczMDcwMC0wMTBhYjFjYWExNTY2NjkwOTk4MTAiLCJfX3V6bWYiOiI3ZjkwMDBiYzYzNzA2ZS00M2FhLTRlYTktYTFiZC04MDczNmNiZDcwN2ExLTE3OTYyMzEwNzMwNzAwLTAwNWRmYzUxNzU3MThlODkzZjgxMCIsInJkIjoicHJpbmNlZWR3YXJkaXNsYW5kLmNhIn0="
+   "final_url": "https://validate.perfdrive.com/?ssa=b7755ec3-f17b-418c-876f-95e83bb41f70&ssb=21896210435&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Ftopic%2Fstatistics&ssi=ed8ba3b5-cbnf-4a0b-8e99-84a318b4ecb6&ssk=botmanager_support@radware.com&ssm=84632240908408212135213381905528&ssn=f34c56cb1f5baec1ab9fbacba9a10160b882b6f479d1-df7a-4f79-a1ebac&sso=ac56941a-61ab8cd20d40a2573a645ceae7bcbb73e934e3697dda22ed&ssp=76710383271796276042179626495576039&ssq=04806203400726617532034006132435159493207&ssr=MTcyLjE2OS4yMzguMTk5&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsInV6bXgiOiI3ZmMwMDBiYzNlZjM0My0yNjBlLTRkMjgtODc1Yy0zZjM0MDRmMDFkMmExLTE3OTYyMzQwMDY0MDUxMTEzLTAxMGM0NTFhYTI2YmJlZmFiN2MxMyIsIl9fdXptZiI6IjdmOTAwMGI2ZjQ3OWQxLWRmN2EtNGY3OS1hNDFhLTYxYWI4Y2QyMGQ0MDEtMTc5NjIzNDAwNjQwNTExMTMtMDA1OTFjZTZjN2RkMmU3NmUzNzEzIn0=",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Radware Captcha Page",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.publichealthontario.ca/-/media/Data-Files/respiratory-virus-tool-technical-notes.pdf",
@@ -15598,9 +16201,13 @@
    "used_by": [
     "qc-quebec-511:url"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 403,
-   "final_url": "https://www.quebec511.info/en/"
+   "final_url": "https://www.quebec511.info/en/",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Home | Québec 511",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.regie-energie.qc.ca/fr/consommateurs/informations-pratiques/prix-des-produits-petroliers",
@@ -15635,9 +16242,13 @@
    "used_by": [
     "qc-avelo-gbfs:docs_url"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 403,
-   "final_url": "https://www.rtcquebec.ca/avelo"
+   "final_url": "https://www.rtcquebec.ca/avelo",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Accès refusé | RTC",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.rtcquebec.ca/donnees-ouvertes",
@@ -15663,8 +16274,12 @@
     "isc-drinking-water-advisories:url"
    ],
    "status": "ok",
-   "code": 200,
-   "final_url": "https://www.sac-isc.gc.ca/eng/1506514143353/1533317130660"
+   "code": null,
+   "final_url": "https://www.sac-isc.gc.ca/eng/1506514143353/1533317130660",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "Ending long-term drinking water advisories in First Nations communities",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/market-and-trade-statistics/crops-statistics/crop-report",
@@ -15936,7 +16551,12 @@
    ],
    "status": "blocked",
    "code": 403,
-   "final_url": "https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/index2021-eng.cfm"
+   "final_url": "https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/index2021-eng.cfm",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www150.statcan.gc.ca/n1/en/type/data",
@@ -15945,18 +16565,27 @@
    ],
    "status": "blocked",
    "code": 403,
-   "final_url": "https://www150.statcan.gc.ca/n1/en/type/data"
+   "final_url": "https://www150.statcan.gc.ca/n1/en/type/data",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210001101",
    "used_by": [
     "statcan-trade-monthly:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "blocked",
+   "code": null,
    "final_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210001101",
-   "via": "statcan-wds",
-   "detail": "International merchandise trade for all countries and by Principal Trading Partners, monthly (data to 2026-09-01)"
+   "via": "browser",
+   "detail": "HTTPSConnectionPool(host='www150.statcan.gc.ca', port=443): Read timed out. (read timeout=25)",
+   "http_status": "error",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310011101",
@@ -16844,17 +17473,21 @@
    "used_by": [
     "tc-civil-aircraft-register:url"
    ],
-   "status": "timeout",
+   "status": "ok",
    "code": null,
-   "final_url": "https://wwwapps.tc.gc.ca/saf-sec-sur/2/ccarcs-riacc/RchSimp.aspx"
+   "final_url": "https://wwwapps.tc.gc.ca/saf-sec-sur/2/ccarcs-riacc/RchSimp.aspx",
+   "http_status": "timeout",
+   "via": "browser",
+   "title": "CCAR Web - Quick Search",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://wwwapps.tc.gc.ca/saf-sec-sur/2/ccarcs-riacc/download/ccarcsdb.zip",
    "used_by": [
     "tc-civil-aircraft-register:docs_url"
    ],
-   "status": "timeout",
-   "code": null,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://wwwapps.tc.gc.ca/saf-sec-sur/2/ccarcs-riacc/download/ccarcsdb.zip"
   },
   {
@@ -16873,25 +17506,39 @@
    ],
    "status": "blocked",
    "code": 403,
-   "final_url": "https://yukon.ca/en/geology-publications-data"
+   "final_url": "https://yukon.ca/en/geology-publications-data",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "human verification required",
+   "title": "Just a moment...",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://yukon.ca/en/statistics-and-data",
    "used_by": [
     "yt-statistics:url"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 403,
-   "final_url": "https://yukon.ca/en/statistics-and-data"
+   "final_url": "https://yukon.ca/en/statistics-and-data",
+   "http_status": "blocked",
+   "via": "browser",
+   "title": "Statistics and data | Yukon.ca",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://yukon.ca/en/yukon-conservation-data-centre",
    "used_by": [
     "yt-conservation-data-centre:url"
    ],
-   "status": "blocked",
+   "status": "broken",
    "code": 403,
-   "final_url": "https://yukon.ca/en/yukon-conservation-data-centre"
+   "final_url": "https://yukon.ca/en/yukon-conservation-data-centre",
+   "http_status": "blocked",
+   "via": "browser",
+   "note": "page renders as not found",
+   "title": "Page not found | Yukon.ca",
+   "browser_checked": "2026-12-02"
   },
   {
    "url": "https://yukonwaterboard.ca/",

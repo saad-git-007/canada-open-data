@@ -483,8 +483,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: error
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: bc-geographic-names-api
   name: BC Geographic Names Web Service
@@ -1598,9 +1598,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: timeout
+    status: ok
     code: null
-    via: http
+    via: browser
 - id: bc-alc-alr-polygons
   name: ALC Agricultural Land Reserve polygons
   description: Boundaries of BC's Agricultural Land Reserve, land reserved for agriculture based on soil and climate; updated quarterly, via WMS/KML and download.
@@ -2605,8 +2605,8 @@
     - https://catalogue.data.gov.bc.ca/dataset/bc-species-and-ecosystems-explorer
   verified:
     date: '2026-12-02'
-    status: error
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: bc-site-registry
   name: BC Site Registry (contaminated sites)

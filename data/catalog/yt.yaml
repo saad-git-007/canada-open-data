@@ -21,7 +21,8 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: yt-511
   name: 511 Yukon developer API
   description: Live road conditions, events and cameras on Yukon highways.
@@ -64,9 +65,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: blocked
+    status: ok
     code: 403
-    via: http
+    via: browser
 - id: yt-geoyukon
   name: GeoYukon
   description: 'Yukon spatial data viewer with downloadable layers: land, mining claims, environment and infrastructure.'
@@ -114,7 +115,8 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: yt-yesab-registry
   name: YESAB Online Registry
   description: Public registry of Yukon environmental and socio-economic assessments - project proposals, documents, comments and recommendations.
@@ -186,7 +188,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 278f681a-1720-4cd2-bc50-88f9e818856d
-  metadata_modified: '2026-11-04'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -215,7 +217,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 69cca69f-6f5c-491d-b7d1-5035984dae3a
-  metadata_modified: '2026-11-04'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -274,7 +276,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 799f52a3-d742-4afc-8f7a-c0c967e27833
-  metadata_modified: '2026-11-04'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -304,7 +306,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 4489e94d-3078-4857-a752-e3c0a1f6646e
-  metadata_modified: '2026-11-04'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -520,6 +522,7 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: blocked
+    status: broken
     code: 403
-    via: http
+    via: browser
+    note: page renders as not found

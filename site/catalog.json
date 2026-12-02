@@ -466,7 +466,7 @@
     "filter": "",
     "featured": 0,
     "datasets": 156,
-    "publishers": 2
+    "publishers": 1
    },
    {
     "id": "prince-george-open-data",
@@ -585,7 +585,7 @@
     "api": "https://open.canada.ca/data/api/action",
     "filter": "",
     "featured": 487,
-    "datasets": 48492,
+    "datasets": 48495,
     "publishers": 133
    },
    {
@@ -597,7 +597,7 @@
     "api": "https://geocore.api.geo.ca/geo",
     "filter": "",
     "featured": 57,
-    "datasets": 103543,
+    "datasets": 103544,
     "publishers": null
    },
    {
@@ -825,8 +825,8 @@
     "api": "https://niagaraopendata.ca/api/3/action",
     "filter": "",
     "featured": 0,
-    "datasets": 549,
-    "publishers": 11
+    "datasets": null,
+    "publishers": null
    },
    {
     "id": "markham-open-data",
@@ -945,7 +945,7 @@
     "api": "https://data.ontario.ca/api/3/action",
     "filter": "access_level:open",
     "featured": 87,
-    "datasets": 1148,
+    "datasets": 1150,
     "publishers": 28
    },
    {
@@ -1153,9 +1153,11 @@
     "publishers": 6
    }
   ],
-  "errors": [],
+  "errors": [
+   "on-niagara-open-data: Expecting value: line 1 column 1 (char 0)"
+  ],
   "ogp_jurisdictions": {
-   "provincial": 11876,
+   "provincial": 11878,
    "municipal": 286,
    "federal": 36331
   },
@@ -1222,7 +1224,7 @@
    },
    {
     "org": "Government of Nova Scotia",
-    "records": 755,
+    "records": 757,
     "catalog_entries": 14
    },
    {
@@ -3153,9 +3155,9 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "timeout",
+    "status": "ok",
     "code": null,
-    "via": "http"
+    "via": "browser"
    },
    "primary_subject": "health_and_safety",
    "open_licence": false,
@@ -3559,7 +3561,8 @@
     "date": "2026-12-02",
     "status": "blocked",
     "code": 403,
-    "via": "http"
+    "via": "browser",
+    "note": "human verification required"
    },
    "primary_subject": "society_and_culture",
    "open_licence": true,
@@ -6110,8 +6113,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "science_and_technology",
    "open_licence": false,
@@ -6362,9 +6365,9 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "timeout",
+    "status": "ok",
     "code": null,
-    "via": "http"
+    "via": "browser"
    },
    "primary_subject": "transport",
    "open_licence": false,
@@ -6498,9 +6501,9 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "timeout",
+    "status": "ok",
     "code": null,
-    "via": "http"
+    "via": "browser"
    },
    "primary_subject": "transport",
    "open_licence": false,
@@ -6757,7 +6760,8 @@
     "date": "2026-12-02",
     "status": "ok",
     "code": 200,
-    "via": "http"
+    "via": "http",
+    "final_url": "https://www.canada.ca/errors/404.html"
    },
    "primary_subject": "nature_and_environment",
    "open_licence": true,
@@ -8394,9 +8398,10 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "ok",
-    "code": 200,
-    "via": "http"
+    "status": "broken",
+    "code": null,
+    "via": "browser",
+    "note": "page renders as not found"
    },
    "primary_subject": "transport",
    "open_licence": true,
@@ -9819,8 +9824,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "law",
    "open_licence": true,
@@ -10926,8 +10931,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "agriculture",
    "open_licence": false,
@@ -10960,9 +10965,9 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "timeout",
+    "status": "ok",
     "code": null,
-    "via": "http"
+    "via": "browser"
    },
    "primary_subject": "nature_and_environment",
    "open_licence": true,
@@ -10993,9 +10998,9 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "timeout",
+    "status": "ok",
     "code": null,
-    "via": "http"
+    "via": "browser"
    },
    "primary_subject": "nature_and_environment",
    "open_licence": true,
@@ -11211,8 +11216,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "health_and_safety",
    "open_licence": false,
@@ -14160,7 +14165,8 @@
     "date": "2026-12-02",
     "status": "blocked",
     "code": 403,
-    "via": "http"
+    "via": "browser",
+    "note": "human verification required"
    },
    "primary_subject": "health_and_safety",
    "open_licence": false,
@@ -15313,9 +15319,10 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "ok",
-    "code": 200,
-    "via": "statcan-wds"
+    "status": "blocked",
+    "code": null,
+    "via": "browser",
+    "note": "human verification required"
    },
    "primary_subject": "economics_and_industry",
    "open_licence": true,
@@ -15897,7 +15904,8 @@
     "date": "2026-12-02",
     "status": "blocked",
     "code": 403,
-    "via": "http"
+    "via": "browser",
+    "note": "human verification required"
    },
    "primary_subject": "history_and_archaeology",
    "open_licence": false,
@@ -22480,7 +22488,8 @@
     "date": "2026-12-02",
     "status": "blocked",
     "code": 403,
-    "via": "http"
+    "via": "browser",
+    "note": "human verification required"
    },
    "primary_subject": "economics_and_industry",
    "open_licence": true,
@@ -25870,9 +25879,10 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "ok",
-    "code": 200,
-    "via": "http"
+    "status": "blocked",
+    "code": 403,
+    "via": "browser",
+    "note": "human verification required"
    },
    "primary_subject": "health_and_safety",
    "open_licence": false,
@@ -26321,9 +26331,10 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "ok",
-    "code": 200,
-    "via": "http"
+    "status": "blocked",
+    "code": 403,
+    "via": "browser",
+    "note": "human verification required"
    },
    "primary_subject": "science_and_technology",
    "open_licence": false,
@@ -26426,8 +26437,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "blocked",
-    "code": 403,
+    "status": "ok",
+    "code": 200,
     "via": "http"
    },
    "primary_subject": "nature_and_environment",
@@ -27202,9 +27213,10 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "blocked",
-    "code": 403,
-    "via": "http"
+    "status": "ok",
+    "code": 200,
+    "via": "http",
+    "final_url": "http://lop.parl.ca/en/parlinfo"
    },
    "primary_subject": "government_and_politics",
    "open_licence": false,
@@ -28011,9 +28023,10 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "ok",
-    "code": 200,
-    "via": "http"
+    "status": "blocked",
+    "code": 403,
+    "via": "browser",
+    "note": "human verification required"
    },
    "primary_subject": "science_and_technology",
    "open_licence": true,
@@ -28907,9 +28920,9 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "blocked",
+    "status": "ok",
     "code": 403,
-    "via": "http"
+    "via": "browser"
    },
    "primary_subject": "health_and_safety",
    "open_licence": false,
@@ -28940,9 +28953,9 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "blocked",
+    "status": "ok",
     "code": 403,
-    "via": "http"
+    "via": "browser"
    },
    "primary_subject": "health_and_safety",
    "open_licence": false,
@@ -29545,8 +29558,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 403,
-    "via": "manual"
+    "code": 200,
+    "via": "http"
    },
    "primary_subject": "health_and_safety",
    "open_licence": false,
@@ -29853,8 +29866,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": 403,
+    "via": "browser"
    },
    "primary_subject": "economics_and_industry",
    "open_licence": true,
@@ -29887,8 +29900,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "economics_and_industry",
    "open_licence": false,
@@ -29922,8 +29935,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "economics_and_industry",
    "open_licence": true,
@@ -30027,8 +30040,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "nature_and_environment",
    "open_licence": true,
@@ -30097,8 +30110,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": 502,
+    "via": "browser"
    },
    "primary_subject": "economics_and_industry",
    "open_licence": true,
@@ -30164,8 +30177,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "economics_and_industry",
    "open_licence": true,
@@ -30196,8 +30209,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "economics_and_industry",
    "open_licence": true,
@@ -30229,8 +30242,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": 502,
+    "via": "browser"
    },
    "primary_subject": "economics_and_industry",
    "open_licence": true,
@@ -30264,8 +30277,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "government_and_politics",
    "open_licence": true,
@@ -30296,8 +30309,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "economics_and_industry",
    "open_licence": true,
@@ -30332,9 +30345,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http",
-    "final_url": "https://open.alberta.ca/opendata/nad83-csrsv7_e2010_cgvd2013_provincial_hpn_data-xlsx"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "science_and_technology",
    "open_licence": true,
@@ -30369,8 +30381,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": 403,
+    "via": "browser"
    },
    "primary_subject": "economics_and_industry",
    "open_licence": false,
@@ -30502,8 +30514,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "nature_and_environment",
    "open_licence": true,
@@ -30570,9 +30582,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http",
-    "final_url": "https://open.alberta.ca/opendata/nad83-csrs-v7_e2010_cgvd2013_data-xlsx"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "science_and_technology",
    "open_licence": true,
@@ -30674,8 +30685,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "agriculture",
    "open_licence": true,
@@ -30779,8 +30790,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "nature_and_environment",
    "open_licence": true,
@@ -30812,8 +30823,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "economics_and_industry",
    "open_licence": true,
@@ -30845,9 +30856,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http",
-    "final_url": "https://open.alberta.ca/opendata/childhood-immunization-coverage-rates-2023"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "health_and_safety",
    "open_licence": true,
@@ -30879,9 +30889,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http",
-    "final_url": "https://open.alberta.ca/opendata/continuing-care-accommodation-standards-compliance-reporting"
+    "code": 502,
+    "via": "browser"
    },
    "primary_subject": "health_and_safety",
    "open_licence": true,
@@ -30914,9 +30923,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http",
-    "final_url": "https://open.alberta.ca/opendata/cyanobacterial-blooms-in-alberta-recreational-waters"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "health_and_safety",
    "open_licence": true,
@@ -30949,9 +30957,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http",
-    "final_url": "https://open.alberta.ca/opendata/deaths-cause-by-gender-and-age"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "health_and_safety",
    "open_licence": true,
@@ -30984,9 +30991,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http",
-    "final_url": "https://open.alberta.ca/opendata/domestic-well-water-quality-in-alberta-routine-chemistry"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "health_and_safety",
    "open_licence": true,
@@ -31018,8 +31024,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": 502,
+    "via": "browser"
    },
    "primary_subject": "nature_and_environment",
    "open_licence": true,
@@ -31054,8 +31060,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "persons",
    "open_licence": true,
@@ -31123,8 +31129,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "nature_and_environment",
    "open_licence": true,
@@ -31160,8 +31166,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "transport",
    "open_licence": true,
@@ -31193,8 +31199,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "economics_and_industry",
    "open_licence": true,
@@ -31262,8 +31268,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "transport",
    "open_licence": true,
@@ -31366,8 +31372,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "transport",
    "open_licence": true,
@@ -31402,8 +31408,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "education_and_training",
    "open_licence": true,
@@ -31440,8 +31446,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": 502,
+    "via": "browser"
    },
    "primary_subject": "government_and_politics",
    "open_licence": true,
@@ -31476,8 +31482,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "science_and_technology",
    "open_licence": false,
@@ -31509,8 +31515,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "transport",
    "open_licence": true,
@@ -31542,8 +31548,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "transport",
    "open_licence": true,
@@ -31579,8 +31585,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": null,
+    "via": "browser"
    },
    "primary_subject": "economics_and_industry",
    "open_licence": true,
@@ -32876,8 +32882,8 @@
    ],
    "verified": {
     "date": "2026-12-02",
-    "status": "error",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "via": "http"
    },
    "primary_subject": "nature_and_environment",
@@ -33738,8 +33744,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "error",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "via": "http"
    },
    "primary_subject": "science_and_technology",
@@ -38307,9 +38313,9 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "blocked",
-    "code": 200,
-    "via": "http"
+    "status": "ok",
+    "code": 403,
+    "via": "browser"
    },
    "primary_subject": "nature_and_environment",
    "open_licence": false,
@@ -39631,9 +39637,10 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "blocked",
+    "status": "broken",
     "code": 403,
-    "via": "http"
+    "via": "browser",
+    "note": "page renders as not found"
    },
    "primary_subject": "health_and_safety",
    "open_licence": false,
@@ -40318,8 +40325,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": 429,
+    "via": "browser"
    },
    "primary_subject": "agriculture",
    "open_licence": true,
@@ -40356,8 +40363,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": 429,
+    "via": "browser"
    },
    "primary_subject": "agriculture",
    "open_licence": false,
@@ -40634,8 +40641,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": 429,
+    "via": "browser"
    },
    "primary_subject": "health_and_safety",
    "open_licence": false,
@@ -40667,8 +40674,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": 429,
+    "via": "browser"
    },
    "primary_subject": "society_and_culture",
    "open_licence": true,
@@ -40700,8 +40707,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": 429,
+    "via": "browser"
    },
    "primary_subject": "science_and_technology",
    "open_licence": true,
@@ -40734,8 +40741,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http"
+    "code": 429,
+    "via": "browser"
    },
    "primary_subject": "transport",
    "open_licence": true,
@@ -42168,7 +42175,8 @@
     "date": "2026-12-02",
     "status": "blocked",
     "code": 200,
-    "via": "http"
+    "via": "browser",
+    "note": "human verification required"
    },
    "primary_subject": "economics_and_industry",
    "open_licence": true,
@@ -44322,9 +44330,9 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "blocked",
+    "status": "ok",
     "code": 403,
-    "via": "http"
+    "via": "browser"
    },
    "primary_subject": "transport",
    "open_licence": true,
@@ -45381,9 +45389,8 @@
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
-    "code": 200,
-    "via": "http",
-    "final_url": "https://sigeom.mines.gouv.qc.ca/signet/classes/I1102_indexAccueil?l=F"
+    "code": 504,
+    "via": "browser"
    },
    "primary_subject": "science_and_technology",
    "open_licence": true,
@@ -46439,9 +46446,9 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "broken",
+    "status": "ok",
     "code": 504,
-    "via": "http"
+    "via": "browser"
    },
    "primary_subject": "nature_and_environment",
    "open_licence": true,
@@ -46619,7 +46626,8 @@
     "date": "2026-12-02",
     "status": "blocked",
     "code": 403,
-    "via": "http"
+    "via": "browser",
+    "note": "human verification required"
    },
    "primary_subject": "society_and_culture",
    "open_licence": false,
@@ -46719,7 +46727,7 @@
    "also_listed_at": [
     "https://open.canada.ca/data/en/dataset/799f52a3-d742-4afc-8f7a-c0c967e27833"
    ],
-   "metadata_modified": "2026-11-04",
+   "metadata_modified": "2026-12-02",
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
@@ -46794,9 +46802,9 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "blocked",
+    "status": "ok",
     "code": 403,
-    "via": "http"
+    "via": "browser"
    },
    "primary_subject": "society_and_culture",
    "open_licence": true,
@@ -46827,9 +46835,10 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "blocked",
+    "status": "broken",
     "code": 403,
-    "via": "http"
+    "via": "browser",
+    "note": "page renders as not found"
    },
    "primary_subject": "nature_and_environment",
    "open_licence": false,
@@ -46860,7 +46869,7 @@
    ],
    "frequency": "as_needed",
    "auth": "none",
-   "metadata_modified": "2026-11-04",
+   "metadata_modified": "2026-12-02",
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
@@ -46936,7 +46945,8 @@
     "date": "2026-12-02",
     "status": "blocked",
     "code": 403,
-    "via": "http"
+    "via": "browser",
+    "note": "human verification required"
    },
    "primary_subject": "science_and_technology",
    "open_licence": true,
@@ -47038,7 +47048,7 @@
    "also_listed_at": [
     "https://open.canada.ca/data/en/dataset/4489e94d-3078-4857-a752-e3c0a1f6646e"
    ],
-   "metadata_modified": "2026-11-04",
+   "metadata_modified": "2026-12-02",
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
@@ -47074,7 +47084,7 @@
    ],
    "frequency": "as_needed",
    "auth": "none",
-   "metadata_modified": "2026-11-04",
+   "metadata_modified": "2026-12-02",
    "verified": {
     "date": "2026-12-02",
     "status": "ok",
@@ -47113,7 +47123,8 @@
     "date": "2026-12-02",
     "status": "blocked",
     "code": 403,
-    "via": "http"
+    "via": "browser",
+    "note": "human verification required"
    },
    "primary_subject": "government_and_politics",
    "open_licence": true,
@@ -47674,9 +47685,10 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "ok",
-    "code": 200,
-    "via": "http"
+    "status": "blocked",
+    "code": 403,
+    "via": "browser",
+    "note": "human verification required"
    },
    "primary_subject": "government_and_politics",
    "open_licence": true,
@@ -47959,7 +47971,8 @@
     "date": "2026-12-02",
     "status": "blocked",
     "code": 403,
-    "via": "http"
+    "via": "browser",
+    "note": "human verification required"
    },
    "primary_subject": "economics_and_industry",
    "open_licence": false,
@@ -52713,8 +52726,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-02",
-    "status": "ok",
-    "code": 200,
+    "status": "timeout",
+    "code": null,
     "via": "http"
    },
    "primary_subject": "transport",

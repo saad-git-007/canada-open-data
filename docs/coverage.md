@@ -6,17 +6,16 @@ Measured 2026-12-02 by `scripts/harvest.py` against the portals' own catalogue A
 
 | Portal | Where | Platform | Datasets (API count) | Publishers | Featured here | Query |
 |---|---|---|---|---|---|---|
-| GEO.ca (Canadian Geospatial Data Infrastructure) | Canada | geocore | 103543 | – | 57 |  |
-| Open Government Portal (open.canada.ca) | Canada | ckan | 48492 | 133 | 487 |  |
+| GEO.ca (Canadian Geospatial Data Infrastructure) | Canada | geocore | 103544 | – | 57 |  |
+| Open Government Portal (open.canada.ca) | Canada | ckan | 48495 | 133 | 487 |  |
 | BC Data Catalogue | British Columbia | ckan | 3373 | 164 | 54 |  |
 | Alberta Open Government Portal | Alberta | ckan | 3021 | 51 | 32 | `type:opendata` |
 | Données Québec | Quebec | ckan | 1621 | 121 | 95 |  |
 | Edmonton Open Data Portal | Alberta | socrata | 1426 | – | 19 |  |
-| Ontario Data Catalogue | Ontario | ckan | 1148 | 28 | 87 | `access_level:open` |
+| Ontario Data Catalogue | Ontario | ckan | 1150 | 28 | 87 | `access_level:open` |
 | Oil Sands Monitoring Program Data Catalogue | Alberta | ckan | 977 | 10 | 0 |  |
 | Nova Scotia Open Data Portal | Nova Scotia | socrata | 712 | – | 42 |  |
 | City of Toronto Open Data | Ontario | ckan | 557 | 1 | 44 |  |
-| Niagara Open Data | Ontario | ckan | 549 | 11 | 0 |  |
 | City of Waterloo Open Data | Ontario | arcgis-hub | 437 | 4 | 0 |  |
 | Cambridge GeoHub | Ontario | arcgis-hub | 437 | 4 | 0 |  |
 | Open Calgary | Alberta | socrata | 414 | – | 22 |  |
@@ -34,7 +33,7 @@ Measured 2026-12-02 by `scripts/harvest.py` against the portals' own catalogue A
 | Open Data Kingston | Ontario | arcgis-hub | 201 | 3 | 0 |  |
 | City of Vancouver Open Data Portal | British Columbia | opendatasoft | 200 | 2 | 10 |  |
 | Open Data Prince George | British Columbia | arcgis-hub | 167 | 1 | 0 |  |
-| Kamloops Open Data Catalogue | British Columbia | arcgis-hub | 156 | 2 | 0 |  |
+| Kamloops Open Data Catalogue | British Columbia | arcgis-hub | 156 | 1 | 0 |  |
 | City of Abbotsford Open Data Hub | British Columbia | arcgis-hub | 136 | 1 | 0 |  |
 | London Open Data | Ontario | arcgis-hub | 131 | 2 | 0 |  |
 | Saskatchewan GeoHub | Saskatchewan | arcgis-hub | 128 | 6 | 0 |  |
@@ -77,6 +76,7 @@ Measured 2026-12-02 by `scripts/harvest.py` against the portals' own catalogue A
 | Ville de Sherbrooke open data | Quebec | ckan | 7 | 1 | 95 | `organization:ville-de-sherbrooke` |
 | Coquitlam Open Data | British Columbia | arcgis-hub | – | – | 0 |  |
 | New Westminster Open Data Portal | British Columbia | arcgis-hub | – | – | 0 |  |
+| Niagara Open Data | Ontario | ckan | – | – | 0 |  |
 
 Notes:
 - Alberta's portal also holds about 35,000 publications. The count above is filtered to `type:opendata`.
@@ -85,7 +85,7 @@ Notes:
 
 ## What the national portal contains
 
-open.canada.ca holds 48,493 records: 36,331 federal, 11,876 provincial (harvested from provincial portals) and 286 municipal. Harvested copies are listed here at their original publisher.
+open.canada.ca holds 48,495 records: 36,331 federal, 11,878 provincial (harvested from provincial portals) and 286 municipal. Harvested copies are listed here at their original publisher.
 
 ## Largest federal-portal publishers
 
@@ -105,7 +105,7 @@ Publishers ranked by record count on open.canada.ca, and how many entries here c
 | Government of Ontario | 1,003 | 5 |
 | Fisheries and Oceans Canada | 938 | 38 |
 | Public Health Agency of Canada | 761 | 20 |
-| Government of Nova Scotia | 755 | 14 |
+| Government of Nova Scotia | 757 | 14 |
 | Parks Canada | 599 | 4 |
 | Department of Justice Canada | 551 | 2 |
 | Transportation Safety Board of Canada | 451 | 2 |

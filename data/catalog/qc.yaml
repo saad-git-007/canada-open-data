@@ -96,9 +96,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: blocked
+    status: ok
     code: 403
-    via: http
+    via: browser
 - id: qc-land-occupation
   name: Cartographie de l’occupation des terres du Québec
   name_fr: Cartographie de l’occupation des terres du Québec
@@ -1138,9 +1138,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 200
-    via: http
-    final_url: https://sigeom.mines.gouv.qc.ca/signet/classes/I1102_indexAccueil?l=F
+    code: 504
+    via: browser
 - id: qc-foret-ouverte
   name: Forêt ouverte
   name_fr: Forêt ouverte
@@ -1258,9 +1257,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: blocked
+    status: ok
     code: 403
-    via: http
+    via: browser
 - id: qc-erudit
   name: Érudit
   description: French- and English-language Canadian scholarly journals, books and theses with metadata harvestable via OAI-PMH.
@@ -2389,9 +2388,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: blocked
+    status: ok
     code: 403
-    via: http
+    via: browser
 - id: qc-stq-ferries-gtfs
   name: Société des traversiers du Québec ferry GTFS
   name_fr: GTFS pour les traverses de la Société des traversiers du Québec
