@@ -956,3 +956,195 @@
     code: 200
     via: http
     final_url: https://data.winnipeg.ca/Neighbourhood-Liveability-Property-Standards-Licen/Short-Term-Rental-Accommodations/74hr-f8ai
+- id: winnipeg-development-permits
+  name: Detailed Development Permit Data (Winnipeg)
+  description: City of Winnipeg development permits issued since November 2022 with status and permit details.
+  url: https://data.winnipeg.ca/d/w842-cdeb
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: w842-cdeb
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Development-Approvals-Building-Permits-Inspections/Detailed-Development-Permit-Data/w842-cdeb
+- id: winnipeg-rooming-house-enforcement
+  name: Rooming House Enforcement Activity (Winnipeg)
+  description: Counts of illegal rooming house enforcement incidents and investigation status by neighbourhood in Winnipeg.
+  url: https://data.winnipeg.ca/d/vk2f-xwp7
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: vk2f-xwp7
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Development-Approvals-Building-Permits-Inspections/Rooming-House-Enforcement-Activity/vk2f-xwp7
+- id: winnipeg-housing-permit-inspection-stats
+  name: Housing Permit Inspection Statistics (Winnipeg)
+  description: Annual number of housing permits issued, inspections performed and defects recorded in Winnipeg.
+  url: https://data.winnipeg.ca/d/ytpf-7jye
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: ytpf-7jye
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Development-Approvals-Building-Permits-Inspections/Housing-Permit-Inspection-Statistics/ytpf-7jye
+- id: winnipeg-centreplan-downtown-housing
+  name: CentrePlan Dwelling Unit Count (downtown Winnipeg)
+  description: Downtown Winnipeg housing units from building permits against CentrePlan targets, including Housing Accelerator Fund effects.
+  url: https://data.winnipeg.ca/d/cs53-w3rt
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: cs53-w3rt
+  metadata_modified: '2026-05-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Housing/CentrePlan-Dwelling-Unit-Count/cs53-w3rt
+- id: winnipeg-centreplan-downtown-affordable-housing
+  name: CentrePlan Downtown Affordable Housing (Winnipeg)
+  description: Affordable housing units in downtown Winnipeg counted at building permit stage, tracking Housing Accelerator Fund-supported growth.
+  url: https://data.winnipeg.ca/d/dyzz-wnmd
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: dyzz-wnmd
+  metadata_modified: '2026-05-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Housing/CentrePlan-Downtown-Affordable-Housing/dyzz-wnmd
+- id: winnipeg-centreplan-downtown-vacancy
+  name: CentrePlan Downtown Residential Vacancy Rate (Winnipeg)
+  description: Downtown Winnipeg residential vacancy rate compared with the city-wide rate.
+  url: https://data.winnipeg.ca/d/swum-ertc
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: swum-ertc
+  metadata_modified: '2026-05-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Housing/CentrePlan-Downtown-Residential-Vacancy-Rate/swum-ertc

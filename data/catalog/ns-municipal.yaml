@@ -258,3 +258,84 @@
     status: ok
     code: 200
     via: http
+- id: halifax-residential-rental-registry
+  name: Residential Rental Registry (Halifax)
+  description: 'Registered residential rental units in Halifax under By-law R-400: civic address, PID, rental unit type and building type.'
+  url: https://data-hrm.hub.arcgis.com/datasets/671559b2449746fe805afecabd7d7915_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: halifax-building-permits
+  name: PPL&C Building Permits (Halifax)
+  description: Building permits from Halifax's PPL&C permitting and licensing system, with type, status, units and dates.
+  url: https://data-hrm.hub.arcgis.com/datasets/6cef25e4172e4466a1eb8d3fd794f571_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: halifax-planning-applications
+  name: PPL&C Planning Applications (Halifax)
+  description: Planning applications (rezoning, development agreements, variances) submitted to Halifax Planning and Development, with status.
+  url: https://data-hrm.hub.arcgis.com/datasets/9a411eae96224ccba613035841db0f60_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

@@ -66,7 +66,7 @@ def validate(cat: list[dict]) -> list[str]:
             errors.append(f"{e['id']}: unknown frequency {e.get('frequency')!r}")
         if e.get("jurisdiction", {}).get("level") in ("municipal", "regional") and not e["jurisdiction"].get("place"):
             errors.append(f"{e['id']}: municipal/regional entry needs jurisdiction.place")
-        if LICENCES.get(e.get("licence"), {}).get("open") is False and not e.get("openness_note") and e["licence"] != "terms-of-use":
+        if LICENCES.get(e.get("licence"), {}).get("open") is False and not e.get("openness_note") and e["licence"] not in ("terms-of-use", "cc-by-nc-4.0", "cc-by-nc-nd-4.0"):
             errors.append(f"{e['id']}: non-open licence needs openness_note")
         for u in [e.get("url", "")] + e.get("also_listed_at", []):
             k = norm_url(u)
@@ -100,7 +100,8 @@ def licence_cell(e):
              "yk-oglyk": "OGL-YT", "nwt-tno": "OGL-NT", "mb-omb": "OpenMB", "sk-suudl": "SK Unrestricted",
              "qc-cc-by": "CC BY 4.0 (QC)", "cc-by-4.0": "CC BY 4.0", "municipal-ogl": "City OGL", "terms-of-use": "Terms of use ⚠",
              "restricted": "Restricted ⚠", "mixed": "Mixed", "ca-cihi-icis": "OGL-CIHI", "ca-rflo-drlf": "Federal Laws Order",
-             "ca-odla-aldg": "OCL Open Data", "odbl-1.0": "ODbL"}.get(e["licence"], lic["name"])
+             "ca-odla-aldg": "OCL Open Data", "odbl-1.0": "ODbL", "pddl-1.0": "PDDL",
+             "cc-by-nc-4.0": "CC BY-NC 4.0 ⚠", "cc-by-nc-nd-4.0": "CC BY-NC-ND 4.0 ⚠"}.get(e["licence"], lic["name"])
     return f"[{short}]({url})"
 
 

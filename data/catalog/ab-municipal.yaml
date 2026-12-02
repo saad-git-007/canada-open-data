@@ -2690,3 +2690,291 @@
     code: 200
     via: http
     final_url: https://data.edmonton.ca/Indicators/Dataset-Quality/v3sd-nzjz
+- id: calgary-development-permits
+  name: Development Permits (Calgary)
+  description: Development permit applications in Calgary with use, status, decision and location.
+  url: https://data.calgary.ca/d/6933-unw5
+  type: dataset
+  publisher: The City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: 6933-unw5
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Business-and-Economic-Activity/Development-Permits/6933-unw5
+- id: calgary-land-use-redesignation-applications
+  name: Land Use Redesignation Applications (Calgary)
+  description: Applications for land use redesignation (rezoning), outline plans and road closures in Calgary since 1982.
+  url: https://data.calgary.ca/d/33vi-ew4s
+  type: dataset
+  publisher: The City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: 33vi-ew4s
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Business-and-Economic-Activity/Land-Use-Redesignation-Applications/33vi-ew4s
+- id: calgary-secondary-suites
+  name: Secondary Suites (Calgary)
+  description: Approved secondary suites and backyard suites in Calgary with approval and completion dates.
+  url: https://data.calgary.ca/d/jwn6-r58y
+  type: dataset
+  publisher: The City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: jwn6-r58y
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Business-and-Economic-Activity/Secondary-Suites/jwn6-r58y
+- id: calgary-land-use-districts
+  name: Land Use Districts (Calgary zoning)
+  description: Polygons of land use districts (zoning) under Calgary's Land Use Bylaw.
+  url: https://data.calgary.ca/d/qe6k-p9nh
+  type: dataset
+  publisher: The City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: qe6k-p9nh
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Base-Maps/Land-Use-Districts/qe6k-p9nh
+- id: calgary-suburban-residential-growth-forecast
+  name: Suburban Residential Growth (SRG) Forecast (Calgary)
+  description: Historical housing absorption and five-year residential growth forecast by suburban planning sector in Calgary.
+  url: https://data.calgary.ca/d/e7ib-v9n4
+  type: dataset
+  publisher: The City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: e7ib-v9n4
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Services-and-Amenities/Suburban-Residential-Growth-SRG-Forecast/e7ib-v9n4
+- id: edmonton-development-permits
+  name: Development Permits (Edmonton)
+  description: City of Edmonton development permits since 2015 approving site use and building size and location.
+  url: https://data.edmonton.ca/d/2ccn-pwtu
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: 2ccn-pwtu
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Urban-Planning-Economy/Development-Permits/2ccn-pwtu
+- id: edmonton-secondary-suites-completed
+  name: Secondary Suites (Completed Permits), Edmonton
+  description: Locations of completed, inspected secondary suites in Edmonton since 2009.
+  url: https://data.edmonton.ca/d/uz9h-ceya
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: uz9h-ceya
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Urban-Planning-Economy/Secondary-Suites-Completed-Permits-/uz9h-ceya
+- id: edmonton-mature-neighbourhood-subdivisions
+  name: Residential Subdivision Applications in Mature Neighbourhoods (Edmonton)
+  description: Parcels in Edmonton's mature neighbourhoods approved for or under review for residential subdivision (infill).
+  url: https://data.edmonton.ca/d/5mh4-z7dk
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: 5mh4-z7dk
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Geospatial-Boundaries/Residential-Subdivision-Applications-in-Mature-Nei/5mh4-z7dk
+- id: calgary-census-2016-immigrant-admission-category
+  name: 2016 Census of Canada - Immigrant Admission Category (Calgary)
+  description: 2016 Census immigrants in Calgary by admission category (economic, family, refugee) by community, for local newcomer planning.
+  url: https://data.calgary.ca/d/frfp-tka5
+  type: dataset
+  publisher: The City of Calgary (Community Strategies)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - persons
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: frfp-tka5
+  metadata_modified: '2022-09-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Demographics/2016-Census-of-Canada-Immigrant-Admission-Category/frfp-tka5

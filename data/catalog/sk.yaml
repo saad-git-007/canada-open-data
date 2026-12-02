@@ -552,3 +552,28 @@
     status: ok
     code: 200
     via: http
+- id: sk-wcb-statistics
+  name: Saskatchewan WCB statistics
+  description: 'Saskatchewan WCB workplace injury statistics, current and past years: injury rates, average cost per claim and average duration per claim.'
+  url: https://www.wcbsask.com/statistics
+  type: dataset
+  publisher: Saskatchewan Workers' Compensation Board
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - labour
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://www.wcbsask.com/
+  openness_note: Published on the WCB website without an open licence; custom statistics on request.
+  formats:
+    - HTML
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

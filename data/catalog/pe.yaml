@@ -395,3 +395,27 @@
     status: blocked
     code: 200
     via: http
+- id: pe-seniors-housing-units
+  name: Seniors Housing Program units (Prince Edward Island)
+  description: Current number of units in government-owned seniors housing buildings in PEI, by city, town or unincorporated area.
+  url: https://data.princeedwardisland.ca/datasets/8e69e6cada03488683237985dffbc372_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - society_and_culture
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - API (ArcGIS REST)
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/3042c282-8e0c-9ac9-7e25-60023031fc5d
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

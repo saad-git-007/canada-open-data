@@ -68,10 +68,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: broken
+    code: null
     via: http
-    final_url: https://www.geomatics.gov.nt.ca/en
 - id: nt-discovery-portal
   name: NWT Discovery Portal
   description: GNWT catalogue of environmental monitoring data, reports and traditional knowledge for the NWT, incl. all NWT CIMP project results.
@@ -301,8 +300,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: broken
-    code: 504
+    status: ok
+    code: 200
     via: http
 - id: nt-fire-history
   name: NWT Fire History
@@ -403,6 +402,6 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: broken
+    code: 504
     via: http

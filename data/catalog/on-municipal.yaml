@@ -4800,3 +4800,735 @@
     status: ok
     code: 200
     via: http
+- id: toronto-development-applications
+  name: Development Applications (Toronto)
+  description: Planning applications (rezoning, official plan amendment, site plan, subdivision) from Toronto's Application Information Centre, with status and location.
+  url: https://open.toronto.ca/dataset/development-applications/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: development-applications
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-committee-of-adjustment-applications
+  name: Committee of Adjustment Applications (Toronto)
+  description: Applications to Toronto's Committee of Adjustment for minor variances to the zoning by-law and consents (severances), with status and decisions.
+  url: https://open.toronto.ca/dataset/committee-of-adjustment-applications/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - economics_and_industry
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: committee-of-adjustment-applications
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-building-permits-cleared
+  name: Building Permits - Cleared Permits (Toronto)
+  description: Completed/closed Toronto building permits with work type, dwelling units created and lost, and dates; useful for completions and demolition tracking.
+  url: https://open.toronto.ca/dataset/building-permits-cleared-permits/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: building-permits-cleared-permits
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-multi-tenant-rooming-house-licences
+  name: Multi-Tenant (Rooming) House Licences (Toronto)
+  description: All active and inactive multi-tenant (rooming) house licences issued under Toronto's licensing framework, with address and licence status.
+  url: https://open.toronto.ca/dataset/multi-tenant-house-licences/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: multi-tenant-house-licences
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-apartment-building-registration
+  name: Apartment Building Registration (RentSafeTO)
+  description: Building details for rental apartment buildings registered in Toronto's RentSafeTO Apartment Building Standards program (units, storeys, amenities).
+  url: https://open.toronto.ca/dataset/apartment-building-registration/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: apartment-building-registration
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-rental-demolition-replacement
+  name: Demolition and Replacement of Rental Housing Units (Toronto)
+  description: Projects approved since 2017 to demolish and replace six or more rental units, with affordable, mid-range and high-end unit counts.
+  url: https://open.toronto.ca/dataset/demolition-and-replacement-of-rental-housing-units/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: demolition-and-replacement-of-rental-housing-units
+  metadata_modified: '2026-11-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-active-affordable-social-housing-units
+  name: Active Affordable and Social Housing Units (Toronto)
+  description: Active social and affordable housing stock under City of Toronto administration, by building and provider.
+  url: https://open.toronto.ca/dataset/active-affordable-and-social-housing-units/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: active-affordable-and-social-housing-units
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-subsidized-housing-listings
+  name: Subsidized Housing Listings (Toronto)
+  description: Buildings that fill rent-geared-to-income vacancies from Toronto's Centralized Waiting List, with building and unit-level details.
+  url: https://open.toronto.ca/dataset/subsidized-housing-listings/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: subsidized-housing-listings
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-zoning-bylaw
+  name: Zoning By-law 569-2013 layers (Toronto)
+  description: 'Spatial layers of Toronto''s city-wide Zoning By-law: zone categories, height, lot coverage, parking zones and overlays.'
+  url: https://open.toronto.ca/dataset/zoning-by-law/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - economics_and_industry
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+    - TXT
+    - WEB
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: zoning-by-law
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-property-boundaries
+  name: Property Boundaries (Toronto)
+  description: Daily-updated GIS polygons of all property parcels in the City of Toronto.
+  url: https://open.toronto.ca/dataset/property-boundaries/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - ZIP
+    - SHP
+    - CSV
+    - GPKG
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: property-boundaries
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-housingto-action-plan-progress
+  name: HousingTO 2020-2030 Action Plan progress (Toronto)
+  description: Annual progress figures against HousingTO 2020-2030 targets across the housing continuum (approvals, affordable rental, supportive housing).
+  url: https://open.toronto.ca/dataset/housing-to-action-plan/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: housing-to-action-plan
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-tenant-rent-reduction-notification
+  name: Tenant Notification for Rent Reduction (Toronto)
+  description: Addresses of rental buildings whose tenants may be eligible for a rent decrease because property taxes fell 2.5% or more year over year.
+  url: https://open.toronto.ca/dataset/tenant-notification-for-rent-reduction/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+    - CSV
+    - JSON
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: tenant-notification-for-rent-reduction
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-construction-demolition-permits
+  name: Construction, Demolition and Pool Enclosure Permits (Ottawa)
+  description: Monthly building permits issued by the City of Ottawa (construction, demolition, pool enclosure) with address, ward, dwelling units and value; yearly files from 2011.
+  url: https://open.ottawa.ca/datasets/a8992582cb764c1a9edaebfb0b30e9c7
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - XLSX
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-housing-services-hifis-monthly
+  name: Housing Services monthly HIFIS data (Ottawa shelter system)
+  description: Monthly aggregated counts of unique clients and families in Ottawa's shelter system and their total lengths of stay, from HIFIS.
+  url: https://open.ottawa.ca/datasets/05c745fc16244826aedc75a8dd28ff7d_0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - API (ArcGIS REST)
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-greenfield-residential-land-survey
+  name: Greenfield Residential Land Survey (Ottawa)
+  description: Ottawa's survey of greenfield residential land supply and units in the development pipeline, supporting the residential growth management strategy.
+  url: https://open.ottawa.ca/datasets/5a529a1856b148ac95fc9b3b5cc8b6b3_0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - SHP
+    - GeoJSON
+    - CSV
+    - API (ArcGIS REST)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-housing-needs-assessment
+  name: Housing Needs Assessment 2024 data (Ottawa)
+  description: 'Data tables behind Ottawa''s 2024 Housing Needs Assessment (federally mandated): households, affordability, core need and projected housing needs.'
+  url: https://open.ottawa.ca/datasets/4a9aa5f7835646ada78b435a6474dd83
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mississauga-issued-building-permits
+  name: Growth Management - Issued Building Permits (Mississauga)
+  description: Issued building permits since 2014 from Mississauga's development pipeline data, with units and location, for tracking where the city is growing.
+  url: https://data.mississauga.ca/datasets/ea4a27e8fddb434a9b06be81e12a13ec_0
+  type: dataset
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://mississauga.maps.arcgis.com/sharing/rest/content/items/961c790805c14d8da258ec91bf4117e3/data
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mississauga-active-development-applications
+  name: Growth Management - Active Development Applications (Mississauga)
+  description: Active development applications in Mississauga's development pipeline, with proposed units and location, for growth management.
+  url: https://data.mississauga.ca/datasets/574287950c2c415fbcd2cbb37d617ba1_0
+  type: dataset
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://mississauga.maps.arcgis.com/sharing/rest/content/items/961c790805c14d8da258ec91bf4117e3/data
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mississauga-rental-standards-evaluations
+  name: Rental Standards Building Evaluations (Mississauga)
+  description: Evaluation results for rental apartment buildings under Mississauga's Rental Apartment Buildings By-law (formerly the apartment rental compliance program).
+  url: https://data.mississauga.ca/datasets/40f401975c4f46ccb2ab4edd7df1e56f_0
+  type: dataset
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://mississauga.maps.arcgis.com/sharing/rest/content/items/961c790805c14d8da258ec91bf4117e3/data
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mississauga-zoning
+  name: Zoning, By-law 0225-2007 (Mississauga)
+  description: Citywide zoning polygons from Mississauga's current Zoning By-law 0225-2007.
+  url: https://data.mississauga.ca/datasets/ea40103d821f4a118b0d3c55dc4ca2fa_0
+  type: dataset
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - economics_and_industry
+    - law
+  licence: municipal-ogl
+  licence_url: https://mississauga.maps.arcgis.com/sharing/rest/content/items/961c790805c14d8da258ec91bf4117e3/data
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-employment-survey
+  name: Toronto Employment Survey summary tables
+  description: 'City Planning field survey of Toronto businesses: number of full- and part-time employees and type of work, summarized in bulletin tables.'
+  url: https://open.toronto.ca/dataset/toronto-employment-survey-summary-tables/
+  type: dataset
+  publisher: City of Toronto (City Planning)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - ZIP
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: toronto-employment-survey-summary-tables
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-labour-force-survey
+  name: Toronto Labour Force Survey (city of Toronto special run)
+  description: Monthly Labour Force Survey figures for city of Toronto residents from a special Statistics Canada run purchased by the City, plus CMA data.
+  url: https://open.toronto.ca/dataset/labour-force-survey/
+  type: dataset
+  publisher: City of Toronto (Economic Development and Culture)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - ZIP
+    - XLSX
+    - PDF
+    - DOCX
+    - WEB
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: labour-force-survey
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-count-yourself-in-workforce-survey
+  name: Count Yourself In Workforce Survey (City of Toronto)
+  description: Self-identification results for City of Toronto employees (Indigenous, Black, gender, race, sexual orientation, disability) to track workforce diversity.
+  url: https://open.toronto.ca/dataset/count-yourself-in-workforce-survey/
+  type: dataset
+  publisher: City of Toronto (People and Equity)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - labour
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: count-yourself-in-workforce-survey
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-youth-newcomer-settlement-services
+  name: Wellbeing Youth - Newcomer Settlement Services (Toronto)
+  description: Locations of services and programs for immigrant and refugee youth in Toronto, from the 211 Toronto database, with point geometry.
+  url: https://open.toronto.ca/dataset/wellbeing-youth-newcomer-settlement-services/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - persons
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 9c3270e0-7824-461d-add7-ef425f41a26f
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-youth-refugee-housing
+  name: Wellbeing Youth - Refugee Housing (Toronto)
+  description: Agencies in Toronto offering shelter and transitional housing for refugee claimants aged 16+, from the 211 Toronto database.
+  url: https://open.toronto.ca/dataset/wellbeing-youth-refugee-housing/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - persons
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: afa9b3d1-c082-4876-bc91-787e8821bd0a
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

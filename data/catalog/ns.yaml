@@ -2848,3 +2848,470 @@
     code: 200
     via: http
     final_url: https://data.novascotia.ca/Arts-Culture-and-History/No-2-Construction-Battalion-Nominal-Roll/x6wf-yf6s
+- id: ns-public-housing-units-seniors
+  name: Public Housing Units - Nova Scotia Seniors
+  description: Locations and unit counts of provincial public housing for low-income seniors in Nova Scotia; rent based on income.
+  url: https://data.novascotia.ca/d/2d4m-9e6x
+  type: dataset
+  publisher: Province of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: irregular
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 2d4m-9e6x
+  metadata_modified: '2017-02-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Community-Services/Public-Housing-Units-Nova-Scotia-Seniors/2d4m-9e6x
+- id: ns-active-condominium-corporations
+  name: Active Condominium Corporations (Nova Scotia)
+  description: Provincial listing and map polygons of active condominium corporations in Nova Scotia, by county.
+  url: https://data.novascotia.ca/d/eq9a-ayyh
+  type: dataset
+  publisher: Service Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P6M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: eq9a-ayyh
+  metadata_modified: '2026-11-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Permits-and-Licensing/Active-Condominium-Corporations-Poly-Layer-/eq9a-ayyh
+- id: ns-seniors-property-tax-rebate
+  name: Property Tax Rebate for Seniors by County (Nova Scotia)
+  description: Annual counts and amounts of Nova Scotia's property tax rebate for low-income senior homeowners, by county.
+  url: https://data.novascotia.ca/d/izuq-b98i
+  type: dataset
+  publisher: Service Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: izuq-b98i
+  metadata_modified: '2026-08-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Government-Administration/Property-Tax-Rebate-for-Seniors-by-County/izuq-b98i
+- id: ns-minimum-wage
+  name: Nova Scotia Minimum Wage
+  description: Hourly minimum wage rates set by Nova Scotia regulation since 1965, with effective dates.
+  url: https://data.novascotia.ca/d/nwgz-2j48
+  type: dataset
+  publisher: Government of Nova Scotia (Labour, Skills and Immigration)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - labour
+    - law
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/bad6bcba-80c4-8c89-8572-0e7586e01623
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Employment-and-Labour/Nova-Scotia-Minimum-Wage/nwgz-2j48
+- id: ns-government-pay-scales
+  name: Nova Scotia Government Pay Scales
+  description: Nova Scotia government pay plans and levels with biweekly and hourly pay rates by effective period, for public-sector compensation analysis.
+  url: https://data.novascotia.ca/d/hn6q-5dmm
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - labour
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Employment-and-Labour/Nova-Scotia-Government-Pay-Scales/hn6q-5dmm
+- id: ns-works-employment-centres
+  name: Nova Scotia Works Employment Services Centre Locations
+  description: Locations of Nova Scotia Works employment services centres with region, name, address and URL, for mapping employment support access.
+  url: https://data.novascotia.ca/d/x7cs-y5zd
+  type: dataset
+  publisher: Government of Nova Scotia (Labour, Skills and Immigration)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - labour
+    - society_and_culture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/8968263e-acb8-d481-f59f-6344b73dcf18
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Employment-and-Labour/Nova-Scotia-Works-Employment-Services-Centre-Locat/x7cs-y5zd
+- id: ns-nominee-certificates-issued
+  name: Nomination Certificates Issued (Nova Scotia Nominee Program)
+  description: Annual count of Nova Scotia Nominee Program nomination certificates issued, 2003-2025.
+  url: https://data.novascotia.ca/d/e2e6-8py7
+  type: dataset
+  publisher: Government of Nova Scotia (Labour, Skills and Immigration)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - persons
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: e2e6-8py7
+  metadata_modified: '2026-06-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Immigration-and-Migration/Nomination-Certificates-Issued/e2e6-8py7
+- id: ns-nominee-certificates-by-stream
+  name: Nominee Certificates Issued by Stream (Nova Scotia)
+  description: Nova Scotia nomination certificates issued each year by Nominee Program stream, 2003-2025.
+  url: https://data.novascotia.ca/d/ksge-fekd
+  type: dataset
+  publisher: Government of Nova Scotia (Labour, Skills and Immigration)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - persons
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: ksge-fekd
+  metadata_modified: '2026-06-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Immigration-and-Migration/Nominee-Certificates-Issued-by-Stream/ksge-fekd
+- id: ns-nominees-people-represented
+  name: Number of People Represented by Nominee Certificates (Nova Scotia)
+  description: People (principal applicants plus family) represented by Nova Scotia nominee certificates each year, 2012-2025.
+  url: https://data.novascotia.ca/d/y2zq-pv9v
+  type: dataset
+  publisher: Government of Nova Scotia (Labour, Skills and Immigration)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - persons
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: y2zq-pv9v
+  metadata_modified: '2026-06-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Immigration-and-Migration/Number-of-People-Represented-by-Nominee-Certificat/y2zq-pv9v
+- id: ns-nominees-intended-county
+  name: County Where Nominees Intend to Settle (Nova Scotia)
+  description: Nova Scotia nominees by county of intended settlement, 2012-2025, for regional distribution of newcomers.
+  url: https://data.novascotia.ca/d/3e4i-pktq
+  type: dataset
+  publisher: Government of Nova Scotia (Labour, Skills and Immigration)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - persons
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 3e4i-pktq
+  metadata_modified: '2026-06-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Immigration-and-Migration/County-Where-Nominees-Intend-to-Settle/3e4i-pktq
+- id: ns-nominees-citizenship
+  name: Citizenship of Nominees (Nova Scotia)
+  description: Nova Scotia provincial nominees by country of citizenship, 2012-2025.
+  url: https://data.novascotia.ca/d/qnrf-gkt9
+  type: dataset
+  publisher: Government of Nova Scotia (Labour, Skills and Immigration)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - persons
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: qnrf-gkt9
+  metadata_modified: '2026-06-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Immigration-and-Migration/Citizenship-of-Nominees/qnrf-gkt9
+- id: ns-nominees-labour-market-classification
+  name: Labour Market Classification of Nominees (Nova Scotia)
+  description: Nova Scotia nominees by occupational group / labour market classification, 2012-2025.
+  url: https://data.novascotia.ca/d/givj-4y7p
+  type: dataset
+  publisher: Government of Nova Scotia (Labour, Skills and Immigration)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - persons
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: givj-4y7p
+  metadata_modified: '2026-06-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Immigration-and-Migration/Labour-Market-Classification-of-Nominees/givj-4y7p
+- id: ns-nominees-age
+  name: Age of Nominees at Time of Application (Nova Scotia)
+  description: Age distribution of Nova Scotia nominees at time of application, 2012-2025.
+  url: https://data.novascotia.ca/d/m8dh-y2fw
+  type: dataset
+  publisher: Government of Nova Scotia (Labour, Skills and Immigration)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - persons
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: m8dh-y2fw
+  metadata_modified: '2026-06-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Immigration-and-Migration/Age-of-Nominees-at-Time-of-Application/m8dh-y2fw
+- id: ns-nominees-native-language
+  name: Native Language of Nominees (Nova Scotia)
+  description: Nova Scotia nominees and family members by native language, 2012-2025.
+  url: https://data.novascotia.ca/d/bgzj-gsnf
+  type: dataset
+  publisher: Government of Nova Scotia (Labour, Skills and Immigration)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - persons
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: bgzj-gsnf
+  metadata_modified: '2026-06-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Immigration-and-Migration/Native-Language-of-Nominees/bgzj-gsnf
+- id: ns-immigration-eoi-finalized-assessments
+  name: Finalized Assessments of Immigration Expressions of Interest (EOI) by Occupational Code and Program (Nova Scotia)
+  description: Quarterly count of Nova Scotia immigration EOIs approved, refused or withdrawn, by NOC code and program (NSNP, AIP).
+  url: https://data.novascotia.ca/d/evyn-w34t
+  type: dataset
+  publisher: Government of Nova Scotia (Labour, Skills and Immigration)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - persons
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P3M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: evyn-w34t
+  metadata_modified: '2026-10-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Immigration-and-Migration/Finalized-Assessments-of-Immigration-Expressions-o/evyn-w34t
+- id: ns-immigration-eoi-assessment-times
+  name: Assessment Times of Immigration Expressions of Interest by Program (Nova Scotia)
+  description: Days to assess 50% and 80% of finalized EOIs each quarter for the Nova Scotia Nominee Program and Atlantic Immigration Program.
+  url: https://data.novascotia.ca/d/kcat-h75j
+  type: dataset
+  publisher: Government of Nova Scotia (Labour, Skills and Immigration)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - persons
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P3M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: kcat-h75j
+  metadata_modified: '2026-10-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Immigration-and-Migration/Assessment-Times-of-Immigration-Expressions-of-Int/kcat-h75j

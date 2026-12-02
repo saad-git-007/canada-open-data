@@ -61,7 +61,8 @@
     region: QC
   subjects:
     - economics_and_industry
-  licence: cc-by-4.0
+  licence: cc-by-nc-4.0
+  openness_note: 'Hydro-Québec publishes its open data under CC BY-NC 4.0: free to reuse with attribution, but not for commercial purposes.'
   formats:
     - CSV
     - JSON
@@ -1050,7 +1051,8 @@
   subjects:
     - economics_and_industry
     - health_and_safety
-  licence: cc-by-4.0
+  licence: cc-by-nc-4.0
+  openness_note: 'Hydro-Québec publishes its open data under CC BY-NC 4.0: free to reuse with attribution, but not for commercial purposes.'
   formats:
     - CSV
     - JSON
@@ -1076,8 +1078,8 @@
   subjects:
     - economics_and_industry
     - science_and_technology
-  licence: terms-of-use
-  openness_note: CC BY-NC 4.0 (non-commercial) per Données Québec record.
+  licence: cc-by-nc-4.0
+  openness_note: 'Hydro-Québec publishes its open data under CC BY-NC 4.0: free to reuse with attribution, but not for commercial purposes.'
   formats:
     - CSV
     - JSON
@@ -3800,7 +3802,7 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do;jsessionid=A410D7A34D6CF9CF513E55A1E8826D56?methode=afficher
+    final_url: https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do?methode=afficher
 - id: qc-mcc-classified-heritage-buildings
   name: Heritage buildings classified by the Québec Minister of Culture
   name_fr: Immeubles patrimoniaux classés par le ministre de la Culture et des Communications
@@ -4943,6 +4945,462 @@
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: d023eed0-4e87-48da-9e9f-375dca06b8b5
   metadata_modified: '2026-03-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-cnesst-labour-standards-complaints
+  name: Labour standards requests and recourses processed (CNESST)
+  name_fr: Demandes et recours traités (CNESST, normes du travail)
+  description: Requests and recourses processed by the CNESST each calendar year under Québec's Act respecting labour standards.
+  url: https://www.donneesquebec.ca/recherche/dataset/demandes-et-recours-traites
+  type: dataset
+  publisher: Commission des normes, de l'équité, de la santé et de la sécurité du travail (CNESST)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - labour
+    - law
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-cnesst-accepted-fatalities
+  name: Accepted work-related death claims (CNESST)
+  name_fr: Décès acceptés (CNESST)
+  description: Work-related death claims accepted by the CNESST each calendar year under Québec's industrial accidents and occupational diseases act.
+  url: https://www.donneesquebec.ca/recherche/dataset/deces-acceptes
+  type: dataset
+  publisher: Commission des normes, de l'équité, de la santé et de la sécurité du travail (CNESST)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - labour
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-cnesst-active-establishments
+  name: Active establishments registered with the CNESST
+  name_fr: Établissements actifs (CNESST)
+  description: Establishments open at least one day in the calendar year in CNESST systems, as defined in Québec's occupational health and safety act.
+  url: https://www.donneesquebec.ca/recherche/dataset/etablissements-actifs
+  type: dataset
+  publisher: Commission des normes, de l'équité, de la santé et de la sécurité du travail (CNESST)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-cnesst-safe-maternity
+  name: Safe maternity program claims (CNESST)
+  name_fr: Pour une maternité sans danger (CNESST)
+  description: Claims accepted under Québec's Safe Maternity program for pregnant or breastfeeding workers whose jobs carry hazards, by calendar year.
+  url: https://www.donneesquebec.ca/recherche/dataset/pour-une-maternite-sans-danger
+  type: dataset
+  publisher: Commission des normes, de l'équité, de la santé et de la sécurité du travail (CNESST)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - labour
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-cnesst-prevention-inspection
+  name: CNESST prevention and inspection interventions
+  name_fr: Interventions en prévention et inspection (CNESST)
+  description: CNESST prevention and inspection intervention files created each calendar year in workplaces and on construction sites in Québec.
+  url: https://www.donneesquebec.ca/recherche/dataset/interventions-en-prevention-et-inspection
+  type: dataset
+  publisher: Commission des normes, de l'équité, de la santé et de la sécurité du travail (CNESST)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - labour
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-cnesst-pay-equity-statements
+  name: Employer pay equity statements (DEMES)
+  name_fr: Déclaration de l'employeur en matière d'équité salariale (DEMES)
+  description: Employer-reported progress on pay equity exercises and audits under Québec's Pay Equity Act, from the annual DEMES filed with the CNESST.
+  url: https://www.donneesquebec.ca/recherche/dataset/declaration-de-l-employeur-en-matiere-d-equite-salariale-demes
+  type: dataset
+  publisher: Commission des normes, de l'équité, de la santé et de la sécurité du travail (CNESST)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - labour
+    - law
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-public-employment-services-clients
+  name: 'Public employment services (SPE): all clients (Québec)'
+  name_fr: 'Services publics d''emploi (SPE) : ensemble de la clientèle'
+  description: Annual statistics on individuals and participations in Québec public employment services interventions, by selected characteristics and region.
+  url: https://www.donneesquebec.ca/recherche/dataset/services-publics-d-emploi-spe-ensemble-de-la-clientele
+  type: dataset
+  publisher: Ministère de l'Emploi et de la Solidarité sociale (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - labour
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-pstq-arrima-pool-characteristics
+  name: Programme de sélection des travailleurs qualifiés (PSTQ) – BDI – caractéristiques
+  name_fr: Programme de sélection des travailleurs qualifiés  - BDI- caractéristiques
+  description: Monthly profile of candidates holding an active expression of interest in the Arrima pool for Québec's skilled worker program (PSTQ).
+  url: https://www.donneesquebec.ca/recherche/dataset/prtq-arrima-bdi-caracteristiques
+  type: dataset
+  publisher: Ministère de l’Immigration, de la Francisation et de l’Intégration du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - persons
+    - labour
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 1c1c7eb6-c0f9-4478-abc4-8a8e6993f775
+  metadata_modified: '2026-11-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-pstq-invitations-characteristics
+  name: Programme de sélection des travailleurs qualifiés – invitations – caractéristiques
+  name_fr: Programme de sélection des travailleurs qualifiés – invitations – caractéristiques
+  description: Monthly profile of candidates invited by MIFI to apply for permanent selection under the PSTQ via Arrima, Québec's equivalent of Express Entry draws.
+  url: https://www.donneesquebec.ca/recherche/dataset/programme-de-selection-des-travailleurs-qualifies-invitations-caracteristiques
+  type: dataset
+  publisher: Ministère de l’Immigration, de la Francisation et de l’Intégration du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - persons
+    - labour
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: f52b5e97-32d1-45c0-b0f0-65a422251c84
+  metadata_modified: '2026-11-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-pstq-invitations-municipality
+  name: Programme de sélection des travailleurs qualifiés – invitations – municipalité de résidence au Québec
+  name_fr: Programme de sélection des travailleurs qualifiés – invitations – municipalité de résidence au Québec
+  description: Municipality of residence in Québec of candidates invited to apply under the PSTQ, monthly, for regional immigration analysis.
+  url: https://www.donneesquebec.ca/recherche/dataset/programme-de-selection-des-travailleurs-qualifies-invitations-municipalite-de-residence-au-quebec
+  type: dataset
+  publisher: Ministère de l’Immigration, de la Francisation et de l’Intégration du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - persons
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 7c8bceec-f9d8-4d4e-9aaa-70dce981ddef
+  metadata_modified: '2026-11-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-temporary-admissions-annual
+  name: Portraits annuels des admissions temporaires au Québec - flux et stock au 31 décembre
+  name_fr: Portraits annuels des admissions temporaires au Québec - flux et stock au 31 décembre
+  description: Annual tables of new temporary immigrants to Québec (workers, students, asylum claimants) and the stock at December 31 over six years.
+  url: https://www.donneesquebec.ca/recherche/dataset/portraits-annuels-des-admissions-temporaires-au-quebec-flux-et-stock-au-31-decembre
+  type: dataset
+  publisher: Ministère de l’Immigration, de la Francisation et de l’Intégration du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - persons
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 2991db70-8aff-4bba-a288-4491696f6cd4
+  metadata_modified: '2026-10-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-caq-temporary-workers
+  name: Portraits annuels de CAQ émis – Programme des travailleurs étrangers temporaires
+  name_fr: Portraits annuels de CAQ émis et le nombre de dossiers finalisés dans le cadre du programme des Travailleurs temporaires (sauf les travailleurs agricoles) 2016-2023
+  description: Québec acceptance certificates (CAQ) issued and files finalized for temporary foreign workers (excluding agricultural), 2016-2023.
+  url: https://www.donneesquebec.ca/recherche/dataset/nombre-caq-emis-programme-des-travailleurs-temporaires-repartition-par-groupe-d-age-et-par-categorie
+  type: dataset
+  publisher: Ministère de l’Immigration, de la Francisation et de l’Intégration du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - labour
+    - persons
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 31c59350-cdf0-44c4-bb1d-0a78035b68ee
+  metadata_modified: '2025-03-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-caq-international-students
+  name: Portraits annuels de CAQ émis – Programme des étudiants étrangers
+  name_fr: Portraits annuels de CAQ émis et le nombre de dossiers finalisés dans le cadre du programme des étudiants étrangers 2016-2023
+  description: Québec acceptance certificates (CAQ) issued and files finalized for international students, 2016-2023.
+  url: https://www.donneesquebec.ca/recherche/dataset/travailleurs-temporaires-caq-repartition-par-sexe-et-par-categorie
+  type: dataset
+  publisher: Ministère de l’Immigration, de la Francisation et de l’Intégration du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - education_and_training
+    - persons
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: e94a2143-ae0c-49fa-88ae-fde868ab21cf
+  metadata_modified: '2024-10-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-csq-issued-by-program
+  name: Nombre de certificats de sélection du Québec (CSQ) délivrés par programme d’immigration, 2016-2023
+  name_fr: Nombre de certificats de sélection du Québec (CSQ) délivrés par programme d’immigration, 2016-2023
+  description: Québec selection certificates (CSQ) issued by permanent immigration program, including the PEQ and skilled worker programs, 2016-2023.
+  url: https://www.donneesquebec.ca/recherche/dataset/nombre-de-certificats-de-selection-du-quebec-csq-delivres-par-programme-d-immigration-2016-2021
+  type: dataset
+  publisher: Ministère de l’Immigration, de la Francisation et de l’Intégration du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - persons
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: e21987a2-c003-489f-aafe-f0d3b53825df
+  metadata_modified: '2024-10-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mifi-french-courses-participants
+  name: Nombre de personnes ayant participé à un cours de français offert par le MIFI, par année financière
+  name_fr: Nombre de personnes ayant participé à un cours de français offert par le MIFI, par année financière
+  description: Number of people who took a MIFI French course (francisation) per fiscal year, 2016-2017 to 2023-2024.
+  url: https://www.donneesquebec.ca/recherche/dataset/nombre-de-personnes-ayant-participe-a-un-cours-de-francais-offert-par-le-mifi-par-annee-financiere
+  type: dataset
+  publisher: Ministère de l’Immigration, de la Francisation et de l’Intégration du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - language_and_linguistics
+    - education_and_training
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: b0e72152-6240-4608-9e84-88ee778df811
+  metadata_modified: '2024-10-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-immigration-planning-2024-2025
+  name: Planification des admissions des personnes immigrantes au Québec pour les années 2024 et 2025
+  name_fr: Planification des admissions des personnes immigrantes au Québec pour les années 2024 et 2025
+  description: Planned immigrant admission volumes to Québec by category under the 2024-2025 multi-year plan and the 2024 annual immigration plan.
+  url: https://www.donneesquebec.ca/recherche/dataset/planification-des-admissions-des-personnes-immigrantes-au-quebec-24-et-25
+  type: dataset
+  publisher: Ministère de l’Immigration, de la Francisation et de l’Intégration du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - government_and_politics
+    - persons
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: dd2328a3-6033-4389-acdd-48ff87580a76
+  metadata_modified: '2025-11-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-immigration-consultants-registry
+  name: Registre québécois des consultants en immigration
+  name_fr: Registre québécois des consultants en immigration
+  description: Register of immigration consultants recognized by MIFI to practise in Québec, for checking a consultant before hiring one.
+  url: https://www.donneesquebec.ca/recherche/dataset/registre-quebecois-des-consultants-en-immigration
+  type: dataset
+  publisher: Ministère de l’Immigration, de la Francisation et de l’Intégration du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - law
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 23f8d075-4574-4238-a3d1-f3ba5674fce0
+  metadata_modified: '2026-11-13'
   verified:
     date: '2026-12-02'
     status: ok

@@ -2171,3 +2171,250 @@
     status: ok
     code: 200
     via: http
+- id: montreal-ententes-metropole-mixte
+  name: Agreements under Montréal's Mixed Metropolis By-law (inclusionary housing)
+  name_fr: Ententes conclues dans le cadre du Règlement pour une métropole mixte
+  description: Agreements signed under Montréal's By-law for a Mixed Metropolis (20-041) requiring social, affordable and family housing in residential projects.
+  url: https://donnees.montreal.ca/dataset/ententes-reglement-metropole-mixte
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - SHP
+    - GEOJSON
+  frequency: P1W
+  auth: none
+  also_listed_at:
+    - https://www.donneesquebec.ca/recherche/dataset/vmtl-ententes-reglement-metropole-mixte
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: ententes-reglement-metropole-mixte
+  metadata_modified: '2026-11-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-inspections-salubrite
+  name: Housing sanitation inspections (Montréal)
+  name_fr: Inspections de salubrité du Service de la stratégie immobilière et de l'habitation
+  description: 'Housing sanitation (salubrité) inspections by Montréal''s housing service: addresses, dates, violations and follow-up.'
+  url: https://donnees.montreal.ca/dataset/inspections-salubrite
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - law
+  licence: cc-by-4.0
+  formats:
+    - WEB
+    - CSV
+    - GEOJSON
+    - ZIP
+  frequency: P3M
+  auth: none
+  also_listed_at:
+    - https://www.donneesquebec.ca/recherche/dataset/vmtl-inspections-salubrite
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: inspections-salubrite
+  metadata_modified: '2026-11-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-inspections-preventives-salubrite
+  name: Preventive housing sanitation inspections (Montréal)
+  name_fr: Inspections préventives en salubrité du Service de la stratégie immobilière et de l'habitation
+  description: Results of proactive preventive inspections of rental buildings by Montréal's housing service.
+  url: https://donnees.montreal.ca/dataset/inspections-preventives-salubrite-service-habitation
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - law
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - SHP
+    - GEOJSON
+  frequency: P1W
+  auth: none
+  also_listed_at:
+    - https://www.donneesquebec.ca/recherche/dataset/vmtl-inspections-preventives-salubrite-service-habitation
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: inspections-preventives-salubrite-service-habitation
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-condamnations-salubrite-logements
+  name: Landlords convicted under Montréal's housing sanitation by-law
+  name_fr: Contrevenants condamnés - salubrité, entretien et sécurité des logements
+  description: Owners convicted of offences under Montréal's by-law on sanitation, maintenance and safety of dwellings (RVM 03-096).
+  url: https://donnees.montreal.ca/dataset/liste-central-condamnations-salubrite-logements
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - law
+  licence: cc-by-4.0
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://www.donneesquebec.ca/recherche/dataset/vmtl-liste-central-condamnations-salubrite-logements
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: liste-central-condamnations-salubrite-logements
+  metadata_modified: '2026-05-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-subventions-habitation
+  name: Housing subsidies to residents (Montréal)
+  name_fr: Subventions en habitation destinées aux citoyennes et citoyens
+  description: Grants paid under Montréal housing subsidy programs (renovation, accessibility, home purchase) to residents.
+  url: https://donnees.montreal.ca/dataset/subvention-habitation
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: cc-by-4.0
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://www.donneesquebec.ca/recherche/dataset/vmtl-subvention-habitation
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: subvention-habitation
+  metadata_modified: '2026-05-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: laval-building-permits
+  name: Building permits (Laval)
+  name_fr: Permis de construction (Ville de Laval)
+  description: Building permits issued by the City of Laval since 1991, with type of work, address and dates.
+  url: https://www.donneesquebec.ca/recherche/dataset/permis-de-construction
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - economics_and_industry
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: permis-de-construction
+  metadata_modified: '2026-03-31'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-employment-diversity
+  name: Employment diversity at the City of Montréal
+  name_fr: Diversité en emploi à la Ville de Montréal
+  description: Representation and hiring of women, Indigenous peoples, visible and ethnic minorities and persons with disabilities in the City of Montréal workforce.
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-diversite-en-emploi-a-la-ville-de-montreal
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - labour
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/2fd43d51-8687-48b5-b63f-828c0b3b6112
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-immigrant-inclusion-survey
+  name: Sondage Écho sur l'inclusion des personnes immigrantes
+  name_fr: Sondage Écho sur l'inclusion des personnes immigrantes
+  description: Results of the Écho barometer survey by the City of Montréal on the inclusion of immigrants, for tracking integration and discrimination.
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-sondage-inclusion-personnes-immigrantes
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - persons
+  licence: cc-by-4.0
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 2faa580d-d127-4a30-a79a-1ebf9d255f9b
+  metadata_modified: '2025-02-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

@@ -1598,8 +1598,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: bc-alc-alr-polygons
   name: ALC Agricultural Land Reserve polygons
@@ -4878,6 +4878,307 @@
   formats:
     - CSV
     - TXT
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-stats-building-permits-bper
+  name: Building Permits (BPER), BC Stats
+  description: 'BC Stats building permit data and highlights: permit values and new residential units for Canada, B.C., census divisions and municipalities.'
+  url: https://catalogue.data.gov.bc.ca/dataset/building-permits-bper-
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - XLSX
+    - CSV
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 45a00be0-d572-4e42-be18-1bbaaf6c85ee
+  metadata_modified: '2026-11-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-stats-housing-starts-communities
+  name: Housing Starts, Urban Areas and Communities (B.C.)
+  description: Annual B.C. housing starts by urban area and community (SGC), adapted from CMHC by BC Stats.
+  url: https://catalogue.data.gov.bc.ca/dataset/housing-starts-urban-areas-and-communities
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - PDF
+    - XLSX
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 0672060b-dae7-49b0-ac2f-bc2b6c45c3b8
+  metadata_modified: '2026-04-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-housing-new-homes-registry
+  name: New Homes Registry 2016-2024 (BC Housing)
+  description: 'BC Housing New Homes Registry extract: new homes enrolled for home warranty and owner-builder authorizations by area and type.'
+  url: https://catalogue.data.gov.bc.ca/dataset/new-homes-registry-2016-2024-
+  type: dataset
+  publisher: BC Housing
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: terms-of-use
+  licence_url: https://catalogue.data.gov.bc.ca/dataset/new-homes-registry-2016-2024-
+  openness_note: BC Data Catalogue licence is 'Access Only' (viewable/downloadable, not under the Open Government Licence - BC).
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 8620ce82-4943-43c4-9932-40730a0255d6
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-assessment-residential-inventory
+  name: BC Assessment Residential Inventory extract
+  description: BC Assessment extract with a record per residential building (age, size, bedrooms, structure) by jurisdiction; available to eligible users only.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-assessment-residential-inventory
+  type: dataset
+  publisher: BC Assessment Authority
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+  licence: restricted
+  openness_note: Listed as 'Access Only' in the BC Data Catalogue; the record states who can have access (government users), not open to the public.
+  formats:
+    - PDF
+    - MULTIPLE
+    - CSV
+    - TXT
+  frequency: P1Y
+  auth: application
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: c1942e32-2e2e-453f-b47d-88d8137bdb07
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-stats-labour-force-survey
+  name: Labour Force Survey (LFS) monthly and annual releases (BC Stats)
+  description: BC Stats monthly and annual releases from the Labour Force Survey for British Columbia, including earnings and employment trends tables.
+  url: https://catalogue.data.gov.bc.ca/dataset/labour-force-survey-lfs-monthly-and-annual
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - XLSX
+    - CSV
+    - PDF
+  frequency: P1M
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/466ddecd-2701-4e97-84fb-df60bd5aca95
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-workbc-employment-services-region
+  name: WorkBC Employment Services by Region
+  description: Monthly WorkBC Employment Services case-managed and self-serve client starts by economic development region since April 2019.
+  url: https://catalogue.data.gov.bc.ca/dataset/workbc-employment-services-by-region
+  type: dataset
+  publisher: BC Ministry of Social Development and Poverty Reduction
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - labour
+    - society_and_culture
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/2ea4587f-f229-4036-b403-228c0659071d
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-welcomebc-settlement-providers
+  name: Welcome BC Settlement Service Providers - Interactive Web Map Data
+  description: Locations and services of B.C.-funded settlement agencies for immigrants (language, employment, settlement help), for mapping newcomer services.
+  url: https://catalogue.data.gov.bc.ca/dataset/welcome-bc-settlement-service-providers-interactive-web-map-data
+  type: dataset
+  publisher: Government of British Columbia (Immigration Programs)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - persons
+  licence: bc-oglbc
+  formats:
+    - XLS
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 5d544eb3-cb2c-4204-bd8d-452341e52c8b
+  metadata_modified: '2023-05-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-imdb-median-wages-students-tfw
+  name: Longitudinal Immigration Database (IMDB) Median Wages, Salaries, and Commissions (BC Stats)
+  description: BC Stats tables of median wages of international students and temporary foreign workers from the IMDB, with tax filer counts and incidence.
+  url: https://catalogue.data.gov.bc.ca/dataset/longitudinal-immigration-database-imdb-median-wages-salaries-and-commissions
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - labour
+    - persons
+  licence: statcan-ol
+  formats:
+    - XLSX
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 35938fef-b05d-4444-81c3-14e79072931a
+  metadata_modified: '2026-09-22'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-immigrant-profiles-chsa-2016
+  name: Immigrant Population Profiles for Community Health Service Areas - 2016 Census (BC)
+  description: 2016 Census immigrant population by status, age at and period of immigration, place of birth and generation for BC community health service areas.
+  url: https://catalogue.data.gov.bc.ca/dataset/immigrant-population-profiles-for-community-health-service-areas-2016-census
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - persons
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 4d52b397-4ef6-441f-aa32-e157bcef3df0
+  metadata_modified: '2023-11-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-pnp-dip-metadata
+  name: BC Provincial Nominee Program data (Data Innovation Program)
+  description: BC PNP administrative data July 2015 to December 2024, available to approved researchers through B.C.'s Data Innovation Program; catalogue holds metadata only.
+  url: https://catalogue.data.gov.bc.ca/dataset/metadata-for-provincial-nominee-program
+  type: dataset
+  publisher: Government of British Columbia (Data Innovation Program)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - persons
+    - government_and_politics
+  licence: restricted
+  openness_note: 'Catalogue licence "Access Only": microdata accessible only to approved projects in the Data Innovation Program secure environment.'
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: application
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 3f60a077-8ea1-44ca-9a1b-fda3ce3cc886
+  metadata_modified: '2026-07-16'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-pnp-invitations-to-apply
+  name: BC PNP invitations to apply (draw results)
+  description: 'BC Provincial Nominee Program draw results: date, stream or priority group, number of invitations and minimum score or wage thresholds.'
+  url: https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/invitations-to-apply
+  type: dataset
+  publisher: Government of British Columbia (WelcomeBC)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - government_and_politics
+    - persons
+  licence: terms-of-use
+  licence_url: https://www2.gov.bc.ca/gov/content/home/copyright
+  openness_note: WelcomeBC web page; not released under OGL-BC. Older draws on the archives page.
+  formats:
+    - HTML
   frequency: irregular
   auth: none
   verified:

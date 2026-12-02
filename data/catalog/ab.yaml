@@ -2565,3 +2565,300 @@
     status: ok
     code: 200
     via: http
+- id: ab-median-market-rents
+  name: Median market rents by municipality (Alberta)
+  description: Median market rents by municipality and bedroom count in Alberta, used for rent supplement and affordable housing program limits.
+  url: https://open.alberta.ca/opendata/median-market-rents-data
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: median-market-rents-data
+  metadata_modified: '2026-03-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-housing-starts-by-municipality
+  name: Housing starts by municipality (Alberta Regional Dashboard)
+  description: Annual housing starts by Alberta municipality and housing type.
+  url: https://open.alberta.ca/opendata/housing-starts-by-municipality
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ab-ogla
+  formats:
+    - CSV
+    - XLSX
+    - JSON
+    - XML
+    - URI
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: housing-starts-by-municipality
+  metadata_modified: '2025-05-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-vacancy-rates-by-municipality
+  name: Vacancy rates by municipality (Alberta Regional Dashboard)
+  description: Annual residential vacancy rates in non-subsidized rental buildings of three or more units, by Alberta municipality.
+  url: https://open.alberta.ca/opendata/vacancy-rates-by-municipality
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ab-ogla
+  formats:
+    - CSV
+    - XLSX
+    - JSON
+    - XML
+    - URI
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: vacancy-rates-by-municipality
+  metadata_modified: '2026-06-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-housing-starts-monthly
+  name: Housing Starts (Alberta economic indicator)
+  description: Monthly housing starts in Alberta urban centres of 10,000 and over, as an Alberta economic indicator series.
+  url: https://open.alberta.ca/opendata/housing-starts
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ab-ogla
+  formats:
+    - XLSX
+    - CSV
+    - XLS
+    - XML
+    - JSON
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: housing-starts
+  metadata_modified: '2026-06-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-building-permits-monthly
+  name: Building Permits (Alberta economic indicator)
+  description: Monthly seasonally adjusted value of residential and non-residential building permits (construction intentions) in Alberta.
+  url: https://open.alberta.ca/opendata/building-permits
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ab-ogla
+  formats:
+    - XLS
+    - CSV
+    - XML
+    - JSON
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: building-permits
+  metadata_modified: '2026-06-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-occupational-outlook
+  name: Alberta's occupational outlook (10-year occupational supply and demand forecast)
+  description: Alberta 10-year forecast of labour shortages and surpluses by occupation, with highlights reports and XLSX data (2025-2035 edition).
+  url: https://open.alberta.ca/publications/albertas-occupational-outlook
+  type: dataset
+  publisher: Government of Alberta (Jobs, Economy, Trade and Immigration)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - XLSX
+    - PDF
+  frequency: P2Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-wcb-employer-injury-records
+  name: Employer Records (Alberta employer injury and fatality claim records)
+  description: Employer-level Alberta WCB data on occupational fatality, lost-time and disabling injury claims as counts and rates, 2020-2024.
+  url: https://open.alberta.ca/opendata/employer-records
+  type: dataset
+  publisher: Government of Alberta (Jobs, Economy, Trade and Immigration)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - labour
+    - health_and_safety
+  licence: ab-ogla
+  formats:
+    - XLSX
+    - DOCX
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/a2772d8c-48be-4d39-bcf2-dafca456d724
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-workplace-injury-fatality-statistics
+  name: 'Workplace injury, illness and fatality statistics: provincial summary (Alberta)'
+  description: Annual statistical summary of workplace injuries, diseases and fatalities in Alberta, 2019 to 2024 editions.
+  url: https://open.alberta.ca/publications/workplace-injury-illness-and-fatality-statistics-provincial-summary
+  type: dataset
+  publisher: Government of Alberta (Jobs, Economy, Trade and Immigration)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - labour
+    - health_and_safety
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-wage-salary-survey
+  name: 'Alberta wage and salary survey: average wages by industry and economic region'
+  description: Biennial Alberta survey of wages and salaries for full- and part-time employees by occupation, industry and economic region (2013 to 2023 editions).
+  url: https://open.alberta.ca/publications/alberta-wage-and-salary-survey-average-wages-by-industry-and-economic-region
+  type: dataset
+  publisher: Government of Alberta (Jobs, Economy and Trade)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: P2Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-permanent-resident-landings-by-municipality
+  name: Permanent resident landings by municipality (Alberta)
+  description: New permanent residents (principal applicants, spouses and dependants) landing in Alberta by year and municipality.
+  url: https://open.alberta.ca/opendata/permanent-resident-landings-by-municipality
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - persons
+    - society_and_culture
+  licence: ab-ogla
+  formats:
+    - CSV
+    - XLSX
+    - JSON
+    - XML
+    - URI
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 6335544a-b9cc-4aef-b508-0d8a44f9611b
+  metadata_modified: '2023-06-08'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aaip-processing-draws
+  name: 'Alberta Advantage Immigration Program (AAIP): processing information and draws'
+  description: AAIP nomination allocation, applications in processing and a table of each Expression of Interest draw (date, stream, minimum score, invitations).
+  url: https://www.alberta.ca/aaip-processing-information
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - government_and_politics
+    - persons
+  licence: terms-of-use
+  licence_url: https://www.alberta.ca/disclaimer
+  openness_note: alberta.ca web page; not published under the Open Government Licence – Alberta.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

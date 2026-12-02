@@ -28,6 +28,9 @@ LICENCE_HINTS = [
     ("northwest territories", "nwt-tno"), ("prince edward", "pei-oglpei"),
     ("newfoundland", "nl-oglnl"), ("manitoba", "mb-omb"), ("saskatchewan", "sk-suudl"),
     ("government licence - canada", "ca-ogl-lgo"), ("government licence – canada", "ca-ogl-lgo"),
+    # non-commercial variants first: "CC BY-NC 4.0" also contains "cc by"
+    ("by-nc-nd", "cc-by-nc-nd-4.0"), ("by nc nd", "cc-by-nc-nd-4.0"), ("by-nc", "cc-by-nc-4.0"), ("by nc", "cc-by-nc-4.0"),
+    ("pddl", "pddl-1.0"), ("public domain dedication", "pddl-1.0"),
     ("cc-by", "cc-by-4.0"), ("cc by", "cc-by-4.0"), ("creative commons", "cc-by-4.0"),
     ("toronto", "municipal-ogl"), ("vancouver", "municipal-ogl"), ("calgary", "municipal-ogl"),
     ("edmonton", "municipal-ogl"), ("winnipeg", "municipal-ogl"), ("city", "municipal-ogl"),

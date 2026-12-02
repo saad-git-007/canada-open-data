@@ -886,3 +886,49 @@
     status: ok
     code: 200
     via: http
+- id: mb-mpnp-eoi-draws
+  name: Manitoba Provincial Nominee Program (MPNP) Expression of Interest draws
+  description: 'Archive of every MPNP EOI draw: date, stream or pathway, Letters of Advice to Apply issued and lowest-ranked score.'
+  url: https://immigratemanitoba.com/draws/
+  type: dataset
+  publisher: Government of Manitoba (Manitoba Immigration)
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - government_and_politics
+    - persons
+  licence: terms-of-use
+  openness_note: Web page on immigratemanitoba.com; no open licence stated.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mb-immigration-data-reports
+  name: 'Manitoba immigration data: MPNP monthly data, annual reports and immigration facts'
+  description: Manitoba Immigration data page with MPNP monthly data (2018 on), MPNP annual reports and Manitoba Immigration Facts reports since 2000.
+  url: https://immigratemanitoba.com/resources/data/
+  type: dataset
+  publisher: Government of Manitoba (Manitoba Immigration)
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - persons
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: Reports published as PDFs on immigratemanitoba.com; no open licence stated.
+  formats:
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

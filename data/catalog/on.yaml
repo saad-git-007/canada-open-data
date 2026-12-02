@@ -4603,3 +4603,355 @@
     status: ok
     code: 200
     via: http
+- id: on-ltb-order-catalogue
+  name: Landlord and Tenant Board (LTB) order catalogue
+  name_fr: Catalogue des ordonnances de la Commission de la location immobilière
+  description: Catalogue of final orders issued by Ontario's Landlord and Tenant Board from 2026 (history back to 2021 to follow), excluding confidential orders.
+  url: https://data.ontario.ca/dataset/ltb-order-catalogue
+  type: dataset
+  publisher: Ontario Ministry of the Attorney General (Tribunals Ontario)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - law
+    - society_and_culture
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: ltb-order-catalogue
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-dc-affordable-residential-units-bulletin
+  name: Affordable Residential Units for the Purposes of the Development Charges Act, 1997 Bulletin
+  name_fr: Bulletin relatif aux unités d’habitation abordables pour l’application de la Loi de 1997 sur les redevances d’aménagement
+  description: Ontario market-based (average prices, market rents) and income-based affordability thresholds by municipality used for development charge exemptions.
+  url: https://data.ontario.ca/dataset/affordable-residential-units-for-the-purposes-of-the-development-charges-act-1997-bulletin
+  type: dataset
+  publisher: Ontario Ministry of Municipal Affairs and Housing
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: on-oglo
+  formats:
+    - CSV
+    - DOCX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: affordable-residential-units-for-the-purposes-of-the-development-charges-act-1997-bulletin
+  metadata_modified: '2026-06-16'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-federal-funding-housing-homelessness
+  name: Federal funding for housing and homelessness (Ontario)
+  name_fr: Financement fédéral pour le logement et la lutte contre l’itinérance
+  description: Federal funding flowed to Ontario and its communities for affordable and social housing and homelessness programs, itemized by program.
+  url: https://data.ontario.ca/dataset/federal-funding-for-housing-and-homelessness
+  type: dataset
+  publisher: Ontario Ministry of Municipal Affairs and Housing
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/0e87b89b-2c1c-42d6-a950-348a01d1f766
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: federal-funding-for-housing-and-homelessness
+  metadata_modified: '2021-04-14'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ohs-events-report
+  name: Ontario Occupational Health and Safety events report
+  name_fr: Rapport sur des incidents relevant de la santé et de la sécurité au travail
+  description: 'Annual counts of OHS events reported to Ontario''s labour ministry: work refusals, complaints, incidents, illnesses, occurrences and work stoppages.'
+  url: https://data.ontario.ca/dataset/occupational-health-and-safety-events-report
+  type: dataset
+  publisher: Government of Ontario (Labour, Immigration, Training and Skills Development)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/1e702c06-9711-451e-acc2-e79c18d205d7
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ohs-orders-report
+  name: Ontario Occupational Health and Safety orders report
+  name_fr: Rapport sur les ordres rendus en matière de santé et sécurité au travail
+  description: Annual data on written compliance orders issued by Ontario OHS inspectors when health and safety law is not being followed.
+  url: https://data.ontario.ca/dataset/occupational-health-and-safety-orders-report
+  type: dataset
+  publisher: Government of Ontario (Labour, Immigration, Training and Skills Development)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/861f4388-feb8-4a9f-8b99-5701a0867e72
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-employment-standards-appeals
+  name: Ontario Employment Standards appeals of orders report
+  name_fr: Rapport sur les appels aux décisions au sujet des normes sur l'emploi
+  description: Quarterly aggregate counts since 2012 of appeals of Employment Standards Act orders issued by Ontario employment standards officers.
+  url: https://data.ontario.ca/dataset/employment-standards-appeals-of-orders-report
+  type: dataset
+  publisher: Government of Ontario (Labour, Immigration, Training and Skills Development)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - law
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/cc8cc470-2529-475b-9352-c8df34533c2f
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-safe-employers-recognized
+  name: Recognized employers under the Supporting Ontario's Safe Employers program
+  name_fr: Employeurs reconnus dans le cadre du Programme de reconnaissance des employeurs pour la sécurité au travail en Ontario
+  description: List of employers recognized under Ontario's voluntary Supporting Ontario's Safe Employers workplace health and safety program, in English and French.
+  url: https://data.ontario.ca/dataset/recognized-employers-under-the-supporting-ontario-s-safe-employers-program
+  type: dataset
+  publisher: Government of Ontario (Labour, Immigration, Training and Skills Development)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/404fbfa7-6954-489b-bf92-9a5efa36dbf4
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-oinp-contraventions
+  name: Contraventions of the Ontario Immigration Act, 2015 and/or its regulations
+  name_fr: Contraventions à la Loi de 2015 sur l’immigration en Ontario et/ou à ses règlements
+  description: Orders and penalties issued for contraventions of the Ontario Immigration Act in the OINP by individuals, employers and representatives.
+  url: https://data.ontario.ca/dataset/contraventions-of-the-ontario-immigration-act-2015-and-or-its-regulations
+  type: dataset
+  publisher: Ontario Ministry of Labour, Immigration, Training and Skills Development
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - law
+    - government_and_politics
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 7b05eb79-302a-4122-b039-fe593feba0f3
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-labour-force-by-immigration
+  name: Labour force estimates by immigration (Ontario)
+  name_fr: Estimations de la main-d’œuvre issue de l’immigration
+  description: Ontario LFS-based labour force estimates by immigrant status, time since landing, education and age.
+  url: https://data.ontario.ca/dataset/labour-force-estimates-by-immigration
+  type: dataset
+  publisher: Ontario Ministry of Labour, Immigration, Training and Skills Development
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - persons
+  licence: on-oglo
+  formats:
+    - DOCX
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: cfb5fdfe-e491-4b23-80fa-401c0deb33c4
+  metadata_modified: '2021-04-14'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-municipal-immigration-grants
+  name: Municipal Immigration Grants (Ontario)
+  name_fr: Subventions accordées en vertu du Programme de renseignements municipaux en ligne sur l’immigration
+  description: 'Ontario Municipal Immigration Information Online grants to municipalities for local immigration websites: recipients, amounts and locations.'
+  url: https://data.ontario.ca/dataset/municipal-immigration-grants
+  type: dataset
+  publisher: Government of Ontario
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - government_and_politics
+    - society_and_culture
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 90339053-493a-456a-89e2-c8555e587a91
+  metadata_modified: '2021-07-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-adult-esl-fsl-grants
+  name: Adult non-credit second language program grants (Ontario)
+  name_fr: Subventions en vertu du Programme de formation linguistique pour adultes (ALS/FLS) ne donnant pas droit à des crédits
+  description: 'Ontario grants to school boards for adult ESL and FSL training for newcomers: organizations, locations and grant amounts.'
+  url: https://data.ontario.ca/dataset/adult-non-credit-second-language-program-grants
+  type: dataset
+  publisher: Government of Ontario
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - language_and_linguistics
+    - education_and_training
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 7e956fd0-5428-4cb2-b8a0-829eef068452
+  metadata_modified: '2021-04-14'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-assisted-immigration-records-1865-1883
+  name: Immigration Records (1865-1883), Toronto Emigrant Office
+  name_fr: Registres d’immigration (1865-1883)
+  description: Index to assisted-immigration registers of the Toronto Emigrant Office, 1865-1883, for genealogy and migration history.
+  url: https://data.ontario.ca/dataset/immigration-records-1865-1883
+  type: dataset
+  publisher: Government of Ontario (Government and Consumer Services)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - history_and_archaeology
+    - persons
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 0085f7eb-c87c-4d5f-962b-b8866be3b0f7
+  metadata_modified: '2022-12-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-oinp-updates
+  name: Ontario Immigrant Nominee Program (OINP) updates and draws
+  description: Ontario's yearly OINP updates page listing each expression-of-interest draw (date, stream, invitations, score range) and program notices.
+  url: https://www.ontario.ca/page/2026-ontario-immigrant-nominee-program-updates
+  type: dataset
+  publisher: Ontario Ministry of Labour, Immigration, Training and Skills Development
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - government_and_politics
+    - persons
+  licence: terms-of-use
+  licence_url: https://www.ontario.ca/page/copyright-information
+  openness_note: Web page under ontario.ca copyright terms; not released under OGL-ON. A new page is published each year.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

@@ -702,3 +702,151 @@
     code: 200
     via: http
     final_url: https://gnb.socrata.com/GeoNB/Property-Assessment-Data-Donn-es-sur-l-valuation-f/yqr9-tpe4
+- id: nb-affordable-housing-starts-by-program
+  name: New Brunswick Affordable Housing Starts by Month and Program
+  description: Monthly affordable housing starts in New Brunswick by provincial/federal program type.
+  url: https://gnb.socrata.com/datasets/qcuc-e7zk
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/14fd8c3c-8074-ea6b-6694-d8061be9c8f7
+  source:
+    platform: socrata
+    endpoint: https://gnb.socrata.com
+    id: qcuc-e7zk
+  metadata_modified: '2026-07-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/dataset/New-Brunswick-Affordable-Housing-Starts-by-Month-a/qcuc-e7zk
+- id: nb-affordable-housing-starts-quarterly
+  name: Number of Affordable Housing Starts by Quarter (New Brunswick)
+  description: Quarterly affordable housing starts in New Brunswick since 2025 with cumulative actuals against annual targets.
+  url: https://gnb.socrata.com/datasets/w7qy-mgqk
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P3M
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/aeb25ff2-4967-308d-1520-772604cf5f17
+  source:
+    platform: socrata
+    endpoint: https://gnb.socrata.com
+    id: w7qy-mgqk
+  metadata_modified: '2026-07-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/dataset/Number-of-Affordable-Housing-Starts-by-Quarter-Nom/w7qy-mgqk
+- id: nb-housing-starts-by-dwelling-type
+  name: New Brunswick Housing Starts by Dwelling Type
+  description: Breakdown of housing starts in New Brunswick by dwelling type (single, semi, row, apartment).
+  url: https://gnb.socrata.com/datasets/n2w8-af4c
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://gnb.socrata.com
+    id: n2w8-af4c
+  metadata_modified: '2026-07-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/dataset/New-Brunswick-Housing-Starts-by-Dwelling-Type-Mise/n2w8-af4c
+- id: nb-housing-starts-targets
+  name: 2026 NB Housing Starts (targets and actuals)
+  description: Target and actual numbers of housing starts in New Brunswick for 2026.
+  url: https://gnb.socrata.com/datasets/ejdi-knje
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://gnb.socrata.com
+    id: ejdi-knje
+  metadata_modified: '2026-07-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/dataset/2026-NB-Housing-Starts-D-buts-de-construction-de-l/ejdi-knje
+- id: nb-worksafenb-statistics
+  name: WorkSafeNB statistics (claims, assessments and appeals)
+  description: WorkSafeNB charts on workers' compensation claims, assessments, appeals and fatalities in New Brunswick; most updated quarterly.
+  url: https://www.worksafenb.ca/general-resources/statistics/
+  type: dataset
+  publisher: WorkSafeNB
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - labour
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://www.worksafenb.ca/
+  openness_note: Interactive charts on the WorkSafeNB site; no open licence or bulk download stated.
+  formats:
+    - HTML
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
