@@ -22,7 +22,7 @@
     platform: arcgis-hub
     endpoint: https://geohub.saskatchewan.ca
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -43,7 +43,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -67,7 +67,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -89,7 +89,123 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: sk-bureau-statistics
+  name: Saskatchewan Bureau of Statistics
+  description: Saskatchewan population, economic, labour, trade and price statistics with tables and reports from the provincial statistics bureau.
+  url: https://www.saskatchewan.ca/government/government-data/bureau-of-statistics
+  type: portal
+  publisher: Saskatchewan Bureau of Statistics
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: terms-of-use
+  formats:
+    - XLSX
+    - CSV
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: sk-municipal-information-dataportal
+  name: Saskatchewan Municipal Information Dataportal
+  description: Financial and statistical data for Saskatchewan municipalities (revenues, expenses, assessments, taxation) reported to the province.
+  url: https://www.saskatchewan.ca/government/municipal-administration/tools-guides-and-resources/municipal-information-dataportal
+  type: dataset
+  publisher: Saskatchewan Ministry of Government Relations
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: terms-of-use
+  formats:
+    - HTML
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: sk-wsa-stream-flows-lake-levels
+  name: Water Security Agency stream flows and lake levels
+  description: Near-real-time provisional stream flow and lake level readings by watershed in Saskatchewan, plus forecasts and runoff outlooks.
+  url: https://wsask.ca/recreation-environment/lakes-and-rivers-overview/stream-flows-and-lake-levels/
+  type: dataset
+  publisher: Water Security Agency
+  jurisdiction:
+    level: public-institution
+    region: SK
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  formats:
+    - HTML
+    - PDF
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: sk-spsa-wildfire-maps
+  name: Saskatchewan Public Safety Agency active incidents and fire maps
+  description: Active wildfire situation maps, fire bans and incident information for Saskatchewan from the SPSA.
+  url: https://www.saskpublicsafety.ca/active-incidents/maps
+  type: dataset
+  publisher: Saskatchewan Public Safety Agency
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: terms-of-use
+  formats:
+    - HTML
+    - API (ArcGIS REST)
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: sk-elections-results
+  name: Elections Saskatchewan results and data
+  description: Saskatchewan provincial election results, candidate and party finance returns, and constituency maps.
+  url: https://www.elections.sk.ca/reports-data/election-results/
+  type: dataset
+  publisher: Elections Saskatchewan
+  jurisdiction:
+    level: public-institution
+    region: SK
+  subjects:
+    - government_and_politics
+  licence: terms-of-use
+  formats:
+    - PDF
+    - XLSX
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http

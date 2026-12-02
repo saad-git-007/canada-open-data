@@ -21,7 +21,7 @@
     platform: ckan
     endpoint: https://opendata.gov.nt.ca/api/3/action
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -43,11 +43,10 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
-    code: 200
-    via: http
-    final_url: https://www.statsnwt.ca/en
+    code: 504
+    via: manual
 - id: nt-geomatics
   name: NWT Centre for Geomatics
   description: 'Territorial spatial data and imagery: base maps, permafrost, fire history and land administration.'
@@ -67,7 +66,176 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
-    status: ok
+    date: '2026-12-01'
+    status: broken
     code: 504
-    via: browser
+    via: http
+- id: nt-discovery-portal
+  name: NWT Discovery Portal
+  description: GNWT catalogue of environmental monitoring data, reports and traditional knowledge for the NWT, incl. all NWT CIMP project results.
+  url: https://nwtdiscoveryportal.ecc.gov.nt.ca/
+  type: portal
+  publisher: GNWT Environment and Climate Change (NWT CIMP / Centre for Geomatics)
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: mixed
+  formats:
+    - CSV
+    - XLSX
+    - SHP
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://nwtdiscoveryportal.ecc.gov.nt.ca/geoportal/catalog/main/home.page
+- id: nt-geological-survey
+  name: Northwest Territories Geological Survey
+  description: NWT geoscience publications, NORMIN mineral showings, assessment reports and geological map data.
+  url: https://www.nwtgeoscience.ca/
+  type: portal
+  publisher: NWT Geological Survey (GNWT Industry, Tourism and Investment)
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+  licence: terms-of-use
+  formats:
+    - PDF
+    - SHP
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nt-mvlwb-registry
+  name: Mackenzie Valley Land and Water Board public registry
+  description: Public registry of land use permits and water licences in the Mackenzie Valley with applications, conditions and inspection reports.
+  url: https://mvlwb.com/registry
+  type: dataset
+  publisher: Mackenzie Valley Land and Water Board
+  jurisdiction:
+    level: public-institution
+    region: NT
+  subjects:
+    - nature_and_environment
+    - law
+  licence: terms-of-use
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nt-mveirb-registry
+  name: Mackenzie Valley Review Board public registry
+  description: Registry of environmental assessments and impact reviews in the Mackenzie Valley - project files, evidence, decisions.
+  url: https://reviewboard.ca/registry
+  type: dataset
+  publisher: Mackenzie Valley Environmental Impact Review Board
+  jurisdiction:
+    level: public-institution
+    region: NT
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: terms-of-use
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nt-inuvialuit-settlement-region-platform
+  name: Inuvialuit Settlement Region Platform (ISRP)
+  description: Web GIS with 500+ spatial layers for the Inuvialuit Settlement Region (wildlife, harvest, marine, land use), formerly Beaufort Sea Online Platform.
+  url: https://www.isrp.ca/
+  type: portal
+  publisher: Inuvialuit Regional Corporation
+  jurisdiction:
+    level: indigenous
+    region: NT
+    place: Inuvialuit Settlement Region
+  subjects:
+    - nature_and_environment
+    - society_and_culture
+  licence: restricted
+  openness_note: Login required; access granted by IRC on request; Inuvialuit data governed by IRC.
+  formats:
+    - Web map
+    - SHP
+  frequency: irregular
+  auth: application
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nt-gwichin-land-use-planning
+  name: Gwich'in Land Use Planning Board plan and maps
+  description: Gwich'in Settlement Area land use plan with zoning maps and supporting heritage, wildlife and land data.
+  url: https://www.gwichinplanning.nt.ca/
+  type: portal
+  publisher: Gwich'in Land Use Planning Board
+  jurisdiction:
+    level: public-institution
+    region: NT
+    place: Gwich'in Settlement Area
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: Not confirmed that GIS files are downloadable; may be maps/PDF only.
+  formats:
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nt-sahtu-land-use-planning
+  name: Sahtu Land Use Planning Board plan and maps
+  description: Sahtu Land Use Plan, zoning maps and conformity requirements for the Sahtu Settlement Area.
+  url: https://www.slupb.com/
+  type: portal
+  publisher: Sahtu Land Use Planning Board
+  jurisdiction:
+    level: public-institution
+    region: NT
+    place: Sahtu Settlement Area
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: Not confirmed that GIS files are downloadable.
+  formats:
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

@@ -23,7 +23,7 @@
     platform: ckan
     endpoint: https://donnees.montreal.ca/api/3/action
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -53,7 +53,7 @@
     id: actes-criminels
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -82,7 +82,7 @@
     id: requete-311
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -113,7 +113,7 @@
     id: permis-construction
   metadata_modified: '2026-11-26'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -142,7 +142,7 @@
     id: arbres
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -174,7 +174,7 @@
     id: collisions-routieres
   metadata_modified: '2026-08-27'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -202,14 +202,14 @@
     id: cyclistes
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
 - id: stm-developers
   name: STM developer area (GTFS and real time)
   description: Montréal bus and metro schedules (GTFS) and real-time vehicle positions and trip updates.
-  url: https://www.stm.info/en/about/developers
+  url: https://www.stm.info/a-propos/documents-donnees/donnees-ouvertes
   type: api
   publisher: Société de transport de Montréal
   jurisdiction:
@@ -226,11 +226,10 @@
   frequency: realtime
   auth: free-key
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
-    final_url: https://www.stm.info/en/english-unavailable
 - id: quebec-city-open-data
   name: Ville de Québec open data
   description: Québec City's datasets, published through the shared Données Québec catalogue.
@@ -251,7 +250,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -275,7 +274,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -299,8 +298,640 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
     final_url: https://www.gatineau.ca/portail/default.aspx?p=publications_cartes_statistiques_donnees_ouvertes/donnees_ouvertes
+- id: longueuil-open-data
+  name: Ville de Longueuil open data
+  name_fr: Données ouvertes – Ville de Longueuil
+  description: 'Ville de Longueuil datasets (about 31) published through the shared Données Québec catalogue: geomatics, roads, services and council data.'
+  url: https://www.donneesquebec.ca/organisation/ville-de-longueuil/
+  type: portal
+  publisher: Ville de Longueuil
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Longueuil
+  subjects:
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  harvest:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    fq: organization:ville-de-longueuil
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: levis-open-data
+  name: Ville de Lévis open data
+  name_fr: Données ouvertes – Ville de Lévis
+  description: 'Ville de Lévis datasets (about 15) published through the shared Données Québec catalogue: geomatics, roads, services and council data.'
+  url: https://www.donneesquebec.ca/organisation/ville-de-levis/
+  type: portal
+  publisher: Ville de Lévis
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Lévis
+  subjects:
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  harvest:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    fq: organization:ville-de-levis
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: trois-rivieres-open-data
+  name: Ville de Trois-Rivières open data
+  name_fr: Données ouvertes – Ville de Trois-Rivières
+  description: 'Ville de Trois-Rivières datasets (about 42) published through the shared Données Québec catalogue: geomatics, roads, services and council data.'
+  url: https://www.donneesquebec.ca/organisation/ville-de-trois-rivieres/
+  type: portal
+  publisher: Ville de Trois-Rivières
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Trois-Rivières
+  subjects:
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  harvest:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    fq: organization:ville-de-trois-rivieres
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: saguenay-open-data
+  name: Ville de Saguenay open data
+  name_fr: Données ouvertes – Ville de Saguenay
+  description: 'Ville de Saguenay datasets (about 27) published through the shared Données Québec catalogue: geomatics, roads, services and council data.'
+  url: https://www.donneesquebec.ca/organisation/ville-de-saguenay/
+  type: portal
+  publisher: Ville de Saguenay
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Saguenay
+  subjects:
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  harvest:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    fq: organization:ville-de-saguenay
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: repentigny-open-data
+  name: Ville de Repentigny open data
+  name_fr: Données ouvertes – Ville de Repentigny
+  description: 'Ville de Repentigny datasets (about 39) published through the shared Données Québec catalogue: geomatics, roads, services and council data.'
+  url: https://www.donneesquebec.ca/organisation/ville-de-repentigny/
+  type: portal
+  publisher: Ville de Repentigny
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Repentigny
+  subjects:
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  harvest:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    fq: organization:ville-de-repentigny
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: sherbrooke-open-data
+  name: Ville de Sherbrooke open data
+  name_fr: Données ouvertes – Ville de Sherbrooke
+  description: Ville de Sherbrooke datasets published through Données Québec; a separate org 'ville-de-sherbrooke-donnees-geomatiques' adds about 30 GIS layers.
+  url: https://www.donneesquebec.ca/organisation/ville-de-sherbrooke/
+  type: portal
+  publisher: Ville de Sherbrooke
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Sherbrooke
+  subjects:
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  harvest:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    fq: organization:ville-de-sherbrooke
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: saint-hyacinthe-open-data
+  name: Ville de Saint-Hyacinthe open data
+  name_fr: Données ouvertes – Ville de Saint-Hyacinthe
+  description: 'Ville de Saint-Hyacinthe datasets (about 27) published through the shared Données Québec catalogue: geomatics, roads, services and council data.'
+  url: https://www.donneesquebec.ca/organisation/ville-de-saint-hyacinthe/
+  type: portal
+  publisher: Ville de Saint-Hyacinthe
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Saint-Hyacinthe
+  subjects:
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  harvest:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    fq: organization:ville-de-saint-hyacinthe
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: rimouski-open-data
+  name: Ville de Rimouski open data
+  name_fr: Données ouvertes – Ville de Rimouski
+  description: 'Ville de Rimouski datasets (about 26) published through the shared Données Québec catalogue: geomatics, roads, services and council data.'
+  url: https://www.donneesquebec.ca/organisation/ville-de-rimouski/
+  type: portal
+  publisher: Ville de Rimouski
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Rimouski
+  subjects:
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  harvest:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    fq: organization:ville-de-rimouski
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: shawinigan-open-data
+  name: Ville de Shawinigan open data
+  name_fr: Données ouvertes – Ville de Shawinigan
+  description: 'Ville de Shawinigan datasets (about 23) published through the shared Données Québec catalogue: geomatics, roads, services and council data.'
+  url: https://www.donneesquebec.ca/organisation/ville-de-shawinigan/
+  type: portal
+  publisher: Ville de Shawinigan
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Shawinigan
+  subjects:
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  harvest:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    fq: organization:ville-de-shawinigan
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: rouyn-noranda-open-data
+  name: Ville de Rouyn-Noranda open data
+  name_fr: Données ouvertes – Ville de Rouyn-Noranda
+  description: 'Ville de Rouyn-Noranda datasets (about 20) published through the shared Données Québec catalogue: geomatics, roads, services and council data.'
+  url: https://www.donneesquebec.ca/organisation/ville-de-rouyn-noranda/
+  type: portal
+  publisher: Ville de Rouyn-Noranda
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Rouyn-Noranda
+  subjects:
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: continual
+  auth: none
+  harvest:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    fq: organization:ville-de-rouyn-noranda
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: cmquebec-open-data
+  name: Communauté métropolitaine de Québec open data
+  name_fr: Données ouvertes – CMQuébec
+  description: AI-derived land cover, imperviousness, canopy, building footprints and 2021 orthophoto for the Québec City metropolitan area.
+  url: https://www.donneesquebec.ca/organisation/cm-quebec/
+  type: portal
+  publisher: Communauté métropolitaine de Québec
+  jurisdiction:
+    level: regional
+    region: QC
+    place: Communauté métropolitaine de Québec
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: CC BY-NC-SA 4.0 (non-commercial, share-alike).
+  formats:
+    - TIF
+    - SHP
+    - GPKG
+  frequency: irregular
+  auth: none
+  harvest:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    fq: organization:cm-quebec
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: cmm-observatoire
+  name: Observatoire Grand Montréal
+  name_fr: Observatoire Grand Montréal
+  description: 'CMM metropolitan observatory: land use, development, transport and demographic indicators plus georeferenced data for the Montréal metropolitan region.'
+  url: https://observatoire.cmm.qc.ca/
+  type: portal
+  publisher: Communauté métropolitaine de Montréal
+  jurisdiction:
+    level: regional
+    region: QC
+    place: Communauté métropolitaine de Montréal
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: CMM licence agreement; attribution '© Communauté métropolitaine de Montréal' required.
+  formats:
+    - XLSX
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: blocked
+    code: 403
+    via: http
+- id: exo-gtfs
+  name: exo GTFS feeds
+  name_fr: Données ouvertes exo (GTFS)
+  description: Scheduled GTFS for exo commuter trains and its regional bus sectors around Montréal, published per sector.
+  url: https://exo.quebec/fr/a-propos/donnees-ouvertes
+  docs_url: https://www.donneesquebec.ca/recherche/dataset/exo-trains-gtfs
+  type: dataset
+  publisher: exo
+  jurisdiction:
+    level: regional
+    region: QC
+    place: Greater Montréal
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - GTFS
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: rtc-gtfs
+  name: RTC GTFS
+  name_fr: Données ouvertes du RTC
+  description: GTFS schedules and stops for the Réseau de transport de la Capitale (Québec City buses), plus route shapefiles.
+  url: https://www.rtcquebec.ca/donnees-ouvertes
+  type: dataset
+  publisher: Réseau de transport de la Capitale
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Québec City
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - GTFS
+    - SHP
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: stl-gtfs
+  name: STL GTFS
+  name_fr: Données ouvertes STL
+  description: Scheduled GTFS and real-time feeds for Société de transport de Laval buses.
+  url: https://stlaval.ca/affaires/donnees-ouvertes
+  type: dataset
+  publisher: Société de transport de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: rtl-gtfs
+  name: RTL GTFS
+  name_fr: Données ouvertes RTL
+  description: GTFS schedules for Réseau de transport de Longueuil buses, with archived past feeds.
+  url: https://www.rtl-longueuil.qc.ca/donnees-ouvertes
+  type: dataset
+  publisher: Réseau de transport de Longueuil
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Longueuil
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: RTL open data terms on site; licence not confirmed.
+  formats:
+    - GTFS
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: sts-gtfs
+  name: STS GTFS
+  name_fr: Transport en commun – STS
+  description: GTFS schedules for Société de transport de Sherbrooke buses.
+  url: https://www.donneesquebec.ca/recherche/dataset/transport-sts
+  type: dataset
+  publisher: Société de transport de Sherbrooke
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Sherbrooke
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - GTFS
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bixi-open-data
+  name: BIXI open data
+  name_fr: Données ouvertes BIXI
+  description: Trip history for every BIXI Montréal bike-share ride since 2014 plus live station status (GBFS); useful for mobility and demand studies.
+  url: https://bixi.com/en/open-data/
+  type: bulk
+  publisher: BIXI Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GBFS
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-nunivaat
+  name: Nunivaat – Nunavik Statistics Program
+  description: Statistical tables, indicators and maps on Nunavik communities (population, health, housing, economy, justice) with metadata.
+  url: https://www.nunivaat.org/
+  type: portal
+  publisher: Kativik Regional Government with Université Laval
+  jurisdiction:
+    level: regional
+    region: QC
+    place: Nunavik
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: terms-of-use
+  openness_note: Regional public government rather than an Indigenous rights-holder body; some content needs a free account.
+  formats:
+    - HTML
+    - XLSX
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sto-gtfs
+  name: STO (Gatineau) GTFS and GTFS-Realtime
+  description: Société de transport de l'Outaouais planned and real-time GTFS for Gatineau bus service.
+  url: https://www.sto.ca/affaires/espace-developpeurs-donnees-ouvertes/
+  type: api
+  publisher: Société de transport de l'Outaouais
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Gatineau
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Scheduled GTFS downloads need no registration; GTFS-Realtime needs a free API key from STO.
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: realtime
+  auth: free-key
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-stlevis-gtfs
+  name: STLévis GTFS
+  description: Société de transport de Lévis static GTFS schedule.
+  url: https://www.stlevis.ca/sites/default/files/public/assets/gtfs/transit/gtfs_stlevis.zip
+  type: bulk
+  publisher: Société de transport de Lévis
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Lévis
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-avelo-gbfs
+  name: àVélo (Québec City) GBFS
+  description: Live station and e-bike availability for RTC's àVélo bike share in Québec City (GBFS v3).
+  url: https://quebec.publicbikesystem.net/customer/gbfs/v3.0/gbfs.json
+  docs_url: https://www.rtcquebec.ca/avelo
+  type: api
+  publisher: Réseau de transport de la Capitale
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Québec
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  formats:
+    - GBFS
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-rsqa-iqa
+  name: Montréal RSQA real-time air quality index
+  description: Hourly air quality index by station and sector from Montréal's air monitoring network (RSQA), updated about 50 minutes past each hour.
+  url: https://donnees.montreal.ca/dataset/rsqa-indice-qualite-air
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-planif-neige
+  name: Montréal Planif-Neige snow loading API
+  description: Street-segment snow loading (déneigement) status and schedules for Montréal boroughs via API, for parking and winter mobility apps.
+  url: https://donnees.montreal.ca/dataset/deneigement
+  type: api
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  formats:
+    - XML
+    - SOAP
+  frequency: realtime
+  auth: free-key
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

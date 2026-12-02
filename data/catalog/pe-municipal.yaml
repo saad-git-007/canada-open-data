@@ -19,7 +19,30 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: pe-t3-transit-gtfs
+  name: T3 Transit GTFS
+  description: Static GTFS schedule for T3 Transit (Charlottetown, Stratford, Cornwall and county routes) operated by Coach Atlantic; for trip planning.
+  url: https://data.trilliumtransit.com/gtfs/coachatlantic-pe-ca/coachatlantic-pe-ca.zip
+  type: dataset
+  publisher: T3 Transit (Coach Atlantic, under contract to City of Charlottetown)
+  jurisdiction:
+    level: regional
+    region: PE
+    place: Charlottetown region
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Feed hosted by Trillium; no licence published with it.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http

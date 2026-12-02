@@ -24,7 +24,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -54,7 +54,7 @@
     id: building-permits-active-permits
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -82,7 +82,7 @@
     id: ttc-routes-and-schedules
   metadata_modified: '2026-11-05'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -111,7 +111,7 @@
     id: 311-service-requests-customer-initiated
   metadata_modified: '2026-11-09'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -142,7 +142,7 @@
     id: neighbourhood-profiles
   metadata_modified: '2026-11-24'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -171,7 +171,7 @@
     id: bike-share-toronto-ridership-data
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -202,7 +202,7 @@
     id: dinesafe
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -232,7 +232,7 @@
     id: daily-shelter-overnight-service-occupancy-capacity
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -264,7 +264,7 @@
     id: address-points-municipal-toronto-one-address-repository
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -292,7 +292,7 @@
     platform: arcgis-hub
     endpoint: https://data.tps.ca
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -320,7 +320,7 @@
     platform: arcgis-hub
     endpoint: https://open.ottawa.ca
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -344,7 +344,7 @@
   frequency: realtime
   auth: free-key
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -369,7 +369,7 @@
   frequency: realtime
   auth: free-key
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -397,7 +397,7 @@
     platform: arcgis-hub
     endpoint: https://data.mississauga.ca
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -421,7 +421,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -445,7 +445,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -472,7 +472,7 @@
     platform: arcgis-hub
     endpoint: https://opendata.london.ca
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -497,7 +497,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -521,7 +521,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -545,7 +545,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -569,7 +569,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -593,7 +593,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -617,7 +617,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -641,7 +641,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -665,7 +665,748 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-trca-open-data
+  name: TRCA open data
+  description: 'Toronto and Region Conservation Authority CKAN portal: watershed monitoring (water temperature, benthic invertebrates, precipitation, stream flow) and natural heritage data.'
+  url: https://data.trca.ca/
+  type: portal
+  publisher: Toronto and Region Conservation Authority
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Toronto region watersheds
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: TRCA data licence (trca-dl) on each dataset.
+  formats:
+    - CSV
+    - XLSX
+    - SHP
+  frequency: continual
+  auth: none
+  harvest:
+    platform: ckan
+    endpoint: https://data.trca.ca/api/3/action
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-grand-river-grin
+  name: Grand River Information Network (GRIN)
+  description: 'Grand River Conservation Authority downloads and web services: real-time river flows, reservoir levels, precipitation, water quality and watershed GIS layers.'
+  url: https://data.grandriver.ca/
+  type: portal
+  publisher: Grand River Conservation Authority
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Grand River watershed
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: GRCA licensing page; open terms vary by dataset.
+  formats:
+    - CSV
+    - SHP
+    - REST
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-niagara-open-data
+  name: Niagara Open Data
+  description: Shared CKAN catalogue for Niagara Region and its local municipalities (St. Catharines, Niagara Falls, Welland, etc.) with about 550 datasets.
+  url: https://niagaraopendata.ca/
+  type: portal
+  publisher: Niagara Region
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Niagara Region
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://niagaraopendata.ca/pages/open-government-license-2-0-niagara-region
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - XLSX
+  frequency: continual
+  auth: none
+  harvest:
+    platform: ckan
+    endpoint: https://niagaraopendata.ca/api/3/action
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: markham-open-data
+  name: City of Markham Open Data
+  description: City of Markham ArcGIS Hub with about 321 items covering planning, property, transportation and municipal services.
+  url: https://data-markham.opendata.arcgis.com/
+  type: portal
+  publisher: City of Markham
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Markham
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+  frequency: continual
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://data-markham.opendata.arcgis.com
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: barrie-open-data
+  name: City of Barrie Open Data
+  description: City of Barrie ArcGIS Hub with about 116 items covering planning, property, transportation and municipal services.
+  url: https://opendata.barrie.ca/
+  type: portal
+  publisher: City of Barrie
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Barrie
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+  frequency: continual
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://opendata.barrie.ca
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: kingston-open-data
+  name: Open Data Kingston
+  description: City of Kingston ArcGIS Hub with about 201 items covering planning, property, transportation and municipal services.
+  url: https://opendatakingston.cityofkingston.ca/
+  type: portal
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+  frequency: continual
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://opendatakingston.cityofkingston.ca
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: windsor-open-data
+  name: City of Windsor Open Data Portal
+  description: City of Windsor ArcGIS Hub with about 355 items covering planning, property, transportation and municipal services.
+  url: https://open-data-portal-citywindsor.hub.arcgis.com/
+  type: portal
+  publisher: City of Windsor
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Windsor
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://opendata.citywindsor.ca/Documents/OpenDataTermsofUse.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+  frequency: continual
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://open-data-portal-citywindsor.hub.arcgis.com
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: sudbury-open-data
+  name: Greater Sudbury Open Data
+  description: City of Greater Sudbury ArcGIS Hub with about 51 items covering planning, property, transportation and municipal services.
+  url: https://opendata.greatersudbury.ca/
+  type: portal
+  publisher: City of Greater Sudbury
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Greater Sudbury
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: http://www.greatersudbury.ca/inside-city-hall/open-data/policy/
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+  frequency: continual
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://opendata.greatersudbury.ca
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: waterloo-city-open-data
+  name: City of Waterloo Open Data
+  description: City of Waterloo ArcGIS Hub with datasets covering planning, property, transportation and municipal services.
+  url: https://data.waterloo.ca/
+  type: portal
+  publisher: City of Waterloo
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Waterloo
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+  frequency: continual
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://data.waterloo.ca
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: cambridge-geohub
+  name: Cambridge GeoHub
+  description: City of Cambridge ArcGIS Hub with datasets covering planning, property, transportation and municipal services.
+  url: https://geohub.cambridge.ca/
+  type: portal
+  publisher: City of Cambridge
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Cambridge
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+  frequency: continual
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://geohub.cambridge.ca
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: oshawa-open-data
+  name: City of Oshawa Open Data
+  description: City of Oshawa ArcGIS Hub with about 314 items covering planning, property, transportation and municipal services.
+  url: https://city-oshawa.opendata.arcgis.com/
+  type: portal
+  publisher: City of Oshawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Oshawa
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://map.oshawa.ca/OpenData/Open%20Government%20Licence%20version%202.0%20-%20Oshawa.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+  frequency: continual
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://city-oshawa.opendata.arcgis.com
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: st-catharines-open-data
+  name: St. Catharines Open Data
+  description: City of St. Catharines ArcGIS Hub with about 15 items covering planning, property, transportation and municipal services.
+  url: https://st-catharines-open-data-2-stcatharines.hub.arcgis.com/
+  type: portal
+  publisher: City of St. Catharines
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: St. Catharines
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+  frequency: continual
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://st-catharines-open-data-2-stcatharines.hub.arcgis.com
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: yrt-open-data
+  name: York Region Transit GTFS
+  description: Static GTFS schedules plus GTFS-realtime trip updates, vehicle positions and alerts for York Region Transit and Viva.
+  url: https://www.yrt.ca/about-yrt/open-data/
+  type: dataset
+  publisher: York Region Transit
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: YRT open data terms of use.
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: miway-gtfs
+  name: MiWay GTFS
+  description: Static GTFS schedules and GTFS-realtime feeds for MiWay, Mississauga's transit system.
+  url: https://www.mississauga.ca/miway-transit/developer-download/
+  type: dataset
+  publisher: City of Mississauga (MiWay)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: MiWay developer licence agreement.
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: london-transit-open-data
+  name: London Transit Commission open data
+  description: GTFS schedules and real-time feeds for London Transit (London, Ontario) buses.
+  url: https://www.londontransit.ca/open-data/
+  type: dataset
+  publisher: London Transit Commission
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: LTC open data terms of use.
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-ttc-gtfs-realtime
+  name: TTC GTFS-Realtime
+  description: Toronto Transit Commission GTFS-RT vehicle positions, trip updates and service/accessibility alerts for subway, bus and streetcar; pairs with TTC static GTFS.
+  url: https://gtfsrt.ttc.ca/
+  docs_url: https://gtfsrt.ttc.ca/release-notes
+  type: api
+  publisher: Toronto Transit Commission
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-license/
+  formats:
+    - GTFS-RT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-brampton-transit-gtfs
+  name: Brampton Transit GTFS and GTFS-Realtime
+  description: Brampton Transit schedule (GTFS) and real-time data (GTFS-RT) published on the City of Brampton GeoHub, for trip planning and on-time analysis.
+  url: https://geohub.brampton.ca/documents/84e3c5b5b6cf417883b60b977de3e3a6
+  docs_url: https://brampton.maps.arcgis.com/home/item.html?id=a355aabd5a8c490186bdce559c9c75fb
+  type: api
+  publisher: City of Brampton (Brampton Transit)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Brampton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-drt-gtfs
+  name: Durham Region Transit GTFS and GTFS-Realtime
+  description: Durham Region Transit static GTFS plus GTFS-RT vehicle positions, trip updates and service alerts, listed on Durham open data.
+  url: https://opendata.durham.ca/documents/931bc536b42e4b3aa72270dab4133c90
+  type: api
+  publisher: Regional Municipality of Durham (Durham Region Transit)
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Durham Region
+  subjects:
+    - transport
+  licence: municipal-ogl
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-hsr-gtfs
+  name: Hamilton Street Railway (HSR) GTFS and GTFS-Realtime
+  description: HSR static GTFS and GTFS-RT vehicle positions, trip updates and alerts for Hamilton bus service.
+  url: https://www.hamilton.ca/home-neighbourhood/hsr/riding-hsr/hsr-alert-real-time-transit-information
+  docs_url: https://opendata.hamilton.ca/GTFS-Static/google_transit.zip
+  type: api
+  publisher: City of Hamilton (Hamilton Street Railway)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-grt-gtfs
+  name: Grand River Transit GTFS, GTFS-Realtime and GBFS
+  description: GRT bus and ION LRT static GTFS, GTFS-RT vehicle positions, trip updates and alerts, plus a shared-mobility GBFS feed (Region of Waterloo).
+  url: https://www.grt.ca/about-grt/open-data/
+  type: api
+  publisher: Region of Waterloo (Grand River Transit)
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Waterloo Region
+  subjects:
+    - transport
+  licence: municipal-ogl
+  formats:
+    - GTFS
+    - GTFS-RT
+    - GBFS
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-transit-gtfs
+  name: Kingston Transit GTFS and GTFS-Realtime
+  description: Kingston Transit static GTFS and GTFS-RT vehicle positions, trip updates and alerts.
+  url: https://www.kingstontransit.ca/schedules-and-maps/
+  docs_url: https://api.cityofkingston.ca/gtfs/gtfs.zip
+  type: api
+  publisher: City of Kingston (Kingston Transit)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - transport
+  licence: municipal-ogl
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-barrie-transit-gtfs
+  name: Barrie Transit GTFS and GTFS-Realtime
+  description: Barrie Transit static GTFS and GTFS-RT vehicle positions, trip updates and service alerts.
+  url: https://www.barrie.ca/services-payments/transportation-parking/barrie-transit/barrie-gtfs
+  type: api
+  publisher: City of Barrie
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Barrie
+  subjects:
+    - transport
+  licence: municipal-ogl
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-guelph-transit-gtfs
+  name: Guelph Transit GTFS and GTFS-Realtime
+  description: Guelph Transit static GTFS and GTFS-RT vehicle positions, trip updates and alerts.
+  url: https://explore.guelph.ca/pages/transit-gtfs-data
+  type: api
+  publisher: City of Guelph
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Guelph
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://explore.guelph.ca/pages/terms-of-use
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-windsor-transit-gtfs
+  name: Transit Windsor GTFS
+  description: Transit Windsor static GTFS schedule for Windsor, Ontario bus routes.
+  url: https://opendata.citywindsor.ca/Details/218
+  type: bulk
+  publisher: City of Windsor (Transit Windsor)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Windsor
+  subjects:
+    - transport
+  licence: municipal-ogl
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-sudbury-transit-gtfs
+  name: GOVA (Greater Sudbury Transit) GTFS
+  description: Greater Sudbury transit static GTFS schedule.
+  url: https://www.greatersudbury.ca/city-hall/open-government/open-data/
+  docs_url: https://www.greatersudbury.ca/image/opendata/gtfs.zip
+  type: bulk
+  publisher: City of Greater Sudbury
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Greater Sudbury
+  subjects:
+    - transport
+  licence: municipal-ogl
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-bike-share-toronto-gbfs
+  name: Bike Share Toronto GBFS
+  description: Live station status and bike availability for Bike Share Toronto (Toronto Parking Authority) in GBFS v3.
+  url: https://open.toronto.ca/dataset/bike-share-toronto/
+  docs_url: https://toronto.publicbikesystem.net/customer/gbfs/v3.0/gbfs.json
+  type: api
+  publisher: Toronto Parking Authority
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-license/
+  formats:
+    - GBFS
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-bike-share-gbfs
+  name: Hamilton Bike Share GBFS
+  description: Live hub and bike availability for Hamilton Bike Share in GBFS.
+  url: https://hamilton.socialbicycles.com/opendata/gbfs.json
+  type: api
+  publisher: Hamilton Bike Share Inc. (for the City of Hamilton)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  formats:
+    - GBFS
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-road-restrictions
+  name: Toronto road restrictions (RoDARS)
+  description: Current and planned road and lane closures in Toronto from the RoDARS system (JSON/XML), for routing and construction impact tracking.
+  url: https://open.toronto.ca/dataset/road-restrictions/
+  type: api
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-license/
+  formats:
+    - JSON
+    - XML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-traffic-events
+  name: City of Ottawa traffic events and data feeds
+  description: Live traffic incidents, construction and special-event closures for Ottawa as JSON services listed on the city's traffic data page.
+  url: https://traffic.ottawa.ca/traffic-map-data-lists-and-resources
+  docs_url: https://traffic.ottawa.ca/service/events
+  type: api
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - transport
+  licence: municipal-ogl
+  formats:
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http

@@ -1,0 +1,55 @@
+# nl-municipal — curated entries. Machine-filled fields are written by scripts/enrich.py and scripts/check_links.py.
+- id: nl-metrobus-gtfs
+  name: Metrobus Transit GTFS
+  description: Static GTFS schedule feed for Metrobus routes serving St. John's, Mount Pearl and Paradise; for trip planners and transit analysis.
+  url: https://metrobus.com/gtfs.asp
+  type: dataset
+  publisher: St. John's Transportation Commission (Metrobus Transit)
+  jurisdiction:
+    level: municipal
+    region: NL
+    place: St. John's
+  subjects:
+    - transport
+  licence: terms-of-use
+  licence_url: https://metrobus.com/gtfs.asp
+  openness_note: Revocable licence; attribution required, weekly refresh expected, extra terms if data is sold.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nl-happy-valley-goose-bay-open-data
+  name: Town of Happy Valley-Goose Bay Open Data Portal
+  description: Municipal GIS layers for Happy Valley-Goose Bay such as trails, points of interest, zoning and hydrant zones.
+  url: https://portal-townhvgb.opendata.arcgis.com/
+  type: portal
+  publisher: Town of Happy Valley-Goose Bay
+  jurisdiction:
+    level: municipal
+    region: NL
+    place: Happy Valley-Goose Bay
+  subjects:
+    - government_and_politics
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: Most layers carry no licence text; a few cite the Open Government Licence - Canada.
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+  frequency: irregular
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://portal-townhvgb.opendata.arcgis.com
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http

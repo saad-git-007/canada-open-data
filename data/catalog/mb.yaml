@@ -22,7 +22,7 @@
     platform: arcgis-hub
     endpoint: https://geoportal.gov.mb.ca
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -45,7 +45,7 @@
   frequency: realtime
   auth: free-key
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -67,7 +67,199 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: mb-land-initiative
+  name: Manitoba Land Initiative (MLI)
+  description: Free Manitoba geospatial downloads - base maps, DEMs, imagery, admin boundaries, roads, water and land-use layers.
+  url: https://mli.gov.mb.ca/
+  type: portal
+  publisher: Government of Manitoba
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: MLI terms of use (free data with conditions); check vs Open Government Licence - Manitoba.
+  formats:
+    - SHP
+    - GeoTIFF
+    - E00
+    - DEM
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: mb-flood-water-information
+  name: Manitoba Water Information and Flood Conditions
+  description: Manitoba river flow and lake level reports, gauge readings and flood outlooks from the Hydrologic Forecast Centre.
+  url: https://www.gov.mb.ca/floodinfo/index.html
+  type: dataset
+  publisher: Manitoba Transportation and Infrastructure - Hydrologic Forecast Centre
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: terms-of-use
+  formats:
+    - PDF
+    - HTML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: mb-ag-weather
+  name: Manitoba Agriculture weather network
+  description: Current and historical weather from Manitoba Agriculture's station network (temperature, rain, soil, growing degree days).
+  url: https://www.gov.mb.ca/agriculture/weather/
+  type: dataset
+  publisher: Manitoba Agriculture
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: terms-of-use
+  formats:
+    - HTML
+    - CSV
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: mb-public-sector-compensation
+  name: Manitoba Public Sector Compensation Disclosure
+  description: Annual names, positions and pay of Manitoba public sector employees earning $85,000+ (previously $75,000+), with app and data export.
+  url: https://www.gov.mb.ca/openmb/infomb/pscd.html
+  type: dataset
+  publisher: Manitoba Finance
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - government_and_politics
+    - labour
+  licence: mb-omb
+  formats:
+    - CSV
+    - GeoPackage
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: mb-elections-results
+  name: Elections Manitoba results and maps
+  description: Manitoba provincial election results from 1870 to today, by-election results and electoral division maps.
+  url: https://www.electionsmanitoba.ca/en/Results/Elections1999AndLater
+  docs_url: https://www.electionsmanitoba.ca/en/Resources/Maps
+  type: dataset
+  publisher: Elections Manitoba
+  jurisdiction:
+    level: public-institution
+    region: MB
+  subjects:
+    - government_and_politics
+  licence: terms-of-use
+  formats:
+    - HTML
+    - PDF
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: mb-mchp-data-repository
+  name: Manitoba Centre for Health Policy data repository and Concept Dictionary
+  description: Population Research Data Repository of Manitoba linked administrative data, with a public concept dictionary and glossary of methods.
+  url: https://umanitoba.ca/manitoba-centre-for-health-policy
+  type: portal
+  publisher: Manitoba Centre for Health Policy (University of Manitoba)
+  jurisdiction:
+    level: public-institution
+    region: MB
+  subjects:
+    - health_and_safety
+  licence: restricted
+  openness_note: Repository data accessed only by approved projects; concept dictionary and reports are public.
+  formats:
+    - HTML
+    - PDF
+  frequency: irregular
+  auth: application
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: mb-canwin-datahub
+  name: CanWIN data hub (Canadian Watershed Information Network)
+  description: CKAN hub of Lake Winnipeg basin, Hudson Bay and Arctic freshwater and marine data from University of Manitoba and partners.
+  url: https://canwin-datahub.ad.umanitoba.ca/
+  type: portal
+  publisher: University of Manitoba (Centre for Earth Observation Science)
+  jurisdiction:
+    level: public-institution
+    region: MB
+  subjects:
+    - nature_and_environment
+  licence: mixed
+  openness_note: Licence per dataset, mostly CC BY.
+  formats:
+    - CSV
+    - XLSX
+    - NetCDF
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nctr-archives
+  name: National Centre for Truth and Reconciliation archives
+  description: Searchable archive of residential school records, survivor statements and TRC documents, plus missing children and unmarked burials work.
+  url: https://nctr.ca/archives-and-collections/
+  type: portal
+  publisher: National Centre for Truth and Reconciliation (University of Manitoba)
+  jurisdiction:
+    level: public-institution
+    region: MB
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: restricted
+  openness_note: Many records contain personal information and are access-controlled; survivor-governed access policies apply.
+  formats:
+    - HTML
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http

@@ -19,7 +19,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -46,7 +46,7 @@
     platform: arcgis-hub
     endpoint: https://open.moncton.ca
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -73,7 +73,107 @@
     platform: arcgis-hub
     endpoint: https://catalogue-saintjohn.opendata.arcgis.com
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nb-fredericton-transit-gtfs
+  name: Fredericton Transit GTFS
+  description: Static GTFS schedule for Fredericton Transit bus routes, exported from the city's scheduling system; for trip planning and accessibility analysis.
+  url: https://fredericton.tmix.se/Tmix.Cap.TdExport.WebApi/gtfs/gtfs.zip
+  type: dataset
+  publisher: City of Fredericton (Fredericton Transit)
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Fredericton
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: No licence on the feed; MobilityData points to an ArcGIS item (0bc9093b...) that may carry the city licence.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nb-codiac-transpo-gtfs
+  name: Codiac Transpo GTFS
+  description: Static GTFS schedule for Codiac Transpo serving Moncton, Dieppe and Riverview; for trip planners and service analysis.
+  url: https://www7.moncton.ca/opendata/google_transit.zip
+  docs_url: https://catalogue-moncton.opendata.arcgis.com/datasets/transit-files-gtfs
+  type: dataset
+  publisher: City of Moncton (Codiac Transpo)
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Moncton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://catalogue-moncton.opendata.arcgis.com/datasets/transit-files-gtfs
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nb-edmundston-open-data
+  name: Edmundston open data / Données ouvertes Edmundston
+  description: Bilingual municipal GIS layers for Edmundston, NB including zoning, roads, urban trees, bike trails, traffic counts (AADT) and a 2017 LiDAR elevation model.
+  url: https://data-edmundston.opendata.arcgis.com/
+  type: portal
+  publisher: City of Edmundston
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Edmundston
+  subjects:
+    - government_and_politics
+    - transport
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: Most layers carry no licence; some have a city disclaimer, one cites Creative Commons.
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+  frequency: irregular
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://data-edmundston.opendata.arcgis.com
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-transit-gtfs
+  name: Saint John Transit GTFS
+  description: Saint John Transit static GTFS schedule.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/d6f4783521364429a2e51a64c60ae234/
+  type: bulk
+  publisher: City of Saint John (Saint John Transit)
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - transport
+  licence: municipal-ogl
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http

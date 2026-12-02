@@ -19,7 +19,30 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: yt-whitehorse-transit-gtfs
+  name: Whitehorse Transit GTFS
+  description: Whitehorse Transit static GTFS schedule.
+  url: https://data.whitehorse.ca/Google_transit_Feed_Docs.zip
+  docs_url: https://data.whitehorse.ca/
+  type: bulk
+  publisher: City of Whitehorse
+  jurisdiction:
+    level: municipal
+    region: YT
+    place: Whitehorse
+  subjects:
+    - transport
+  licence: municipal-ogl
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http

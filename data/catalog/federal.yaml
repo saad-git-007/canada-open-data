@@ -24,7 +24,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -50,7 +50,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -79,7 +79,7 @@
     platform: geocore
     endpoint: https://geocore.api.geo.ca/geo
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -108,7 +108,7 @@
     - https://app.geo.ca/en-ca/map-browser/record/eodms-rcm-ard
     - https://app.geo.ca/en-ca/map-browser/record/eodms-sentinel-1
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -131,11 +131,10 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: statcan-wds
   name: Statistics Canada Web Data Service (WDS)
   description: 'REST API for every Statistics Canada table: metadata, series by vector or coordinate, and full-table CSV downloads.'
@@ -156,7 +155,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -179,7 +178,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -202,11 +201,10 @@
   frequency: P5Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: health-infobase
   name: Health Infobase
   description: Interactive public-health data tools (chronic disease, opioids, respiratory virus surveillance) with downloadable tables.
@@ -225,7 +223,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -249,7 +247,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -273,7 +271,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -296,7 +294,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: null
     via: manual
@@ -321,7 +319,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -346,7 +344,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -368,7 +366,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -389,7 +387,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -410,7 +408,7 @@
   frequency: P3M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -432,7 +430,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -453,7 +451,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -478,7 +476,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -500,7 +498,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -521,7 +519,7 @@
   frequency: P2W
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -546,7 +544,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -569,7 +567,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -592,7 +590,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -615,7 +613,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -638,7 +636,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -661,10 +659,10 @@
   frequency: irregular
   auth: application
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
-    code: 200
-    via: http
+    code: 403
+    via: manual
 - id: first-nation-profiles
   name: First Nation Profiles
   description: 'Per-First Nation profiles: reserves, registered population, governance, and federal funding.'
@@ -683,7 +681,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -706,7 +704,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: statcan-wds
@@ -729,7 +727,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: statcan-wds
@@ -752,7 +750,7 @@
   frequency: P3M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: statcan-wds
@@ -775,7 +773,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: statcan-wds
@@ -798,7 +796,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: statcan-wds
@@ -821,7 +819,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: statcan-wds
@@ -844,7 +842,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: statcan-wds
@@ -867,7 +865,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: statcan-wds
@@ -890,7 +888,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: statcan-wds
@@ -913,7 +911,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: statcan-wds
@@ -941,7 +939,7 @@
     id: 750e6035-adf8-4426-966f-4c25b12a999e
   metadata_modified: '2023-03-08'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -971,7 +969,7 @@
     id: 849db3e4-6e26-462a-b7dd-db0e6c8325fe
   metadata_modified: '2024-05-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1000,7 +998,7 @@
     id: 40e37a0f-1393-4e91-bd00-334dceb26e34
   metadata_modified: '2025-08-20'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1027,7 +1025,7 @@
     id: 543fe07a-fd79-40e9-a829-ccd697526765
   metadata_modified: '2020-04-23'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1054,7 +1052,7 @@
     id: 4dd64c98-b12a-49c7-be29-21c77d22b675
   metadata_modified: '2022-11-28'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1086,7 +1084,7 @@
     id: ec6dc8e7-2fa0-4e49-8969-38541ca0a34d
   metadata_modified: '2025-04-07'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1114,7 +1112,7 @@
     id: 1fa48a83-8bec-4de5-a7b0-342a1c0a42fd
   metadata_modified: '2026-09-23'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1143,7 +1141,7 @@
     id: f7e5498e-0ad8-4417-85c9-9b8aff9b9eda
   metadata_modified: '2026-11-17'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1174,7 +1172,7 @@
     id: 90115b00-f9b8-49e8-afa3-b4cff8facaee
   metadata_modified: '2026-11-17'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1202,7 +1200,7 @@
     id: 360024f2-17e9-4558-bfc1-3616485d65b9
   metadata_modified: '2026-11-17'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1231,7 +1229,7 @@
     id: b6cbcf4d-f763-4924-a2fb-8cc4a06e3de4
   metadata_modified: '2026-11-19'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1262,7 +1260,7 @@
     id: 593e9165-c6ce-4f9b-b519-03d315f92cd4
   metadata_modified: '2026-11-17'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1291,7 +1289,7 @@
     id: 9b34e712-513f-44e9-babf-9df4f7256550
   metadata_modified: '2026-11-17'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1320,7 +1318,7 @@
     id: 6e47f705-71ed-41f0-8fd5-d1a8508a3b63
   metadata_modified: '2026-11-15'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1351,7 +1349,7 @@
     id: 90fed587-1364-4f33-a9ee-208181dc0b97
   metadata_modified: '2026-10-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1379,7 +1377,7 @@
     id: adad580f-76b0-4502-bd05-20c125de9116
   metadata_modified: '2026-11-20'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1406,7 +1404,7 @@
     id: ea639e28-c0fc-48bf-b5dd-b8899bd43072
   metadata_modified: '2026-11-06'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1437,7 +1435,7 @@
     id: b0e112e9-cf53-4e79-8838-23cd98debe5b
   metadata_modified: '2025-12-15'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1467,7 +1465,7 @@
     id: e80851b8-de68-43bd-a85c-c72e1b3a3890
   metadata_modified: '2026-11-08'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1496,7 +1494,7 @@
     id: 1feee3b5-8068-4dbb-b361-180875837593
   metadata_modified: '2026-04-10'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1527,7 +1525,7 @@
     id: 10ce43bd-fb58-4969-806b-4bffebc87bec
   metadata_modified: '2026-10-04'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1557,7 +1555,7 @@
     id: dfa4daf1-669e-4514-82cd-982f27707ed0
   metadata_modified: '2026-11-12'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1586,7 +1584,7 @@
     id: faec2e23-b4e1-4be1-9922-8c02d501a329
   metadata_modified: '2024-05-15'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1618,7 +1616,7 @@
     id: 56578f58-a775-44ea-9cc5-9bf7c78410e6
   metadata_modified: '2025-03-26'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1655,7 +1653,7 @@
     id: b6567c5c-8339-4055-99fa-63f92114d9e4
   metadata_modified: '2026-04-14'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1684,7 +1682,7 @@
     id: 4b60228a-2b78-45d3-8e05-f7150b8fe8d8
   metadata_modified: '2026-11-18'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1711,7 +1709,7 @@
     id: 0032ce54-c5dd-4b66-99a0-320a7b5e99f2
   metadata_modified: '2026-12-02'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1738,7 +1736,7 @@
     id: e5eae1d4-687c-4db2-9273-a8d2d711144c
   metadata_modified: '2026-09-25'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1766,7 +1764,7 @@
     id: 4444b25a-cd38-46b8-bfb8-15e5d28ba4e7
   metadata_modified: '2026-11-16'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1795,7 +1793,7 @@
     id: 3f9e1080-4a08-4c0f-ace7-1b94a1afd61d
   metadata_modified: '2026-09-08'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1824,7 +1822,7 @@
     id: b27ec3ef-7338-4e76-a6fd-128339a92df5
   metadata_modified: '2026-11-04'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1851,7 +1849,7 @@
     id: 2909a648-5753-4924-878a-b069392d9cde
   metadata_modified: '2026-03-11'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1884,7 +1882,7 @@
     id: 00a331db-121b-445d-b119-35dbbe3eedd9
   metadata_modified: '2026-06-18'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1914,7 +1912,7 @@
     id: 6abd20d4-7a1c-4b38-baa2-9525d0bb2fd2
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1944,7 +1942,7 @@
     id: a1acb126-9ce8-40a9-b889-5da2b1dd20cb
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -1973,7 +1971,7 @@
     id: 4fe645a1-ffcd-40c1-9385-2c771be956a4
   metadata_modified: '2026-11-29'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2002,7 +2000,7 @@
     id: f5c8a5a0-354d-455a-99ab-8276aa38032e
   metadata_modified: '2026-10-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2033,7 +2031,7 @@
     id: d8f85d91-7dec-4fd1-8055-483b77225d8b
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2063,7 +2061,7 @@
     id: 432527ab-7aac-45b5-81d6-7597107a7013
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2091,7 +2089,7 @@
     id: 69bdc3eb-e919-4854-bc52-a435a3e19092
   metadata_modified: '2026-11-07'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2118,7 +2116,7 @@
     id: a35cf382-690c-4221-a971-cf0fd189a46f
   metadata_modified: '2026-11-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2147,7 +2145,7 @@
     id: 4eee1558-45b7-4484-9336-e692897d393f
   metadata_modified: '2025-12-12'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2176,7 +2174,7 @@
     id: fcbc0200-79ba-4fa4-94a6-00e32facea6b
   metadata_modified: '2026-04-28'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2205,7 +2203,7 @@
     id: 70ef2117-1095-4d77-80eb-b87f2bada2a4
   metadata_modified: '2026-11-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2232,7 +2230,7 @@
     id: 065439a9-c194-4259-9c95-245a852be4a1
   metadata_modified: '2024-12-09'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2261,7 +2259,7 @@
     id: 8ec4a9df-b76b-4a67-8f93-cdbc2e040098
   metadata_modified: '2023-09-09'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2290,7 +2288,7 @@
     id: 1d42f7b9-1549-40aa-8ac6-0e0302ff2902
   metadata_modified: '2022-02-22'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2322,7 +2320,7 @@
     id: c4c5c7f1-bfa6-4ff6-b4a0-c164cb2060f7
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2350,7 +2348,7 @@
     id: 2916fad5-ebcc-4c86-b0f3-4f619b29f412
   metadata_modified: '2026-12-02'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2378,7 +2376,7 @@
     id: 94fc74d6-9b9a-4c2e-9c6c-45a5092453aa
   metadata_modified: '2026-05-05'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2405,7 +2403,7 @@
     id: ff56de85-f8b9-4719-8dff-ecf362adf0af
   metadata_modified: '2024-02-16'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2432,7 +2430,7 @@
     id: dc343c43-a592-4a27-8ee7-c77df56afb34
   metadata_modified: '2026-11-26'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2459,7 +2457,7 @@
     id: e00172b8-35c2-4651-a8c5-13ab30bd7236
   metadata_modified: '2026-06-02'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2487,7 +2485,7 @@
     id: 07c42deb-9435-43b9-a416-7ce316f3893d
   metadata_modified: '2026-05-07'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2519,7 +2517,7 @@
     id: 79fdad93-9025-49ad-ba16-c26d718cc070
   metadata_modified: '2026-04-24'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2549,7 +2547,7 @@
     id: 8b434ac7-aedb-4698-90df-ba77424a551f
   metadata_modified: '2024-02-15'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2582,7 +2580,7 @@
     id: f5f2db55-31e4-42fb-8c73-23e1c44de9b2
   metadata_modified: '2026-04-17'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2613,7 +2611,7 @@
     id: 0a7619fd-2ffe-44b5-9027-3dfcec0866fd
   metadata_modified: '2026-10-04'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2644,7 +2642,7 @@
     id: 98f1a129-f628-4ce4-b24d-6f16bf24dd64
   metadata_modified: '2026-10-18'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2671,7 +2669,7 @@
     id: a8ba14b7-7f23-462a-bdbb-83b0ef629823
   metadata_modified: '2026-05-27'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2698,7 +2696,7 @@
     id: 7f9d942b-20dd-4c92-acbb-bfa04d7c294e
   metadata_modified: '2021-07-28'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2725,7 +2723,7 @@
     id: fa1c88a8-bf78-4fcb-9c1e-2a5534b92131
   metadata_modified: '2026-09-11'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2752,7 +2750,7 @@
     id: 0b30719a-f7a6-4f3c-ae37-000acfe9f5a3
   metadata_modified: '2017-03-02'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2783,7 +2781,7 @@
     id: ee1580ab-a23d-4f86-a09b-79763677eb47
   metadata_modified: '2025-09-23'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2816,7 +2814,7 @@
     id: ba2645d5-4458-414d-b196-6303ac06c1c9
   metadata_modified: '2026-08-21'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2852,7 +2850,7 @@
     id: 957782bf-847c-4644-a757-e383c0057995
   metadata_modified: '2026-10-26'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2883,7 +2881,7 @@
     id: 18752265-bda3-498c-a4ba-9dfe68cb98da
   metadata_modified: '2026-07-16'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2920,7 +2918,7 @@
     id: 7069387e-9986-4297-9f55-0288e9676947
   metadata_modified: '2026-11-26'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2953,7 +2951,7 @@
     id: 3d282116-e556-400c-9306-ca1a3cada77f
   metadata_modified: '2024-12-18'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -2990,7 +2988,7 @@
     id: a4b190fe-e090-4e6d-881e-b87956c07977
   metadata_modified: '2022-11-07'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3025,7 +3023,7 @@
     id: e27c6eba-3c5d-4051-9db2-082dc6411c2c
   metadata_modified: '2025-12-22'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3059,7 +3057,7 @@
     id: 7a5cda52-c7df-427f-9ced-26f19a8a64d6
   metadata_modified: '2026-09-04'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3092,7 +3090,7 @@
     id: cb2400fb-aee0-4b58-a88e-e6de32c43c16
   metadata_modified: '2026-06-19'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3124,7 +3122,7 @@
     id: 1c3d15f9-9cfa-4010-8462-0d67e493d9b9
   metadata_modified: '2026-02-10'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3152,7 +3150,7 @@
     id: d38de914-c94c-429b-8ab1-8776c31643e3
   metadata_modified: '2025-09-15'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3180,7 +3178,7 @@
     id: c801a084-210b-4cd2-8513-26a00b66eb6f
   metadata_modified: '2025-12-20'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3207,7 +3205,7 @@
     id: 1e7f1c59-794e-49df-a256-6bb8658f5058
   metadata_modified: '2021-09-09'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3236,7 +3234,7 @@
     id: 1b6139bd-ed7e-4043-bc28-ff00e10f3109
   metadata_modified: '2026-10-04'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3265,7 +3263,7 @@
     id: 1eb9eba7-71d1-4b30-9fb1-30cbdab7e63a
   metadata_modified: '2025-12-17'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3294,7 +3292,7 @@
     id: d0f54727-6c0b-4e5a-aa04-ea1463cf9f4c
   metadata_modified: '2024-12-09'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3323,7 +3321,7 @@
     id: 913f8940-036a-45f2-a5f2-19bde76c1252
   metadata_modified: '2024-12-09'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3354,7 +3352,7 @@
     id: bf00b7f4-e370-46b7-94e4-0bdedc98531b
   metadata_modified: '2026-01-06'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3382,7 +3380,7 @@
     id: a348c1d1-2392-4595-b5e2-c6a244a7e87f
   metadata_modified: '2026-05-21'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3410,7 +3408,7 @@
     id: 6e16f703-9c57-46c9-9194-6573398c17e6
   metadata_modified: '2026-09-25'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3440,7 +3438,7 @@
     id: 288b6dc4-16dc-43cc-80a4-2a45b1f93383
   metadata_modified: '2026-03-24'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3470,7 +3468,7 @@
     id: c48669a3-045b-400d-b730-48aafe8c5ee6
   metadata_modified: '2026-09-14'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3500,7 +3498,7 @@
     id: db177a8c-5d7d-49eb-8290-31e6a45d786c
   metadata_modified: '2026-05-05'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3529,7 +3527,7 @@
     id: 13564ca4-e330-40a5-9521-bfb1be767147
   metadata_modified: '2026-01-15'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3557,7 +3555,7 @@
     id: c1b0f627-8c29-427c-ab73-33968ad9176e
   metadata_modified: '2026-11-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3588,7 +3586,7 @@
     id: 49edb1d7-5cb4-4fa7-897c-515d1aad5da3
   metadata_modified: '2026-11-10'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3616,7 +3614,7 @@
     id: ceb1ab5a-7d7c-4491-a2f7-560c47c4e22f
   metadata_modified: '2025-10-27'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3647,7 +3645,7 @@
     id: f82f66f2-a22b-4511-bccf-e1d74db39ae5
   metadata_modified: '2026-10-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3677,7 +3675,7 @@
     id: 76defa14-473e-41e2-abfa-60021c4d934b
   metadata_modified: '2026-03-16'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3707,7 +3705,7 @@
     id: 52e4b14b-597a-4ecf-a184-23a6e69b0d57
   metadata_modified: '2026-11-17'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3736,7 +3734,7 @@
     id: 1b026aab-edb3-4d5d-8231-270a09ed4e82
   metadata_modified: '2026-11-17'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3768,7 +3766,7 @@
     id: 791de1ec-7fc8-48f1-a4e4-8bbaebc67080
   metadata_modified: '2026-11-23'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3797,7 +3795,7 @@
     id: 2ce347e5-02fd-4487-975d-67a435efdf9b
   metadata_modified: '2025-01-21'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3826,7 +3824,7 @@
     id: 7f5b2c8f-f3e8-47b2-a5b6-0f736f3613eb
   metadata_modified: '2026-03-27'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3856,7 +3854,7 @@
     id: 7f625e97-9d02-4c12-a756-1ddebb50e69f
   metadata_modified: '2026-10-02'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3885,7 +3883,7 @@
     id: 06d31e10-a2a8-4d53-9ff3-567714a0a9f3
   metadata_modified: '2026-03-29'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3915,7 +3913,7 @@
     id: 800106c1-0b08-401e-8be2-ac45d62e662e
   metadata_modified: '2026-11-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3949,7 +3947,7 @@
     id: 055919c2-101e-4329-bfd7-1d0c333c0e62
   metadata_modified: '2021-11-24'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -3977,7 +3975,7 @@
     id: ededff77-a021-48d6-89a5-cdbcd75fb4ff
   metadata_modified: '2026-10-03'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4005,7 +4003,7 @@
     id: b4e2b302-9bc6-4b33-b880-6496f8cef0f1
   metadata_modified: '2026-12-02'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4034,7 +4032,7 @@
     id: 522d1b67-30d8-4a34-9b62-5da99b1035e6
   metadata_modified: '2026-11-24'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4069,7 +4067,7 @@
     id: 000183ed-8864-42f0-ae43-c4313a860720
   metadata_modified: '2026-02-27'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4104,7 +4102,7 @@
     id: 0fe65119-e96e-4a57-8bfe-9d9245fba06b
   metadata_modified: '2026-11-12'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4134,7 +4132,7 @@
     id: 08b810c2-7c81-40f1-adb1-c32c8a2c9f50
   metadata_modified: '2023-01-03'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4167,7 +4165,7 @@
     id: 0005301b-624e-4000-8dad-a1a1ac6b46c2
   metadata_modified: '2024-10-29'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4203,7 +4201,7 @@
     id: fe83a604-aa5a-4e46-903c-685f8b0cc33c
   metadata_modified: '2026-11-20'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4236,7 +4234,7 @@
     id: 6c343726-1e92-451a-876a-76e17d398a1c
   metadata_modified: '2026-03-25'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4271,7 +4269,7 @@
     id: 21b821cf-0f1c-40ee-8925-eab12d357668
   metadata_modified: '2026-03-24'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4303,7 +4301,7 @@
     id: 085024ac-5a48-427a-a2ea-d62af73f2142
   metadata_modified: '2024-12-16'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4339,7 +4337,7 @@
     id: 8ba2aa2a-7bb9-4448-b4d7-f164409fe056
   metadata_modified: '2025-12-22'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4376,7 +4374,7 @@
     id: 2bcf34b5-4e9a-431b-9e43-1eace6c873bd
   metadata_modified: '2026-10-08'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4410,7 +4408,7 @@
     id: 0a309f2c-4f11-4ddb-bce1-e7ba6f8c20cf
   metadata_modified: '2026-01-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4440,7 +4438,7 @@
     id: 04887d9f-5612-0038-e444-787b5ae0da13
   metadata_modified: '2020-09-25'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4472,7 +4470,7 @@
     id: 34c0dbf2-9595-84f3-679c-7d2d7c90ecfe
   metadata_modified: '2020-05-05'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4502,7 +4500,7 @@
     id: 033ac0b8-653c-43b2-a843-171fa1c9ace4
   metadata_modified: '2025-01-07'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4533,7 +4531,7 @@
     id: 010079a8-b93c-4616-984e-c84b7f1c8ae1
   metadata_modified: '2022-04-13'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4564,7 +4562,7 @@
     id: 02fd8f1b-d5d5-6073-e107-28c038ddcc9c
   metadata_modified: '2022-02-26'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4601,7 +4599,7 @@
     id: 522b07b9-78e2-4819-b736-ad9208eb1067
   metadata_modified: '2024-02-15'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4633,7 +4631,7 @@
     id: 5a316fdc-3237-4ace-831e-67b4ca26a248
   metadata_modified: '2022-02-22'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4666,7 +4664,7 @@
     id: 22b2db8a-dc12-47f2-9737-99d3da921751
   metadata_modified: '2026-02-27'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4698,7 +4696,7 @@
     id: ac26807e-a1e8-49fa-87bf-451175a859b8
   metadata_modified: '2021-05-19'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4731,7 +4729,7 @@
     id: 3a1eb6ef-6054-4f9d-b1f6-c30322cd7abf
   metadata_modified: '2021-05-19'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4763,7 +4761,7 @@
     id: 005494f2-1848-48d5-abe4-a76a7846f035
   metadata_modified: '2023-05-18'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4797,7 +4795,7 @@
     id: 0a2dfadd-57eb-4d64-a56d-ff53c431aaaa
   metadata_modified: '2025-04-02'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4830,7 +4828,7 @@
     id: 02c992bb-9692-4bff-9517-7a92b09676c7
   metadata_modified: '2026-03-16'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4863,7 +4861,7 @@
     id: 01e01816-9f08-49eb-a5ac-7480195d90d4
   metadata_modified: '2026-02-04'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4898,7 +4896,7 @@
     id: 01f88afc-5002-4dee-9ed9-fd26e32bd643
   metadata_modified: '2022-02-07'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4930,7 +4928,7 @@
     id: 12b769c8-48b8-4562-80fb-4a2e5ee9b45b
   metadata_modified: '2026-03-24'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4964,7 +4962,7 @@
     id: 1a759d95-3008-4078-87af-5bb1bdf657b3
   metadata_modified: '2025-10-15'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -4995,7 +4993,7 @@
     id: 65720669-2903-418b-a149-199bba914aad
   metadata_modified: '2017-12-12'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -5026,7 +5024,7 @@
     id: 0e76433c-7aeb-46dc-a019-11db10ee28dd
   metadata_modified: '2022-02-22'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -5057,7 +5055,7 @@
     id: 02bf1fca-2fda-11e9-a466-1860247f53e3
   metadata_modified: '2026-03-24'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -5091,7 +5089,7 @@
     id: cebc283f-bae1-4eae-a91f-a26480cd4e4a
   metadata_modified: '2025-02-07'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -5124,7 +5122,7 @@
     id: 05870f11-a52a-4bf4-bc15-910fd0b8a1a3
   metadata_modified: '2026-01-13'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -5158,7 +5156,7 @@
     id: d799c202-603d-4e5c-b1eb-d058803f80f9
   metadata_modified: '2021-09-10'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -5193,7 +5191,7 @@
     id: 22b0166b-9db3-46b7-9baf-6584a3acc7b1
   metadata_modified: '2021-11-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -5224,7 +5222,7 @@
     id: 114417c3-41a4-4cf7-8acd-2eb9d16c97f3
   metadata_modified: '2023-01-11'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -5256,7 +5254,7 @@
     id: 0b2303be-ef05-49a8-8082-44a3eabcfa57
   metadata_modified: '2025-09-10'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -5288,7 +5286,7 @@
     id: 91269ac2-edb8-48a8-8a58-16f6db46920b
   metadata_modified: '2025-11-18'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -5320,7 +5318,7 @@
     id: 0a2e22a2-a7a1-47d4-9249-3eaafe1c815b
   metadata_modified: '2025-07-21'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -5352,7 +5350,2115 @@
     id: 0c25772d-da22-4ac1-b130-c1d97b935f6f
   metadata_modified: '2024-08-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: tsb-occurrence-data
+  name: TSB Occurrence Data (Air, Marine, Rail, Pipeline)
+  description: Record-level transportation occurrence data (accidents and incidents) investigated or reported to the TSB since 1979–1995; for safety analysis by mode.
+  url: https://www.tsb.gc.ca/eng/stats/index.html
+  docs_url: https://open.canada.ca/data/en/dataset/a376864b-18f2-49d8-9b98-1b7268ffb3c0
+  type: bulk
+  publisher: Transportation Safety Board of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: blocked
+    code: 403
+    via: http
+- id: ogp-cer-pipeline-incidents
+  name: CER Pipeline Incident Data
+  description: Incidents reported on CER-regulated pipelines and facilities since 2008 (fires, releases, injuries) with location and cause; for pipeline safety analysis.
+  url: https://open.canada.ca/data/en/dataset/7dffedc4-23fa-440c-a36d-adf5a6cc09f1
+  docs_url: https://www.cer-rec.gc.ca/en/safety-environment/industry-performance/interactive-pipeline/
+  type: dataset
+  publisher: Canada Energy Regulator
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ogp-vehicle-recalls
+  name: Transport Canada Vehicle Recalls Database
+  description: Motor vehicle, tire and child-seat safety recalls issued in Canada since 1975 with make, model, year and defect; for recall lookups and safety research.
+  url: https://open.canada.ca/data/en/dataset/1ec92326-47ef-4110-b7ca-959fab03f96d
+  type: dataset
+  publisher: Transport Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - JSON
+    - XML
+    - TXT
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: tc-civil-aircraft-register
+  name: Canadian Civil Aircraft Register (CCAR)
+  description: Register of all Canadian civil aircraft with mark, type, owner and status, searchable online with a full database download; for aviation research.
+  url: https://wwwapps.tc.gc.ca/saf-sec-sur/2/ccarcs-riacc/RchSimp.aspx
+  docs_url: https://wwwapps.tc.gc.ca/saf-sec-sur/2/ccarcs-riacc/download/ccarcsdb.zip
+  type: dataset
+  publisher: Transport Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Published on Transport Canada's site under Canada.ca terms; not catalogued on the Open Government Portal with an OGL record
+  formats:
+    - ZIP
+    - TXT
+    - HTML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: cbsa-border-wait-times
+  name: CBSA Current Border Wait Times
+  description: Current estimated wait times at Canada–US land border crossings, refreshed continuously as CSV; for trip planning apps and border traffic monitoring.
+  url: https://www.cbsa-asfc.gc.ca/bwt-taf/bwt-eng.csv
+  docs_url: https://open.canada.ca/data/en/dataset/d4a716f5-a2fc-4c3c-88ed-451fe05900e4
+  type: api
+  publisher: Canada Border Services Agency
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ogp-cbsa-traveller-volumes
+  name: CBSA Traveller Volumes by Port of Entry
+  description: Monthly counts of travellers processed at each Canadian port of entry by mode; for tourism, border operations and cross-border traffic analysis.
+  url: https://open.canada.ca/data/en/dataset/1b1c2b92-b388-47d9-87d4-01aee8d3c3e4
+  type: dataset
+  publisher: Canada Border Services Agency
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - TXT
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: gac-sanctions-list
+  name: Consolidated Canadian Autonomous Sanctions List
+  description: Individuals and entities subject to Canadian autonomous sanctions (SEMA, Magnitsky law), as machine-readable XML; for sanctions screening and compliance.
+  url: https://www.international.gc.ca/world-monde/assets/office_docs/international_relations-relations_internationales/sanctions/sema-lmes.xml
+  docs_url: https://open.canada.ca/data/en/dataset/ab076f2e-94b1-4039-bb3d-58002deb826d
+  type: dataset
+  publisher: Global Affairs Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - XML
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: gac-travel-advisories
+  name: Country Travel Advice and Advisories (JSON)
+  description: Official Government of Canada travel advisory levels and advice for every country as JSON feeds; for travel apps and risk dashboards.
+  url: https://data.international.gc.ca/travel-voyage/index-alpha-eng.json
+  docs_url: https://open.canada.ca/data/en/dataset/bef2ebb3-ca9a-485f-aaff-5dc36eb89426
+  type: api
+  publisher: Global Affairs Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - JSON
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: gac-project-browser
+  name: Global Affairs Canada Project Browser (International Assistance)
+  description: Canada's international development projects with countries, sectors, partners and budgets, downloadable as CSV/XML; for aid transparency research.
+  url: https://w05.international.gc.ca/projectbrowser-banqueprojets/
+  docs_url: https://open.canada.ca/data/en/dataset/2db72da5-23c0-4c7b-87d0-a88da0e5c59c
+  type: dataset
+  publisher: Global Affairs Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: elections-canada-political-financing
+  name: Elections Canada Political Financing Open Data
+  description: Contributions to and financial returns of parties, candidates, riding associations and leadership contestants since 1993; for money-in-politics analysis.
+  url: https://www.elections.ca/content.aspx?section=fin&dir=oda&document=index&lang=e
+  docs_url: https://open.canada.ca/data/en/dataset/ef1e3528-b570-4a42-92ef-18a9749af8f2
+  type: bulk
+  publisher: Elections Canada
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - ZIP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: parlinfo
+  name: ParlInfo (Library of Parliament)
+  description: Historical data on Parliament since 1867 — parliamentarians, ridings, ministries, sessions and election candidates — with exportable lists; for political history research.
+  url: https://lop.parl.ca/sites/ParlInfo/default/en_CA/
+  type: portal
+  publisher: Library of Parliament
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - government_and_politics
+    - history_and_archaeology
+    - persons
+  licence: terms-of-use
+  openness_note: Parliament's terms of use (reproduction permitted with attribution for non-commercial use); not an open licence
+  formats:
+    - HTML
+    - XLSX
+    - CSV
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: blocked
+    code: 403
+    via: http
+- id: scc-judgments
+  name: Supreme Court of Canada Judgments
+  description: Full text of Supreme Court of Canada decisions and leave bulletins with RSS feeds; for legal research and case-law datasets.
+  url: https://decisions.scc-csc.ca/scc-csc/en/nav.do
+  type: portal
+  publisher: Supreme Court of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+  licence: ca-rflo-drlf
+  formats:
+    - HTML
+    - PDF
+    - RSS
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: fc-decisions
+  name: Federal Court Decisions
+  description: Full-text decisions of the Federal Court of Canada (immigration, IP, judicial review of federal bodies) with search and RSS; for legal research.
+  url: https://decisions.fct-cf.gc.ca/fc-cf/en/nav.do
+  type: portal
+  publisher: Federal Court
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+  licence: ca-rflo-drlf
+  formats:
+    - HTML
+    - PDF
+    - RSS
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: canada-gazette
+  name: Canada Gazette
+  description: Official newspaper of the Government of Canada — proposed and final regulations, orders and notices (Parts I–III); for tracking regulatory change.
+  url: https://www.gazette.gc.ca/accueil-home-eng.html
+  docs_url: https://www.gazette.gc.ca/rp-pr/publications-eng.html
+  type: portal
+  publisher: Public Services and Procurement Canada (Canada Gazette Directorate)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: Canada.ca terms; regulations in Part II also fall under the Reproduction of Federal Law Order
+  formats:
+    - HTML
+    - PDF
+    - RSS
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gazette.gc.ca/accueil-home-eng.html
+- id: ogp-ati-summaries
+  name: Completed Access to Information Request Summaries
+  description: Summaries of completed ATI requests across federal institutions (request text, disposition, pages released); for finding records already released.
+  url: https://open.canada.ca/data/en/dataset/0797e893-751e-4695-8229-a5066e4fe43c
+  type: dataset
+  publisher: Treasury Board of Canada Secretariat
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+    - information_and_communications
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - JSON
+    - XLSX
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ogp-proactive-travel
+  name: Proactive Disclosure – Travel Expenses
+  description: Consolidated travel expense disclosures of senior federal officials and ministers' offices (trip purpose, dates, costs); for spending accountability.
+  url: https://open.canada.ca/data/en/dataset/009f9a49-c2d9-4d29-a6d4-1a228da335ce
+  type: dataset
+  publisher: Treasury Board of Canada Secretariat
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - JSON
+    - XLSX
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ogp-proactive-hospitality
+  name: Proactive Disclosure – Hospitality Expenses
+  description: Consolidated hospitality expense disclosures by federal institutions (event, attendees, vendor, cost); for spending accountability and journalism.
+  url: https://open.canada.ca/data/en/dataset/b9f51ef4-4605-4ef2-8231-62a2edda1b54
+  type: dataset
+  publisher: Treasury Board of Canada Secretariat
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - JSON
+    - XLSX
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: tbs-dfrp
+  name: Directory of Federal Real Property
+  description: Central inventory of land, buildings and structures owned or leased by the Government of Canada, with custodians and locations; for asset and land-use analysis.
+  url: https://www.tbs-sct.canada.ca/dfrp-rbif/home-accueil-eng.aspx
+  docs_url: https://open.canada.ca/data/en/dataset/08013e71-101a-457c-af76-c7b13a08ff64
+  type: bulk
+  publisher: Treasury Board of Canada Secretariat
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - XML
+    - ZIP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ogp-gc-service-inventory
+  name: GC Service Inventory
+  description: Inventory of federal government services with volumes, channels, online availability and service standards; for service-delivery and digital-government analysis.
+  url: https://open.canada.ca/data/en/dataset/3ac0d080-6149-499a-8b06-7ce5f00ec56c
+  type: dataset
+  publisher: Treasury Board of Canada Secretariat
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+    - processes
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - JSON
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ised-spectrum-management-data
+  name: ISED Spectrum Management System Data
+  description: Radio spectrum licences, transmitter stations (TAFL) and authorization data issued by ISED, searchable and downloadable; for telecom and coverage analysis.
+  url: https://ised-isde.canada.ca/site/spectrum-management-system/en/spectrum-management-system-data
+  type: bulk
+  publisher: Innovation, Science and Economic Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - science_and_technology
+  licence: terms-of-use
+  openness_note: ISED site terms; check data-specific terms before redistribution
+  formats:
+    - CSV
+    - ZIP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ised-trade-data-online
+  name: Trade Data Online
+  description: Canadian and US merchandise trade statistics by product (HS code), partner country and province, with custom reports; for export and market research.
+  url: https://ised-isde.canada.ca/site/trade-data-online/en
+  type: portal
+  publisher: Innovation, Science and Economic Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  openness_note: ISED terms; underlying data from Statistics Canada and US Census Bureau
+  formats:
+    - HTML
+    - CSV
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://ised-isde.canada.ca/site/ised/en/canadian-importers-database/trade-data-online
+- id: ogp-cipo-patent-data
+  name: CIPO Patent Data (Researcher Datasets)
+  description: Bulk Canadian patent records since 1869 — bibliographic data, claims, abstracts, parties and priority claims as CSV; for innovation and IP research.
+  url: https://open.canada.ca/data/en/dataset/fe1dfbb9-0fc3-42ca-b2a9-6ca4c05dbac9
+  docs_url: https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/patent-bibliographic-data-and-full-text-data-dictionary
+  type: bulk
+  publisher: Canadian Intellectual Property Office (ISED)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+    - law
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - ZIP
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ogp-cipo-trademark-data
+  name: CIPO Trademark Data (Researcher Datasets)
+  description: Bulk Canadian trademark applications and registrations since 1865 with owners, goods/services classes and status; for brand and IP research.
+  url: https://open.canada.ca/data/en/dataset/4bf74760-7ae7-4c83-ace8-b84a3b9aea8d
+  type: bulk
+  publisher: Canadian Intellectual Property Office (ISED)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - law
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - TXT
+    - ZIP
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ogp-cipo-industrial-design-data
+  name: CIPO Industrial Design Data
+  description: Bulk Canadian industrial design registrations with owners, classifications and dates; for design and IP research.
+  url: https://open.canada.ca/data/en/dataset/d92aacca-769f-4e8e-9d79-0bcf3078ff21
+  type: bulk
+  publisher: Canadian Intellectual Property Office (ISED)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - law
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - TXT
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ised-api-store
+  name: ISED API Catalogue (API Store)
+  description: ISED's catalogue of web APIs, including the Federal Corporation API (status, addresses, directors); for real-time lookups by corporation or business number.
+  url: https://api.ised-isde.canada.ca/
+  docs_url: https://api.ised-isde.canada.ca/swagger/spec/corporations-en.json
+  type: api
+  publisher: Innovation, Science and Economic Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: Subscription to each API and an API key are required; terms set by ISED
+  formats:
+    - JSON
+  frequency: realtime
+  auth: free-key
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ogp-crtc-cmr-quarterly
+  name: CRTC Communications Market Reports – Quarterly Trends
+  description: Quarterly telecom revenues and subscriber counts (mobile, internet, home phone, TV) from the CRTC's industry survey, 2014 onward; for market analysis.
+  url: https://open.canada.ca/data/en/dataset/cb02d3b1-dacb-4401-beec-9f9fe178fc1c
+  type: dataset
+  publisher: Canadian Radio-television and Telecommunications Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ogp-cnsc-iemp
+  name: CNSC Independent Environmental Monitoring Program
+  description: Radiological and chemical sampling results (air, water, soil, food) around Canadian nuclear facilities; for checking environmental safety near sites.
+  url: https://open.canada.ca/data/en/dataset/a98ebc25-1f77-42c1-aba8-9e186666f489
+  type: dataset
+  publisher: Canadian Nuclear Safety Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+    - SHP
+    - FGDB/GDB
+    - WMS
+    - ESRI REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ogp-cnsc-lost-stolen-sources
+  name: CNSC Lost, Stolen and Found Sealed Sources and Radiation Devices
+  description: Reported losses, thefts and recoveries of licensed radioactive sealed sources and radiation devices since 2008; for nuclear security research.
+  url: https://open.canada.ca/data/en/dataset/a4d4b53b-143a-4d10-9ded-45abb164d239
+  type: dataset
+  publisher: Canadian Nuclear Safety Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: hc-canada-vigilance
+  name: Canada Vigilance Adverse Reaction Database Extract
+  description: Full extract of suspected adverse reaction reports for drugs and health products in Canada since 1965, plus an API; for pharmacovigilance research.
+  url: https://www.canada.ca/en/health-canada/services/drugs-health-products/medeffect-canada/adverse-reaction-database/canada-vigilance-online-database-data-extract.html
+  docs_url: https://open.canada.ca/data/en/dataset/9cbaef00-b52c-4a70-9fed-d9aa8263ab74
+  type: bulk
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - ZIP
+    - TXT
+    - JSON
+    - XML
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: hc-noc-api
+  name: Health Canada Notice of Compliance (NOC) Database API
+  description: Drug approvals (Notices of Compliance) for human and veterinary drugs since 1994 via JSON/XML API and bulk extract; for tracking market authorizations.
+  url: https://health-products.canada.ca/api/notice-of-compliance/drugproduct/?type=json
+  docs_url: https://open.canada.ca/data/en/dataset/a661b339-305f-4a41-96a3-2f5b12bcbf55
+  type: api
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - law
+  licence: ca-ogl-lgo
+  formats:
+    - JSON
+    - XML
+    - TXT
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: hc-clinical-trials-api
+  name: Health Canada Clinical Trials Database API
+  description: Phase I–III clinical trials authorized by Health Canada (sponsors, protocols, conditions, status) via JSON/XML API; for trial landscape research.
+  url: https://health-products.canada.ca/api/clinical-trial/
+  docs_url: https://open.canada.ca/data/en/dataset/d6fe4b32-2eaf-4ac0-9e35-b3841f25e3a7
+  type: api
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - JSON
+    - XML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ogp-canadian-clinical-drug-data-set
+  name: Canadian Clinical Drug Data Set (CCDD)
+  description: Standardized coded terminology for drugs marketed in Canada (ingredients, strengths, forms, devices) for e-prescribing and clinical systems interoperability.
+  url: https://open.canada.ca/data/en/dataset/3e0a7b9e-a5e9-4131-bde4-ac685a1f1a38
+  type: dataset
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - information_and_communications
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - TXT
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: hc-health-product-shortages
+  name: Health Product Shortages Canada (Drug Shortages)
+  description: Mandatory industry reports of drug and health product shortages and discontinuations in Canada, with a JSON API; for supply monitoring.
+  url: https://healthproductshortages.ca/
+  type: api
+  publisher: Health Canada (operated with a third-party vendor)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Site terms; API requires a registered account and auth token
+  formats:
+    - JSON
+    - CSV
+    - HTML
+  frequency: P1D
+  auth: account
+  verified:
+    date: '2026-12-01'
+    status: blocked
+    code: 403
+    via: http
+- id: phac-notifiable-diseases
+  name: Notifiable Diseases Online
+  description: Annual national counts and rates of nationally notifiable diseases since 1924 by age, sex and province; for infectious disease trend analysis.
+  url: https://diseases.canada.ca/notifiable/
+  type: portal
+  publisher: Public Health Agency of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Canada.ca terms; check reuse conditions on site
+  formats:
+    - HTML
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-naps
+  name: National Air Pollution Surveillance (NAPS) Data
+  description: Hourly and integrated ambient air pollutant measurements (O3, PM2.5, NO2, VOCs) from ~250 NAPS stations since 1974; for air quality research.
+  url: https://data-donnees.az.ec.gc.ca/data/air/monitor/national-air-pollution-surveillance-naps-program/
+  docs_url: https://open.canada.ca/data/en/dataset/1b36a356-defd-4813-acea-47bc3abd859b
+  type: bulk
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - ZIP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-ghg-inventory
+  name: Canada's Official Greenhouse Gas Inventory
+  description: National Inventory Report emissions by gas, sector and province/territory since 1990 with data tables; for climate policy and emissions tracking.
+  url: https://www.canada.ca/en/environment-climate-change/services/climate-change/greenhouse-gas-emissions/inventory.html
+  docs_url: https://open.canada.ca/data/en/dataset/779c7bcf-4982-47eb-af1b-a33618a05e5b
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-long-term-water-quality
+  name: National Long-term Water Quality Monitoring Data
+  description: Freshwater quality measurements (nutrients, metals, physical parameters) from federal and federal-provincial river monitoring sites; for water research.
+  url: https://data-donnees.az.ec.gc.ca/data/substances/monitor/national-long-term-water-quality-monitoring-data/
+  type: bulk
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-cesi
+  name: Canadian Environmental Sustainability Indicators (CESI)
+  description: National indicators on air, water, climate, wildlife and land with downloadable data tables and maps; for environmental reporting and trend analysis.
+  url: https://www.canada.ca/en/environment-climate-change/services/environmental-indicators.html
+  type: portal
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - HTML
+    - KML
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-species-at-risk-registry
+  name: Species at Risk Public Registry
+  description: Official registry of species listed under SARA with status, COSEWIC assessments, recovery documents and critical habitat; for conservation work.
+  url: https://species-registry.canada.ca/index-en.html
+  type: portal
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - law
+  licence: terms-of-use
+  openness_note: Registry content under Canada.ca terms; related indicator datasets on open.canada.ca are OGL
+  formats:
+    - HTML
+    - CSV
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-ice-archive
+  name: Canadian Ice Service Archive
+  description: Archived sea and lake ice charts and data (regional, daily, image analysis) back to the 1960s, downloadable as ZIP; for ice climatology and marine planning.
+  url: https://iceweb1.cis.ec.gc.ca/Archive/page1.xhtml
+  docs_url: https://open.canada.ca/data/en/dataset/2dbe89e4-2b1a-4253-a552-86a26296900e
+  type: bulk
+  publisher: Environment and Climate Change Canada (Canadian Ice Service)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - SHP
+    - E00
+    - PDF
+    - ZIP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-climate-scenarios
+  name: Canadian Climate Data and Scenarios (CCDS)
+  description: Downscaled and global climate model projections (CMIP5/CMIP6) for Canada with gridded downloads; for climate impact and adaptation studies.
+  url: https://climate-scenarios.canada.ca/?page=main
+  type: portal
+  publisher: Environment and Climate Change Canada (Canadian Centre for Climate Services)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - NetCDF
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ogp-chs-nonna-bathymetry
+  name: CHS Non-Navigational (NONNA) Bathymetric Data
+  description: Gridded bathymetry (10 m and 100 m) from Canadian Hydrographic Service surveys in Canadian waters, with web services; for ocean modelling and mapping.
+  url: https://open.canada.ca/data/en/dataset/d3881c4c-650d-4070-bf9b-1e00aabf0a1d
+  type: dataset
+  publisher: Fisheries and Oceans Canada (Canadian Hydrographic Service)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - SHP
+    - WCS
+    - WMS
+    - WMTS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-meds-ocean-data
+  name: DFO Marine Environmental Data (MEDS)
+  description: National archive of oceanographic data — waves, temperature/salinity profiles, drifting buoys, water levels; for ocean and climate research.
+  url: https://www.meds-sdmm.dfo-mpo.gc.ca/isdm-gdsi/index-eng.html
+  type: portal
+  publisher: Fisheries and Oceans Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - NetCDF
+    - TXT
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ccg-notmar
+  name: Canadian Coast Guard Notices to Mariners (NOTMAR)
+  description: Official notices to mariners and navigational warnings correcting charts and publications for Canadian waters; for navigation safety tools.
+  url: https://www.notmar.gc.ca/index-en.php
+  type: portal
+  publisher: Canadian Coast Guard
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Canada.ca terms; no OGL record found
+  formats:
+    - HTML
+    - PDF
+    - XML
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: aafc-drought-monitor
+  name: Canadian Drought Monitor
+  description: Monthly drought classification maps (D0–D4) for Canada with downloadable shapefiles and history since 2002; for agriculture and water-risk analysis.
+  url: https://agriculture.canada.ca/en/agricultural-production/weather/canadian-drought-monitor
+  docs_url: https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/
+  type: dataset
+  publisher: Agriculture and Agri-Food Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - SHP
+    - KML
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ogp-cgc-grain-statistics-weekly
+  name: Canadian Grain Commission – Grain Statistics Weekly
+  description: Weekly grain deliveries, stocks, shipments and exports through the Canadian handling system by grain and region; for grain market analysis.
+  url: https://open.canada.ca/data/en/dataset/4c513dab-cdd0-471d-80f8-7da9f06fa654
+  docs_url: https://www.grainscanada.gc.ca/en/grain-research/statistics/grain-stats-weekly/
+  type: dataset
+  publisher: Canadian Grain Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - agriculture
+    - economics_and_industry
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - PDF
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: isc-drinking-water-advisories
+  name: Drinking Water Advisories in First Nations Communities
+  description: Current and lifted long-term and short-term drinking water advisories on public systems on reserves, with community and dates; for tracking progress.
+  url: https://www.sac-isc.gc.ca/eng/1506514143353/1533317130660
+  type: dataset
+  publisher: Indigenous Services Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: Published as web tables and downloads on sac-isc.gc.ca under Canada.ca terms; related CESI indicator 57b86ac5 is OGL
+  formats:
+    - HTML
+    - CSV
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nrc-cadc
+  name: Canadian Astronomy Data Centre (CADC)
+  description: Archive of astronomical observations (CFHT, JCMT, Gemini, HST and more) with TAP/VO web services and CANFAR cloud; for astronomy research.
+  url: https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/
+  docs_url: https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/doc/tap/
+  type: api
+  publisher: National Research Council Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+  licence: terms-of-use
+  openness_note: Public data are free; some observations are under proprietary periods and need a CADC account
+  formats:
+    - FITS
+    - VOTable
+    - CSV
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ogp-ingenium-artifacts
+  name: Ingenium Artifact Collection Open Data
+  description: Catalogue records for all artifacts of the Canada Science and Technology, Aviation and Space, and Agriculture and Food museums; for heritage and digital humanities.
+  url: https://open.canada.ca/data/en/dataset/42c640e3-5d17-4dd5-b20c-5d0176aa7344
+  docs_url: https://ingeniumcanada.org/ingenium/collection-research/open-data.php
+  type: dataset
+  publisher: Ingenium – Canada's Museums of Science and Innovation
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - science_and_technology
+    - arts_music_literature
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P6M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ogp-crhp
+  name: Canadian Register of Historic Places
+  description: Historic places formally recognized by federal, provincial, territorial and municipal governments, with location and statements of significance; for heritage mapping.
+  url: https://open.canada.ca/data/en/dataset/e9385d68-ce65-46fa-a9fc-1b1f377f3f5d
+  docs_url: https://www.historicplaces.ca/en/home-accueil.aspx
+  type: dataset
+  publisher: Parks Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ogp-federal-heritage-designations
+  name: Parks Canada Federal Heritage Designations
+  description: National historic sites, persons and events, heritage railway stations, lighthouses and federal heritage buildings with locations; for heritage research.
+  url: https://open.canada.ca/data/en/dataset/49d5ba7d-d860-40d9-9183-892979e4acbe
+  type: dataset
+  publisher: Parks Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ogp-parks-canada-attendance
+  name: Parks Canada Attendance
+  description: Annual visitor counts for each national park, national historic site and marine conservation area; for tourism and park-use analysis.
+  url: https://open.canada.ca/data/en/dataset/1e2bd6b2-d6c7-415b-8c95-f5f6b2459759
+  type: dataset
+  publisher: Parks Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: cra-income-statistics
+  name: CRA Income Statistics and GST/HST Statistics
+  description: Individual income tax return statistics (incl. by area/FSA), corporate and GST/HST statistics from tax filings; for income and tax-base analysis.
+  url: https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/income-statistics-gst-hst-statistics.html
+  docs_url: https://open.canada.ca/data/en/dataset/42454935-b421-4411-9d99-0139dc578bea
+  type: portal
+  publisher: Canada Revenue Agency
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - PDF
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ogp-cafc-fraud-reports
+  name: Canadian Anti-Fraud Centre Fraud Reporting System Data
+  description: Fraud and identity-crime reports to the CAFC by fraud type, solicitation method, victim age/province and dollar loss; for fraud trend analysis.
+  url: https://open.canada.ca/data/en/dataset/6a09c998-cddb-4a22-beff-4dca67ab892f
+  type: dataset
+  publisher: Royal Canadian Mounted Police (Canadian Anti-Fraud Centre)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: osfi-financial-data
+  name: OSFI Financial Data for Banks and Insurers
+  description: Quarterly balance sheet, income and capital returns filed by federally regulated banks, trust companies and insurers; for financial sector analysis.
+  url: https://www.osfi-bsif.gc.ca/en/data-forms/open-government-osfi-financial-data
+  type: dataset
+  publisher: Office of the Superintendent of Financial Institutions
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ogp-infrastructure-canada-projects
+  name: Infrastructure Canada Projects
+  description: Federally funded infrastructure projects since 2002 with program, location, federal contribution and status; for mapping infrastructure investment.
+  url: https://open.canada.ca/data/en/dataset/beee0771-dab9-4be8-9b80-f8e8b3fdfd9d
+  type: dataset
+  publisher: Housing, Infrastructure and Communities Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - JSON
+    - XLS
+    - TXT
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ogp-student-financial-assistance
+  name: Canada Student Financial Assistance Program Data
+  description: Federal student loans and grants by province, institution type, age and family income since 2009–10; for education finance research.
+  url: https://open.canada.ca/data/en/dataset/0840231b-5bbf-447f-81ce-3ec0673aefc4
+  type: dataset
+  publisher: Employment and Social Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - education_and_training
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: lac-collection-search
+  name: Library and Archives Canada Collection Search
+  description: Unified search of LAC archives, published holdings and genealogy databases (census returns, military service files) with digitized images; for historical research.
+  url: https://recherche-collection-search.bac-lac.gc.ca/eng/
+  type: portal
+  publisher: Library and Archives Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - persons
+  licence: terms-of-use
+  openness_note: Copyright and use restrictions vary by item; not openly licensed as a whole
+  formats:
+    - HTML
+    - JPG
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: blocked
+    code: 403
+    via: http
+- id: borealis-dataverse
+  name: Borealis, the Canadian Dataverse Repository
+  description: Shared Dataverse repository for Canadian universities and research bodies; searchable research datasets with a REST search and access API.
+  url: https://borealisdata.ca/
+  docs_url: https://guides.dataverse.org/en/latest/api/
+  type: portal
+  publisher: Borealis (Scholars Portal / Ontario Council of University Libraries and partner libraries)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - science_and_technology
+    - education_and_training
+  licence: mixed
+  openness_note: Licence set per dataset (often CC0 or CC BY); some files are restricted and need a request to the depositor.
+  formats:
+    - CSV
+    - TSV
+    - JSON
+    - XLSX
+    - SAV
+    - DTA
+    - ZIP
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: frdr-federated-research-data-repository
+  name: Federated Research Data Repository (FRDR)
+  description: National repository and discovery service for Canadian research data, including large datasets; search, Globus download and an OAI-PMH feed.
+  url: https://www.frdr-dfdr.ca/repo/
+  docs_url: https://www.frdr-dfdr.ca/oai/request?verb=Identify
+  type: portal
+  publisher: Digital Research Alliance of Canada
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: mixed
+  openness_note: Licence chosen by depositor per dataset; most are CC BY or CC0.
+  formats:
+    - CSV
+    - NetCDF
+    - ZIP
+    - various
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: conp-portal
+  name: Canadian Open Neuroscience Platform (CONP) Portal
+  description: Catalogue of open neuroscience datasets (imaging, EEG, genomics) and analysis tools from Canadian labs, distributed through DataLad.
+  url: https://portal.conp.ca/
+  type: portal
+  publisher: Canadian Open Neuroscience Platform (McGill University and partners)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - health_and_safety
+    - science_and_technology
+  licence: mixed
+  openness_note: Per-dataset licences; some datasets need registration or a data use agreement with the source study.
+  formats:
+    - NIfTI
+    - BIDS
+    - CSV
+    - DataLad
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: crdcn-data-holdings
+  name: Canadian Research Data Centre Network (CRDCN) data holdings
+  description: Inventory and metadata of confidential StatCan and linked microdata available in Research Data Centres; guide to applying for access.
+  url: https://crdcn.ca/publications-data/data/
+  type: portal
+  publisher: Canadian Research Data Centre Network
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: restricted
+  openness_note: Metadata is public; the microdata itself is used only inside RDCs after an approved application.
+  formats:
+    - HTML
+    - DDI
+  frequency: irregular
+  auth: application
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: canue-data-portal
+  name: CANUE Data Portal
+  description: Environmental exposure indicators (air pollution, greenspace, noise, climate, built environment) linked to postal codes, for health research.
+  url: https://www.canuedata.ca/
+  type: portal
+  publisher: Canadian Urban Environmental Health Research Consortium (CANUE)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: Metadata and maps are public; downloads need an account and a data request under CANUE use conditions; postal-code geometry derived from licensed DMTI data.
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: application
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: hdrn-dash
+  name: Health Data Research Network Canada Data Access Support Hub (DASH)
+  description: Single entry point for finding and requesting provincial and territorial administrative health data for multi-jurisdiction research.
+  url: https://www.hdrn.ca/en/dash/
+  type: portal
+  publisher: Health Data Research Network Canada
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: restricted
+  openness_note: Data inventories are public; record-level data only through approved requests to each provincial data centre.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: application
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: clsa-data-access
+  name: Canadian Longitudinal Study on Aging (CLSA) data
+  description: Longitudinal survey, physical measures and biomarker data on 50,000 Canadians aged 45+; data dictionary is public, data by application.
+  url: https://www.clsa-elcv.ca/data-access/
+  type: dataset
+  publisher: Canadian Longitudinal Study on Aging (McMaster University, funded by CIHR)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - health_and_safety
+    - persons
+  licence: restricted
+  openness_note: Access requires an approved application and data access agreement, with fees.
+  formats:
+    - CSV
+    - SAS
+    - SPSS
+  frequency: P3Y
+  auth: application
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: cpcssn
+  name: Canadian Primary Care Sentinel Surveillance Network (CPCSSN)
+  description: De-identified primary care electronic medical record data on chronic disease from practices across Canada, available for research.
+  url: https://cpcssn.ca/
+  type: dataset
+  publisher: Canadian Primary Care Sentinel Surveillance Network
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: restricted
+  openness_note: Data released under a data request and approval process.
+  formats:
+    - CSV
+  frequency: irregular
+  auth: application
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: onc-oceans-3-api
+  name: Ocean Networks Canada Oceans 3.0 data portal and API
+  description: Real-time and archived ocean observatory data (CTD, hydrophones, video, ADCP) from NEPTUNE, VENUS and coastal sites, via portal and REST API.
+  url: https://data.oceannetworks.ca/
+  docs_url: https://data.oceannetworks.ca/OpenAPI
+  type: api
+  publisher: Ocean Networks Canada (University of Victoria)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: cc-by-4.0
+  openness_note: Confirm licence on site; ONC states data are freely available with attribution. API needs a free account token.
+  formats:
+    - CSV
+    - NetCDF
+    - MAT
+    - JSON
+    - WAV
+    - MP4
+  frequency: realtime
+  auth: free-key
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: cioos-national-catalogue
+  name: CIOOS national data catalogue
+  description: National catalogue of ocean observation datasets from the Pacific, St. Lawrence and Atlantic regional associations of the Canadian Integrated Ocean Observing System.
+  url: https://catalogue.cioos.ca/
+  type: portal
+  publisher: Canadian Integrated Ocean Observing System (CIOOS)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: mixed
+  openness_note: Licence per dataset, mostly CC BY 4.0.
+  formats:
+    - CSV
+    - NetCDF
+    - JSON
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: blocked
+    code: 403
+    via: http
+- id: polar-data-catalogue
+  name: Polar Data Catalogue
+  description: Metadata and data from Arctic and Antarctic research (ArcticNet, IPY, Northern Contaminants Program), searchable with map and keyword filters.
+  url: https://www.polardata.ca/
+  type: portal
+  publisher: Canadian Cryospheric Information Network (University of Waterloo) and partners
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: mixed
+  openness_note: Licence and access per record; some data held by researchers or Indigenous partners under their own terms.
+  formats:
+    - CSV
+    - NetCDF
+    - XML
+    - various
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: datastream
+  name: DataStream open water quality data
+  description: Open water-quality monitoring data from community, Indigenous, government and academic groups in Atlantic, Great Lakes, Lake Winnipeg and Mackenzie basins.
+  url: https://datastream.org/
+  docs_url: https://api.datastream.org/
+  type: api
+  publisher: DataStream Initiative (The Gordon Foundation)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: mixed
+  openness_note: Charity-run platform rather than a public body; data sets carry open licences chosen by contributors (mostly CC BY / ODC-By). API needs a free key.
+  formats:
+    - CSV
+    - JSON
+  frequency: continual
+  auth: free-key
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://datastream.org/en-ca/
+- id: naturecounts
+  name: NatureCounts (Birds Canada)
+  description: Bird and biodiversity observations (Breeding Bird Atlases, migration monitoring, Christmas Bird Count) with data download and R package API.
+  url: https://naturecounts.ca/nc/default/explore.jsp
+  docs_url: https://birdscanada.github.io/naturecounts/
+  type: api
+  publisher: Birds Canada
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: mixed
+  openness_note: Charity, not a public body; datasets have access levels from open to by-request; downloads need a free account.
+  formats:
+    - CSV
+    - R
+  frequency: continual
+  auth: account
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: canadensys-ipt
+  name: Canadensys IPT (biological collections)
+  description: Darwin Core Archives of specimen and checklist data from Canadian university herbaria and museums, also published to GBIF.
+  url: https://data.canadensys.net/ipt/
+  type: bulk
+  publisher: Canadensys (Université de Montréal Biodiversity Centre and partner institutions)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: mixed
+  openness_note: Most resources CC0 or CC BY; check each resource.
+  formats:
+    - DwC-A
+    - ZIP
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: climatedata-ca
+  name: ClimateData.ca
+  description: Downscaled climate projections and indices for Canadian locations, with analysis tools and bulk downloads for adaptation planning.
+  url: https://climatedata.ca/
+  type: portal
+  publisher: Canadian Centre for Climate Services with CRIM, Ouranos, PCIC, Prairie Climate Centre, Habitat7
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: mixed
+  openness_note: Mostly ECCC-produced data under OGL-Canada; confirm terms per product.
+  formats:
+    - CSV
+    - NetCDF
+    - JSON
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: climate-atlas-of-canada
+  name: Climate Atlas of Canada
+  description: Interactive maps and downloadable projections of temperature, precipitation and climate indices for Canadian cities, regions and grid cells.
+  url: https://climateatlas.ca/
+  type: portal
+  publisher: Prairie Climate Centre (University of Winnipeg)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: Data downloads under the site's own terms; check before redistribution.
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: avalanche-canada-api
+  name: Avalanche Canada forecasts API
+  description: Public avalanche danger ratings, forecasts and Mountain Information Network reports as JSON/GeoJSON for western Canadian forecast regions.
+  url: https://api.avalanche.ca/forecasts/en/products
+  docs_url: https://avalanche.ca/api-docs
+  type: api
+  publisher: Avalanche Canada
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: Non-profit with a public-safety mandate (government funded); reuse terms on the API docs page.
+  formats:
+    - JSON
+    - GeoJSON
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: canadian-cancer-statistics
+  name: Canadian Cancer Statistics
+  description: National cancer incidence, mortality, survival and prevalence estimates by cancer type, sex, age and province; annual report and data tables.
+  url: https://cancer.ca/en/research/cancer-statistics/canadian-cancer-statistics
+  type: dataset
+  publisher: Canadian Cancer Statistics Advisory Committee (Canadian Cancer Society, Statistics Canada, Public Health Agency of Canada)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  formats:
+    - PDF
+    - XLSX
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ccsa-csuch
+  name: Canadian Substance Use Costs and Harms (CSUCH) data tool
+  description: Estimated costs, deaths, hospitalizations and lost productivity from alcohol, tobacco, opioids and other substances by province and year.
+  url: https://csuch.ca/explore-the-data/
+  type: dataset
+  publisher: Canadian Centre on Substance Use and Addiction
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - health_and_safety
+    - economics_and_industry
+  licence: terms-of-use
+  formats:
+    - CSV
+    - XLSX
+  frequency: P2Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: cda-amc-reports
+  name: Canada's Drug Agency report database (formerly CADTH)
+  description: Searchable drug reimbursement reviews, health technology assessments and recommendations, used for formulary and policy research.
+  url: https://www.cda-amc.ca/find-reports
+  type: portal
+  publisher: Canada's Drug Agency (CDA-AMC)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: cfi-research-facilities-navigator
+  name: CFI Research Facilities Navigator
+  description: Directory of research facilities, equipment and services at Canadian universities, colleges and hospitals funded by the CFI.
+  url: https://navigator.innovation.ca/en
+  type: portal
+  publisher: Canada Foundation for Innovation
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - science_and_technology
+  licence: terms-of-use
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: canadiana
+  name: Canadiana (CRKN digital collections)
+  description: Millions of digitized pages of Canadian historical books, periodicals, government publications and archives, with IIIF image access.
+  url: https://www.canadiana.ca/
+  type: portal
+  publisher: Canadian Research Knowledge Network
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - arts_music_literature
+  licence: mixed
+  openness_note: Mostly public-domain content; some collections have rights restrictions.
+  formats:
+    - PDF
+    - JPEG
+    - IIIF
+    - XML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: canlii-api
+  name: CanLII API
+  description: Metadata API for Canadian court decisions and legislation (case citations, dates, cited-by) from the Canadian Legal Information Institute.
+  url: https://github.com/canlii/API_documentation
+  type: api
+  publisher: Canadian Legal Information Institute (Federation of Law Societies of Canada)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - law
+  licence: terms-of-use
+  openness_note: Key issued on request; metadata only, not full text; bulk scraping prohibited.
+  formats:
+    - JSON
+  frequency: P1D
+  auth: application
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: itk-inuit-statistical-profile
+  name: Inuit Statistical Profile (ITK)
+  description: Indicators on Inuit population, health, education, housing, income and language for Inuit Nunangat and its four regions.
+  url: https://itk.ca/wp-content/uploads/2018/08/20191125-Inuit-Statistical-Profile-revised-1.pdf
+  type: dataset
+  publisher: Inuit Tapiriit Kanatami
+  jurisdiction:
+    level: indigenous
+    region: CA
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Inuit-governed publication; reuse with attribution per ITK. Dated (2018, revised 2019).
+  formats:
+    - PDF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: first-nations-gazette
+  name: First Nations Gazette
+  description: Official publication of First Nation property tax, financial administration and land laws made under the First Nations Fiscal Management Act.
+  url: https://fng.ca/
+  type: portal
+  publisher: First Nations Tax Commission
+  jurisdiction:
+    level: indigenous
+    region: CA
+  subjects:
+    - law
+    - government_and_politics
+  licence: terms-of-use
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: via-rail-gtfs
+  name: VIA Rail Canada GTFS
+  description: National intercity passenger rail schedules in GTFS, for multimodal trip planning and rail service analysis.
+  url: https://www.viarail.ca/en/developer-resources
+  type: bulk
+  publisher: VIA Rail Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: naad-alert-ready-cap
+  name: NAAD System public CAP alert feed (Alert Ready)
+  description: Canada's National Alert Aggregation & Dissemination feed of public emergency alerts in CAP-CP XML (RSS/Atom and TCP streams), for relaying alerts.
+  url: https://alerts.pelmorex.com/
+  docs_url: https://rss.naad-adna.pelmorex.com/
+  type: api
+  publisher: Pelmorex Corp. (operator of the NAAD System under CRTC mandate)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Operated by a private company under a CRTC licence condition for the National Public Alerting System; no open licence stated.
+  formats:
+    - CAP
+    - XML
+    - Atom
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-geomagnetic-data
+  name: NRCan geomagnetic observatory data
+  description: Digital magnetic field data from Canadian magnetic observatories (multiple sample rates), hourly ranges and indices, for space weather and geophysics.
+  url: https://geomag.nrcan.gc.ca/data-donnee/sd-en.php
+  type: bulk
+  publisher: Natural Resources Canada (Geomagnetism Program)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - IAGA-2002
+    - CSV
+  frequency: realtime
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/60fcbe6c-b3eb-4c2d-a4f3-da9ab6679880
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: space-weather-canada-data
+  name: Space Weather Canada data
+  description: Geomagnetic, ionospheric and solar radio flux (F10.7) observations and forecasts from the Canadian Space Weather Forecast Centre.
+  url: https://spaceweather.gc.ca/data-donnee/index-en.php
+  type: dataset
+  publisher: Natural Resources Canada (Canadian Space Weather Forecast Centre)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - TXT
+    - CSV
+    - HTML
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-meds-wave-data
+  name: DFO MEDS wave data (buoys)
+  description: Wave height, period and spectral data from Canadian moored buoys archived by DFO's Marine Environmental Data Section, for marine safety and coastal research.
+  url: https://www.meds-sdmm.dfo-mpo.gc.ca/isdm-gdsi/waves-vagues/index-eng.htm
+  type: dataset
+  publisher: Fisheries and Oceans Canada (MEDS)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http

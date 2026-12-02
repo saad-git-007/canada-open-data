@@ -22,7 +22,7 @@
     platform: socrata
     endpoint: https://data.novascotia.ca
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -44,7 +44,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -72,7 +72,7 @@
     id: 3nka-59nz
   metadata_modified: '2026-11-05'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -101,7 +101,7 @@
     id: ure8-3w7m
   metadata_modified: '2026-02-24'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -130,7 +130,7 @@
     id: w64p-5ue3
   metadata_modified: '2025-08-05'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -159,7 +159,7 @@
     id: m6ps-8j6u
   metadata_modified: '2026-11-19'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -188,7 +188,7 @@
     id: 7izn-s679
   metadata_modified: '2023-09-26'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -217,7 +217,7 @@
     id: 8524-ec3n
   metadata_modified: '2026-06-05'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -248,7 +248,7 @@
     id: 367t-nqiz
   metadata_modified: '2025-09-05'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -277,7 +277,7 @@
     id: r794-fttm
   metadata_modified: '2026-02-23'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -306,7 +306,7 @@
     id: 484g-adjn
   metadata_modified: '2026-11-05'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -341,7 +341,255 @@
     id: 000a51f1-3781-a262-35f2-ff83df4898d9
   metadata_modified: '2026-11-25'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ns-power-oasis-load
+  name: Nova Scotia Power OASIS hourly load and intertie reports
+  description: Hourly net Nova Scotia load (2012-present) and hourly flows and transfer capability on the NB and NL interties; for electricity demand analysis.
+  url: https://nspower.ca/oasis/monthly-reports
+  type: bulk
+  publisher: Nova Scotia Power (System Operator)
+  jurisdiction:
+    level: public-institution
+    region: NS
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: terms-of-use
+  openness_note: No licence stated; April 1-25 2025 data lost after a cybersecurity incident.
+  formats:
+    - CSV
+    - HTML
+    - XLS
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://www.nspower.ca/oasis/monthly-reports
+- id: ns-water-resources-data-portal
+  name: Nova Scotia Water Resources Data Portal
+  description: Groundwater observation well levels, river levels and flows, lake and river water quality and weather data for Nova Scotia, with maps and charts.
+  url: https://novascotia.ca/water-resources-data-portal/
+  type: dataset
+  publisher: Nova Scotia Department of Environment and Climate Change
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://novascotia.ca/terms/
+  openness_note: Crown copyright notice only; some station data also on the NS open data portal under OGL-NS.
+  formats:
+    - HTML
+    - CSV
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ns-lidar-elevation-explorer
+  name: Nova Scotia Elevation Explorer (LiDAR)
+  description: Download tool for provincial LiDAR point clouds and derived elevation models (DEM/DSM) for Nova Scotia; free for flood, forestry and terrain work.
+  url: https://nsgi.novascotia.ca/datalocator/elevation
+  type: dataset
+  publisher: Nova Scotia Geomatics Centre (GeoNOVA)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://novascotia.ca/terms/
+  openness_note: Described as freely available; licence text not shown on the page.
+  formats:
+    - LAZ
+    - GeoTIFF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ns-datalocator
+  name: Nova Scotia DataLocator geographic data directory
+  description: Provincial geographic data directory to preview and download Nova Scotia topographic base data, geographic names and map indexes (air photos, orthophotos).
+  url: https://nsgi.novascotia.ca/datalocator/
+  docs_url: https://geonova.novascotia.ca/
+  type: dataset
+  publisher: Nova Scotia Geomatics Centre (GeoNOVA)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - science_and_technology
+    - transport
+  licence: mixed
+  openness_note: Some layers free to download; other products sold under the GeoNOVA GIS price list.
+  formats:
+    - SHP
+    - FGDB
+    - GeoTIFF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ns-geoscience-gis-data
+  name: Nova Scotia geoscience GIS data downloads
+  description: Free GIS datasets from the NS Geological Survey including bedrock and surficial geology, mineral occurrences, drillholes, well logs and abandoned mine openings.
+  url: https://novascotia.ca/natr/meb/download/gis-data-maps.asp
+  type: bulk
+  publisher: Nova Scotia Department of Natural Resources (Geoscience and Mines Branch)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://novascotia.ca/terms/
+  openness_note: Page says downloadable free for client use; Crown copyright terms apply.
+  formats:
+    - SHP
+    - ZIP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ns-economics-statistics
+  name: Nova Scotia Economics and Statistics (DailyStats)
+  description: Daily analysis and data releases on Nova Scotia population, labour, prices, GDP and trade, plus annual statistics and archives from Finance and Treasury Board.
+  url: https://novascotia.ca/finance/statistics/default.asp
+  type: dataset
+  publisher: Nova Scotia Department of Finance and Treasury Board (Economics and Statistics Division)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+    - labour
+  licence: terms-of-use
+  licence_url: https://novascotia.ca/terms/
+  openness_note: No open licence stated; mostly derived from Statistics Canada releases.
+  formats:
+    - HTML
+    - XLSX
+    - PDF
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ns-health-wait-times
+  name: Nova Scotia Health wait time information
+  description: Wait times for surgery, diagnostic imaging, cancer and mental health services in Nova Scotia by procedure, specialty and surgeon.
+  url: https://waittimes.novascotia.ca/
+  type: dataset
+  publisher: Nova Scotia Department of Health and Wellness
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Web lookup only; no download or licence stated.
+  formats:
+    - HTML
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ns-registry-joint-stock-companies
+  name: Nova Scotia Registry of Joint Stock Companies search
+  description: Search business and non-profit registrations in Nova Scotia (names, addresses, registration dates, recognized agents, directors).
+  url: https://www.novascotia.ca/search-business-or-non-profit-information-filed-registry-joint-stock-companies
+  type: dataset
+  publisher: Service Nova Scotia (Registry of Joint Stock Companies)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+    - law
+  licence: terms-of-use
+  openness_note: Search-only; document copies are fee-based; no bulk data.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ns-cioos-atlantic
+  name: CIOOS Atlantic catalogue and ERDDAP
+  description: Atlantic Canada ocean observations (coastal temperature, water quality, buoys) with catalogue and ERDDAP API for subsetting.
+  url: https://catalogue.cioosatlantic.ca/
+  docs_url: https://cioosatlantic.ca/erddap/index.html
+  type: api
+  publisher: CIOOS Atlantic
+  jurisdiction:
+    level: public-institution
+    region: NS
+  subjects:
+    - nature_and_environment
+  licence: mixed
+  openness_note: Per-dataset licences, predominantly CC BY 4.0.
+  formats:
+    - CSV
+    - NetCDF
+    - JSON
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ns-ocean-tracking-network
+  name: Ocean Tracking Network data portal and ERDDAP
+  description: Acoustic telemetry detections and receiver deployments for tagged fish and marine animals worldwide, with ERDDAP access.
+  url: https://members.oceantrack.org/
+  docs_url: https://members.oceantrack.org/erddap/index.html
+  type: api
+  publisher: Ocean Tracking Network (Dalhousie University)
+  jurisdiction:
+    level: public-institution
+    region: NS
+  subjects:
+    - nature_and_environment
+  licence: mixed
+  openness_note: Detection data can be embargoed by the researchers who own them; public summaries are open.
+  formats:
+    - CSV
+    - NetCDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http

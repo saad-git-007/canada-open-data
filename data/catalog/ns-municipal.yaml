@@ -24,7 +24,61 @@
     platform: arcgis-hub
     endpoint: https://data-hrm.hub.arcgis.com
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ns-cumberland-open-data
+  name: Municipality of the County of Cumberland Open Data and Mapping GeoHub
+  description: Municipal GIS layers for Cumberland County, NS including zoning, trails, hydrants, fire stations, waste routes and river floodplain mapping.
+  url: https://data-cumberlandns.opendata.arcgis.com/
+  type: portal
+  publisher: Municipality of the County of Cumberland
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Cumberland County
+  subjects:
+    - government_and_politics
+    - nature_and_environment
+  licence: odbl-1.0
+  openness_note: About a third of layers cite ODbL; the rest carry no licence text.
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+  frequency: irregular
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://data-cumberlandns.opendata.arcgis.com
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-transit-gtfs-realtime
+  name: Halifax Transit GTFS and GTFS-realtime feeds
+  description: Halifax Transit static GTFS plus real-time vehicle positions and trip updates in protocol buffer format; for live arrival apps.
+  url: https://www.halifax.ca/transportation/halifax-transit/transit-technology/general-transit-feed-gtfs
+  type: api
+  publisher: Halifax Regional Municipality (Halifax Transit)
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http

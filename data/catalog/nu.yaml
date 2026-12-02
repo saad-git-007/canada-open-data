@@ -19,11 +19,10 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: nu-planning-commission
   name: Nunavut Planning Commission public registry
   description: Public registry of land-use project proposals and conformity determinations in the Nunavut Settlement Area.
@@ -44,7 +43,53 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nu-cngo-geoscience
+  name: Canada-Nunavut Geoscience Office
+  description: Nunavut geoscience reports, maps and data (bedrock, surficial, mineral potential) from the federal-territorial-NTI geoscience partnership.
+  url: https://cngo-bgcn.ca/
+  type: portal
+  publisher: Canada-Nunavut Geoscience Office
+  jurisdiction:
+    level: public-institution
+    region: NU
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+  licence: terms-of-use
+  formats:
+    - PDF
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nu-water-board-registry
+  name: Nunavut Water Board public registry
+  description: Public registry of Nunavut water licence applications, licences, monitoring reports and board decisions.
+  url: https://www.nwb-oen.ca/content/public-registry
+  type: dataset
+  publisher: Nunavut Water Board
+  jurisdiction:
+    level: public-institution
+    region: NU
+  subjects:
+    - nature_and_environment
+    - law
+  licence: terms-of-use
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http

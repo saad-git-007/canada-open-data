@@ -23,7 +23,7 @@
     platform: ckan
     endpoint: https://catalogue.data.gov.bc.ca/api/3/action
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -46,7 +46,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -69,7 +69,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -91,7 +91,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -113,7 +113,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -141,7 +141,7 @@
     id: crf-detailed-schedules-of-payments-employees-with-a-gross-salary-of-75-000-or-more
   metadata_modified: '2026-08-20'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -169,7 +169,7 @@
     id: msp-blue-book
   metadata_modified: '2025-09-16'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -200,7 +200,7 @@
     id: bc-wildfire-fire-perimeters-current
   metadata_modified: '2026-12-02'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -230,7 +230,7 @@
     id: bc-wildfire-fire-perimeters-historical
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -260,7 +260,7 @@
     id: parcelmap-bc-parcel-fabric
   metadata_modified: '2026-11-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -289,7 +289,7 @@
     id: vri-2025-forest-vegetation-composite-rank-1-layer-r1-
   metadata_modified: '2026-05-27'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -315,7 +315,7 @@
     id: bc-liquor-store-product-price-list-historical-prices
   metadata_modified: '2026-11-17'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -345,7 +345,7 @@
     id: bc-schools-student-enrolment-and-fte-by-grade
   metadata_modified: '2026-03-19'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -377,7 +377,7 @@
     id: bec-map
   metadata_modified: '2026-07-09'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -405,7 +405,7 @@
     id: 30aeb5c1-4285-46c8-b60b-15b1a6f4258b
   metadata_modified: '2026-01-28'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -434,7 +434,744 @@
     id: 634ee4e0-c8f7-4971-b4de-12901b0b4be6
   metadata_modified: '2026-11-25'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-laws-api
+  name: BC Laws API (CiviX)
+  description: REST/XML API to search and retrieve the full text of BC statutes, regulations and point-in-time versions, for legal research tools.
+  url: https://www.bclaws.gov.bc.ca/civix/template/complete/api/index.html
+  type: api
+  publisher: King's Printer for British Columbia
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - law
+  licence: terms-of-use
+  openness_note: King's Printer Licence - British Columbia (free reuse with conditions).
+  formats:
+    - XML
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-minfile
+  name: MINFILE mineral occurrence database
+  description: BC Geological Survey database of 15,000+ mineral occurrences, deposits and mines with geology, commodities and production.
+  url: https://minfile.gov.bc.ca/
+  type: dataset
+  publisher: BC Geological Survey, Ministry of Mining and Critical Minerals
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - SHP
+    - XLSX
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-geographic-names-api
+  name: BC Geographic Names Web Service
+  description: Public API for official BC place names (BCGNIS) with search, feature types, coordinates and origin notes, in JSON/XML/KML.
+  url: https://apps.gov.bc.ca/pub/bcgnws/
+  type: api
+  publisher: GeoBC, Province of British Columbia
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - language_and_linguistics
+  licence: bc-oglbc
+  formats:
+    - JSON
+    - XML
+    - KML
+    - CSV
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://apps.gov.bc.ca/pub/bcgnws/web/
+- id: bc-route-planner-api
+  name: BC Route Planner API
+  description: Province's routing API for shortest/fastest truck and car routes, distances and travel times on the BC road network.
+  url: https://www2.gov.bc.ca/gov/content/data/geographic-data-services/location-services/route-planner
+  type: api
+  publisher: DataBC, Province of British Columbia
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+  licence: bc-oglbc
+  formats:
+    - JSON
+    - GeoJSON
+    - KML
+    - HTML
+  frequency: continual
+  auth: free-key
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-imapbc
+  name: iMapBC
+  description: Province of BC web map viewer for browsing, querying and exporting BC Geographic Warehouse layers (land, resource, admin data).
+  url: https://maps.gov.bc.ca/ess/hm/imap4m/
+  type: dataset
+  publisher: GeoBC, Province of British Columbia
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: mixed
+  formats:
+    - HTML
+    - KML
+    - SHP
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-wildfire-locations-current
+  name: BC Wildfire Fire Locations - Current
+  description: Points for current-season wildfires in BC with status, size, cause and discovery date, updated through the fire season.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-wildfire-fire-locations-current
+  type: dataset
+  publisher: BC Wildfire Service
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - ARCGIS_REST
+    - SHP
+    - WMS
+    - KML
+    - ORACLE_SDE
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-wildfire-fire-locations-current
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-air-quality-hourly
+  name: BC Air Quality and Climate Monitoring - Unverified Hourly Data
+  description: Near-real-time hourly pollutant (PM2.5, O3, NO2, SO2) and weather readings from BC's air monitoring network, with station metadata.
+  url: https://catalogue.data.gov.bc.ca/dataset/air-quality-and-climate-monitoring-unverified-hourly-air-quality-and-meteorological-data
+  type: dataset
+  publisher: BC Ministry of Environment and Parks
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - KML
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: air-quality-and-climate-monitoring-unverified-hourly-air-quality-and-meteorological-data
+  metadata_modified: '2026-10-31'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-enmods-results
+  name: BC Environmental Monitoring Data System (EnMoDS) Results
+  description: Lab and field results (water, sediment, air, effluent) from BC's environmental monitoring system, for water quality and compliance analysis.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-environmental-monitoring-data-system-results
+  type: dataset
+  publisher: BC Ministry of Environment and Parks
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-environmental-monitoring-data-system-results
+  metadata_modified: '2026-05-28'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-groundwater-wells
+  name: BC Groundwater Wells (GWELLS)
+  description: Province-wide registry of water wells with location, depth, lithology, yield and construction details; searchable in the GWELLS app.
+  url: https://catalogue.data.gov.bc.ca/dataset/groundwater-wells
+  docs_url: https://apps.nrs.gov.bc.ca/gwells/
+  type: dataset
+  publisher: BC Ministry of Water, Land and Resource Stewardship
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+    - ARCGIS_REST
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: groundwater-wells
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-groundwater-observation-levels
+  name: Provincial Groundwater Observation Well Network - Groundwater Levels
+  description: Water-level time series from BC's provincial observation well network, for drought, aquifer and trend analysis.
+  url: https://catalogue.data.gov.bc.ca/dataset/provincial-groundwater-observation-well-network-groundwater-levels-data
+  type: dataset
+  publisher: BC Ministry of Water, Land and Resource Stewardship
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: provincial-groundwater-observation-well-network-groundwater-levels-data
+  metadata_modified: '2024-03-27'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-freshwater-atlas-streams
+  name: Freshwater Atlas - Stream Network
+  description: Authoritative 1:20,000 BC stream network lines with watershed codes and flow direction, the base for hydrology and fish habitat work.
+  url: https://catalogue.data.gov.bc.ca/dataset/freshwater-atlas-stream-network
+  type: dataset
+  publisher: GeoBC, Province of British Columbia
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - PDF
+    - WMS
+    - KML
+    - FGDB
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: freshwater-atlas-stream-network
+  metadata_modified: '2026-07-22'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-major-projects-inventory
+  name: Major Projects Inventory (Economic) - Points
+  description: Quarterly list of major BC capital projects ($15M+, or $20M+ in the Lower Mainland) with cost, status, developer and location.
+  url: https://catalogue.data.gov.bc.ca/dataset/major-projects-inventory-economic-points
+  type: dataset
+  publisher: BC Ministry of Jobs and Economic Growth
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: major-projects-inventory-economic-points
+  metadata_modified: '2026-09-22'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-snow-weather-stations
+  name: BC River Forecast Centre automated snow weather station data
+  description: Daily/hourly snow water equivalent, snow depth, precipitation and temperature from BC automated snow pillow stations, for flood forecasting.
+  url: https://www.env.gov.bc.ca/wsd/data_searches/snow/asws/
+  docs_url: https://catalogue.data.gov.bc.ca/dataset/automated-snow-weather-station-locations
+  type: bulk
+  publisher: BC River Forecast Centre
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-elections-voting-results
+  name: Elections BC Provincial Voting Results
+  description: Voting-place-level results for BC provincial general elections and by-elections, for electoral analysis and mapping.
+  url: https://catalogue.data.gov.bc.ca/dataset/provincial-voting-results
+  docs_url: https://elections.bc.ca/resources/maps/gis-spatial-data/
+  type: dataset
+  publisher: Elections BC
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: Elections BC Open Data Licence (BC Data Catalogue licence id 42); open reuse with attribution.
+  formats:
+    - CSV
+    - PDF
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: provincial-voting-results
+  metadata_modified: '2025-11-25'
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-eao-project-information
+  name: BC Environmental Assessment Office Project Information (EPIC)
+  description: Public registry of BC environmental assessments - projects, documents, comment periods and decisions, with a public search API.
+  url: https://projects.eao.gov.bc.ca/
+  type: dataset
+  publisher: BC Environmental Assessment Office
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: Public registry; no explicit open licence found.
+  formats:
+    - JSON
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-lobbyists-registry
+  name: BC Lobbyists Registry
+  description: Searchable registry of lobbyist registrations and lobbying activity reports with BC public office holders, with result exports.
+  url: https://www.lobbyistsregistrar.bc.ca/
+  type: dataset
+  publisher: Office of the Registrar of Lobbyists for BC
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: Public registry; check site terms for reuse.
+  formats:
+    - HTML
+    - CSV
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-energy-regulator-data
+  name: BC Energy Regulator data centre
+  description: Well, facility, pipeline, production and spatial data for BC oil and gas activity, downloadable from the BCER data centre.
+  url: https://www.bc-er.ca/data-reports/data-centre/
+  type: portal
+  publisher: BC Energy Regulator
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: BCER data terms apply; most files free to download.
+  formats:
+    - CSV
+    - XLSX
+    - SHP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-bccdc-data
+  name: BCCDC data and reports
+  description: BC Centre for Disease Control surveillance dashboards and downloadable data (respiratory illness, chronic disease, AMR, reportable diseases).
+  url: https://www.bccdc.ca/health-professionals/data-reports
+  type: portal
+  publisher: BC Centre for Disease Control (Provincial Health Services Authority)
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: BCCDC website terms; some dashboards offer CSV downloads.
+  formats:
+    - HTML
+    - CSV
+    - PDF
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-worksafebc-data
+  name: WorkSafeBC data and insights
+  description: Workplace injury, claims, fatality and industry statistics for BC from WorkSafeBC, with downloadable tables.
+  url: https://www.worksafebc.com/en/about-us/data-insights
+  type: dataset
+  publisher: WorkSafeBC
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - labour
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Some WorkSafeBC data is under the Open Government Licence - WorkSafeBC (BC Data Catalogue licence id 41); site terms otherwise.
+  formats:
+    - HTML
+    - XLSX
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-icbc-statistics
+  name: ICBC crash and vehicle statistics
+  description: ICBC traffic crash, injury and vehicle population statistics for BC, with interactive Tableau dashboards and downloads.
+  url: https://www.icbc.com/about-icbc/newsroom/Statistics
+  docs_url: https://public.tableau.com/app/profile/icbc
+  type: dataset
+  publisher: Insurance Corporation of British Columbia
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - transport
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: ICBC website/Tableau terms; no open licence.
+  formats:
+    - HTML
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-popdata
+  name: Population Data BC data holdings
+  description: Linked BC administrative health, education and social data (MSP, PharmaNet, vital stats) for approved research; holdings and metadata published.
+  url: https://www.popdata.bc.ca/data
+  type: portal
+  publisher: Population Data BC (University of British Columbia)
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - health_and_safety
+    - society_and_culture
+  licence: restricted
+  openness_note: Data released only to approved researchers via secure research environment.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: application
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-cioos-pacific
+  name: CIOOS Pacific catalogue and ERDDAP
+  description: BC coastal ocean data (oceanography, water quality, Hakai and partner moorings) with CKAN catalogue and ERDDAP subsetting API.
+  url: https://catalogue.cioospacific.ca/
+  docs_url: https://data.cioospacific.ca/erddap/index.html
+  type: api
+  publisher: CIOOS Pacific
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: mixed
+  openness_note: Per-dataset licences, predominantly CC BY 4.0.
+  formats:
+    - CSV
+    - NetCDF
+    - JSON
+    - GeoJSON
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-pcic-data-portal
+  name: PCIC Data Portal
+  description: Downscaled climate projections, gridded hydrology and BC station observations (BC Station Data) from the Pacific Climate Impacts Consortium.
+  url: https://data.pacificclimate.org/portal/
+  type: portal
+  publisher: Pacific Climate Impacts Consortium (University of Victoria)
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: mixed
+  openness_note: Products have different licences/terms, including data from BC ministries and ECCC.
+  formats:
+    - NetCDF
+    - CSV
+    - ASCII
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://services.pacificclimate.org/portal/
+- id: bc-bccdc-communicable-disease-dashboard
+  name: BCCDC Communicable Disease Dashboard
+  description: Reportable disease counts and rates in BC by health authority, age and sex, with downloadable tables.
+  url: https://www.bccdc.ca/health-professionals/data-reports/communicable-disease-dashboard
+  type: dataset
+  publisher: BC Centre for Disease Control (Provincial Health Services Authority)
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-ubc-open-collections-api
+  name: UBC Library Open Collections API
+  description: Metadata and full text for UBC theses, digitized archives, maps and BC historical newspapers through a REST API.
+  url: https://open.library.ubc.ca/
+  docs_url: https://open.library.ubc.ca/docs
+  type: api
+  publisher: University of British Columbia Library
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - history_and_archaeology
+    - education_and_training
+  licence: mixed
+  openness_note: Item rights vary; API key required (free).
+  formats:
+    - JSON
+    - XML
+  frequency: continual
+  auth: free-key
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-sfu-course-outlines-api
+  name: SFU Course Outlines REST API
+  description: Simon Fraser University course outlines, instructors, schedules and requirements by term as JSON, no key needed.
+  url: https://www.sfu.ca/outlines/help/api.html
+  type: api
+  publisher: Simon Fraser University
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - education_and_training
+  licence: terms-of-use
+  formats:
+    - JSON
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-fpcc-first-peoples-map
+  name: First Peoples' Map of B.C.
+  description: Map of BC First Nations languages, communities, sleeping languages, arts and heritage, and language grant recipients.
+  url: https://maps.fpcc.ca/
+  type: portal
+  publisher: First Peoples' Cultural Council
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - language_and_linguistics
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: No bulk download found; content shared by First Nations communities, reuse by permission (maps@fpcc.ca).
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: firstvoices
+  name: FirstVoices
+  description: Community-built online dictionaries, phrase books, songs and stories for Indigenous languages, with a developer API.
+  url: https://www.firstvoices.com/
+  docs_url: https://www.firstvoices.com/api/
+  type: api
+  publisher: First Peoples' Cultural Council
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - language_and_linguistics
+    - society_and_culture
+  licence: restricted
+  openness_note: Language content belongs to the contributing communities; some sites are private; reuse needs community permission.
+  formats:
+    - JSON
+    - MP3
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: bc-hydro-ba-load
+  name: BC Hydro balancing authority load data
+  description: Hourly balancing authority load for BC Hydro's system, for electricity demand analysis.
+  url: https://www.bchydro.com/energy-in-bc/operations/transmission/transmission-system/balancing-authority-load-data.html
+  docs_url: https://www.bchydro.com/energy-in-bc/operations/transmission/transmission-system/actual-flow-data.html
+  type: dataset
+  publisher: BC Hydro
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: terms-of-use
+  openness_note: Crown corporation; BC Hydro website terms apply.
+  formats:
+    - XLS
+    - CSV
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http

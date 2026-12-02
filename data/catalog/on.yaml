@@ -22,7 +22,7 @@
     endpoint: https://data.ontario.ca/api/3/action
     fq: access_level:open
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -48,7 +48,7 @@
     platform: arcgis-hub
     endpoint: https://geohub.lio.gov.on.ca
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -71,7 +71,7 @@
   frequency: realtime
   auth: free-key
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -94,7 +94,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -123,7 +123,7 @@
     id: well-records
   metadata_modified: '2026-08-13'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -151,7 +151,7 @@
     id: personal-income-tax-rates-and-credits
   metadata_modified: '2025-12-12'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -178,7 +178,7 @@
     id: incidents-and-closures
   metadata_modified: '2025-01-08'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -205,7 +205,7 @@
     id: ontario-top-baby-names-female
   metadata_modified: '2026-03-03'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -232,7 +232,7 @@
     id: school-information-and-student-demographics
   metadata_modified: '2026-11-04'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -254,7 +254,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -283,7 +283,7 @@
     id: serviceontario-wait-times-in-person
   metadata_modified: '2022-07-27'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -312,7 +312,7 @@
     id: death-registrations-in-ontario-by-location
   metadata_modified: '2026-11-06'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -342,7 +342,7 @@
     id: registered-marriage-officiants
   metadata_modified: '2026-11-27'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -374,7 +374,7 @@
     id: 126ba69b-f646-4f3b-8c2d-6984f2af82d7
   metadata_modified: '2026-10-07'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -406,7 +406,766 @@
     id: 289a0f56-b04d-4742-b1b7-353270e837c0
   metadata_modified: '2026-10-07'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-fuel-prices
+  name: Fuels price survey information
+  description: Weekly retail prices for gasoline, diesel, propane and furnace oil in Ontario cities since 1990; useful for price trend and regional comparison work.
+  url: https://data.ontario.ca/dataset/fuels-price-survey-information
+  type: dataset
+  publisher: Ministry of Energy and Mines
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-pwqmn
+  name: Provincial (Stream) Water Quality Monitoring Network
+  description: Stream chemistry (nutrients, metals, chloride, etc.) from hundreds of PWQMN river stations across Ontario, back to the 1960s; core data for watershed health studies.
+  url: https://data.ontario.ca/dataset/provincial-stream-water-quality-monitoring-network
+  type: dataset
+  publisher: Ministry of the Environment, Conservation and Parks
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-drinking-water-quality
+  name: Drinking Water Quality and Enforcement
+  description: Test results and adverse water quality incidents for Ontario municipal and non-municipal drinking water systems; useful for compliance and public health analysis.
+  url: https://data.ontario.ca/dataset/drinking-water-quality-and-enforcement
+  type: dataset
+  publisher: Ministry of the Environment, Conservation and Parks
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-highway-traffic-volumes
+  name: Provincial highway traffic volumes
+  description: Annual average daily traffic (AADT) and summer/winter volumes for every section of Ontario's provincial highway network; standard input for transport planning.
+  url: https://data.ontario.ca/dataset/traffic-volume
+  type: dataset
+  publisher: Ministry of Transportation
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - transport
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-road-network
+  name: 'Ontario Road Network: Road Net Element'
+  description: Authoritative routable road centreline network for all of Ontario with names, address ranges and classes; base layer for geocoding and routing.
+  url: https://data.ontario.ca/dataset/ontario-road-network-road-net-element
+  type: dataset
+  publisher: Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - transport
+  licence: on-oglo
+  formats:
+    - SHP
+    - FGDB
+    - GeoJSON
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-hydro-network
+  name: Ontario Hydro Network - Watercourse
+  description: Province-wide watercourse lines (rivers, streams) of the Ontario Hydro Network; base hydrography for mapping and watershed modelling.
+  url: https://data.ontario.ca/dataset/ontario-hydro-network-watercourse
+  type: dataset
+  publisher: Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - SHP
+    - FGDB
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-lidar-point-cloud
+  name: Ontario Classified Point Cloud (Lidar-Derived)
+  description: Classified lidar point clouds from the Ontario Elevation Mapping Program for much of southern and northern Ontario; source for terrain, canopy and flood models.
+  url: https://data.ontario.ca/dataset/ontario-classified-point-cloud-lidar-derived
+  type: dataset
+  publisher: Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: on-oglo
+  formats:
+    - LAZ
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-child-care-facilities
+  name: Licensed child care facilities in Ontario
+  description: List of licensed child care centres and home child care agencies in Ontario with address, capacity by age group and operator; useful for access and supply analysis.
+  url: https://data.ontario.ca/dataset/licensed-child-care-facilities-in-ontario
+  type: dataset
+  publisher: Ministry of Education
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - education_and_training
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-economic-accounts
+  name: Ontario Economic Accounts
+  description: Quarterly Ontario GDP, income and expenditure accounts produced by the Ministry of Finance; the provincial counterpart to national accounts.
+  url: https://data.ontario.ca/dataset/ontario-economic-accounts
+  type: dataset
+  publisher: Ministry of Finance
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-fire-perimeters
+  name: In-year Fire Perimeters
+  description: Daily-updated perimeters of current-season forest fires in Ontario's fire region; for wildfire tracking and smoke/evacuation analysis.
+  url: https://data.ontario.ca/dataset/in-year-fire-perimeters
+  type: dataset
+  publisher: Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - SHP
+    - GeoJSON
+    - KML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-ghg-facility-reporting
+  name: Greenhouse Gas Emissions Reporting By Facility
+  description: Annual greenhouse gas emissions reported by large industrial facilities in Ontario, by facility and gas; useful for emissions inventories and industry studies.
+  url: https://data.ontario.ca/dataset/greenhouse-gas-emissions-reporting-by-facility
+  type: dataset
+  publisher: Ministry of the Environment, Conservation and Parks
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-fish-online
+  name: Fish ON-Line
+  description: Lake-by-lake fish species presence, stocking history and fishing regulations for Ontario waterbodies; useful for anglers and fisheries research.
+  url: https://data.ontario.ca/dataset/fish-on-line
+  type: dataset
+  publisher: Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - CSV
+    - HTML
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-mineral-inventory
+  name: Ontario Mineral Inventory
+  description: Database of mineral occurrences and deposits in Ontario with commodity, location and geology; key data for mineral exploration.
+  url: https://data.ontario.ca/dataset/mineral-deposit-inventory-of-ontario
+  type: dataset
+  publisher: Ministry of Energy and Mines (Ontario Geological Survey)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+  licence: terms-of-use
+  openness_note: Published under Ontario Queen's/King's Printer terms rather than OGL-Ontario; reuse conditions apply.
+  formats:
+    - SHP
+    - CSV
+    - MDB
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-public-library-statistics
+  name: Ontario public library statistics
+  description: 'Annual survey of every Ontario public library system: circulation, holdings, visits, programs, staffing and finances; useful for library benchmarking.'
+  url: https://data.ontario.ca/dataset/ontario-public-library-statistics-all-population-groups
+  type: dataset
+  publisher: Ministry of Tourism, Culture and Gaming
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-municipal-election-results
+  name: Municipal election results
+  description: Results of Ontario municipal and school board elections reported by each municipality, including candidates, votes and turnout.
+  url: https://data.ontario.ca/dataset/municipal-election-results
+  type: dataset
+  publisher: Ministry of Municipal Affairs and Housing
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - government_and_politics
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P4Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-school-enrolment
+  name: School enrolment by grade
+  description: Ontario publicly funded school enrolment by grade, board type and language; useful for education planning and demographic trends.
+  url: https://data.ontario.ca/dataset/school-enrolment-by-grade
+  type: dataset
+  publisher: Ministry of Education
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - education_and_training
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-oeb-open-data
+  name: Ontario Energy Board open data
+  description: Electricity and natural gas rates, distributor performance scorecards, reliability (SAIDI/SAIFI) and reporting data filed with the OEB; useful for utility benchmarking.
+  url: https://www.oeb.ca/open-data
+  type: portal
+  publisher: Ontario Energy Board
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - XLSX
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-geology-ontario
+  name: GeologyOntario (Ontario Geological Survey)
+  description: Ontario Geological Survey publications, maps, drillhole, assessment-file and geochemistry databases with OGSEarth KML layers; core source for geoscience and exploration.
+  url: https://www.geologyontario.mndm.gov.on.ca/
+  docs_url: https://www.geologyontario.mndm.gov.on.ca/ogsearth.html
+  type: portal
+  publisher: Ministry of Energy and Mines (Ontario Geological Survey)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: King's Printer for Ontario copyright; free download with terms of use.
+  formats:
+    - PDF
+    - SHP
+    - KML
+    - XLSX
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-elections-results
+  name: Elections Ontario election results
+  description: Official results of Ontario general elections and by-elections by electoral district and poll, with historical results; useful for electoral analysis.
+  url: https://www.elections.on.ca/resource-centre/elections-results
+  type: dataset
+  publisher: Elections Ontario
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: Elections Ontario website terms; no explicit open licence.
+  formats:
+    - XLSX
+    - CSV
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-ocj-statistics
+  name: Ontario Court of Justice statistics
+  description: 'Criminal and family caseload statistics for the Ontario Court of Justice: cases received, disposed, pending and time to disposition, by region and court location.'
+  url: https://www.ontariocourts.ca/ocj/statistics/
+  type: dataset
+  publisher: Ontario Court of Justice
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - law
+  licence: terms-of-use
+  openness_note: Published as reports on the court website; no open licence stated.
+  formats:
+    - PDF
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-pho-respiratory-virus-tool
+  name: Ontario Respiratory Virus Tool
+  description: 'Public Health Ontario weekly surveillance of COVID-19, influenza, RSV and other respiratory viruses: cases, lab testing, outbreaks and severity, with exportable tables.'
+  url: https://www.publichealthontario.ca/en/data-and-analysis/infectious-disease/respiratory-virus-tool
+  docs_url: https://www.publichealthontario.ca/-/media/Data-Files/respiratory-virus-tool-technical-notes.pdf
+  type: dataset
+  publisher: Public Health Ontario
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: PHO terms of use; reproduction allowed with attribution, not an open licence.
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-ices-data
+  name: ICES data and analytic services
+  description: ICES holds linked Ontario health administrative data (OHIP, hospital, drug, registries); public reports are free, record-level analyses require an approved request.
+  url: https://www.ices.on.ca/about-ices-data/
+  type: dataset
+  publisher: ICES
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - health_and_safety
+  licence: restricted
+  openness_note: Record-level data only through ICES Data & Analytic Services application and privacy review.
+  formats:
+    - PDF
+  frequency: irregular
+  auth: application
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: odesi
+  name: ODESI (Ontario Data Documentation, Extraction Service and Infrastructure)
+  description: Survey and polling microdata and tables (StatCan public-use files, Gallup/CORA polls) with online variable search, tabulation and extraction.
+  url: https://odesi.ca/
+  type: portal
+  publisher: Ontario Council of University Libraries (Scholars Portal)
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: mixed
+  openness_note: Much content is licensed to member universities only (e.g. Data Liberation Initiative files); some collections are open to the public.
+  formats:
+    - CSV
+    - SAV
+    - DTA
+    - SAS
+    - DDI XML
+  frequency: irregular
+  auth: account
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-ices-data-dictionary
+  name: ICES Data Dictionary
+  description: Metadata for Ontario's linked health administrative databases held by ICES (OHIP, DAD, NACRS, etc.), used to plan research requests.
+  url: https://datadictionary.ices.on.ca/
+  docs_url: https://www.ices.on.ca/use-ices-data/data-dictionary/data-dictionary/
+  type: portal
+  publisher: ICES
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - health_and_safety
+  licence: restricted
+  openness_note: Dictionary is public; data are accessed only through ICES Data & Analytic Services or approved research projects.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: application
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://datadictionary.ices.on.ca/Applications/DataDictionary/Default.aspx
+- id: on-bold-systems
+  name: BOLD Systems (Barcode of Life Data System)
+  description: DNA barcode sequences, specimen records and identification engine; public records searchable and downloadable via portal and API.
+  url: https://portal.boldsystems.org/
+  docs_url: https://v4.boldsystems.org/index.php/api_home
+  type: api
+  publisher: Centre for Biodiversity Genomics, University of Guelph
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: mixed
+  openness_note: Public records released under per-project licences (often CC BY); private projects not visible.
+  formats:
+    - TSV
+    - FASTA
+    - JSON
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-ontario-health-performance
+  name: Ontario Health system performance reporting
+  description: Public indicators on Ontario wait times, ED time, cancer and primary care performance (formerly Health Quality Ontario / CSQI).
+  url: https://ontariohealth.ca/system/reporting/performance
+  type: portal
+  publisher: Ontario Health
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  formats:
+    - HTML
+    - CSV
+    - XLSX
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-pho-snapshots
+  name: Public Health Ontario Snapshots
+  description: Interactive indicator dashboards by public health unit (chronic disease, injuries, health behaviours, mortality) with downloadable tables.
+  url: https://www.publichealthontario.ca/en/Data-and-Analysis/Commonly-Used-Products/Snapshots
+  type: portal
+  publisher: Public Health Ontario
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-pho-infectious-disease-trends
+  name: Infectious Disease Trends in Ontario
+  description: Ten years of case counts and rates for reportable diseases in Ontario by public health unit, age and sex, plus monthly preliminary data.
+  url: https://www.publichealthontario.ca/en/data-and-analysis/infectious-disease/reportable-disease-trends-annually
+  type: dataset
+  publisher: Public Health Ontario
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-uwaterloo-open-data-api
+  name: University of Waterloo Open Data API
+  description: Courses, class schedules, terms, buildings (GeoJSON), food services and important dates through a keyed REST API.
+  url: https://uwaterloo.ca/api/
+  docs_url: https://openapi.data.uwaterloo.ca/api-docs/index.html
+  type: api
+  publisher: University of Waterloo
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - education_and_training
+  licence: terms-of-use
+  formats:
+    - JSON
+    - GeoJSON
+  frequency: P1D
+  auth: free-key
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-cudo
+  name: Common University Data Ontario (CUDO)
+  description: Standard tables for each Ontario university on enrolment, degrees, faculty, class sizes, graduation and employment rates.
+  url: https://ontariosuniversities.ca/open-data/common-university-data-ontario-cudo/
+  type: dataset
+  publisher: Council of Ontario Universities
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - education_and_training
+  licence: terms-of-use
+  formats:
+    - XLSX
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-eqao-results
+  name: EQAO assessment results
+  description: Provincial, board and school results for Ontario Grade 3, 6 and 9 math and literacy tests and the OSSLT.
+  url: https://www.eqao.com/results/
+  type: dataset
+  publisher: Education Quality and Accountability Office
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - education_and_training
+  licence: terms-of-use
+  formats:
+    - HTML
+    - XLSX
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-wsib-open-data
+  name: WSIB Open Data catalogue
+  description: Ontario workplace insurance data such as injury claims, Safety Check employer summaries, premium rates and office locations.
+  url: https://www.wsib.ca/en/open-data-catalogue
+  type: portal
+  publisher: Workplace Safety and Insurance Board (Ontario)
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - labour
+    - health_and_safety
+  licence: on-oglo
+  openness_note: Licence assumed from catalogue (Open Government Licence); some inventory entries are restricted for privacy or commercial sensitivity.
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: on-air-quality-data
+  name: Air Quality Ontario data sets
+  description: Ontario hourly pollutant concentrations and AQHI by station from the provincial monitoring network, current and historical, for exposure and trend analysis.
+  url: https://www.airqualityontario.com/science/data_sets.php
+  type: dataset
+  publisher: Ontario Ministry of the Environment, Conservation and Parks
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - CSV
+    - HTML
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http

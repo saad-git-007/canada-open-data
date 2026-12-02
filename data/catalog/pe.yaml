@@ -17,8 +17,11 @@
     - SHP
   frequency: continual
   auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://data.princeedwardisland.ca
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -40,8 +43,55 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: blocked
     code: 200
-    via: browser
-    note: human verification required
+    via: http
+- id: pe-gis-data-catalogue
+  name: Prince Edward Island GIS data catalogue
+  description: Provincial GIS layers for PEI (property parcels, civic addresses, roads, hydrography, land use, orthophotos); some free, some at cost.
+  url: https://www.princeedwardisland.ca/en/information/finance/geographic-information-systems
+  docs_url: https://www.princeedwardisland.ca/en/information/finance/gis-products-and-price-list
+  type: dataset
+  publisher: PEI Department of Finance (Taxation and Property Records, GIS)
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - science_and_technology
+    - government_and_politics
+  licence: mixed
+  openness_note: Free products for download; at-cost layers (civic address, property) need a licence agreement for redistribution.
+  formats:
+    - SHP
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: pe-elections-results
+  name: Elections PEI results
+  description: Official PEI provincial election and by-election results by district and poll, with district maps; for electoral analysis.
+  url: https://www.electionspei.ca/results
+  type: dataset
+  publisher: Elections Prince Edward Island
+  jurisdiction:
+    level: public-institution
+    region: PE
+  subjects:
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: No licence stated.
+  formats:
+    - HTML
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: blocked
+    code: 200
+    via: http

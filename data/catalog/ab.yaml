@@ -23,7 +23,7 @@
     endpoint: https://open.alberta.ca/api/3/action
     fq: type:opendata
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -46,7 +46,7 @@
   frequency: realtime
   auth: free-key
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -69,7 +69,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -92,7 +92,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -113,7 +113,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -137,7 +137,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -160,7 +160,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -190,7 +190,7 @@
     id: public-disclosure-of-salary-and-severance
   metadata_modified: '2026-01-19'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -218,7 +218,7 @@
     id: frequency-and-ranking-of-baby-names-by-year-and-gender
   metadata_modified: '2026-08-11'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -246,7 +246,7 @@
     id: achievement-exam-results-school
   metadata_modified: '2026-11-10'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -272,7 +272,7 @@
     id: fish-stocking-list
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -299,7 +299,7 @@
     id: wildfire-data
   metadata_modified: '2026-03-19'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -328,7 +328,353 @@
     id: 16b91c76-2c11-4232-a913-c1b20232132a
   metadata_modified: '2026-08-19'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aeso-api
+  name: AESO API (developer portal)
+  description: AESO REST APIs for Alberta electricity pool price, system marginal price, load, generation and interchange, for market analysis.
+  url: https://developer-apim.aeso.ca/
+  type: api
+  publisher: Alberta Electric System Operator
+  jurisdiction:
+    level: public-institution
+    region: AB
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: terms-of-use
+  openness_note: Free subscription key required; AESO API terms apply.
+  formats:
+    - JSON
+  frequency: realtime
+  auth: free-key
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-air-data-warehouse
+  name: Alberta Air Data Warehouse
+  description: Ambient air quality and CEMS data from Alberta industrial and airshed monitoring stations, with extract downloads up to 10 years.
+  url: https://www.alberta.ca/access-air-data
+  docs_url: https://datamanagementplatform.alberta.ca/Ambient
+  type: dataset
+  publisher: Alberta Environment and Protected Areas
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: No open licence is stated on the download pages; Alberta.ca terms of use apply.
+  formats:
+    - CSV
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-acis
+  name: Alberta Climate Information Service (ACIS)
+  description: Daily and hourly weather data from Alberta's station network plus interpolated township climate grids, for agriculture and drought work.
+  url: https://acis.alberta.ca/
+  type: dataset
+  publisher: Alberta Agriculture and Irrigation
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: Free downloads under ACIS disclaimer; confirm licence.
+  formats:
+    - CSV
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-ags-open-data
+  name: Alberta Geological Survey Open Data
+  description: AGS ArcGIS Hub with bedrock and surficial geology, geochemistry, wells and mineral mapping layers.
+  url: https://geology-ags-aer.opendata.arcgis.com/
+  type: portal
+  publisher: Alberta Geological Survey (Alberta Energy Regulator)
+  jurisdiction:
+    level: public-institution
+    region: AB
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - CSV
+    - SHP
+    - KML
+    - GeoJSON
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://geology-ags-aer.opendata.arcgis.com
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-osm-data-catalogue
+  name: Oil Sands Monitoring Program Data Catalogue
+  description: CKAN catalogue of oil sands region air, water, wildlife and deposition monitoring data from the joint OSM program.
+  url: https://osmdatacatalog.alberta.ca/
+  type: portal
+  publisher: Alberta Environment and Protected Areas / Oil Sands Monitoring Program
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ab-ogla
+  formats:
+    - CSV
+    - XLSX
+    - SHP
+    - CKAN API
+  frequency: continual
+  auth: none
+  harvest:
+    platform: ckan
+    endpoint: https://osmdatacatalog.alberta.ca/api/3/action
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-water-wells
+  name: Alberta Water Well Information Database
+  description: Records of water wells drilled in Alberta with drilling reports, lithology, chemistry and pump tests, searchable by location.
+  url: https://groundwater.alberta.ca/WaterWells/d/
+  type: dataset
+  publisher: Alberta Environment and Protected Areas
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: Provincial site terms; verify OGL coverage.
+  formats:
+    - HTML
+    - CSV
+    - PDF
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-wildfire-maps-data
+  name: Alberta wildfire maps and data
+  description: Current Alberta wildfire status map, active fire locations and perimeters with links to spatial data downloads and services.
+  url: https://www.alberta.ca/wildfire-maps-and-data
+  type: dataset
+  publisher: Alberta Forestry and Parks (Alberta Wildfire)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: ab-ogla
+  formats:
+    - HTML
+    - SHP
+    - KML
+    - API (ArcGIS REST)
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-ihda
+  name: Alberta Interactive Health Data Application (IHDA)
+  description: Alberta health indicators (disease rates, births, deaths, utilisation) by zone and local geographic area, with table downloads.
+  url: http://www.ahw.gov.ab.ca/IHDA_Retrieval/
+  type: dataset
+  publisher: Alberta Health
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Alberta Health terms; open licence not confirmed.
+  formats:
+    - HTML
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-ahs-er-wait-times
+  name: AHS emergency and urgent care wait times
+  description: Live estimated wait times at Alberta emergency departments and urgent care centres, updated every few minutes.
+  url: https://www.albertahealthservices.ca/waittimes/waittimes.aspx
+  type: dataset
+  publisher: Alberta Health Services
+  jurisdiction:
+    level: public-institution
+    region: AB
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: AHS website terms; no published open licence or documented API.
+  formats:
+    - HTML
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-regional-dashboard
+  name: Alberta Regional Dashboard
+  description: Economic and demographic indicators for Alberta municipalities and regions (population, labour, housing, business) with downloads.
+  url: https://regionaldashboard.alberta.ca/
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: Compiles Alberta and StatCan data; check per-indicator terms.
+  formats:
+    - HTML
+    - CSV
+    - XLSX
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-elections-alberta
+  name: Elections Alberta results and maps
+  description: Alberta provincial election and by-election results, official reports and electoral division boundary files.
+  url: https://www.elections.ab.ca/resources/reports/
+  docs_url: https://www.elections.ab.ca/resources/maps/
+  type: dataset
+  publisher: Elections Alberta
+  jurisdiction:
+    level: public-institution
+    region: AB
+  subjects:
+    - government_and_politics
+  licence: terms-of-use
+  formats:
+    - PDF
+    - XLSX
+    - SHP
+    - KML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-abmi-data
+  name: ABMI data portal
+  description: Alberta Biodiversity Monitoring Institute species, habitat and human-footprint data from province-wide monitoring sites.
+  url: https://abmi.ca/abmi-home/data-resources/data-portal-main/data-portal.html
+  type: portal
+  publisher: Alberta Biodiversity Monitoring Institute
+  jurisdiction:
+    level: public-institution
+    region: AB
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: terms-of-use
+  openness_note: ABMI data is free to download; per-product licence (often CC BY 4.0) not confirmed.
+  formats:
+    - CSV
+    - SHP
+    - File Geodatabase
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-altalis
+  name: AltaLIS land and imagery data
+  description: Alberta's provincial cadastral, base features, DEM and imagery products distributed by AltaLIS; some products free, most licensed.
+  url: https://www.altalis.com/
+  type: dataset
+  publisher: AltaLIS Ltd. (for Government of Alberta)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: restricted
+  openness_note: Most data sold under AltaLIS licences; a few products are free. Not open data.
+  formats:
+    - SHP
+    - File Geodatabase
+    - GeoTIFF
+  frequency: P1W
+  auth: account
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: ab-wildfire-status-service
+  name: Alberta Fire Status map service
+  description: Current wildfire points (active, turned over, extinguished) and perimeters in Alberta's Forest Protection Area as an ArcGIS REST service.
+  url: https://geospatial.alberta.ca/mimas/rest/services/wildfire/alberta_fire_status/MapServer
+  docs_url: https://www.alberta.ca/wildfire-maps-and-data
+  type: api
+  publisher: Alberta Forestry and Parks (Alberta Wildfire)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - Esri REST
+    - GeoJSON
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http

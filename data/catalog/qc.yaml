@@ -22,7 +22,7 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -46,7 +46,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -72,7 +72,7 @@
     platform: opendatasoft
     endpoint: https://donnees.hydroquebec.com
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -95,10 +95,10 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-02'
-    status: ok
+    date: '2026-12-01'
+    status: blocked
     code: 403
-    via: browser
+    via: http
 - id: qc-land-occupation
   name: Cartographie de l’occupation des terres du Québec
   name_fr: Cartographie de l’occupation des terres du Québec
@@ -127,7 +127,7 @@
     id: cartographie-de-l-occupation-des-terres-du-quebec
   metadata_modified: '2026-11-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -158,7 +158,7 @@
     id: bathymetries-lacs
   metadata_modified: '2026-10-29'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -190,7 +190,7 @@
     id: zone-potentiellement-exposee-aux-glissements-de-terrain-zpegt
   metadata_modified: '2026-02-23'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -218,7 +218,7 @@
     id: registre-des-entreprises
   metadata_modified: '2026-11-16'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -253,7 +253,7 @@
     id: roles-d-evaluation-fonciere-du-quebec
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -282,7 +282,7 @@
     id: licencesactives
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -313,7 +313,7 @@
     id: eau-souterraines-sih-index
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -346,7 +346,7 @@
     id: feux-de-foret
   metadata_modified: '2026-11-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -374,7 +374,7 @@
     id: repertoire-des-municipalites-du-quebec
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -402,7 +402,7 @@
     id: chirurgies-portrait-de-la-liste-d-attente
   metadata_modified: '2026-11-13'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -438,7 +438,7 @@
     id: 12c51ab4-e22a-4abd-bf90-eaeb274a98c9
   metadata_modified: '2026-06-19'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -476,7 +476,836 @@
     id: 004de02c-19f1-4da0-9af8-33f893e41972
   metadata_modified: '2026-11-25'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-saaq-accident-reports
+  name: Road accident reports
+  name_fr: Rapports d'accident
+  description: Every police-reported road collision in Québec (SAAQ) with date, severity, municipality, road and vehicle details; key data for road safety analysis.
+  url: https://www.donneesquebec.ca/recherche/dataset/rapports-d-accident
+  type: dataset
+  publisher: Société de l'assurance automobile du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - transport
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-saaq-vehicles
+  name: Vehicles in circulation
+  name_fr: Véhicules en circulation
+  description: Registered vehicles in Québec by type, use, fuel, model year and municipality (SAAQ); useful for fleet electrification and mobility studies.
+  url: https://www.donneesquebec.ca/recherche/dataset/vehicules-en-circulation
+  type: dataset
+  publisher: Société de l'assurance automobile du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-saaq-driving-licences
+  name: Driver's licences
+  name_fr: Permis de conduire
+  description: Counts of Québec driver's licence holders by class, age, sex and region (SAAQ).
+  url: https://www.donneesquebec.ca/recherche/dataset/permis-de-conduire
+  type: dataset
+  publisher: Société de l'assurance automobile du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mtmd-traffic-counts
+  name: Traffic volumes on the provincial road network
+  name_fr: Débit de circulation
+  description: Annual average daily traffic (DJMA) by road section on roads managed by the Ministère des Transports et de la Mobilité durable.
+  url: https://www.donneesquebec.ca/recherche/dataset/debit-de-circulation
+  type: dataset
+  publisher: Ministère des Transports et de la Mobilité durable
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - GeoJSON
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mtmd-roadworks
+  name: Road works
+  name_fr: Travaux routiers
+  description: Current and planned road works on Québec's provincial network with location, impact and dates; also feeds Québec 511.
+  url: https://www.donneesquebec.ca/recherche/dataset/travaux-routiers
+  type: dataset
+  publisher: Ministère des Transports et de la Mobilité durable
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - GeoJSON
+    - SHP
+    - CSV
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-address-reference
+  name: Québec address reference (Adresses Québec)
+  name_fr: Référentiel québécois des adresses
+  description: Authoritative civic address points for Québec (Adresses Québec); base data for geocoding and emergency services.
+  url: https://www.donneesquebec.ca/recherche/dataset/referentiel-quebecois-des-adresses
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - persons
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - GPKG
+    - SHP
+    - CSV
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-road-network-reference
+  name: Québec road network reference
+  name_fr: Référentiel québécois du réseau routier
+  description: Province-wide road centreline network with names and classes (AQréseau+ lineage); routable base for mapping and transport analysis.
+  url: https://www.donneesquebec.ca/recherche/dataset/referentiel-quebecois-du-reseau-routier
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - GPKG
+    - SHP
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-lidar
+  name: Québec lidar data
+  name_fr: Données lidar du Québec
+  description: Provincial airborne lidar point clouds covering most of southern Québec, with derived DTM, canopy and slope products in companion datasets.
+  url: https://www.donneesquebec.ca/recherche/dataset/donnees-lidar-du-quebec
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: qc-cc-by
+  formats:
+    - LAZ
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-ecoforest-map
+  name: Up-to-date ecoforest map
+  name_fr: Carte écoforestière à jour
+  description: Forest stand polygons for Québec with species, age, density and recent disturbances; core forest inventory data for forestry and habitat work.
+  url: https://www.donneesquebec.ca/recherche/dataset/carte-ecoforestiere-avec-perturbations
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - GPKG
+    - FGDB
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-grhq
+  name: Québec hydrographic network (GRHQ)
+  name_fr: Géobase du réseau hydrographique du Québec
+  description: Province-wide hydrographic network of rivers, lakes and drainage at 1:20,000; base for watershed and flood modelling.
+  url: https://www.donneesquebec.ca/recherche/dataset/grhq
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - GPKG
+    - FGDB
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-land-registry-stats
+  name: Land registry real estate market statistics
+  name_fr: Statistiques du Registre foncier du Québec sur le marché immobilier
+  description: Monthly counts and values of property sales and mortgages registered in the Québec land registry, by municipality and property type.
+  url: https://www.donneesquebec.ca/recherche/dataset/statistiques-du-registre-foncier-du-quebec-sur-le-marche-immobilier
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-contaminated-sites
+  name: Contaminated sites register
+  name_fr: Répertoire des terrains contaminés
+  description: Register of known contaminated land in Québec with contaminants, media and rehabilitation status; useful for due diligence and environmental planning.
+  url: https://www.donneesquebec.ca/recherche/dataset/repertoire-des-terrains-contamines-gtc
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - SHP
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-air-quality-index
+  name: Hourly air quality index (RSQAQ)
+  name_fr: RSQAQ - Indice de la qualité de l'air horaire
+  description: Real-time hourly air quality index and pollutant readings from Québec's air monitoring network (RSQAQ).
+  url: https://www.donneesquebec.ca/recherche/dataset/rsqaq-indice-de-la-qualite-de-l-air
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-river-water-quality
+  name: River and St. Lawrence water quality monitoring
+  name_fr: Suivi de la qualité de l'eau du fleuve et des rivières
+  description: Physico-chemical water quality results from Québec's river and St. Lawrence monitoring stations (Réseau-rivières).
+  url: https://www.donneesquebec.ca/recherche/dataset/suivi-physicochimique-des-rivieres-et-du-fleuve
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-hydrometric-stations
+  name: Flow and water level stations
+  name_fr: Stations débit/niveau - Grand public
+  description: Real-time flow and water level stations and their drainage basins used for Québec flood monitoring (Vigilance).
+  url: https://www.donneesquebec.ca/recherche/dataset/station-et-bassin-debit-niveau-grand-public
+  type: dataset
+  publisher: Ministère de la Sécurité publique
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - GeoJSON
+    - CSV
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-er-hourly
+  name: Hourly emergency room situation
+  name_fr: Fichier horaire des données de la situation à l'urgence
+  description: Hourly occupancy, stretchers and waiting patients for every Québec hospital emergency department; useful for real-time ED monitoring.
+  url: https://www.donneesquebec.ca/recherche/dataset/fichier-horaire-des-donnees-de-la-situation-a-l-urgence
+  type: dataset
+  publisher: Ministère de la Santé et des Services sociaux
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-cnesst-workplace-injuries
+  name: Workplace injuries
+  name_fr: Lésions professionnelles
+  description: Accepted workplace injury and occupational disease claims in Québec by industry, occupation, nature and body part (CNESST).
+  url: https://www.donneesquebec.ca/recherche/dataset/lesions-professionnelles
+  type: dataset
+  publisher: Commission des normes, de l'équité, de la santé et de la sécurité du travail
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - labour
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-official-place-names
+  name: Official place names
+  name_fr: Toponymes officiels
+  description: All official Québec place names from the Commission de toponymie with type, location and origin; useful for gazetteers and geocoding.
+  url: https://www.donneesquebec.ca/recherche/dataset/toponymes-officiels
+  type: dataset
+  publisher: Commission de toponymie du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - language_and_linguistics
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GeoJSON
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-ev-charging-stations
+  name: Circuit électrique charging stations
+  name_fr: Liste des bornes de recharge
+  description: Locations, power levels and status of public EV charging stations on Hydro-Québec's Circuit électrique network.
+  url: https://www.donneesquebec.ca/recherche/dataset/liste-des-bornes-de-recharge
+  type: dataset
+  publisher: Circuit électrique (Hydro-Québec)
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - transport
+    - science_and_technology
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - JSON
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-childcare-services
+  name: Childcare centres and daycares
+  name_fr: Liste des centres de la petite enfance (CPE), garderies et bureaux coordonnateurs
+  description: All operating CPEs, subsidized and private daycares in Québec with address and licensed capacity.
+  url: https://www.donneesquebec.ca/recherche/dataset/liste-des-centres-de-la-petite-enfance-cpe-et-des-garderies-en-fonction
+  type: dataset
+  publisher: Ministère de la Famille
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - society_and_culture
+    - education_and_training
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-school-locations
+  name: School locations
+  name_fr: Localisation des établissements d'enseignement du réseau scolaire
+  description: Locations of all public and private school buildings in Québec with school service centre and education level.
+  url: https://www.donneesquebec.ca/recherche/dataset/localisation-des-etablissements-d-enseignement-du-reseau-scolaire-au-quebec
+  type: dataset
+  publisher: Ministère de l'Éducation
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - education_and_training
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - GeoJSON
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-racj-alcohol-permits
+  name: Retail alcohol permit holders
+  name_fr: Registre des titulaires de permis de détaillant d'alcool en vigueur
+  description: Register of active alcohol retail permits (bars, restaurants, grocers) in Québec issued by the RACJ.
+  url: https://www.donneesquebec.ca/recherche/dataset/racj-alcool-detaillant
+  type: dataset
+  publisher: Régie des alcools, des courses et des jeux
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+    - law
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-urban-heat-islands
+  name: Urban heat and cool islands 2020-2022
+  name_fr: Îlots de chaleur/fraîcheur urbains et écarts de température relatifs 2020-2022
+  description: INSPQ raster of urban heat/cool islands and relative temperature gaps for Québec built-up areas; used for climate adaptation and health planning.
+  url: https://www.donneesquebec.ca/recherche/dataset/ilots-de-chaleur-fraicheur-urbains-et-ecarts-de-temperature-relatifs-2020-2022
+  type: dataset
+  publisher: Institut national de santé publique du Québec
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - TIF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-postal-code-geography
+  name: Postal codes and territories lookup
+  name_fr: Codes postaux et territoires
+  description: ISQ table linking each Québec postal code to municipalities, MRCs, regions and health territories.
+  url: https://www.donneesquebec.ca/recherche/dataset/cp-territoires
+  type: dataset
+  publisher: Institut de la statistique du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - persons
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-hq-outages
+  name: Hydro-Québec outages and interruptions
+  name_fr: Pannes et interruptions
+  description: Current power outages and planned interruptions on Hydro-Québec's grid with location, customers affected and cause; the feed behind Info-pannes.
+  url: https://donnees.hydroquebec.com/explore/dataset/pannes-interruptions/
+  type: dataset
+  publisher: Hydro-Québec
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - economics_and_industry
+    - health_and_safety
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - JSON
+    - GeoJSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://donnees.hydroquebec.com/explore/assets/pannes-interruptions/
+- id: qc-hq-electricity-demand
+  name: Electricity demand in Québec
+  name_fr: Demande d'électricité au Québec
+  description: Near-real-time total electricity demand on the Hydro-Québec grid; useful for load analysis and peak tracking.
+  url: https://donnees.hydroquebec.com/explore/dataset/demande-electricite-quebec/
+  type: dataset
+  publisher: Hydro-Québec
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: terms-of-use
+  openness_note: CC BY-NC 4.0 (non-commercial) per Données Québec record.
+  formats:
+    - CSV
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://donnees.hydroquebec.com/explore/assets/demande-electricite-quebec/
+- id: qc-elections-quebec-data
+  name: Élections Québec open data
+  name_fr: Données ouvertes – Élections Québec
+  description: Provincial and municipal election results, polling-division results and archives back to 2012, with JSON feeds for elections in progress.
+  url: https://www.electionsquebec.qc.ca/donnees-ouvertes/
+  docs_url: https://donnees.electionsquebec.qc.ca/
+  type: bulk
+  publisher: Élections Québec
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: Élections Québec terms; licence not stated on page.
+  formats:
+    - CSV
+    - JSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sigeom
+  name: SIGÉOM
+  name_fr: Système d'information géominière du Québec
+  description: 'Québec geomining information system: geological maps, mineral occurrences, drill holes, geochemistry and mining titles; core data for mineral exploration.'
+  url: https://sigeom.mines.gouv.qc.ca/
+  type: portal
+  publisher: Ministère des Ressources naturelles et des Forêts
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - CSV
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://sigeom.mines.gouv.qc.ca/signet/classes/I1102_indexAccueil?l=F
+- id: qc-foret-ouverte
+  name: Forêt ouverte
+  name_fr: Forêt ouverte
+  description: MRNF map portal for forest inventory, lidar, ecoforest maps and forest management data, with download and web services.
+  url: https://www.foretouverte.gouv.qc.ca/
+  type: portal
+  publisher: Ministère des Ressources naturelles et des Forêts
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - GPKG
+    - WMS
+    - LAZ
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-igo-map
+  name: IGO map viewer (Données Québec)
+  name_fr: Carte IGO – Infrastructure géomatique ouverte
+  description: Open-source IGO map viewer exposing Québec government geospatial layers and WMS/WFS services from Données Québec.
+  url: https://www.carte-igo.donneesquebec.ca/
+  type: api
+  publisher: Gouvernement du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - government_and_politics
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - WMS
+    - WFS
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-ogsl-catalogue
+  name: St. Lawrence Global Observatory (OGSL / CIOOS St. Lawrence) catalogue
+  description: Oceanographic, biological and marine-traffic data for the St. Lawrence estuary and gulf, searchable catalogue with downloads and ERDDAP.
+  url: https://catalogue.ogsl.ca/
+  type: portal
+  publisher: St. Lawrence Global Observatory (OGSL)
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - nature_and_environment
+    - transport
+  licence: mixed
+  openness_note: Licence varies by data provider.
+  formats:
+    - CSV
+    - NetCDF
+    - JSON
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-ouranos-pavics
+  name: PAVICS (Ouranos climate data platform)
+  description: Climate model and observation datasets on THREDDS with OGC WPS services for subsetting and climate-index calculation.
+  url: https://pavics.ouranos.ca/
+  type: api
+  publisher: Ouranos (with CRIM)
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: mixed
+  openness_note: Licence inherits from each source dataset (CMIP, ECCC, ERA5).
+  formats:
+    - NetCDF
+    - OPeNDAP
+    - WPS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-inspq-santescope
+  name: INSPQ Santéscope
+  description: Quebec population-health indicators (mortality, chronic disease, determinants) with comparisons across regions and provinces.
+  url: https://www.inspq.qc.ca/santescope
+  type: portal
+  publisher: Institut national de santé publique du Québec
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  formats:
+    - HTML
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: blocked
+    code: 403
+    via: http
+- id: qc-erudit
+  name: Érudit
+  description: French- and English-language Canadian scholarly journals, books and theses with metadata harvestable via OAI-PMH.
+  url: https://www.erudit.org/en/
+  type: portal
+  publisher: Érudit consortium (Université de Montréal, Université Laval, UQAM)
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - information_and_communications
+    - education_and_training
+  licence: mixed
+  openness_note: Much content open access; recent issues of some journals under subscription.
+  formats:
+    - HTML
+    - PDF
+    - XML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: qc-rem-gtfs
+  name: REM (Réseau express métropolitain) GTFS
+  description: Static GTFS schedule for the REM automated light metro in Greater Montréal.
+  url: https://gtfs.gpmmom.ca/gtfs/gtfs.zip
+  type: bulk
+  publisher: REM (CDPQ Infra / Groupe PMM)
+  jurisdiction:
+    level: public-institution
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: No licence page found; operator is a CDPQ subsidiary, not a government agency.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http

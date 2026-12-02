@@ -18,7 +18,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -41,7 +41,7 @@
   frequency: realtime
   auth: free-key
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -64,7 +64,317 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nl-statistics-agency
+  name: Newfoundland and Labrador Statistics Agency data topics
+  description: Provincial statistical tables on population, labour, CPI, GDP, income, health, justice and trade for NL, with flashsheets and a quick-facts dashboard.
+  url: https://www.stats.gov.nl.ca/Statistics/
+  type: dataset
+  publisher: Newfoundland and Labrador Statistics Agency
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+    - labour
+  licence: terms-of-use
+  licence_url: https://www.gov.nl.ca/disclaimer/
+  openness_note: Pages carry a Government of NL copyright and disclaimer; no open licence is stated.
+  formats:
+    - HTML
+    - XLSX
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nl-geohub
+  name: Government of Newfoundland and Labrador GeoHub
+  description: Provincial ArcGIS Hub with downloadable layers on forestry, wildfire, resource roads, big game areas, fish processors, communities and place names.
+  url: https://geohub-gnl.hub.arcgis.com/
+  type: portal
+  publisher: Government of Newfoundland and Labrador (GIS and Mapping Division)
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - nature_and_environment
+    - agriculture
+    - transport
+  licence: nl-oglnl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+  frequency: continual
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://geohub-gnl.hub.arcgis.com
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nl-geoscience-atlas
+  name: Geoscience Atlas of Newfoundland and Labrador
+  description: Web map of bedrock and surficial geology, mineral occurrences, claims, drillholes and geochemistry, with tools to extract data such as the MODS database.
+  url: https://geoatlas.gov.nl.ca/
+  docs_url: https://www.gov.nl.ca/em/mines/geoscience/
+  type: dataset
+  publisher: Geological Survey of Newfoundland and Labrador
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://www.gov.nl.ca/disclaimer/
+  openness_note: Free download from the atlas; no open licence is stated on the Geological Survey pages.
+  formats:
+    - SHP
+    - CSV
+    - KML
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://geoatlas.gov.nl.ca/Default.htm
+- id: nl-mineral-occurrence-data-system
+  name: NL Mineral Occurrence Data System (MODS)
+  description: Database of about 6,000 mineral occurrences in Newfoundland and Labrador with commodity, location and description; useful for exploration and resource studies.
+  url: https://www.gov.nl.ca/em/mines/geoscience/mods/
+  type: dataset
+  publisher: Geological Survey of Newfoundland and Labrador
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.gov.nl.ca/disclaimer/
+  openness_note: Free to search and extract; no open licence is stated.
+  formats:
+    - HTML
+    - MDB
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nl-water-resources-portal
+  name: Newfoundland and Labrador Water Resources Portal
+  description: Map and query tool for drinking water quality, ambient and real-time water quality, hydrometric stations, dams and sewage outfalls across NL.
+  url: https://maps.gov.nl.ca/water/
+  type: dataset
+  publisher: NL Department of Environment and Climate Change (Water Resources Management Division)
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://www.gov.nl.ca/disclaimer/
+  openness_note: Government of NL copyright, all rights reserved per site disclaimer.
+  formats:
+    - HTML
+    - XLSX
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nl-realtime-water-monitoring
+  name: NL near real-time hydrometric and water quality data
+  description: Five-minute water level and streamflow plus hourly real-time water quality from provincial stations; provisional data for flood and water management.
+  url: https://www.gov.nl.ca/ecc/waterres/watermonitoring/hydrometric/
+  docs_url: https://www.gov.nl.ca/ecc/waterres/watermonitoring/rtwq/
+  type: dataset
+  publisher: NL Department of Environment and Climate Change (Water Resources Management Division)
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://www.gov.nl.ca/disclaimer/
+  openness_note: Provisional, not quality-controlled; Government of NL copyright, all rights reserved.
+  formats:
+    - HTML
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://www.gov.nl.ca/eccc/waterres/watermonitoring/hydrometric/
+- id: nl-cims
+  name: Community Infrastructure Mapping System (CIMS)
+  description: Map and layer index of community infrastructure in NL (health centres, heritage sites, schools and more), with layers downloadable as CSV or Excel.
+  url: https://nlcims.ca/
+  type: dataset
+  publisher: Newfoundland and Labrador Statistics Agency
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: nl-oglnl
+  formats:
+    - CSV
+    - XLSX
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nl-petroleum-mapping-hub
+  name: NL Petroleum Development Mapping Application Hub
+  description: Onshore and offshore petroleum wells, exploration permits, seismic survey outlines, bathymetry and basins for Newfoundland and Labrador.
+  url: https://petroleum-development-mapping-application-hub-dem-gis.hub.arcgis.com/
+  type: portal
+  publisher: NL Department of Energy and Mines
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: terms-of-use
+  openness_note: Layers carry no licence text (contact energygis@gov.nl.ca); NL OGL not explicitly applied.
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+  frequency: irregular
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://petroleum-development-mapping-application-hub-dem-gis.hub.arcgis.com
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nl-cnloer-statistics
+  name: C-NLOER offshore production, spill and exploration statistics
+  description: Monthly offshore oil and gas production by field and well (Hibernia, Terra Nova, White Rose, Hebron), spill records, seismic activity and safety stats.
+  url: https://www.cnlopb.ca/information/statistics/
+  type: dataset
+  publisher: Canada-Newfoundland and Labrador Offshore Energy Regulator (formerly C-NLOPB)
+  jurisdiction:
+    level: public-institution
+    region: NL
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: No licence stated on the statistics page.
+  formats:
+    - PDF
+    - XLSX
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nl-cado-registry
+  name: NL Companies and Deeds Online (CADO)
+  description: Search of companies, business names and deeds registered in Newfoundland and Labrador; useful for company status and director lookups.
+  url: https://cado.eservices.gov.nl.ca/
+  type: dataset
+  publisher: NL Registry of Companies and Deeds (Digital Government and Service NL)
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - economics_and_industry
+    - law
+  licence: terms-of-use
+  openness_note: Search-only registry; documents and some searches carry fees; no bulk download.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nl-elections-results
+  name: Elections Newfoundland and Labrador results and boundary data
+  description: Official provincial election results with poll-by-poll reports, an interactive results dashboard and electoral district/poll boundary GIS files.
+  url: https://www.elections.gov.nl.ca/resources/gereports/
+  docs_url: https://www.elections.gov.nl.ca/resources/gis/
+  type: dataset
+  publisher: Elections Newfoundland and Labrador
+  jurisdiction:
+    level: public-institution
+    region: NL
+  subjects:
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: Reports and GIS files published without a stated licence; district boundaries also on the NL open data portal (nl-oglnl).
+  formats:
+    - PDF
+    - SHP
+    - ZIP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nl-land-use-atlas
+  name: Newfoundland and Labrador Land Use Atlas
+  description: Web map of Crown land, protected areas, reserves, mineral and forestry rights and other land-use constraints for land applications in NL.
+  url: https://www.gov.nl.ca/landuseatlas/details/
+  type: dataset
+  publisher: NL Department of Fisheries, Forestry and Agriculture (Crown Lands)
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://www.gov.nl.ca/disclaimer/
+  openness_note: Viewer only; no bulk download or open licence confirmed.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http

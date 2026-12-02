@@ -20,7 +20,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -44,7 +44,55 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: saskatoon-transit-gtfs
+  name: Saskatoon Transit GTFS
+  description: Static GTFS schedule for Saskatoon Transit (routes, stops, trips); GTFS-RT feeds also published, see the open data page.
+  url: https://apps5.saskatoon.ca/data/gtfs/google_transit.zip
+  docs_url: https://saskatoontransit.ca/about-us/open-data-saskatoon-transit
+  type: bulk
+  publisher: City of Saskatoon (Saskatoon Transit)
+  jurisdiction:
+    level: municipal
+    region: SK
+    place: Saskatoon
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://saskatoontransit.ca/about-us/open-data-saskatoon-transit
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: regina-transit-gtfs
+  name: Regina Transit GTFS
+  description: Static GTFS schedule for Regina Transit's bus network (about 44 routes) for trip planning and accessibility analysis.
+  url: https://opengis.regina.ca/reginagtfs/google_transit.zip
+  type: bulk
+  publisher: City of Regina
+  jurisdiction:
+    level: municipal
+    region: SK
+    place: Regina
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://www.regina.ca/city-government/open-data/open-government-licence/
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http

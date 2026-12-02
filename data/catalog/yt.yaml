@@ -18,11 +18,10 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: yt-511
   name: 511 Yukon developer API
   description: Live road conditions, events and cameras on Yukon highways.
@@ -42,7 +41,7 @@
   frequency: realtime
   auth: free-key
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -64,11 +63,10 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: yt-geoyukon
   name: GeoYukon
   description: 'Yukon spatial data viewer with downloadable layers: land, mining claims, environment and infrastructure.'
@@ -87,7 +85,81 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
+- id: yt-geological-survey-data
+  name: Yukon Geological Survey data
+  description: Yukon Minfile occurrences, assessment reports, till geochemistry, bedrock geology and open files via the YGS integrated data system.
+  url: https://data.geology.gov.yk.ca/
+  docs_url: https://yukon.ca/en/geology-publications-data
+  type: portal
+  publisher: Yukon Geological Survey
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+  licence: yk-oglyk
+  formats:
+    - SHP
+    - CSV
+    - PDF
+    - File Geodatabase
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: blocked
+    code: 403
+    via: http
+- id: yt-yesab-registry
+  name: YESAB Online Registry
+  description: Public registry of Yukon environmental and socio-economic assessments - project proposals, documents, comments and recommendations.
+  url: https://yesabregistry.ca/
+  type: dataset
+  publisher: Yukon Environmental and Socio-economic Assessment Board
+  jurisdiction:
+    level: public-institution
+    region: YT
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: terms-of-use
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: yt-waterline
+  name: Yukon Water Board Waterline registry
+  description: Public registry of Yukon water licence applications, licences, decisions and compliance documents.
+  url: https://apps.gov.yk.ca/waterline/
+  docs_url: https://yukonwaterboard.ca/
+  type: dataset
+  publisher: Yukon Water Board
+  jurisdiction:
+    level: public-institution
+    region: YT
+  subjects:
+    - nature_and_environment
+    - law
+  licence: terms-of-use
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://apps.gov.yk.ca/waterline/f?p=127:LOGIN

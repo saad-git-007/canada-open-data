@@ -18,7 +18,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -41,7 +41,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -64,7 +64,7 @@
   frequency: realtime
   auth: free-key
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -95,7 +95,7 @@
     id: 8c387c19-9411-c58c-89d3-9e222ea3f50a
   metadata_modified: '2026-04-17'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -127,7 +127,7 @@
     id: dee6d758-0297-da7b-8557-15930b67aa9e
   metadata_modified: '2026-01-28'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -159,7 +159,7 @@
     id: fa349b87-f7af-1b65-2aa3-f1dffa7b6e3c
   metadata_modified: '2026-04-17'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -196,7 +196,7 @@
     id: 006771a7-cbe0-f0fc-5aa3-4af1e8d11306
   metadata_modified: '2026-11-25'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
@@ -234,7 +234,177 @@
     id: 058b74e9-de96-77c5-f196-e679a3d7ea38
   metadata_modified: '2026-02-18'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nb-power-system-information
+  name: NB Power hourly system information archive
+  description: Hourly New Brunswick demand, load and interchange with ISO-NE, Quebec, Nova Scotia and PEI (MW), as monthly CSV files from 2019; plus a live snapshot.
+  url: https://tso.nbpower.com/Public/en/system_information_archive.aspx
+  docs_url: https://tso.nbpower.com/Public/en/SystemInformation_realtime.asp
+  type: bulk
+  publisher: NB Power (Transmission and System Operator)
+  jurisdiction:
+    level: public-institution
+    region: NB
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: terms-of-use
+  licence_url: https://www.nbpower.com/en/terms-of-use
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nb-air-quality-data-portal
+  name: New Brunswick Air Quality Data Portal
+  description: Hourly results from provincial and industry air monitoring stations in NB (ozone, PM2.5, SO2, NO2 and more), kept for up to three years.
+  url: https://www.elgegl.gnb.ca/AirNB/en/SamplingLocation/Index
+  type: dataset
+  publisher: New Brunswick Department of Environment and Local Government
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://www.elgegl.gnb.ca/AirNB/en/Home/Disclaimer
+  openness_note: Disclaimer forbids commercial use without written consent of NB and Canada; data unvalidated when posted.
+  formats:
+    - HTML
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nb-water-quality-data-portal
+  name: New Brunswick lakes and rivers water quality data portal
+  description: Long-term water quality monitoring results for NB lakes and rivers since 2003, by sampling site; for background water quality and trends.
+  url: https://geonb.snb.ca/lakesandrivers/Portal.html
+  docs_url: https://www.gnb.ca/en/topic/environment-resources/water/water-quality-data-portal.html
+  type: dataset
+  publisher: New Brunswick Department of Environment and Local Government
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: No licence stated on the portal page; NB OGL may apply via GeoNB but unconfirmed.
+  formats:
+    - HTML
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nb-elections-results
+  name: Elections New Brunswick results
+  description: Provincial general election (1995-2024) and by-election results as Excel files, plus Chief Electoral Officer reports back to 1967.
+  url: https://www.electionsnb.ca/content/enb/en/resources/publications/election-results.html
+  type: bulk
+  publisher: Elections New Brunswick
+  jurisdiction:
+    level: public-institution
+    region: NB
+  subjects:
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: No licence stated.
+  formats:
+    - XLSX
+    - XLS
+    - PDF
+    - ZIP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nb-corporate-registry
+  name: Corporate Registry of New Brunswick search
+  description: Search NB business corporations, partnerships and business names with status, registered office and directors.
+  url: https://www.pxw1.snb.ca/snb7001/e/2000/2500e.asp
+  type: dataset
+  publisher: Service New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - economics_and_industry
+    - law
+  licence: terms-of-use
+  openness_note: Search-only registry; document copies may carry fees; no bulk data.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://www2.snb.ca/content/snb/en/sites/corporate-registry.html
+- id: nb-economic-social-indicators
+  name: New Brunswick Economic and Social Indicators
+  description: Finance and Treasury Board tables on NB labour force, employment by industry and occupation, population and other indicators, with XLSX data tables.
+  url: https://www2.gnb.ca/content/gnb/en/departments/finance/esi.html
+  type: dataset
+  publisher: New Brunswick Department of Finance and Treasury Board
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - economics_and_industry
+    - labour
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: No licence stated; tables derived from Statistics Canada.
+  formats:
+    - XLSX
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-01'
+    status: ok
+    code: 200
+    via: http
+- id: nb-river-watch
+  name: New Brunswick River Watch
+  description: Seasonal forecasts of Saint John River water levels and flood risk with alert levels and historic water level tables, for spring freshet planning.
+  url: https://www.gnb.ca/en/emergency/river-watch.html
+  type: dataset
+  publisher: New Brunswick Emergency Measures Organization / Department of Environment and Local Government
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Web pages and PDFs; no licence or machine-readable feed found.
+  formats:
+    - HTML
+    - PDF
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-01'
     status: ok
     code: 200
     via: http
