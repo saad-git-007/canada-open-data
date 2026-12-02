@@ -82,13 +82,30 @@ jobs:
             lychee-report.md
 
       - name: Commit refreshed catalogue
+        # The run takes about an hour; if main moved meanwhile (new entries, workflow edits),
+        # rebase onto it, letting this run's fresh link results win on conflicting lines,
+        # then rebuild the generated files so README and JSON match the merged catalogue.
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data README.md docs site
           if git diff --cached --quiet; then
             echo "No changes."
-          else
-            git commit -m "Weekly verification $(date -u +%F)"
-            git push
+            exit 0
           fi
+          git commit -m "Weekly verification $(date -u +%F)"
+          for attempt in 1 2 3; do
+            if git push; then exit 0; fi
+            echo "main moved during the run; rebasing (attempt $attempt)"
+            git fetch origin main
+            if ! git rebase -X theirs origin/main; then
+              git rebase --abort
+              echo "::error::could not rebase the weekly results onto main"
+              exit 1
+            fi
+            python scripts/build.py
+            git add data README.md docs site
+            git commit --amend --no-edit
+          done
+          echo "::error::push still rejected after 3 attempts"
+          exit 1
