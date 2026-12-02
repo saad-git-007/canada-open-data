@@ -694,8 +694,8 @@
     endpoint: https://data.trca.ca/api/3/action
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: on-grand-river-grin
   name: Grand River Information Network (GRIN)
@@ -748,9 +748,10 @@
     endpoint: https://niagaraopendata.ca/api/3/action
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
-    via: http
+    status: blocked
+    code: 403
+    via: browser
+    note: human verification required
 - id: markham-open-data
   name: City of Markham Open Data
   description: City of Markham ArcGIS Hub with about 321 items covering planning, property, transportation and municipal services.
@@ -1312,8 +1313,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: on-bike-share-toronto-gbfs
   name: Bike Share Toronto GBFS

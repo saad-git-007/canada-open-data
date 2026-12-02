@@ -21,7 +21,8 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: yt-511
   name: 511 Yukon developer API
   description: Live road conditions, events and cameras on Yukon highways.
@@ -64,9 +65,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: blocked
+    status: ok
     code: 403
-    via: http
+    via: browser
 - id: yt-geoyukon
   name: GeoYukon
   description: 'Yukon spatial data viewer with downloadable layers: land, mining claims, environment and infrastructure.'
@@ -114,7 +115,8 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: yt-yesab-registry
   name: YESAB Online Registry
   description: Public registry of Yukon environmental and socio-economic assessments - project proposals, documents, comments and recommendations.

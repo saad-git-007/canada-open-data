@@ -96,9 +96,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: blocked
+    status: ok
     code: 403
-    via: http
+    via: browser
 - id: qc-land-occupation
   name: Cartographie de l’occupation des terres du Québec
   name_fr: Cartographie de l’occupation des terres du Québec
@@ -1260,7 +1260,8 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: qc-erudit
   name: Érudit
   description: French- and English-language Canadian scholarly journals, books and theses with metadata harvestable via OAI-PMH.

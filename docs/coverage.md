@@ -6,8 +6,8 @@ Measured 2026-12-02 by `scripts/harvest.py` against the portals' own catalogue A
 
 | Portal | Where | Platform | Datasets (API count) | Publishers | Featured here | Query |
 |---|---|---|---|---|---|---|
-| GEO.ca (Canadian Geospatial Data Infrastructure) | Canada | geocore | 103499 | – | 57 |  |
-| Open Government Portal (open.canada.ca) | Canada | ckan | 48447 | 133 | 387 |  |
+| GEO.ca (Canadian Geospatial Data Infrastructure) | Canada | geocore | 103537 | – | 57 |  |
+| Open Government Portal (open.canada.ca) | Canada | ckan | 48486 | 133 | 387 |  |
 | BC Data Catalogue | British Columbia | ckan | 3373 | 164 | 28 |  |
 | Alberta Open Government Portal | Alberta | ckan | 3021 | 51 | 21 | `type:opendata` |
 | Données Québec | Quebec | ckan | 1621 | 121 | 57 |  |
@@ -16,7 +16,6 @@ Measured 2026-12-02 by `scripts/harvest.py` against the portals' own catalogue A
 | Oil Sands Monitoring Program Data Catalogue | Alberta | ckan | 977 | 10 | 0 |  |
 | Nova Scotia Open Data Portal | Nova Scotia | socrata | 712 | – | 18 |  |
 | City of Toronto Open Data | Ontario | ckan | 557 | 1 | 13 |  |
-| Niagara Open Data | Ontario | ckan | 549 | 11 | 0 |  |
 | City of Waterloo Open Data | Ontario | arcgis-hub | 437 | 4 | 0 |  |
 | Cambridge GeoHub | Ontario | arcgis-hub | 437 | 4 | 0 |  |
 | Open Calgary | Alberta | socrata | 414 | – | 13 |  |
@@ -24,10 +23,10 @@ Measured 2026-12-02 by `scripts/harvest.py` against the portals' own catalogue A
 | City of Windsor Open Data Portal | Ontario | arcgis-hub | 355 | 4 | 0 |  |
 | GNWT Open Data Portal | Northwest Territories | ckan | 341 | 10 | 0 |  |
 | City of Markham Open Data | Ontario | arcgis-hub | 321 | 3 | 0 |  |
-| City of Oshawa Open Data | Ontario | arcgis-hub | 314 | 10 | 0 |  |
+| City of Oshawa Open Data | Ontario | arcgis-hub | 314 | 11 | 0 |  |
 | Open Ottawa | Ontario | arcgis-hub | 302 | 1 | 1 |  |
-| Halifax Open Data | Nova Scotia | arcgis-hub | 249 | 1 | 0 |  |
-| Ontario GeoHub (Land Information Ontario) | Ontario | arcgis-hub | 246 | 18 | 0 |  |
+| Halifax Open Data | Nova Scotia | arcgis-hub | 249 | 2 | 0 |  |
+| Ontario GeoHub (Land Information Ontario) | Ontario | arcgis-hub | 246 | 17 | 0 |  |
 | Mississauga Open Data | Ontario | arcgis-hub | 241 | 1 | 0 |  |
 | Winnipeg Open Data | Manitoba | socrata | 237 | – | 6 |  |
 | Saint John Open Data | New Brunswick | arcgis-hub | 231 | 1 | 1 |  |
@@ -67,7 +66,6 @@ Measured 2026-12-02 by `scripts/harvest.py` against the portals' own catalogue A
 | Government of Newfoundland and Labrador GeoHub | Newfoundland and Labrador | arcgis-hub | 25 | 1 | 0 |  |
 | Ville de Shawinigan open data | Quebec | ckan | 23 | 1 | 57 | `organization:ville-de-shawinigan` |
 | Ville de Rouyn-Noranda open data | Quebec | ckan | 20 | 1 | 57 | `organization:ville-de-rouyn-noranda` |
-| TRCA open data | Ontario | ckan | 19 | 4 | 0 |  |
 | Edmundston open data / Données ouvertes Edmundston | New Brunswick | arcgis-hub | 18 | 1 | 0 |  |
 | City of Delta Open Data | British Columbia | arcgis-hub | 17 | 1 | 0 |  |
 | St. Catharines Open Data | Ontario | arcgis-hub | 15 | 4 | 0 |  |
@@ -77,6 +75,8 @@ Measured 2026-12-02 by `scripts/harvest.py` against the portals' own catalogue A
 | Ville de Sherbrooke open data | Quebec | ckan | 7 | 1 | 57 | `organization:ville-de-sherbrooke` |
 | Coquitlam Open Data | British Columbia | arcgis-hub | – | – | 0 |  |
 | New Westminster Open Data Portal | British Columbia | arcgis-hub | – | – | 0 |  |
+| TRCA open data | Ontario | ckan | – | – | 0 |  |
+| Niagara Open Data | Ontario | ckan | – | – | 0 |  |
 
 Notes:
 - Alberta's portal also holds about 35,000 publications. The count above is filtered to `type:opendata`.
@@ -85,7 +85,7 @@ Notes:
 
 ## What the national portal contains
 
-open.canada.ca holds 48,447 records: 36,331 federal, 11,830 provincial (harvested from provincial portals) and 286 municipal. Harvested copies are listed here at their original publisher.
+open.canada.ca holds 48,486 records: 36,331 federal, 11,869 provincial (harvested from provincial portals) and 286 municipal. Harvested copies are listed here at their original publisher.
 
 ## Largest federal-portal publishers
 
@@ -97,19 +97,19 @@ Publishers ranked by record count on open.canada.ca, and how many entries here c
 | Natural Resources Canada | 10,257 | 95 |
 | Health Canada | 2,987 | 14 |
 | Government of Yukon | 2,965 | 8 |
-| Government of Alberta | 2,902 | 10 |
+| Government of Alberta | 2,904 | 10 |
 | Global Affairs Canada | 2,316 | 3 |
 | Government of British Columbia | 1,685 | 12 |
 | Government and Municipalities of Québec | 1,529 | 2 |
 | Environment and Climate Change Canada | 1,224 | 37 |
-| Government of Ontario | 998 | 4 |
+| Government of Ontario | 1,000 | 4 |
 | Fisheries and Oceans Canada | 938 | 26 |
 | Public Health Agency of Canada | 761 | 3 |
 | Government of Nova Scotia | 751 | 13 |
 | Parks Canada | 599 | 3 |
 | Department of Justice Canada | 551 | 2 |
 | Transportation Safety Board of Canada | 451 | 2 |
-| Government of Saskatchewan | 416 | 2 |
+| Government of Saskatchewan | 451 | 2 |
 | Agriculture and Agri-Food Canada | 401 | 47 |
 | Office of the Auditor General of Canada | 382 | 0 |
 | Canada Revenue Agency | 349 | 3 |
@@ -238,8 +238,8 @@ Source: the [GEO.ca](https://geo.ca/) search API (`geocore.api.geo.ca`), sorted 
 | Rank | Record | Publisher | Status |
 |---|---|---|---|
 | 1 | [Principal Mineral Areas, Producing Mines, and Oil and Gas Fields (900A)](https://app.geo.ca/en-ca/map-browser/record/000183ed-8864-42f0-ae43-c4313a860720) | Government of Canada | listed as `ogp-mineral-areas-900a` |
-| 2 | [Collection - Sentinel-1](https://app.geo.ca/en-ca/map-browser/record/eodms-sentinel-1) | Government of Canada | listed as `eodms` |
-| 3 | [Collection - RADARSAT Constellation Mission, CEOS-ARD](https://app.geo.ca/en-ca/map-browser/record/eodms-rcm-ard) | Government of Canada | listed as `eodms` |
+| 2 | [Collection - RADARSAT Constellation Mission, CEOS-ARD](https://app.geo.ca/en-ca/map-browser/record/eodms-rcm-ard) | Government of Canada | listed as `eodms` |
+| 3 | [Collection - Sentinel-1](https://app.geo.ca/en-ca/map-browser/record/eodms-sentinel-1) | Government of Canada | listed as `eodms` |
 | 4 | [High Resolution Digital Elevation Model Mosaic (HRDEM Mosaic) - CanElevation Series](https://app.geo.ca/en-ca/map-browser/record/0fe65119-e96e-4a57-8bfe-9d9245fba06b) | Government of Canada | listed as `ogp-hrdem-mosaic` |
 | 5 | [Automatically Extracted Buildings](https://app.geo.ca/en-ca/map-browser/record/7a5cda52-c7df-427f-9ced-26f19a8a64d6) | Government of Canada | listed as `ogp-automated-buildings` |
 | 6 | [Record - S1A-EW-GRDM-1SDH-20240523T063959-20240523T064104-053995-069068-596B-Sentinel-1](https://app.geo.ca/en-ca/map-browser/record/eodms-sentinel-1-885aa4c3-a4cc-46de-9da3-f8277ce77612) | Government of Canada | excluded: Single Sentinel-1 scene; the collection is listed as eodms |

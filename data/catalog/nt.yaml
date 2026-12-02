@@ -69,9 +69,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 200
-    via: http
-    final_url: https://www.geomatics.gov.nt.ca/en
+    code: 504
+    via: browser
 - id: nt-discovery-portal
   name: NWT Discovery Portal
   description: GNWT catalogue of environmental monitoring data, reports and traditional knowledge for the NWT, incl. all NWT CIMP project results.
@@ -119,8 +118,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: broken
-    code: 504
+    status: ok
+    code: 200
     via: http
 - id: nt-mvlwb-registry
   name: Mackenzie Valley Land and Water Board public registry
@@ -301,6 +300,6 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: timeout
-    code: null
-    via: http
+    status: ok
+    code: 504
+    via: browser

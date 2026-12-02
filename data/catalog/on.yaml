@@ -838,9 +838,10 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
-    via: http
+    status: error
+    code: 406
+    via: browser
+    note: page rendered without content
 - id: on-ocj-statistics
   name: Ontario Court of Justice statistics
   description: 'Criminal and family caseload statistics for the Ontario Court of Justice: cases received, disposed, pending and time to disposition, by region and court location.'
@@ -984,9 +985,10 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
-    via: http
+    status: blocked
+    code: 403
+    via: browser
+    note: human verification required
 - id: on-ontario-health-performance
   name: Ontario Health system performance reporting
   description: Public indicators on Ontario wait times, ED time, cancer and primary care performance (formerly Health Quality Ontario / CSQI).

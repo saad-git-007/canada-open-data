@@ -286,7 +286,7 @@
    "api": "https://open.canada.ca/data/api/action",
    "filter": "",
    "featured": 387,
-   "datasets": 48447,
+   "datasets": 48486,
    "publishers": 133
   },
   {
@@ -298,7 +298,7 @@
    "api": "https://geocore.api.geo.ca/geo",
    "filter": "",
    "featured": 57,
-   "datasets": 103499,
+   "datasets": 103537,
    "publishers": null
   },
   {
@@ -407,7 +407,7 @@
    "filter": "",
    "featured": 0,
    "datasets": 249,
-   "publishers": 1
+   "publishers": 2
   },
   {
    "id": "ns-cumberland-open-data",
@@ -514,8 +514,8 @@
    "api": "https://data.trca.ca/api/3/action",
    "filter": "",
    "featured": 0,
-   "datasets": 19,
-   "publishers": 4
+   "datasets": null,
+   "publishers": null
   },
   {
    "id": "on-niagara-open-data",
@@ -526,8 +526,8 @@
    "api": "https://niagaraopendata.ca/api/3/action",
    "filter": "",
    "featured": 0,
-   "datasets": 549,
-   "publishers": 11
+   "datasets": null,
+   "publishers": null
   },
   {
    "id": "markham-open-data",
@@ -623,7 +623,7 @@
    "filter": "",
    "featured": 0,
    "datasets": 314,
-   "publishers": 10
+   "publishers": 11
   },
   {
    "id": "st-catharines-open-data",
@@ -659,7 +659,7 @@
    "filter": "",
    "featured": 0,
    "datasets": 246,
-   "publishers": 18
+   "publishers": 17
   },
   {
    "id": "pe-open-data",
@@ -854,9 +854,12 @@
    "publishers": 6
   }
  ],
- "errors": [],
+ "errors": [
+  "on-trca-open-data: HTTPSConnectionPool(host='data.trca.ca', port=443): Max retries exceeded with url: /api/3/action/package_search?rows=0&facet.field=%5B%22organization%22%5D&facet.limit=-1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.trca.ca', port=443) at 0x7ba3566cdac0>, 'Connection to data.trca.ca timed out. (connect timeout=90)'))",
+  "on-niagara-open-data: Expecting value: line 1 column 1 (char 0)"
+ ],
  "ogp_jurisdictions": {
-  "provincial": 11830,
+  "provincial": 11869,
   "municipal": 286,
   "federal": 36331
  },
@@ -883,7 +886,7 @@
   },
   {
    "org": "Government of Alberta",
-   "records": 2902,
+   "records": 2904,
    "catalog_entries": 10
   },
   {
@@ -908,7 +911,7 @@
   },
   {
    "org": "Government of Ontario",
-   "records": 998,
+   "records": 1000,
    "catalog_entries": 4
   },
   {
@@ -943,7 +946,7 @@
   },
   {
    "org": "Government of Saskatchewan",
-   "records": 416,
+   "records": 451,
    "catalog_entries": 2
   },
   {
@@ -1897,8 +1900,8 @@
    },
    {
     "rank": 2,
-    "id": "eodms-sentinel-1",
-    "title": "Collection - Sentinel-1",
+    "id": "eodms-rcm-ard",
+    "title": "Collection - RADARSAT Constellation Mission, CEOS-ARD",
     "popularity": 1500000,
     "publisher": "Government of Canada",
     "entry": "eodms",
@@ -1906,8 +1909,8 @@
    },
    {
     "rank": 3,
-    "id": "eodms-rcm-ard",
-    "title": "Collection - RADARSAT Constellation Mission, CEOS-ARD",
+    "id": "eodms-sentinel-1",
+    "title": "Collection - Sentinel-1",
     "popularity": 1500000,
     "publisher": "Government of Canada",
     "entry": "eodms",
