@@ -17,7 +17,7 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v7.0.1
 
@@ -36,6 +36,7 @@ jobs:
         run: python scripts/check_links.py --workers 12
 
       - name: Re-check unconfirmed links in a real Chromium (nodriver, no WebDriver)
+        timeout-minutes: 45
         run: |
           pip install -r requirements-browser.txt
           xvfb-run -a python scripts/browser_check.py

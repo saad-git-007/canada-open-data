@@ -26,6 +26,8 @@ CHALLENGE = ("just a moment", "attention required", "captcha", "performing secur
              "verify you are human", "access denied", "request rejected")
 NOT_FOUND = ("404", "not found", "page could not be found", "introuvable")
 WAIT_S = 25
+URL_BUDGET_S = 60     # hard cap per URL: a page that never finishes loading must not stall the run
+RUN_BUDGET_S = 35 * 60  # stop starting new URLs after this; the rest keep their HTTP status
 
 
 async def classify(browser, url: str) -> dict:
@@ -94,10 +96,18 @@ async def run(urls: list[str]) -> dict[str, dict]:
         raise RuntimeError("Chrome DevTools endpoint did not come up within 30 s")
     browser = await uc.start(host="127.0.0.1", port=port)
     out = {}
+    loop = asyncio.get_running_loop()
+    started = loop.time()
     try:
         for u in urls:
+            if loop.time() - started > RUN_BUDGET_S:
+                print("run budget reached; remaining URLs keep their HTTP status")
+                break
             try:
-                out[u] = await classify(browser, u)
+                out[u] = await asyncio.wait_for(classify(browser, u), URL_BUDGET_S)
+            except asyncio.TimeoutError:
+                print(f"  skipped  {u}  (no result within {URL_BUDGET_S} s; keeps its HTTP status)")
+                continue
             except Exception as exc:  # noqa: BLE001
                 out[u] = {"status": "error", "via": "browser", "note": str(exc)[:160]}
             print(f"  {out[u]['status']:8} {u}  {out[u].get('title', '')}")
