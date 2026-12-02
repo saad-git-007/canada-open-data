@@ -19,6 +19,7 @@ from common import catalog_files, load_file, load_vocab, save_file, session
 S = session()
 LICENCE_IDS = {l["id"] for l in load_vocab("licences")}
 FREQ_CODES = {f["code"] for f in load_vocab("frequencies")}
+SUBJECT_CODES = {s["code"] for s in load_vocab("subjects")}
 
 # Free-text licence names seen on provincial/municipal portals -> vocabulary IDs
 LICENCE_HINTS = [
@@ -111,7 +112,8 @@ def ckan(entry):
         "licence": licence,
         "formats": fmts,
         "frequency": map_freq(freq),
-        "subjects": [s for s in (d.get("subject") or []) if isinstance(s, str)],
+        "subjects": [s for s in ([d["subject"]] if isinstance(d.get("subject"), str) else (d.get("subject") or []))
+                     if s in SUBJECT_CODES],
         "metadata_modified": (d.get("metadata_modified") or "")[:10],
     }
 

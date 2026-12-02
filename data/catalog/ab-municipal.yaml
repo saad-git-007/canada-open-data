@@ -52,7 +52,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: c2es-76ed
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -1621,3 +1621,637 @@
     code: 200
     via: http
     final_url: https://data.calgary.ca/Help-and-Information/Annual-Waste-Volumes/ufkw-t69m
+- id: calgary-schools
+  name: Schools (Calgary)
+  description: Locations of Calgary schools and post-secondary institutions with name, address, phone and grade level.
+  url: https://data.calgary.ca/d/fd9t-tdn2
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - education_and_training
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: fd9t-tdn2
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Services-and-Amenities/Schools/fd9t-tdn2
+- id: calgary-school-enrolment
+  name: School enrolment data (Calgary)
+  description: Annual ECS to Grade 12 enrolment by school in Calgary, a Calgary subset of Alberta Education enrolment data.
+  url: https://data.calgary.ca/d/9qye-mibh
+  type: dataset
+  publisher: Government of Alberta (republished by City of Calgary)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - education_and_training
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: 9qye-mibh
+  metadata_modified: '2025-03-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Demographics/School-Enrolment-Data/9qye-mibh
+- id: calgary-public-library-locations
+  name: Calgary Public Library locations and hours
+  description: All Calgary Public Library locations with their hours of operation.
+  url: https://data.calgary.ca/d/m9y7-ui7j
+  type: dataset
+  publisher: Calgary Public Library
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: m9y7-ui7j
+  metadata_modified: '2025-02-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Recreation-and-Culture/Calgary-Public-Library-Locations-and-Hours/m9y7-ui7j
+- id: edmonton-epsb-catchments
+  name: Edmonton Public School Board school catchment areas and school locations
+  description: EPSB school catchment areas and school locations over time, appended each year so boundary changes can be tracked.
+  url: https://data.edmonton.ca/d/gc4g-ct3z
+  type: dataset
+  publisher: Edmonton Public School Board
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - education_and_training
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: gc4g-ct3z
+  metadata_modified: '2025-02-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Externally-Sourced-Datasets/Edmonton-Public-School-Board-EPSB-_School-Catchmen/gc4g-ct3z
+- id: edmonton-catholic-schools
+  name: Edmonton Catholic Schools (current)
+  description: List of all Edmonton Catholic School District schools for the most recently provided school year.
+  url: https://data.edmonton.ca/d/gfxq-u8uu
+  type: dataset
+  publisher: Edmonton Catholic School District
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - education_and_training
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: gfxq-u8uu
+  metadata_modified: '2026-05-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Schools/Edmonton-Catholic-Schools-Current-/gfxq-u8uu
+- id: edmonton-public-library-popular-books
+  name: Most popular books by branch - Edmonton Public Library
+  description: Weekly top ten most-held books at Edmonton Public Library by customer home branch; pairs with the Public Libraries locations dataset.
+  url: https://data.edmonton.ca/d/qdgm-hex6
+  type: dataset
+  publisher: Edmonton Public Library
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: qdgm-hex6
+  metadata_modified: '2025-02-10'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Community-Centres/Most-Popular-Books-by-Branch-Edmonton-Public-Libra/qdgm-hex6
+- id: edmonton-public-libraries
+  name: Public libraries (Edmonton)
+  description: List and locations of Edmonton Public Library branches; a map view is also published.
+  url: https://data.edmonton.ca/d/jn25-zspi
+  type: dataset
+  publisher: Edmonton Public Library
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: jn25-zspi
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Community-Centres/Public-Libraries/jn25-zspi
+- id: calgary-budget-2027-2030
+  name: 2027-2030 Budget (Calgary)
+  description: Detailed City of Calgary four-year budget for 2027-2030, updated annually; the 2023-2026 budget is a companion dataset.
+  url: https://data.calgary.ca/d/nnnm-9sfh
+  type: dataset
+  publisher: The City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: irregular
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: nnnm-9sfh
+  metadata_modified: '2026-11-10'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Government/2027-2030-Budget/nnnm-9sfh
+- id: calgary-historical-property-assessments
+  name: Historical Property Assessments (Parcel), Calgary
+  description: Historical assessed values of residential, non-residential and farm land parcels in Calgary.
+  url: https://data.calgary.ca/d/4ur7-wsgc
+  type: dataset
+  publisher: The City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: 4ur7-wsgc
+  metadata_modified: '2026-06-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Government/Historical-Property-Assessments-Parcel-/4ur7-wsgc
+- id: calgary-long-term-debt
+  name: Finance Long Term Debt (Calgary)
+  description: City of Calgary outstanding long-term debt and Municipal Government Act debt limit, by year.
+  url: https://data.calgary.ca/d/5xvz-5s7a
+  type: dataset
+  publisher: The City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: 5xvz-5s7a
+  metadata_modified: '2018-08-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Government/Finance-Long-Term-Debt/5xvz-5s7a
+- id: calgary-senior-management-expenses
+  name: Senior management expenses (Calgary)
+  description: Expense reports of City of Calgary senior management, released twice a year.
+  url: https://data.calgary.ca/d/y3tg-gbwj
+  type: dataset
+  publisher: The City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P6M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: y3tg-gbwj
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Government/Senior-management-expenses/y3tg-gbwj
+- id: calgary-short-term-rentals
+  name: Short Term Rentals (Calgary)
+  description: All licensed short-term rental locations in Calgary and their licence status, updated daily.
+  url: https://data.calgary.ca/d/gzkz-5k9a
+  type: dataset
+  publisher: The City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: gzkz-5k9a
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Business-and-Economic-Activity/Short-Term-Rentals/gzkz-5k9a
+- id: edmonton-operating-budget-expenses
+  name: Approved Operating Budget - Expenses (Edmonton)
+  description: City of Edmonton approved operating budget expenses by fund, department, branch and program; powers budget.edmonton.ca.
+  url: https://data.edmonton.ca/d/da9s-v9j8
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: da9s-v9j8
+  metadata_modified: '2026-11-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Financial/Approved-Operating-Budget-Expenses/da9s-v9j8
+- id: edmonton-property-education-tax-rates
+  name: Property and Education Tax Rates (2014 onward), Edmonton
+  description: Annual municipal property and education tax rates in Edmonton, from 2014 onward.
+  url: https://data.edmonton.ca/d/pwis-wc4c
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: pwis-wc4c
+  metadata_modified: '2026-04-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Financial/Property-and-Education-Tax-Rates-2014-onward-/pwis-wc4c
+- id: edmonton-historical-property-assessment
+  name: Property Assessment Data (Historical), Edmonton
+  description: Historical assessed values of properties in Edmonton, effective 2012 through 2025.
+  url: https://data.edmonton.ca/d/qi6a-xuwt
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: qi6a-xuwt
+  metadata_modified: '2026-01-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/City-Administration/Property-Assessment-Data-Historical-/qi6a-xuwt
+- id: edmonton-affordable-supportive-housing
+  name: Affordable/Supportive Housing (Edmonton)
+  description: Emergency, affordable and supportive housing resources and locations in the City of Edmonton.
+  url: https://data.edmonton.ca/d/whar-nsyh
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: whar-nsyh
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Community-Services/Affordable-Supportive-Housing/whar-nsyh
+- id: ab-edmonton-bylaw-infractions
+  name: Edmonton bylaw infractions
+  description: Counts of complaint-driven and officer-initiated bylaw investigations (snow, nuisance property, graffiti, weeds, business licence) since 2011.
+  url: https://data.edmonton.ca/d/xgwu-c37w
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - law
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28/
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Community-Services/Bylaw-Infractions/xgwu-c37w
+- id: ab-edmonton-isd-tickets
+  name: Edmonton intersection safety device tickets issued by month
+  description: Monthly speeding and red-light tickets issued by each Edmonton intersection safety device, with speed ranges and locations.
+  url: https://data.edmonton.ca/d/qytp-zt97
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - law
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28/
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Vehicle-Speed/Intersection-Safety-Device-Tickets-Issued-by-Month/qytp-zt97
+- id: ab-calgary-fire-response-calls
+  name: Calgary Fire Department emergency response calls
+  description: Daily counts of incidents responded to by the Calgary Fire Department by incident type.
+  url: https://data.calgary.ca/d/bdez-pds9
+  type: dataset
+  publisher: City of Calgary (Calgary Fire Department)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Government/Fire-Emergency-Response-Calls/bdez-pds9
+- id: ab-edmonton-police-csdp
+  name: Edmonton Police Community Safety Data Portal
+  description: Edmonton Police occurrence data (30-day and historic occurrences by type and neighbourhood) refreshed daily with a 24-48 hour lag.
+  url: https://communitysafetydataportal.edmontonpolice.ca/
+  type: portal
+  publisher: Edmonton Police Service
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - law
+  licence: terms-of-use
+  openness_note: EPS qualifiers disclaim warranties and restrict use to an overview of policing activity; no open licence.
+  formats:
+    - CSV
+    - GeoJSON
+    - API (ArcGIS REST)
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-lethbridge-police-open-data
+  name: Lethbridge Police Service open data
+  description: Lethbridge Police crime data and traffic data layers plus police beats, on an ArcGIS Hub site.
+  url: https://lethbridge-police-service-open-data-lethbridgepolice.hub.arcgis.com/
+  type: portal
+  publisher: Lethbridge Police Service
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Lethbridge
+  subjects:
+    - law
+  licence: terms-of-use
+  openness_note: No licence stated on the hub items.
+  formats:
+    - CSV
+    - GeoJSON
+    - API (ArcGIS REST)
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

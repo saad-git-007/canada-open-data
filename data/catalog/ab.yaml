@@ -25,8 +25,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: ab-511-api
   name: 511 Alberta developer API
   description: Live road events, construction, road conditions, cameras, rest areas and message signs on Alberta highways.
@@ -94,8 +94,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 403
-    via: browser
+    code: 200
+    via: http
 - id: ab-rivers
   name: Alberta Rivers – real-time water data
   description: Real-time river levels, flows, precipitation and snowpack at stations across Alberta, with advisories.
@@ -192,8 +192,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 502
-    via: browser
+    code: 200
+    via: http
 - id: ab-baby-names
   name: Frequency and ranking of baby names by year and gender
   description: Every baby name registered in Alberta each year with frequency and rank, by gender.
@@ -220,8 +220,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: ab-pat-results-school
   name: Provincial Achievement Test results (school)
   description: Provincial Achievement Test results for grades 6 and 9 by school, subject and year.
@@ -248,8 +248,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: ab-fish-stocking
   name: Fish stocking report
   description: Lakes and ponds stocked with fish in Alberta, with species, numbers and dates.
@@ -274,8 +274,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 502
-    via: browser
+    code: 200
+    via: http
 - id: ab-wildfire-historical
   name: 'Historical wildfire data : 2006 to 2025'
   description: Alberta wildfires since 2006 with cause, size, location and response times.
@@ -301,8 +301,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: ab-ground-cover-mosaic
   name: Alberta Ground Cover Classification Mosaic
   description: Ground cover classification mosaic of Alberta from satellite imagery.
@@ -577,8 +577,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 403
-    via: browser
+    code: 200
+    via: http
 - id: ab-elections-alberta
   name: Elections Alberta results and maps
   description: Alberta provincial election and by-election results, official reports and electoral division boundary files.
@@ -705,8 +705,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: eccc-oil-sands-source-emissions
   name: Source Emissions Monitoring, Oil Sands Region
   name_fr: Surveillance des sources d'émissions, région des sables bitumineux
@@ -755,8 +755,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 502
-    via: browser
+    code: 200
+    via: http
 - id: ab-historical-royalty-revenue
   name: Alberta Historical Royalty Revenue
   description: Annual Alberta royalty revenue since 1970 by source (natural gas and by-products, oil, oil sands and others); unaudited summary data.
@@ -777,8 +777,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 502
-    via: browser
+    code: 200
+    via: http
 - id: ab-natural-gas-reference-price
   name: Natural Gas Reference Price, Alberta
   description: Monthly Alberta gas reference price (average plant-gate price from NGX Alberta hub purchases) used to calculate gas royalties.
@@ -799,8 +799,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: ab-png-public-offerings
   name: Alberta Petroleum and Natural Gas Public Offerings and Results
   description: Schedule and results of Alberta Crown petroleum and natural gas rights sales (parcels, bonuses, buyers), held every two weeks.
@@ -820,8 +820,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: ab-oil-sands-public-offerings
   name: Alberta Oil Sands Public Offerings and Results
   description: Schedule and results of Alberta Crown oil sands rights sales, for tracking land acquisition and bonus bids.
@@ -841,8 +841,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: ab-bitumen-assay-program
   name: Bitumen Assay Program (BAP) Aggregate Assay Information
   description: Aggregated bitumen quality assays by oil sands region and recovery technology, used in royalty bitumen valuation.
@@ -863,8 +863,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: ab-energy-prices
   name: Alberta Energy Prices (WTI, WCS, Natural Gas)
   description: Monthly WTI and Western Canadian Select oil prices (US$/bbl) and Alberta natural gas prices (C$/GJ) since 1986.
@@ -887,8 +887,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: ab-energy-industry-activity-reports
   name: Alberta Energy Industry Activity Reports
   description: 'Alberta drilling activity data: new well licences, spuds, rig activity, well completions and land sales.'
@@ -910,8 +910,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: ab-oil-sands-ghg-intensity
   name: Alberta Oil Sands Greenhouse Gas Emission Intensity Analysis
   description: Annual GHG emission intensity of Alberta oil sands facilities from TIER compliance reports, 2011 onward.
@@ -932,8 +932,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: ab-oil-sands-fugitive-emissions
   name: Area Fugitive Emissions from Oil Sands Mines
   description: GHG area fugitive emissions from tailings ponds and mine faces at Alberta oil sands mines, reported under TIER and predecessors.
@@ -954,8 +954,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: ab-specified-gas-reporting-summary
   name: Alberta Specified Gas Reporting Regulation Summary
   description: Summary GHG emissions for Alberta facilities reporting under the Specified Gas Reporting Program, including oil, gas and oil sands sites.
@@ -976,8 +976,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: ab-quest-ccs-reports
   name: Quest Carbon Capture and Storage Project Reports
   description: 'Annual and knowledge-sharing reports for the Quest CCS project: CO2 capture ratio, pipeline operations, storage and monitoring results.'
@@ -1001,8 +1001,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: ab-carbon-registries
   name: Alberta Carbon Registries (Emission Offsets and EPCs)
   description: Public listings of Alberta emission offset projects and Emission Performance Credits used for TIER compliance, with serials and ownership.
@@ -1120,8 +1120,9 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
+    final_url: https://open.alberta.ca/opendata/nad83-csrsv7_e2010_cgvd2013_provincial_hpn_data-xlsx
 - id: ab-ascm-nad83csrs-v7
   name: Alberta Survey Control Markers, NAD83(CSRS)v7 epoch 2010 / CGVD2013
   description: Coordinates and elevations of 32,971 published Alberta Survey Control Markers in NAD83(CSRS)v7 epoch 2010 and CGVD2013, from the provincial readjustment.
@@ -1144,8 +1145,9 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
+    final_url: https://open.alberta.ca/opendata/nad83-csrs-v7_e2010_cgvd2013_data-xlsx
 - id: ab-alberta-crop-report
   name: Alberta Crop Report
   description: 'Alberta Agriculture''s in-season crop reports: seeding and harvest progress, crop conditions, soil moisture and yield estimates by region.'
@@ -1188,8 +1190,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: ab-agrasid-soil-viewer
   name: Alberta Soil Information Viewer (AGRASID)
   description: 'Map viewer for Alberta''s agricultural soil inventory (AGRASID 4.x): soil polygons, landscape models, soil series and land suitability ratings.'
@@ -1240,8 +1242,9 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
+    final_url: https://open.alberta.ca/opendata/deaths-cause-by-gender-and-age
 - id: ab-childhood-immunization-coverage
   name: Childhood Immunization Coverage Rates, 2023 (Alberta)
   description: Childhood immunization coverage by age two for Alberta local geographic areas, from the Primary Health Care Community Profiles.
@@ -1266,8 +1269,9 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
+    final_url: https://open.alberta.ca/opendata/childhood-immunization-coverage-rates-2023
 - id: ab-cyanobacterial-blooms
   name: Cyanobacterial blooms in Alberta recreational waters
   description: Blue-green algae (cyanobacteria) bloom indicators from monitored Alberta recreational waters, where some blooms may pose health risks.
@@ -1293,8 +1297,9 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
+    final_url: https://open.alberta.ca/opendata/cyanobacterial-blooms-in-alberta-recreational-waters
 - id: ab-domestic-well-water-quality
   name: Domestic Well Water Quality in Alberta - Routine Chemistry
   description: Routine chemistry results from private domestic well water samples submitted for testing in Alberta, for drinking water health risk analysis.
@@ -1320,8 +1325,9 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
+    final_url: https://open.alberta.ca/opendata/domestic-well-water-quality-in-alberta-routine-chemistry
 - id: ab-continuing-care-compliance
   name: Continuing Care Accommodation Standards compliance reporting (Alberta)
   description: Compliance results of Alberta continuing care facilities against accommodation standards, by facility, published quarterly.
@@ -1346,8 +1352,9 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 502
-    via: browser
+    code: 200
+    via: http
+    final_url: https://open.alberta.ca/opendata/continuing-care-accommodation-standards-compliance-reporting
 - id: ab-respiratory-virus-dashboard
   name: Alberta respiratory virus dashboard
   description: Interactive aggregate data on influenza, COVID-19 and RSV cases, hospitalizations and outbreaks in Alberta.
@@ -1414,8 +1421,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: ab-highway-traffic-volumes-points
   name: Traffic volumes at points on the Alberta highway
   description: Traffic volumes at count points on Alberta provincial highways, used for construction, maintenance and design planning.
@@ -1440,8 +1447,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: ab-vehicle-registrations-by-municipality
   name: Motorized vehicle registrations by municipality, Alberta
   description: Number of motorized vehicles registered through Alberta registry agents, by municipality, year and vehicle type.
@@ -1470,8 +1477,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: ab-operator-licences
   name: Operator's licences by age, gender and class, Alberta
   description: Number of driver's (operator's) licences held in Alberta by driver age, gender and licence class.
@@ -1496,8 +1503,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: ab-highway-surface-condition
   name: Physical condition of provincial highway surfaces, Alberta
   description: Alberta Official Statistic on provincial highway pavement condition measured by the International Roughness Index (IRI).
@@ -1522,8 +1529,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: ab-flood-hazard-mapping
   name: Alberta Flood Hazard Identification Program Mapping
   description: Provincial flood hazard maps (floodway, flood fringe, inundation) from Alberta flood studies, via an ArcGIS map service and the Flood Awareness Map application.
@@ -1551,8 +1558,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
 - id: ab-water-quality-data-portal
   name: Alberta Water Quality Data Portal
   description: Map-based portal for searching, viewing and downloading surface water quality data from Alberta government and partner monitoring stations.
@@ -1647,6 +1654,411 @@
   formats:
     - HTML
   frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-diploma-exam-results
+  name: Diploma exam results and participation rates (Alberta)
+  description: Annual Alberta Grade 12 diploma examination results and participation rates, reported separately at provincial, school authority and school level.
+  url: https://open.alberta.ca/opendata/diploma-exam-results-and-participation-rates
+  type: dataset
+  publisher: Alberta Education and Childcare
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - education_and_training
+  licence: ab-ogla
+  formats:
+    - APPLICATION/VND.MS-EXCEL (XLSX)
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 4a922ec0-11e8-4ec8-be91-ae3dcda08d86
+  metadata_modified: '2026-11-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-high-school-completion-rate
+  name: High school completion rate within 3 and 5 years of entering Grade 10, Alberta
+  description: Share of Alberta students in public, separate, francophone, charter and accredited private schools completing high school within 3 and 5 years of Grade 10.
+  url: https://open.alberta.ca/opendata/high-school-completion-rate-of-students-within-3-years-and-within-5-years
+  type: dataset
+  publisher: Alberta Education and Childcare
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - education_and_training
+  licence: ab-ogla
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 80968b69-c17e-4f26-92c5-eae3b7793ce0
+  metadata_modified: '2026-10-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-schools-and-authorities
+  name: Alberta schools and authorities
+  description: Directory of Alberta schools and school authorities with location, contact and website, plus grade levels offered (ECS to senior high) for each school.
+  url: https://open.alberta.ca/opendata/alberta-education-schools-and-authorities
+  type: dataset
+  publisher: Alberta Education and Childcare
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - education_and_training
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 3542f7c1-fe9b-4203-aa01-8c859a871bd3
+  metadata_modified: '2026-06-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-child-care-information
+  name: Child care information (Alberta, 2021 to current)
+  description: Licensed child care programs in Alberta with location, program type, capacity, status and inspection results under the Early Learning and Child Care Act.
+  url: https://open.alberta.ca/opendata/childcareinformation
+  type: dataset
+  publisher: Alberta Education and Childcare
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - education_and_training
+  licence: ab-ogla
+  formats:
+    - PDF
+    - CSV
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: e4ecb4fa-28b5-4abb-8c32-b2a76d2a6ee0
+  metadata_modified: '2026-11-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-pse-headcount-enrolment
+  name: Headcount enrolment within Alberta's post-secondary education system
+  description: Unique learner headcounts by institution and academic year across Alberta's publicly funded post-secondary system.
+  url: https://open.alberta.ca/opendata/system-wide-headcount-enrolment-within-the-alberta-post-secondary-education-system
+  type: dataset
+  publisher: Alberta Advanced Education
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - education_and_training
+  licence: ab-ogla
+  formats:
+    - PDF
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 9d5b3f25-3fa5-4600-a48c-ba200ca6c4a8
+  metadata_modified: '2026-06-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-pse-graduate-earnings
+  name: Alberta post-secondary graduate earnings by field of study
+  description: Median income of graduates of Alberta public post-secondary institutions in the years after graduation, by field, from enrolment data linked to tax records.
+  url: https://open.alberta.ca/opendata/alberta-post-secondary-graduate-earnings-by-field-of-study
+  type: dataset
+  publisher: Alberta Advanced Education
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - education_and_training
+    - labour
+  licence: ab-ogla
+  formats:
+    - XLS
+    - XLSX
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 1473a7e7-ac7d-46c5-9387-4fba1a086500
+  metadata_modified: '2026-03-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-special-education-needs-population
+  name: Special education needs population (Alberta)
+  description: Children and students with special education needs reported in September 30 registrations, by grade and code category, across all Alberta authority types.
+  url: https://open.alberta.ca/opendata/special-education-needs-population-by-grade-code-and-code-category
+  type: dataset
+  publisher: Alberta Education and Childcare
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - education_and_training
+    - health_and_safety
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 76b7a5f9-b0e3-4fa3-8c2e-fa3807a94801
+  metadata_modified: '2026-10-16'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-grant-payments-disclosure
+  name: Grant payments disclosure (Alberta)
+  description: Grant payments by Government of Alberta departments and select agencies to recipients, one searchable file per fiscal year.
+  url: https://open.alberta.ca/opendata/grant-disclosure
+  type: dataset
+  publisher: Government of Alberta (Treasury Board and Finance)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - OTHERS
+    - XML
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: grant-disclosure
+  metadata_modified: '2026-04-22'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-sole-source-service-contracts
+  name: Sole-source service contracts (Alberta)
+  description: Sole-source contracts of $10,000 or more for services purchased by Alberta government departments, searchable database.
+  url: https://open.alberta.ca/opendata/sole-source-service-contracts
+  type: dataset
+  publisher: Government of Alberta (Service Alberta and Red Tape Reduction)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - URI
+    - OTHERS
+    - SVC
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: sole-source-service-contracts
+  metadata_modified: '2026-11-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-general-revenue-fund-payments
+  name: Selected payments from the General Revenue Fund (Alberta, data files)
+  description: Alberta government payments over $10,000 for supplies, services and capital assets, listed by payee and paying department.
+  url: https://open.alberta.ca/opendata/general-revenue-fund-details-of-expenditure-by-payee-data
+  type: dataset
+  publisher: Government of Alberta (Treasury Board and Finance)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - XLSX
+    - XLS
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: general-revenue-fund-details-of-expenditure-by-payee-data
+  metadata_modified: '2026-11-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-municipal-financial-statistical-data
+  name: Municipal financial and statistical data (Alberta)
+  description: Annual financial information returns (FIR) and statistical information returns (SIR) of all Alberta municipalities.
+  url: https://open.alberta.ca/opendata/municipal-financial-and-statistical-data
+  type: dataset
+  publisher: Government of Alberta (Municipal Affairs)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - XLSX
+    - ZIP
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: municipal-financial-and-statistical-data
+  metadata_modified: '2026-11-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-equalized-assessment
+  name: Updated equalized assessment (Alberta)
+  description: Equalized property assessment for every Alberta municipality, the uniform measure of property wealth used for education requisitions.
+  url: https://open.alberta.ca/opendata/equalized-assessment-report
+  type: dataset
+  publisher: Government of Alberta (Municipal Affairs)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: equalized-assessment-report
+  metadata_modified: '2026-07-10'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-apartment-vacancy-rental-cost-survey
+  name: Apartment Vacancy and Rental Cost Survey (Alberta)
+  description: 'Annual survey of multi-family rental buildings in Alberta''s rural communities: unit types, vacancies and rents.'
+  url: https://open.alberta.ca/opendata/2369-8780
+  type: dataset
+  publisher: Government of Alberta (Assisted Living and Social Services)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ab-ogla
+  formats:
+    - XLSX
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 2369-8780
+  metadata_modified: '2026-10-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-elections-financial-disclosure
+  name: Elections Alberta Financial Disclosure
+  description: Elections Alberta public financial disclosure system for party, candidate, leadership and third-party advertiser contributions and returns.
+  url: https://efpublic.elections.ab.ca/
+  type: portal
+  publisher: Elections Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: Search application; no open-data licence or bulk download confirmed.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-crime-rates-by-municipality
+  name: Alberta crime rates by municipality
+  description: UCR-based crime counts and rates by Alberta municipality (police detachment jurisdiction), from the Alberta Regional Dashboard.
+  url: https://open.alberta.ca/opendata/crime-rates-by-municipality
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - law
+  licence: ab-ogla
+  formats:
+    - CSV
+    - JSON
+    - XLSX
+    - XML
+  frequency: P1Y
   auth: none
   verified:
     date: '2026-12-02'

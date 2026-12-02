@@ -21,8 +21,7 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: yt-511
   name: 511 Yukon developer API
   description: Live road conditions, events and cameras on Yukon highways.
@@ -65,9 +64,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
+    status: blocked
     code: 403
-    via: browser
+    via: http
 - id: yt-geoyukon
   name: GeoYukon
   description: 'Yukon spatial data viewer with downloadable layers: land, mining claims, environment and infrastructure.'
@@ -115,8 +114,7 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: yt-yesab-registry
   name: YESAB Online Registry
   description: Public registry of Yukon environmental and socio-economic assessments - project proposals, documents, comments and recommendations.
@@ -452,7 +450,6 @@
   name: Yukon Snow Survey Network
   description: Manual snow water equivalent and depth measurements across Yukon and adjacent Alaska and BC since 1958 (early March, April, May), via a water data API.
   url: https://open.canada.ca/data/en/dataset/a924d5cb-302d-4201-aecb-feefba0f1630
-  docs_url: https://service.yukon.ca/water-data/api/v1/snow-survey/metadata
   type: api
   publisher: Government of Yukon
   jurisdiction:
@@ -503,26 +500,31 @@
     status: ok
     code: 200
     via: http
-- id: yt-conservation-data-centre
-  name: Yukon Conservation Data Centre
-  description: Yukon government conservation data centre for species and ecological community status and occurrences in Yukon.
-  url: https://yukon.ca/en/yukon-conservation-data-centre
-  type: portal
+- id: yt-public-contract-registry
+  name: Yukon Government Public Contract Registry
+  description: Government of Yukon contracts from April 1, 2007 to present, with a link to the Yukon tender management system.
+  url: https://open.canada.ca/data/en/dataset/a7576ff0-5c9d-4ba4-bf66-93b43912f4e1
+  docs_url: https://service.yukon.ca/apps/contract-registry
+  type: dataset
   publisher: Government of Yukon
   jurisdiction:
     level: territorial
     region: YT
   subjects:
-    - nature_and_environment
-  licence: terms-of-use
-  openness_note: 'Not verified: the site served a bot check; licence and data offerings unconfirmed.'
+    - government_and_politics
+    - economics_and_industry
+  licence: yk-oglyk
   formats:
-    - HTML
-  frequency: unknown
+    - HTML (links to files)
+  frequency: P1D
   auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a7576ff0-5c9d-4ba4-bf66-93b43912f4e1
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
-    status: broken
-    code: 403
-    via: browser
-    note: page renders as not found
+    status: ok
+    code: 200
+    via: http

@@ -967,3 +967,329 @@
     code: 200
     via: http
     final_url: https://opendata.vancouver.ca/explore/assets/parking-tickets-2020-2025/
+- id: vancouver-schools
+  name: Schools (Vancouver)
+  description: Locations of schools in the City of Vancouver, for mapping and neighbourhood planning.
+  url: https://opendata.vancouver.ca/explore/dataset/schools/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - education_and_training
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - JSON
+  frequency: as_needed
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca/api/explore/v2.1
+    id: schools
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/schools/
+- id: victoria-business-licences
+  name: City of Victoria Business Licences - Current Year
+  name_fr: Ville de Victoria, permis d'affaires de l'année en cours
+  description: Business licences issued by the City of Victoria in the current year, as a mappable feature layer (excludes home-based, mobile and out-of-town).
+  url: https://opendata.victoria.ca/datasets/271d96c9121d47498723b1d586e44c00_1
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - Esri REST
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://opendata.victoria.ca/datasets/40935fe9bb1047d3a47677eaa6a94d56_0
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: kelowna-business-licences
+  name: City of Kelowna Business Licences
+  name_fr: Ville de Kelowna, permis d'affaires
+  description: Current active business licences in the City of Kelowna as a feature service, for local business mapping and economic analysis.
+  url: https://opendata.kelowna.ca/datasets/b4699cd3c0dd4f43bf8a13f7549aa19e_0
+  type: dataset
+  publisher: City of Kelowna
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Kelowna
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://opendata.kelowna.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: burnaby-business-licences
+  name: City of Burnaby Business Licences
+  name_fr: Ville de Burnaby, permis d'affaires
+  description: Spatial locations of approved business licences in the City of Burnaby, as a map service layer.
+  url: https://data.burnaby.ca/datasets/burnaby::business-licences
+  type: dataset
+  publisher: City of Burnaby
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Burnaby
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.burnaby.ca/pages/open-government-licence
+  openness_note: ArcGIS item last modified 2023-08-25; currency of the layer not confirmed.
+  formats:
+    - CSV
+    - GeoJSON
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: surrey-business-directory
+  name: City of Surrey Business Directory (business licences)
+  name_fr: Ville de Surrey, répertoire des entreprises (permis d'affaires)
+  description: Active commercial and industrial businesses in Surrey from the city's business licence service, refreshed annually.
+  url: https://opendata-surrey.hub.arcgis.com/datasets/468ff5ff67354da5be095a9bce006137_0
+  type: dataset
+  publisher: City of Surrey
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Surrey
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://opendata-surrey.hub.arcgis.com/pages/55089a19491a4fe59a41e059fd8af708
+  formats:
+    - CSV
+    - GeoJSON
+    - Esri REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: vancouver-awarded-contracts
+  name: Awarded contracts (Vancouver)
+  description: 'Results of City of Vancouver open public competitive bids: contracts awarded to suppliers for goods and services.'
+  url: https://opendata.vancouver.ca/explore/dataset/awarded-contracts/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: irregular
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: awarded-contracts
+  metadata_modified: '2026-07-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/awarded-contracts/
+- id: vancouver-capital-budget-2026
+  name: 2026 Multi-Year Capital Project Budget requests and Capital Expenditure Budget (Vancouver)
+  description: New 2026 capital project budget requests from Vancouver's 2023-2026 Capital Plan by funding source, with forecast spending.
+  url: https://opendata.vancouver.ca/explore/dataset/2026-multi-year-capital-project-budget-requests-and-capital-expenditure-budget/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: 2026-multi-year-capital-project-budget-requests-and-capital-expenditure-budget
+  metadata_modified: '2026-04-14'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/2026-multi-year-capital-project-budget-requests-and-capital-expenditure-budget/
+- id: vancouver-council-budget-expenses
+  name: Council budget and expenses (Vancouver)
+  description: Office budgets and expenses of Vancouver's Mayor and Councillors.
+  url: https://opendata.vancouver.ca/explore/dataset/council-budget-and-expenses/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: unknown
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: council-budget-and-expenses
+  metadata_modified: '2026-10-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/council-budget-and-expenses/
+- id: vancouver-non-market-housing
+  name: Non-market housing (Vancouver)
+  description: Non-market housing projects in Vancouver, both City-owned buildings and those provided by other agencies.
+  url: https://opendata.vancouver.ca/explore/dataset/non-market-housing/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: unknown
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: non-market-housing
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/non-market-housing/
+- id: vancouver-rental-standards-issues
+  name: Rental standards - current issues (Vancouver)
+  description: Licensed rental properties with five or more units that have unresolved by-law issues (Rental Standards Database).
+  url: https://opendata.vancouver.ca/explore/dataset/rental-standards-current-issues/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: unknown
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: rental-standards-current-issues
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/rental-standards-current-issues/
+- id: bc-vancouver-police-geodash
+  name: Vancouver Police GeoDASH open crime data
+  description: Downloadable Vancouver Police crime data (property and aggregated person offences) from PRIME BC, with a map and user guide.
+  url: https://geodash.vpd.ca/opendata/
+  docs_url: https://geodash.vpd.ca/docs/GeoDASH_User_Guide.pdf
+  type: dataset
+  publisher: Vancouver Police Department
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - law
+  licence: terms-of-use
+  openness_note: Non-commercial use only; may not be resold or put in paid products. Violent offences aggregated for privacy.
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

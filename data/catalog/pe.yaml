@@ -46,8 +46,7 @@
     date: '2026-12-02'
     status: blocked
     code: 200
-    via: browser
-    note: human verification required
+    via: http
 - id: pe-gis-data-catalogue
   name: Prince Edward Island GIS data catalogue
   description: Provincial GIS layers for PEI (property parcels, civic addresses, roads, hydrography, land use, orthophotos); some free, some at cost.
@@ -272,6 +271,54 @@
     endpoint: https://open.canada.ca/data/api/action
     id: d6350c44-d13a-b521-0c2a-690f29c062f9
   metadata_modified: '2026-04-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pe-expenditure-budget-estimates
+  name: OD0047 Expenditure Budget Estimates and Forecasts (Prince Edward Island)
+  description: 'Estimates of Expenditure: PEI government spending plans by department for the coming fiscal year, with forecasts.'
+  url: https://data.princeedwardisland.ca/datasets/e3c59ea5c9154796bf3a57f9816618bb_0/about
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GeoJSON
+    - Esri REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pe-procurement-contracts-value
+  name: OD0037 Value and Number of Procurement Contracts from 2009 (Prince Edward Island)
+  description: Total value and number of procurement contracts entered into by the Province of Prince Edward Island since 2009.
+  url: https://data.princeedwardisland.ca/datasets/0a89859c6a544035ba0bf95c677a36b7_0/about
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GeoJSON
+    - Esri REST
+  frequency: unknown
+  auth: none
   verified:
     date: '2026-12-02'
     status: ok

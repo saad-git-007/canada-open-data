@@ -96,9 +96,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
+    status: blocked
     code: 403
-    via: browser
+    via: http
 - id: qc-land-occupation
   name: Cartographie de l’occupation des terres du Québec
   name_fr: Cartographie de l’occupation des terres du Québec
@@ -474,7 +474,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 004de02c-19f1-4da0-9af8-33f893e41972
-  metadata_modified: '2026-11-25'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -1138,8 +1138,9 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 504
-    via: browser
+    code: 200
+    via: http
+    final_url: https://sigeom.mines.gouv.qc.ca/signet/classes/I1102_indexAccueil?l=F
 - id: qc-foret-ouverte
   name: Forêt ouverte
   name_fr: Forêt ouverte
@@ -1257,9 +1258,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
+    status: blocked
     code: 403
-    via: browser
+    via: http
 - id: qc-erudit
   name: Érudit
   description: French- and English-language Canadian scholarly journals, books and theses with metadata harvestable via OAI-PMH.
@@ -2240,7 +2241,7 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: a2073e4a-9426-4946-95b5-c560d43c216e
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -2388,9 +2389,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
+    status: blocked
     code: 403
-    via: browser
+    via: http
 - id: qc-stq-ferries-gtfs
   name: Société des traversiers du Québec ferry GTFS
   name_fr: GTFS pour les traverses de la Société des traversiers du Québec
@@ -3193,6 +3194,583 @@
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: b90d077d-5df7-47b1-90c7-00c323ac25a4
   metadata_modified: '2026-07-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-school-service-centre-territories
+  name: Territories of Quebec school service centres and school boards
+  name_fr: Territoires des centres de services scolaires et des commissions scolaires du Québec
+  description: Boundaries of French-language school service centres and English and special-status school boards in Quebec, in many GIS formats and web services.
+  url: https://www.donneesquebec.ca/recherche/dataset/territoires-des-commissions-scolaires-du-quebec
+  type: dataset
+  publisher: Ministère de l'Éducation du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - education_and_training
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - KML
+    - SHP
+    - FGDB
+    - LYR
+    - TAB
+    - WMS
+    - WFS
+    - GEOJSON
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 37d944eb-335b-40fe-8d80-835ff77bc5cb
+  metadata_modified: '2026-11-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-la-relance-vocational
+  name: La Relance survey of secondary vocational training graduates
+  name_fr: Enquête La Relance au secondaire en formation professionnelle
+  description: Census-style Relance surveys on the labour-market integration of Quebec secondary vocational training graduates.
+  url: https://www.donneesquebec.ca/recherche/dataset/enquete-la-relance-au-secondaire-en-formation-professionnelle
+  type: dataset
+  publisher: Ministère de l'Éducation du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - education_and_training
+    - labour
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 45a08291-6328-430b-874a-22cda898f69b
+  metadata_modified: '2026-03-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-banq-public-library-statistics
+  name: Quebec public library statistics
+  name_fr: Statistiques des bibliothèques publiques du Québec
+  description: Results of the annual survey of Quebec public libraries, the national source of library data for Quebec, as reported by each library.
+  url: https://www.donneesquebec.ca/recherche/dataset/statistiques_des_bibliotheques_publiques_du_quebec
+  type: dataset
+  publisher: Bibliothèque et Archives nationales du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - arts_music_literature
+    - education_and_training
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 231a38a8-f28e-4bef-82ea-dc98a14c1b6f
+  metadata_modified: '2026-11-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-banq-public-library-directory
+  name: Directory of Quebec public libraries
+  name_fr: Bottin des bibliothèques publiques
+  description: Directory of Quebec public libraries and their contact details for locating library service points.
+  url: https://www.donneesquebec.ca/recherche/dataset/bibliotheques-du-quebec
+  type: dataset
+  publisher: Bibliothèque et Archives nationales du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - arts_music_literature
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: a5a36aa3-1b1a-4dd1-a78b-23008e368ef7
+  metadata_modified: '2025-09-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-work-stoppages
+  name: Liste regroupée des arrêts de travail au Québec (strikes and lockouts)
+  name_fr: Liste regroupée des arrêts de travail au Québec
+  description: Strikes and lockouts in Quebec from notices received by the labour ministry - parties, dates, workers involved and duration; an ungrouped version also exists.
+  url: https://www.donneesquebec.ca/recherche/dataset/liste-des-arrets-de-travail-au-quebec
+  type: dataset
+  publisher: Ministère du Travail (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - labour
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+    - PDF
+  frequency: P1M
+  auth: none
+  also_listed_at:
+    - https://www.donneesquebec.ca/recherche/dataset/liste-non-regroupee-des-arrets-de-travail-au-quebec
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-collective-agreements-in-force
+  name: Liste des conventions collectives en vigueur au Québec
+  name_fr: Liste des conventions collectives en vigueur au Québec
+  description: Collective agreements in force under Quebec's Labour Code - parties, start and expiry dates, unit size and sector - for bargaining calendars.
+  url: https://www.donneesquebec.ca/recherche/dataset/la-liste-des-conventions-collectives-en-vigueur-au-quebec
+  type: dataset
+  publisher: Ministère du Travail (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - labour
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-negotiated-wage-growth-index
+  name: Indice de croissance des taux de salaire négociés (Québec)
+  name_fr: Indice de croissance des taux de salaire négociés
+  description: Quarterly index of wage-rate increases negotiated in Quebec collective agreements (units of 50+ white-collar or 100+ blue-collar workers).
+  url: https://www.donneesquebec.ca/recherche/dataset/indice-de-croissance-des-taux-de-salaires-negocies
+  type: dataset
+  publisher: Ministère du Travail (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-employment-outlook-occupation
+  name: Perspectives d'emploi par profession (Québec)
+  name_fr: Perspectives d'emploi par profession
+  description: Quebec's annual 5- and 10-year employment outlooks by occupation from the employment ministry's labour market forecasts (IMT).
+  url: https://www.donneesquebec.ca/recherche/dataset/perspective-d-emploi-par-profession
+  type: dataset
+  publisher: Ministère de l'Emploi et de la Solidarité sociale (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - labour
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-employment-outlook-industry
+  name: Perspectives d'emploi par industrie (Québec)
+  name_fr: Perspectives d'emploi par industrie
+  description: Quebec's annual medium- and long-term employment forecasts by industry from the employment ministry's labour market outlook.
+  url: https://www.donneesquebec.ca/recherche/dataset/perspective-d-emploi-par-industrie
+  type: dataset
+  publisher: Ministère de l'Emploi et de la Solidarité sociale (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sit-quebec-hotels
+  name: SIT Québec - Hôtels (tourist information system)
+  name_fr: Hôtels - Système d'information touristique Québec (SIT Québec)
+  description: Daily list of classified hotels from Quebec's tourism information system; sibling SIT datasets cover B&Bs, cottages, conventions and transport.
+  url: https://www.donneesquebec.ca/recherche/dataset/sit-quebec-hotels
+  type: dataset
+  publisher: Ministère du Tourisme (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-opc-merchant-permits
+  name: Liste des permis et des exemptions en vigueur (Office de la protection du consommateur)
+  name_fr: Liste des permis et des exemptions en vigueur
+  description: Merchants holding a Quebec consumer protection office permit (travel agents, collection agencies, itinerant merchants, etc.), updated daily.
+  url: https://www.donneesquebec.ca/recherche/dataset/liste-des-permis-actifs
+  type: dataset
+  publisher: Office de la protection du consommateur (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+    - law
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-seao-contracts
+  name: Système électronique d'appel d'offres (SEAO) open data
+  name_fr: Système électronique d'appel d'offres (SEAO)
+  description: Information on public contracts published on SEAO by Québec ministries and agencies, education and health networks and other public bodies.
+  url: https://www.donneesquebec.ca/recherche/dataset/systeme-electronique-dappel-doffres-seao
+  type: dataset
+  publisher: Secrétariat du Conseil du trésor du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - JSON
+    - XML
+    - ZIP
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: systeme-electronique-dappel-doffres-seao
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-rena
+  name: Registre des entreprises non admissibles aux contrats publics (RENA)
+  name_fr: Registre des entreprises non admissibles aux contrats publics (RENA)
+  description: Québec register of companies barred from public contracts after offences under the public contracts act.
+  url: https://www.donneesquebec.ca/recherche/dataset/registre-des-entreprises-non-admissibles-aux-contrats-publics-rena
+  type: dataset
+  publisher: Autorité des marchés publics
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - government_and_politics
+    - law
+  licence: qc-cc-by
+  formats:
+    - XML
+    - XLS
+    - JSON
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: registre-des-entreprises-non-admissibles-aux-contrats-publics-rena
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-budget-de-depenses
+  name: Budget de dépenses du Québec (Expenditure Budget)
+  name_fr: Budget de dépenses
+  description: Budget data from Québec's annual Expenditure Budget (Budget de dépenses) tabled by the Conseil du trésor in the National Assembly.
+  url: https://www.donneesquebec.ca/recherche/dataset/budget-de-depenses
+  type: dataset
+  publisher: Secrétariat du Conseil du trésor du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: budget-de-depenses
+  metadata_modified: '2026-03-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-comptes-publics-volume-2
+  name: Comptes publics du gouvernement du Québec - Volume 2
+  name_fr: Comptes publics du gouvernement - Volume 2
+  description: 'Datasets from Volume 2 of Québec''s Public Accounts 2025-2026: financial information on the Consolidated Revenue Fund.'
+  url: https://www.donneesquebec.ca/recherche/dataset/comptes-publics-du-gouvernement-volume-2
+  type: dataset
+  publisher: Ministère des Finances du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: comptes-publics-du-gouvernement-volume-2
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mamh-rapport-financier-municipal
+  name: Rapport financier des organismes municipaux (Québec municipal financial reports)
+  name_fr: Rapport financier des organismes municipaux et autres documents connexes
+  description: Annual financial reports filed by Québec municipalities, MRCs, metropolitan communities and transit bodies with the Ministère des Affaires municipales.
+  url: https://www.donneesquebec.ca/recherche/dataset/rapport-financier-des-organismes-municipaux-et-autres-documents
+  type: dataset
+  publisher: Ministère des Affaires municipales et de l'Habitation
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - XLSX
+    - CSV
+    - PDF
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: rapport-financier-des-organismes-municipaux-et-autres-documents
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mamh-profil-financier
+  name: Profil financier des municipalités locales (Québec)
+  name_fr: Profil financier des municipalités locales
+  description: Financial and tax data, calculated ratios and peer-group comparisons for each Québec local municipality.
+  url: https://www.donneesquebec.ca/recherche/dataset/profil-financier-des-municipalites-locales
+  type: dataset
+  publisher: Ministère des Affaires municipales et de l'Habitation
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - XLSX
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: profil-financier-des-municipalites-locales
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-richesse-fonciere-uniformisee
+  name: Richesse foncière uniformisée (Québec standardized property wealth)
+  name_fr: Richesse foncière uniformisée
+  description: Standardized property wealth of each Québec municipality, measuring capacity to raise property tax and used to share intermunicipal costs.
+  url: https://www.donneesquebec.ca/recherche/dataset/richesse-fonciere-uniformisee
+  type: dataset
+  publisher: Ministère des Affaires municipales et de l'Habitation
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: richesse-fonciere-uniformisee
+  metadata_modified: '2026-10-08'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-echelles-traitement
+  name: Échelles de traitement (Québec public service salary scales)
+  name_fr: Échelles de traitement
+  description: Salary scales for Québec public service job classes under current agreements, mostly covering April 2023 to March 2028.
+  url: https://www.donneesquebec.ca/recherche/dataset/echelles-traitement
+  type: dataset
+  publisher: Secrétariat du Conseil du trésor du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - government_and_politics
+    - labour
+  licence: qc-cc-by
+  formats:
+    - PDF
+    - XLSX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: echelles-traitement
+  metadata_modified: '2026-08-31'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-lois-reglements-xml
+  name: Québec consolidated statutes and regulations (XML bulk)
+  name_fr: Lois et règlements codifiés du Québec
+  description: Bulk XML of Québec consolidated statutes and regulations (French and English) as published on LégisQuébec, in zipped batches.
+  url: https://www.donneesquebec.ca/recherche/dataset/c8433300-f752-4815-8ea2-69cad416dd80
+  type: bulk
+  publisher: Éditeur officiel du Québec (via Données Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - law
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: Licensed CC BY-NC-ND on Données Québec (non-commercial, no derivatives); not an open licence.
+  formats:
+    - XML
+    - ZIP
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://www.donneesquebec.ca/recherche/dataset/https-donneesquebec-ca-recherche-dataset-edit-lois-et-reglements-quebec
+- id: qc-controle-routier-constats
+  name: Contrôle routier Québec statements of offence (constats d'infraction)
+  name_fr: Constats d'infraction émis par Contrôle routier Québec
+  description: Statements of offence issued by Contrôle routier Québec during roadside and company inspections of heavy vehicles, by year.
+  url: https://www.donneesquebec.ca/recherche/dataset/constats-infraction-controle-routier
+  type: dataset
+  publisher: Société de l'assurance automobile du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - law
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
   verified:
     date: '2026-12-02'
     status: ok

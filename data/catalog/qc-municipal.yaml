@@ -51,7 +51,7 @@
     platform: ckan
     endpoint: https://donnees.montreal.ca/api/3/action
     id: actes-criminels
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -648,8 +648,7 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: exo-gtfs
   name: exo GTFS feeds
   name_fr: Données ouvertes exo (GTFS)
@@ -1497,6 +1496,351 @@
     endpoint: https://donnees.montreal.ca/api/3/action
     id: matieres-residuelles-bilan-massique
   metadata_modified: '2026-06-19'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-library-statistics
+  name: Montreal libraries statistics on loans, collections and attendance
+  name_fr: Bibliothèques de Montréal - statistiques sur le prêt, les collections et la fréquentation
+  description: Loans, collection and attendance statistics for the 45 Bibliothèques de Montréal branches.
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-bibliotheques-montreal-statistiques
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - arts_music_literature
+  licence: qc-cc-by
+  formats:
+    - XLSX
+    - XLS
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 258c9916-1e2f-49b2-8c5c-1e2134dc403a
+  metadata_modified: '2025-02-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-library-catalogue
+  name: Montreal libraries document catalogue with loan statistics
+  name_fr: Catalogue des documents des bibliothèques
+  description: Bibliographic records for the roughly 4 million documents in Montreal public libraries, with loan counts since each entered the Nelligan catalogue.
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-catalogue-bibliotheques
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - arts_music_literature
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 7ae1499a-8387-40b0-a248-86eb5b528da7
+  metadata_modified: '2025-02-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-contrats-octroyes
+  name: Contrats octroyés - Ville de Laval
+  name_fr: Contrats octroyés
+  description: Contracts awarded by the City of Laval as required by section 477.3 of Québec's Cities and Towns Act.
+  url: https://www.donneesquebec.ca/recherche/dataset/contrats-octroyes
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: contrats-octroyes
+  metadata_modified: '2025-12-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-contrats-conseils
+  name: Contrats - Conseil municipal et conseil d'agglomération (Montréal)
+  name_fr: Contrats – Conseil municipal et conseil d'agglomération
+  description: Contracts awarded by Montréal city council and agglomeration council.
+  url: https://donnees.montreal.ca/dataset/contrats-conseil-municipal-et-conseil-d-agglomeration
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: cc-by-4.0
+  formats:
+    - WEB
+    - CSV
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: contrats-conseil-municipal-et-conseil-d-agglomeration
+  metadata_modified: '2026-06-16'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-contrats-fonctionnaires
+  name: Contrats - Fonctionnaires (Montréal)
+  name_fr: Contrats – Fonctionnaires
+  description: Contracts awarded by Montréal officials under delegated authority.
+  url: https://donnees.montreal.ca/dataset/contrats-octroyes-par-les-fonctionnaires-ville-centrale
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: cc-by-4.0
+  formats:
+    - WEB
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: contrats-octroyes-par-les-fonctionnaires-ville-centrale
+  metadata_modified: '2026-11-08'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-subventions-conseils
+  name: Subventions - Conseil de ville et d'agglomération (Montréal)
+  name_fr: Subventions - Conseil de ville et d'agglomération
+  description: Grants awarded by Montréal city council and agglomeration council.
+  url: https://donnees.montreal.ca/dataset/subventions-conseil-de-ville-et-d-agglomeration
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - government_and_politics
+    - society_and_culture
+  licence: cc-by-4.0
+  formats:
+    - WEB
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: subventions-conseil-de-ville-et-d-agglomeration
+  metadata_modified: '2026-06-16'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-budget-fonctionnement
+  name: Budget de fonctionnement (Montréal operating budget)
+  name_fr: Budget de fonctionnement
+  description: Operating budgets tabled each year by the City of Montréal, including some agglomeration information.
+  url: https://donnees.montreal.ca/dataset/budget
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: cc-by-4.0
+  formats:
+    - XLSX
+    - ZIP
+    - XLS
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: budget
+  metadata_modified: '2026-02-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-pti-projets
+  name: Programme triennal d'immobilisation - fiches de projets et programmes (Montréal)
+  name_fr: Programme triennal d'immobilisation - fiches de projets et programmes
+  description: Planned capital investment budgets for each project and program in Montréal's three-year capital plan (PTI).
+  url: https://donnees.montreal.ca/dataset/programme-triennal-d-immobilisation-fiches-de-projets-et-programmes
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: cc-by-4.0
+  formats:
+    - XLSX
+    - CSV
+  frequency: P3Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: programme-triennal-d-immobilisation-fiches-de-projets-et-programmes
+  metadata_modified: '2025-02-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-logements-hors-marche
+  name: Logements hors marché dans l'agglomération de Montréal (non-market housing)
+  name_fr: Logements hors marché dans l'agglomération de Montréal
+  description: Inventory of non-market (social and community) housing projects and buildings in the Montréal agglomeration, with locations.
+  url: https://donnees.montreal.ca/dataset/logements-sociaux
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - SHP
+    - GEOJSON
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: logements-sociaux
+  metadata_modified: '2026-10-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-bilan-criminalite
+  name: SPVM monthly crime report (Bilan mensuel sur la criminalité)
+  name_fr: Bilan mensuel sur la criminalité
+  description: SPVM monthly crime counts by year, month, offence group and subgroup and police station (PDQ), with a CSV table.
+  url: https://donnees.montreal.ca/dataset/bilan-mensuel-criminalite
+  type: dataset
+  publisher: Ville de Montréal (Service de police de la Ville de Montréal)
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - law
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-sim-interventions
+  name: Montréal fire department (SIM) interventions
+  name_fr: Interventions des pompiers de Montréal
+  description: Every Service de sécurité incendie de Montréal intervention since 2005 with location, incident type and units deployed.
+  url: https://donnees.montreal.ca/dataset/interventions-service-securite-incendie-montreal
+  type: dataset
+  publisher: Ville de Montréal (Service de sécurité incendie de Montréal)
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - health_and_safety
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-fire-interventions
+  name: Laval fire department interventions
+  name_fr: Interventions des pompiers
+  description: Intervention reports by Service de sécurité incendie de Laval officers following 911 calls, with incident type and location.
+  url: https://www.donneesquebec.ca/recherche/dataset/interventions-des-pompiers
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1Y
+  auth: none
   verified:
     date: '2026-12-02'
     status: ok

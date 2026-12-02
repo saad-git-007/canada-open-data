@@ -339,7 +339,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 000a51f1-3781-a262-35f2-ff83df4898d9
-  metadata_modified: '2026-11-25'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -1630,3 +1630,677 @@
     code: 200
     via: http
     final_url: https://data.novascotia.ca/Lands-Forests-and-Wildlife/Old-Growth-Forest-Policy-Layer/wanf-acts
+- id: mphec-maritime-university-statistics
+  name: MPHEC Maritime university statistics and open data
+  name_fr: Statistiques universitaires des Maritimes (CESPM)
+  description: Enrolment, credentials granted, tuition, participation, persistence and graduation tables for universities in NB, NS and PEI.
+  url: https://www.mphec.ca/research/maritimeuniversitystatistics.aspx
+  docs_url: https://www.mphec.ca/research/maritimeuniversitystatistics/opendata.aspx
+  type: dataset
+  publisher: Maritime Provinces Higher Education Commission
+  jurisdiction:
+    level: public-institution
+    region: NS
+  subjects:
+    - education_and_training
+  licence: terms-of-use
+  licence_url: https://www.mphec.ca/research/maritimeuniversitystatistics/opendata.aspx
+  openness_note: MPHEC Open Data Licence allows commercial reuse but requires users to notify MPHEC by email of publication; agreement may change at any time.
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ns-public-school-enrolment
+  name: Nova Scotia public school enrolment by RCE/CSAP and school
+  description: Student enrolment by year, regional centre for education (RCE)/CSAP and school, plus historical school board enrolment.
+  url: https://data.novascotia.ca/d/cjnf-ywvt
+  type: dataset
+  publisher: Nova Scotia Department of Education and Early Childhood Development
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - education_and_training
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: cjnf-ywvt
+  metadata_modified: '2026-04-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Education-Primary-to-Grade-12/Nova-Scotia-Public-School-Enrolment-by-RCE-CSAP-an/cjnf-ywvt
+- id: ns-public-school-contacts
+  name: Nova Scotia public school contact information
+  description: Mailing and civic addresses and phone numbers of every Nova Scotia public school; a map view is also published.
+  url: https://data.novascotia.ca/d/iyap-ttn5
+  type: dataset
+  publisher: Nova Scotia Department of Education and Early Childhood Development
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - education_and_training
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: iyap-ttn5
+  metadata_modified: '2026-07-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Education-Primary-to-Grade-12/Nova-Scotia-Public-School-Contact-Information/iyap-ttn5
+- id: ns-assessment-results
+  name: Nova Scotia assessment results by year and board (provincial assessments)
+  description: Provincial assessment results by year and board; this Grade 6 reading and writing set has sibling sets for Grades 3, 4, 8 and mathematics.
+  url: https://data.novascotia.ca/d/45kr-cd2w
+  type: dataset
+  publisher: Nova Scotia Department of Education and Early Childhood Development
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - education_and_training
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: irregular
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 45kr-cd2w
+  metadata_modified: '2021-08-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Education-Primary-to-Grade-12/Nova-Scotia-Assessment-Results-by-Year-and-Board-R/45kr-cd2w
+- id: ns-child-care-directory
+  name: Nova Scotia child care directory
+  description: All currently active licensed child care facilities in Nova Scotia with licence details; a map view is also published.
+  url: https://data.novascotia.ca/d/3j9v-yimg
+  type: dataset
+  publisher: Nova Scotia Department of Education and Early Childhood Development
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - education_and_training
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 3j9v-yimg
+  metadata_modified: '2026-09-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Education-Early-Childhood/Child-Care-Directory/3j9v-yimg
+- id: ns-public-library-statistics
+  name: Nova Scotia public libraries statistics
+  description: A collection of core annual statistics for Nova Scotia public libraries.
+  url: https://data.novascotia.ca/d/tnu4-55e9
+  type: dataset
+  publisher: Nova Scotia Department of Communities, Culture, Tourism and Heritage
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - arts_music_literature
+    - education_and_training
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: tnu4-55e9
+  metadata_modified: '2026-07-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Communities-and-Social-Services/Nova-Scotia-Public-Libraries-Statistics/tnu4-55e9
+- id: ns-university-enrolment
+  name: Nova Scotia university enrolment
+  description: Aggregate university enrolment by institution, registration status, program, credential, level, field of study and student origin.
+  url: https://data.novascotia.ca/d/i486-eji3
+  type: dataset
+  publisher: Nova Scotia Department of Advanced Education
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - education_and_training
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: i486-eji3
+  metadata_modified: '2026-02-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Education-Post-Secondary-and-Skills-Training/University-Enrolment/i486-eji3
+- id: ns-nscc-enrolment
+  name: Nova Scotia Community College (NSCC) enrolment
+  description: NSCC fall enrolment by campus, school and program, split by full-/part-time status and student origin.
+  url: https://data.novascotia.ca/d/ibfy-wn9b
+  type: dataset
+  publisher: Nova Scotia Department of Advanced Education
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - education_and_training
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: ibfy-wn9b
+  metadata_modified: '2025-03-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Education-Post-Secondary-and-Skills-Training/Nova-Scotia-Community-College-NSCC-Enrolment/ibfy-wn9b
+- id: ns-pse-operating-grants
+  name: Operating grant assistance to universities and Nova Scotia Community College
+  description: Annual provincial operating grants to Nova Scotia universities (from 2008-09) and NSCC (from 2012-13) through 2025-26.
+  url: https://data.novascotia.ca/d/jivi-kv67
+  type: dataset
+  publisher: Nova Scotia Department of Advanced Education
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - education_and_training
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: jivi-kv67
+  metadata_modified: '2026-02-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Education-Post-Secondary-and-Skills-Training/Operating-Grant-Assistance-to-University-and-Nova-/jivi-kv67
+- id: ns-pse-campus-locations
+  name: University and NSCC campus locations (Nova Scotia)
+  description: Publicly funded university and NSCC campuses in Nova Scotia with mailing addresses and coordinates.
+  url: https://data.novascotia.ca/d/wmti-shrr
+  type: dataset
+  publisher: Nova Scotia Department of Advanced Education
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - education_and_training
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: wmti-shrr
+  metadata_modified: '2025-07-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Education-Post-Secondary-and-Skills-Training/University-and-NSCC-Campus-Locations/wmti-shrr
+- id: ns-apprenticeship-training-schedule
+  name: Nova Scotia apprenticeship training schedule
+  description: All in-class apprenticeship training offered in Nova Scotia, with location, training name, duration and dates.
+  url: https://data.novascotia.ca/d/r3is-s8m5
+  type: dataset
+  publisher: Nova Scotia Department of Labour, Skills and Immigration
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - education_and_training
+    - labour
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P3M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: r3is-s8m5
+  metadata_modified: '2026-11-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Employment-and-Labour/Apprenticeship-Training-Schedule/r3is-s8m5
+- id: ns-african-nova-scotian-scholarships
+  name: African-Nova Scotian scholarships awarded
+  description: Scholarships awarded to African Nova Scotian students entering post-secondary education, by year.
+  url: https://data.novascotia.ca/d/nd2y-v67i
+  type: dataset
+  publisher: Nova Scotia Department of Education and Early Childhood Development
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - education_and_training
+    - society_and_culture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: nd2y-v67i
+  metadata_modified: '2026-07-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Education-Primary-to-Grade-12/African-Nova-Scotian-Scholarships-Awarded/nd2y-v67i
+- id: ns-labour-agreements
+  name: Nova Scotia Labour Agreements
+  name_fr: Conventions collectives de la Nouvelle-Écosse
+  description: Collective agreements filed with Nova Scotia's labour minister under the Trade Union Act - parties, terms and conditions, since 1972.
+  url: https://data.novascotia.ca/d/5546-ke2q
+  type: dataset
+  publisher: Government of Nova Scotia (Labour, Skills and Immigration)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - labour
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P3M
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/44eeb43a-bf39-07c6-bd86-41fd43306fc2
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Employment-and-Labour/Nova-Scotia-Labour-Agreements/5546-ke2q
+- id: ns-tourism-fixed-roof-accommodations
+  name: Tourism Nova Scotia Fixed Roof Accommodations (room nights and occupancy)
+  name_fr: Tourisme Nouvelle-Écosse, hébergement à toit fixe (nuitées et taux d'occupation)
+  description: Monthly room nights sold and occupancy rates of licensed Nova Scotia accommodations by tourism region since 2007.
+  url: https://data.novascotia.ca/d/458x-qn7p
+  type: dataset
+  publisher: Government of Nova Scotia (Communities, Culture, Tourism and Heritage)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/Tourism-Nova-Scotia-Fixed-Roof-Accommodations/458x-qn7p
+- id: ns-tourism-listed-operators
+  name: Tourism Nova Scotia Listed Operators
+  name_fr: Tourisme Nouvelle-Écosse, exploitants répertoriés
+  description: Locations (GPS coordinates) of tourism operators listed on the province's tourism website, for mapping visitor services.
+  url: https://data.novascotia.ca/d/2h2s-6bg4
+  type: dataset
+  publisher: Government of Nova Scotia (Communities, Culture, Tourism and Heritage)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/Tourism-Nova-Scotia-Listed-Operators/2h2s-6bg4
+- id: ns-municipal-financial-condition-indicators
+  name: Municipal Fiscal Statistics - Financial Condition Indicators (Nova Scotia)
+  description: Financial Condition Indicators giving a general picture of each Nova Scotia municipality's financial condition.
+  url: https://data.novascotia.ca/d/44ah-ugrd
+  type: dataset
+  publisher: Government of Nova Scotia (Municipal Affairs)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 44ah-ugrd
+  metadata_modified: '2026-01-16'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Municipalities/Municipal-Fiscal-Statistics-Financial-Condition-In/44ah-ugrd
+- id: ns-municipal-consolidated-revenues-expenses
+  name: Municipal Fiscal Statistics - Consolidated Revenues and Expenses by Municipality (Nova Scotia)
+  description: Consolidated revenues and expenses of each Nova Scotia municipality as reported to the province under the Municipal Government Act.
+  url: https://data.novascotia.ca/d/shcq-4v93
+  type: dataset
+  publisher: Government of Nova Scotia (Municipal Affairs)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: shcq-4v93
+  metadata_modified: '2026-01-16'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Municipalities/Municipal-Fiscal-Statistics-Consolidated-Revenues-/shcq-4v93
+- id: ns-uniform-assessment
+  name: Uniform Assessment (Nova Scotia municipalities)
+  description: Uniform assessment, the total taxable property value of each Nova Scotia municipality, a measure of its own-source revenue base.
+  url: https://data.novascotia.ca/d/kuu2-92bp
+  type: dataset
+  publisher: Government of Nova Scotia (Municipal Affairs)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: kuu2-92bp
+  metadata_modified: '2026-02-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Municipalities/Uniform-Assessment/kuu2-92bp
+- id: ns-short-term-accommodations-registry
+  name: Short-Term Accommodations Registry Data (Nova Scotia)
+  description: Registrations of short-term rental accommodations (28 days or less) required under Nova Scotia's Short-term Rental Registration Act.
+  url: https://data.novascotia.ca/d/a796-4rv8
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: a796-4rv8
+  metadata_modified: '2026-06-08'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/Short-Term-Accommodations-Registry-Data/a796-4rv8
+- id: ns-public-housing-units-families
+  name: Public Housing Units - Nova Scotia Families
+  description: Public housing units for families in Nova Scotia, offered at rent geared to income (seniors' units are a separate dataset).
+  url: https://data.novascotia.ca/d/nxzm-xxps
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: nxzm-xxps
+  metadata_modified: '2017-02-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Community-Services/Public-Housing-Units-Nova-Scotia-Families/nxzm-xxps
+- id: ns-correctional-daily-counts
+  name: Nova Scotia average daily counts at adult and youth correctional facilities
+  description: Average daily custodial counts of adults and youth in Nova Scotia correctional facilities by year.
+  url: https://data.novascotia.ca/d/xbcp-7w2t
+  type: dataset
+  publisher: Nova Scotia Department of Justice
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - law
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Crime-and-Justice/Average-Daily-Counts-at-Adult-and-Youth-Correction/xbcp-7w2t
+- id: ns-crime-incidents-offence-category
+  name: Nova Scotia crime incidents and rates by offence category
+  description: Police-reported incidents and rates per 100,000 by offence category, provincially and by Nova Scotia police service.
+  url: https://data.novascotia.ca/d/daey-6b54
+  type: dataset
+  publisher: Nova Scotia Department of Justice
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - law
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Crime-and-Justice/Crime-Statistics-Incidents-and-rates-by-offence-ca/daey-6b54
+- id: ns-youth-case-processing
+  name: Nova Scotia youth case processing (serious and pending cases)
+  description: Average days to first appearance by court for serious and pending youth cases in Nova Scotia.
+  url: https://data.novascotia.ca/d/p7tn-rw7c
+  type: dataset
+  publisher: Nova Scotia Department of Justice
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - law
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Crime-and-Justice/Youth-Case-Processing-Serious-and-Pending-Statisti/p7tn-rw7c
+- id: ns-mva-convictions
+  name: Nova Scotia convictions for selected Motor Vehicle Act offences
+  description: Convictions for cellphone distracted driving and passing a stopped school bus under the NS Motor Vehicle Act.
+  url: https://data.novascotia.ca/d/uvv7-hnbr
+  type: dataset
+  publisher: Nova Scotia Department of Justice
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - law
+    - transport
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Crime-and-Justice/Number-of-Convictions-Select-MVA-Offences/uvv7-hnbr

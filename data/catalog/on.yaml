@@ -519,8 +519,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 429
-    via: browser
+    code: 200
+    via: http
 - id: on-hydro-network
   name: Ontario Hydro Network - Watercourse
   description: Province-wide watercourse lines (rivers, streams) of the Ontario Hydro Network; base hydrography for mapping and watershed modelling.
@@ -722,8 +722,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 429
-    via: browser
+    code: 200
+    via: http
 - id: on-municipal-election-results
   name: Municipal election results
   description: Results of Ontario municipal and school board elections reported by each municipality, including candidates, votes and turnout.
@@ -984,10 +984,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: blocked
-    code: 403
-    via: browser
-    note: human verification required
+    status: ok
+    code: 200
+    via: http
 - id: on-ontario-health-performance
   name: Ontario Health system performance reporting
   description: Public indicators on Ontario wait times, ED time, cancer and primary care performance (formerly Health Quality Ontario / CSQI).
@@ -1642,8 +1641,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 429
-    via: browser
+    code: 200
+    via: http
 - id: on-satellite-disturbance-mapping
   name: Ontario provincial satellite-derived disturbance mapping
   description: Satellite-mapped areas of vegetation disturbance in Ontario (burns, harvest cuts, weather, infrastructure, pests and disease) for forest management.
@@ -1804,8 +1803,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 429
-    via: browser
+    code: 200
+    via: http
 - id: on-livestock-prices
   name: Ontario livestock prices
   name_fr: Prix du bétail en Ontario
@@ -1835,8 +1834,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 429
-    via: browser
+    code: 200
+    via: http
 - id: on-fruit-production
   name: Ontario fruit production and farm value
   name_fr: Production actuelle et valeur à la ferme des fruits
@@ -2082,8 +2081,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 429
-    via: browser
+    code: 200
+    via: http
 - id: on-land-ambulance-response-times
   name: Land Ambulance Response Time Standard - response times
   name_fr: Norme de temps de réaction des ambulances terrestres - temps de réaction
@@ -2321,29 +2320,6 @@
     status: ok
     code: 200
     via: http
-- id: on-cco-ontario-cancer-statistics
-  name: Ontario Cancer Statistics (Ontario Health - Cancer Care Ontario)
-  description: Cancer incidence, mortality, survival and prevalence projections for Ontario from the Ontario Cancer Registry.
-  url: https://www.cancercareontario.ca/en/data-research/view-data/statistical-reports/ontario-cancer-statistics
-  type: dataset
-  publisher: Ontario Health (Cancer Care Ontario)
-  jurisdiction:
-    level: provincial
-    region: 'ON'
-  subjects:
-    - health_and_safety
-  licence: terms-of-use
-  formats:
-    - HTML
-    - PDF
-  frequency: irregular
-  auth: none
-  verified:
-    date: '2026-12-02'
-    status: broken
-    code: 403
-    via: browser
-    note: page renders as not found
 - id: on-up-express-gtfs
   name: UP Express GTFS
   description: Union Pearson Express rail link GTFS schedule published by Metrolinx alongside the GO Transit feed.
@@ -3161,9 +3137,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 403
-    via: browser
+    status: blocked
+    code: 200
+    via: http
 - id: on-rpra-resource-recovery-reports
   name: RPRA Resource Recovery Reports (Blue Box, batteries, electronics, tires, HSP)
   description: Annual data reported by producers on materials supplied into Ontario and recycling/reuse performance under the Resource Recovery and Circular Economy Act.
@@ -3205,6 +3181,839 @@
   formats:
     - XLSX
   frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-school-board-financial-reports
+  name: School board financial reports (estimates, revised estimates and financial statements)
+  name_fr: Rapports financiers des conseils scolaires (estimations, prévisions révisées et états financiers)
+  description: Ontario school board revenues and expenses (ministry grants, education property tax, teachers, pupil accommodation, administration) by board.
+  url: https://data.ontario.ca/dataset/school-board-financial-reports-estimates-revised-estimates-and-financial-statements
+  type: dataset
+  publisher: Ontario Ministry of Education
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - education_and_training
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: Listed as open data on the Ontario Data Catalogue but the licence field is "Licence Not Specified".
+  formats:
+    - ZIP
+    - PDF
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: f9393864-17ae-43f4-a0e1-062fddc6c99c
+  metadata_modified: '2026-07-31'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-school-board-achievement-progress
+  name: School board achievements and progress
+  name_fr: Rendement et progrès au sein des conseils scolaires
+  description: Board-level EQAO Grade 6 reading, OSSLT and Grade 10 credit accumulation results with progress measures for all Ontario school boards.
+  url: https://data.ontario.ca/dataset/school-board-achievements-and-progress
+  type: dataset
+  publisher: Ontario Ministry of Education
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - education_and_training
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 71244894-f3e1-4be0-a69a-9bdc4eb45ac1
+  metadata_modified: '2026-11-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-suspension-expulsion-rates
+  name: Suspension rates by school board
+  name_fr: Taux de suspension à l’échelle du conseil scolaire
+  description: Number of students suspended and suspension rate by academic year for every Ontario school board; companion dataset covers expulsions.
+  url: https://data.ontario.ca/dataset/suspension-rates-by-school-board
+  type: dataset
+  publisher: Ontario Ministry of Education
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - education_and_training
+    - society_and_culture
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 1f711bda-8953-46df-a09f-a66035a01717
+  metadata_modified: '2024-01-11'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-fsl-enrolment
+  name: French as a Second Language enrolment
+  name_fr: Effectifs des cours de français langue seconde
+  description: Enrolment of English-language board students in French as a Second Language classes, by board and elementary/secondary panel, by year.
+  url: https://data.ontario.ca/dataset/french-as-a-second-language-enrolment
+  type: dataset
+  publisher: Ontario Ministry of Education
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - education_and_training
+    - language_and_linguistics
+  licence: on-oglo
+  formats:
+    - XLSX
+    - TXT
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 5d00661a-b662-4027-a61a-1a6969f16598
+  metadata_modified: '2026-08-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-special-education-enrolment
+  name: Special education enrolment by exceptionality
+  name_fr: Effectif des élèves inscrits à un programme d'éducation de l'enfance en difficulté selon l’anomalie
+  description: Provincial elementary and secondary special education enrolment by area of exceptionality and academic year.
+  url: https://data.ontario.ca/dataset/special-education-enrolment-by-exceptionality
+  type: dataset
+  publisher: Ontario Ministry of Education
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - education_and_training
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - XLS
+    - XLSX
+    - TXT
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: b498b7ab-c6d0-4791-b8bd-c25c58e5bdbf
+  metadata_modified: '2026-08-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-educators-fte-by-board
+  name: Number of full-time equivalent educators by gender and school board in Ontario
+  name_fr: Nombre d’éducatrices/d’éducateurs en équivalent temps plein selon le sexe et le conseil scolaire en Ontario
+  description: FTE elementary and secondary educators by gender for each Ontario school board and academic year.
+  url: https://data.ontario.ca/dataset/number-of-full-time-equivalent-educators-by-gender-and-school-board-in-ontario
+  type: dataset
+  publisher: Ontario Ministry of Education
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - education_and_training
+    - labour
+  licence: on-oglo
+  formats:
+    - XLSX
+    - TXT
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 97fda937-af9a-420a-ac95-fd1870a903d6
+  metadata_modified: '2021-04-14'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-private-school-locations
+  name: Private school location list
+  name_fr: Liste des emplacements des écoles privées
+  description: Locations of Ontario private schools as submitted in their Notice of Intention to operate, collected through OnSIS.
+  url: https://data.ontario.ca/dataset/private-school-location-list
+  type: dataset
+  publisher: Ontario Ministry of Education
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - education_and_training
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 07586958-ffd4-4293-aec0-3b32e0f7de7b
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-earlyon-centre-locations
+  name: EarlyON Child and Family Centre locations
+  name_fr: Emplacements des centres pour l’enfant et la famille ON y va
+  description: Names and addresses of all EarlyON child and family program sites in Ontario with their service system manager.
+  url: https://data.ontario.ca/dataset/earlyon-child-and-family-centre-locations
+  type: dataset
+  publisher: Ontario Ministry of Education
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - education_and_training
+    - society_and_culture
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 70611b4f-807a-4a28-b227-d0ff75986c26
+  metadata_modified: '2026-11-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-transitions-to-postsecondary
+  name: Transitions to postsecondary education
+  name_fr: L’outil sur la transition vers l’éducation post-secondaire
+  description: Provincial and regional rates of Ontario Grade 9 cohorts transitioning to college, university or apprenticeship within seven years.
+  url: https://data.ontario.ca/dataset/transitions-to-postsecondary-education
+  type: dataset
+  publisher: Ontario Ministry of Education
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - education_and_training
+  licence: on-oglo
+  formats:
+    - XLSX
+    - TXT
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 66561997-d844-454d-bb0c-dbca0a8af7aa
+  metadata_modified: '2026-07-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-college-enrolment
+  name: College enrolment
+  name_fr: Effectifs collégiaux
+  description: Fall headcount enrolment at Ontario public colleges by campus, credential, level of study and program, from the College Enrolment Statistical Reporting system.
+  url: https://data.ontario.ca/dataset/college-enrolment
+  type: dataset
+  publisher: Ontario Ministry of Colleges and Universities
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - education_and_training
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: e9634682-b9dc-46a6-99b4-e17c86e00190
+  metadata_modified: '2026-03-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-college-kpi-graduate-outcomes
+  name: College graduate outcomes survey (key performance indicators)
+  name_fr: Sondage sur la situation des diplômés collégiaux
+  description: 'Ontario public college KPIs: graduate employment rate, graduate satisfaction and employer satisfaction by college.'
+  url: https://data.ontario.ca/dataset/college-graduate-outcomes-survey
+  type: dataset
+  publisher: Ontario Ministry of Colleges and Universities
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - education_and_training
+    - labour
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: f69dd189-37a4-4faa-b83e-c771ec826a7f
+  metadata_modified: '2025-01-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-career-college-kpis
+  name: Career college key performance indicators
+  name_fr: Indicateurs de rendement des collèges d’enseignement professionnel
+  description: Private career college KPIs (graduation, employment, employment in field, graduate and employer satisfaction) by institution and year.
+  url: https://data.ontario.ca/dataset/private-career-colleges-pcc-key-performance-indicators
+  type: dataset
+  publisher: Ontario Ministry of Colleges and Universities
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - education_and_training
+    - labour
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 1d2f74c5-7bf7-453f-8622-111a71d875f2
+  metadata_modified: '2025-12-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-university-graduate-survey
+  name: Ontario university graduate survey
+  name_fr: Sondage sur les diplômés universitaires de l’Ontario
+  description: Employment outcomes of Ontario university graduates six months and two years after graduation, from the annual provincial survey.
+  url: https://data.ontario.ca/dataset/ontario-university-graduate-survey
+  type: dataset
+  publisher: Ontario Ministry of Colleges and Universities
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - education_and_training
+    - labour
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: c8835c55-47ad-46b7-ab82-2e64e05679ed
+  metadata_modified: '2024-12-31'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-pse-operating-grants
+  name: Operating grants to colleges and universities
+  name_fr: Subventions de fonctionnement accordées aux collèges et aux universités
+  description: Provincial operating grants to each Ontario university and college of applied arts and technology, by grant type.
+  url: https://data.ontario.ca/dataset/operating-grants-to-colleges-and-universities
+  type: dataset
+  publisher: Ontario Ministry of Colleges and Universities
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - education_and_training
+    - government_and_politics
+  licence: on-oglo
+  formats:
+    - XLS
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: be17cf1d-671b-43b6-9447-00ef1806fcc0
+  metadata_modified: '2021-04-14'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-average-osap-debt
+  name: Average OSAP debt
+  name_fr: Dette moyenne au RAFEO
+  description: Average Ontario Student Assistance Program debt of university, college and private career college students in typical-length programs.
+  url: https://data.ontario.ca/dataset/average-osap-debt
+  type: dataset
+  publisher: Ontario Ministry of Colleges and Universities
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - education_and_training
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 86bc05cb-b5c2-407c-aa7c-f1f3646c8baf
+  metadata_modified: '2021-10-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-apprenticeships
+  name: Apprenticeships
+  name_fr: Formation des apprentis
+  description: Ontario apprenticeship participants for 158 trades by sector, Red Seal status, gender, age cohort and number of approved sponsors.
+  url: https://data.ontario.ca/dataset/apprenticeships
+  type: dataset
+  publisher: Ontario Ministry of Labour, Immigration, Training and Skills Development
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - education_and_training
+    - labour
+  licence: on-oglo
+  formats:
+    - CSV
+    - TXT
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: f7cd759c-958d-4c76-866f-a94f89df8a65
+  metadata_modified: '2022-12-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-employment-standards-claims
+  name: Ontario employment standards claims report
+  name_fr: Rapport sur les réclamations relatives aux normes d'emploi de l'Ontario
+  description: Employment Standards Act claims filed, violations found and money assessed, by year and issue type, from the Ontario labour ministry.
+  url: https://data.ontario.ca/dataset/employment-standards-claims-report
+  type: dataset
+  publisher: Government of Ontario (Labour, Immigration, Training and Skills Development)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - law
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ohs-inspections
+  name: Ontario Occupational Health and Safety inspections report
+  name_fr: Rapport sur les inspections en santé et sécurité au travail de l'Ontario
+  description: Annual counts of workplace health and safety inspections by Ontario's labour ministry, by program and sector.
+  url: https://data.ontario.ca/dataset/occupational-health-and-safety-inspections-report
+  type: dataset
+  publisher: Government of Ontario (Labour, Immigration, Training and Skills Development)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/ad0c625b-a525-4ddb-9770-dc3f3a74da4e
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-collective-agreements-inventory
+  name: Ontario inventory of employer and union relationships (Collective Agreements e-Library)
+  name_fr: Ontario, inventaire des relations employeur-syndicat (bibliothèque électronique des conventions collectives)
+  description: Ontario employer-union relationships with union and employer names, agreement start and expiry dates, employees covered, sector and industry.
+  url: https://data.ontario.ca/dataset/inventory-of-employer-and-union-relationships-in-the-collective-agreements-e-library-portal
+  docs_url: https://www.lr.labour.gov.on.ca/en-CA/Collective-Agreements/
+  type: dataset
+  publisher: Government of Ontario (Labour, Immigration, Training and Skills Development)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-economic-impact-tourism
+  name: Ontario - The Economic Impact of Tourism
+  name_fr: Ontario - Les retombées économiques du tourisme
+  description: Estimated direct, indirect and induced impacts of tourism spending on Ontario GDP, labour income and employment.
+  url: https://data.ontario.ca/dataset/the-economic-impact-of-tourism
+  type: dataset
+  publisher: Government of Ontario (Tourism, Culture and Gaming)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-tourism-related-employment
+  name: Ontario tourism-related employment
+  name_fr: Ontario, emploi lié au tourisme
+  description: Monthly number of jobs in Ontario's tourism-related industries by industry, from 2001 to present.
+  url: https://data.ontario.ca/dataset/tourism-related-employment
+  type: dataset
+  publisher: Government of Ontario (Tourism, Culture and Gaming)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.ontario.ca/page/terms-use
+  openness_note: data.ontario.ca licence field is a ministry terms-of-use code (ontario.ca-tou), not OGL-Ontario.
+  formats:
+    - XLSX
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-regional-tourism-profiles
+  name: Ontario Regional Tourism Profiles
+  name_fr: Profils touristiques régionaux de l'Ontario
+  description: Regional tourism statistics for Ontario - visits, spending, tourism businesses, hotel performance and itemized receipts by tourism region and CD.
+  url: https://data.ontario.ca/dataset/regional-tourism-profiles
+  type: dataset
+  publisher: Government of Ontario (Tourism, Culture and Gaming)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.ontario.ca/page/terms-use
+  openness_note: data.ontario.ca licence field is a ministry terms-of-use code (ministry-tou), not OGL-Ontario.
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-public-accounts-ministry-statements
+  name: 'Public Accounts of Ontario: Ministry Statements and Schedules'
+  name_fr: Comptes publics, états des ministères et annexes
+  description: Ministry statements and detailed schedules (including debt) from the Public Accounts of Ontario, formerly Volume 1, in CSV by fiscal year.
+  url: https://data.ontario.ca/dataset/public-accounts-ministry-statements-and-schedules
+  type: dataset
+  publisher: Ontario Treasury Board Secretariat
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.ontario.ca/page/terms-use
+  openness_note: data.ontario.ca lists this under Ontario.ca Terms of Use rather than the Open Government Licence - Ontario.
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: public-accounts-ministry-statements-and-schedules
+  metadata_modified: '2026-09-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-public-accounts-detailed-payments
+  name: 'Public Accounts of Ontario: Detailed Schedule of Payments'
+  name_fr: Comptes publics, détails des paiements
+  description: Payments by Ontario ministries to vendors and transfer-payment recipients above disclosure thresholds, formerly Public Accounts Volume 3.
+  url: https://data.ontario.ca/dataset/public-accounts-detailed-schedule-of-payments
+  type: dataset
+  publisher: Ontario Treasury Board Secretariat
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.ontario.ca/page/terms-use
+  openness_note: data.ontario.ca lists this under Ontario.ca Terms of Use rather than the Open Government Licence - Ontario.
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: public-accounts-detailed-schedule-of-payments
+  metadata_modified: '2026-09-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-financial-information-return
+  name: Ontario Financial Information Return (FIR) open data
+  description: Financial Information Return data filed annually by every Ontario municipality, by schedule and year, plus provincial summaries.
+  url: https://efis.fma.csc.gov.on.ca/fir/index.php/en/open-data/
+  docs_url: https://data.ontario.ca/dataset/financial-information-return-fir-for-municipalities
+  type: dataset
+  publisher: Ontario Ministry of Municipal Affairs and Housing
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-housing-supply-progress
+  name: Ontario's housing supply progress
+  name_fr: Progrès réalisés par l'Ontario pour l'offre de logements
+  description: Monthly housing starts counted toward each municipality's provincial housing target, with post-review adjustments for 2023-2024.
+  url: https://data.ontario.ca/dataset/ontario-s-housing-supply-progress
+  type: dataset
+  publisher: Ontario Ministry of Municipal Affairs and Housing
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: on-oglo
+  formats:
+    - CSV
+    - DOCX
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: ontario-s-housing-supply-progress
+  metadata_modified: '2025-12-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-elections-ontario-efrs
+  name: Elections Ontario Electronic Financial Reporting System (contributions)
+  description: Elections Ontario's public political finance system for searching contributions and financial filings by Ontario parties, candidates and associations.
+  url: https://finances.elections.on.ca/en/contributions
+  type: portal
+  publisher: Elections Ontario
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: Search application; no open-data licence or bulk download confirmed.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-people-under-correctional-supervision
+  name: Ontario profile of people under correctional supervision
+  name_fr: Profil des personnes sous surveillance correctionnelle
+  description: Annual demographic profile (age, gender, race, Indigenous identity, etc.) of all people under Ontario provincial custodial or community supervision.
+  url: https://data.ontario.ca/dataset/people-under-correctional-supervision
+  type: dataset
+  publisher: Ontario Ministry of the Solicitor General
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - law
+    - society_and_culture
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+    - ODS
+    - DOCX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-corrections-use-of-force
+  name: Use of force in Ontario correctional institutions
+  name_fr: Recours à la force dans les établissements correctionnels
+  description: Annual data on all use-of-force incidents in Ontario adult provincial correctional institutions, extracted from inmate incident reports.
+  url: https://data.ontario.ca/dataset/use-of-force-in-correctional-institutions
+  type: dataset
+  publisher: Ontario Ministry of the Solicitor General
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - law
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+    - DOCX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-police-use-of-force-race-data
+  name: Ontario police use of force race-based data
+  name_fr: Données fondées sur la race relatives au recours à la force par la police
+  description: Anti-Racism Act race-based data from provincially mandated police use-of-force reports filed by Ontario police services.
+  url: https://data.ontario.ca/dataset/police-use-of-force-race-based-data
+  type: dataset
+  publisher: Ontario Ministry of the Solicitor General
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - law
+    - society_and_culture
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+    - PDF
+    - DOCX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-coroner-inquest-recommendations
+  name: Ontario coroner's inquest recommendations and responses
+  name_fr: Recommandations des enquêtes du coroner et réponses
+  description: Recommendations from Ontario coroner's inquests (deaths in custody, police involvement, workplaces) and organizations' responses.
+  url: https://data.ontario.ca/dataset/coroner-s-inquest-recommendations-and-responses
+  type: dataset
+  publisher: Ontario Ministry of the Solicitor General (Office of the Chief Coroner)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - health_and_safety
+    - law
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+    - DOCX
+  frequency: P6M
   auth: none
   verified:
     date: '2026-12-02'

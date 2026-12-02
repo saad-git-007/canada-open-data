@@ -154,3 +154,80 @@
     status: ok
     code: 200
     via: http
+- id: halifax-operating-revenues-expenses
+  name: Municipal Operating Revenues and Expenses (Halifax)
+  description: Halifax Regional Municipality actual and annual plan (budget) operating revenues and expenses by business unit.
+  url: https://data-hrm.hub.arcgis.com/datasets/d462d30b2ace4b9f8e621f73cd831de9_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: halifax-tax-bill-info
+  name: HRM Tax Bill Info (Halifax property tax bills)
+  description: Property tax bill information for Halifax properties, published to support the public tax bill lookup tool.
+  url: https://data-hrm.hub.arcgis.com/datasets/9038021815304894942498be25a315e7_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-crime
+  name: Halifax crime (last 7 days)
+  description: Points for crimes reported in Halifax Regional Municipality in the last 7 days, with type and date; locations deliberately generalized.
+  url: https://data-hrm.hub.arcgis.com/datasets/HRM::crime
+  type: dataset
+  publisher: Halifax Regional Municipality (Halifax Regional Police / RCMP)
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - law
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - API (ArcGIS REST)
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

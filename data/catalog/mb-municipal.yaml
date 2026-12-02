@@ -467,3 +467,295 @@
     code: 200
     via: http
     final_url: https://data.winnipeg.ca/Transportation-Planning-Traffic-Management/Cycling-Network/kjd9-dvf5
+- id: winnipeg-library-people-counts
+  name: Winnipeg Public Library people counts
+  description: Monthly in-person visits counted by door sensors at all 20 Winnipeg Public Library locations.
+  url: https://data.winnipeg.ca/d/g3zt-s3kr
+  type: dataset
+  publisher: City of Winnipeg (Winnipeg Public Library)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: g3zt-s3kr
+  metadata_modified: '2026-11-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Libraries/Library-People-Counts/g3zt-s3kr
+- id: winnipeg-school-divisions
+  name: School divisions (Winnipeg)
+  description: Boundaries of the school divisions within the City of Winnipeg; a map view is also published.
+  url: https://data.winnipeg.ca/d/capx-4rye
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - education_and_training
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: capx-4rye
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/City-Planning/School-Divsions/capx-4rye
+- id: winnipeg-operating-budget
+  name: Adopted Operating Budget All Services (unconsolidated), Winnipeg
+  description: City of Winnipeg adopted operating budget by service and sub-service, with year-over-year budget figures in one dataset.
+  url: https://data.winnipeg.ca/d/8mu8-qtp8
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: 8mu8-qtp8
+  metadata_modified: '2026-06-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Assessment-Taxation-Corporate/Adopted-Operating-Budget-All-Services-unconsolidat/8mu8-qtp8
+- id: winnipeg-capital-expenditures
+  name: Capital Expenditures (Winnipeg)
+  description: Information on the delivery of approved City of Winnipeg capital projects and programs, for accountability on capital spending.
+  url: https://data.winnipeg.ca/d/8xrn-n992
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: unknown
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: 8xrn-n992
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Assessment-Taxation-Corporate/Capital-Expenditures/8xrn-n992
+- id: winnipeg-bid-opportunities
+  name: Bid Opportunities (Winnipeg)
+  description: City of Winnipeg contract opportunities open for bids by private contractors.
+  url: https://data.winnipeg.ca/d/rijt-92n4
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: unknown
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: rijt-92n4
+  metadata_modified: '2024-10-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Organizational-Support-Services/Bid-Opportunities/rijt-92n4
+- id: winnipeg-council-member-expenses
+  name: Council Member Expenses (Winnipeg)
+  description: Expenses of Winnipeg City Council members, with records beginning January 1, 2014.
+  url: https://data.winnipeg.ca/d/mgde-4fua
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: unknown
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: mgde-4fua
+  metadata_modified: '2026-11-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Council-Services/Council-Member-Expenses/mgde-4fua
+- id: mb-winnipeg-fire-responses
+  name: Winnipeg Fire Paramedic Service fire responses
+  description: Fire incidents responded to by Winnipeg Fire Paramedic Service by property type, subtype and fire cause.
+  url: https://data.winnipeg.ca/d/b8q4-9nr9
+  type: dataset
+  publisher: City of Winnipeg (Winnipeg Fire Paramedic Service)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Fire-and-Paramedic-Service/Winnipeg-Fire-Paramedic-Service-Fire-Responses/b8q4-9nr9
+- id: mb-winnipeg-bylaw-adjudication
+  name: Winnipeg by-law ticket adjudication results
+  description: Outcomes of adjudication challenges to Winnipeg by-law violation tickets (successful or unsuccessful), updated weekly.
+  url: https://data.winnipeg.ca/d/hzdi-nwqn
+  type: dataset
+  publisher: City of Winnipeg (Winnipeg Parking Authority)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - law
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Tickets-and-Adjudication/Adjudication-Results/hzdi-nwqn
+- id: mb-winnipeg-dcsp-incidents
+  name: Winnipeg Downtown Community Safety Partnership incident responses
+  description: All incidents reported by the Downtown Community Safety Partnership since May 2024 by event type (wellbeing checks, transports, etc.).
+  url: https://data.winnipeg.ca/d/w8u2-knz6
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - health_and_safety
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Fire-and-Paramedic-Service/DCSP-Incident-Responses/w8u2-knz6
+- id: mb-winnipeg-police-crime-data
+  name: Winnipeg Police Service crime map public data
+  description: Monthly Winnipeg Police crime counts by neighbourhood, community and category over five years (two-month lag), as used by the WPS crime map.
+  url: https://www.arcgis.com/home/item.html?id=d920a305d0024913a64e61ee1ef1d2a3
+  type: dataset
+  publisher: Winnipeg Police Service
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - law
+  licence: terms-of-use
+  openness_note: No licence stated on the item.
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

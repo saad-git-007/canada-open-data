@@ -748,10 +748,9 @@
     endpoint: https://niagaraopendata.ca/api/3/action
   verified:
     date: '2026-12-02'
-    status: blocked
-    code: 403
-    via: browser
-    note: human verification required
+    status: ok
+    code: 200
+    via: http
 - id: markham-open-data
   name: City of Markham Open Data
   description: City of Markham ArcGIS Hub with about 321 items covering planning, property, transportation and municipal services.
@@ -1313,8 +1312,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: on-bike-share-toronto-gbfs
   name: Bike Share Toronto GBFS
@@ -2669,7 +2668,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: toronto-centreline-tcl
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -3039,6 +3038,824 @@
   formats:
     - ESRI REST
   frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-school-locations
+  name: School locations - all types (Toronto)
+  description: Point locations of schools in Toronto, including private schools to the best of the City’s knowledge, for mapping and planning.
+  url: https://open.toronto.ca/dataset/school-locations-all-types/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - education_and_training
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 1a714b5c-64c0-4cdf-9739-0086f80fb3ee
+  metadata_modified: '2026-11-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-licensed-child-care-centres
+  name: Licensed child care centres (Toronto)
+  description: All licensed child care centres in Toronto with their capacities by age group and locations.
+  url: https://open.toronto.ca/dataset/licensed-child-care-centres/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - education_and_training
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 059d37c6-d88b-42fb-b230-ec6a5ec74c24
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-public-library-circulation
+  name: Toronto Public Library circulation by branch
+  description: Annual circulation (first checkouts and renewals) at each Toronto Public Library branch; companion datasets cover visits, card registrations and workstation use.
+  url: https://open.toronto.ca/dataset/library-circulation/
+  type: dataset
+  publisher: Toronto Public Library
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - arts_music_literature
+    - education_and_training
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 80f89d58-fc77-41b4-8d7d-c8f056168a6a
+  metadata_modified: '2026-11-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-public-library-branches
+  name: Toronto Public Library branch general information
+  description: 'Current characteristics of each Toronto Public Library branch: location, size, parking, KidsStops, Digital Innovation Hubs and other services.'
+  url: https://open.toronto.ca/dataset/library-branch-general-information/
+  type: dataset
+  publisher: Toronto Public Library
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - arts_music_literature
+    - education_and_training
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+    - SHP
+    - GPKG
+    - GEOJSON
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: f5aa9b07-da35-45e6-b31f-d6790eb9bd9b
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-library-circulation
+  name: Ottawa Public Library loans - physical material circulation
+  description: Physical material loan transactions at Ottawa Public Library, published on Open Ottawa as a separate feature layer for each year since 2021.
+  url: https://open.ottawa.ca/datasets/6cd82bb2d5a241bfb816bb842a9d33a9_0
+  type: dataset
+  publisher: Ottawa Public Library
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-public-library-locations
+  name: Ottawa Public Library locations
+  description: Exact location of each Ottawa Public Library branch, published on Open Ottawa as yearly feature layers (latest 2024).
+  url: https://open.ottawa.ca/datasets/a5649df290ce476db96fef45f7df77ab_0
+  type: dataset
+  publisher: Ottawa Public Library
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-business-licences
+  name: Toronto Municipal Licensing and Standards - Business Licences and Permits
+  name_fr: Toronto, licences et permis d'entreprise (Normes et licences municipales)
+  description: Active City of Toronto business licences and permits by category, with operating name, address, issue date and endorsements; refreshed daily.
+  url: https://open.toronto.ca/dataset/municipal-licensing-and-standards-business-licences-and-permits/
+  type: dataset
+  publisher: City of Toronto (Municipal Licensing and Standards)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - JSON
+    - XML
+    - XLS
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-lobbyist-registry
+  name: Lobbyist Registry (Toronto)
+  description: Registrations and reported lobbying communications with Toronto public office holders, from the City's Lobbyist Registrar.
+  url: https://open.toronto.ca/dataset/lobbyist-registry/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - ZIP
+    - XLS
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: lobbyist-registry
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-campaign-contributions
+  name: Elections - Campaign Contributions (Toronto)
+  description: 'Contributions to Toronto municipal election candidates and third-party advertisers: contributor name, postal code and amount.'
+  url: https://open.toronto.ca/dataset/elections-campaign-contributions/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - ZIP
+    - XLSX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: elections-campaign-contributions
+  metadata_modified: '2025-01-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-bids-awarded-contracts
+  name: Toronto Bids Awarded Contracts
+  description: Summary information on competitive City of Toronto contracts awarded or cancelled for goods and services.
+  url: https://open.toronto.ca/dataset/tobids-awarded-contracts/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: tobids-awarded-contracts
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-non-competitive-contracts
+  name: Non Competitive Contracts (Toronto)
+  description: Non-competitive (sole-source) contracts processed by Toronto Purchasing and Materials Management under the Purchasing By-law.
+  url: https://open.toronto.ca/dataset/non-competitive-contracts/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XML
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: non-competitive-contracts
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-operating-budget-by-category
+  name: Budget - Operating Budget Program Summary by Expenditure Category (Toronto)
+  description: Approved and recommended annual City of Toronto operating budget by expenditure category for each program area, from 2011.
+  url: https://open.toronto.ca/dataset/budget-operating-budget-program-summary-by-expenditure-category/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+    - XLS
+    - ZIP
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: budget-operating-budget-program-summary-by-expenditure-category
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-capital-budget-by-ward
+  name: Budget - Capital Budget & Plan By Ward (10 yr Approved), Toronto
+  description: Approved current-year capital budget and nine-year plan for City of Toronto projects by ward, from 2010.
+  url: https://open.toronto.ca/dataset/budget-capital-budget-plan-by-ward-10-yr-approved/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLS
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: budget-capital-budget-plan-by-ward-10-yr-approved
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-community-grants-allocations
+  name: Community Grants Allocations (Toronto)
+  description: Grants approved by Toronto City Council through the Community Partnership and Investment Program.
+  url: https://open.toronto.ca/dataset/community-grants-allocations/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - government_and_politics
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+    - XLS
+    - CSV
+    - XML
+    - JSON
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: community-grants-allocations
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-pcard-expenditures
+  name: PCard Expenditures (Toronto)
+  description: All purchases made by City of Toronto staff with City-issued purchasing cards.
+  url: https://open.toronto.ca/dataset/pcard-expenditures/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLS
+    - CSV
+    - XML
+    - JSON
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: pcard-expenditures
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-apartment-building-evaluation
+  name: Apartment Building Evaluation (RentSafeTO)
+  description: Evaluation scores for rental apartment buildings registered in Toronto's RentSafeTO Apartment Building Standards program.
+  url: https://open.toronto.ca/dataset/apartment-building-evaluation/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: apartment-building-evaluation
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-affordable-housing-pipeline
+  name: Affordable Housing Pipeline (Toronto)
+  description: Upcoming and recently completed affordable rental homes approved by Toronto City Council, with locations.
+  url: https://open.toronto.ca/dataset/upcoming-and-recently-completed-affordable-housing-units/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: upcoming-and-recently-completed-affordable-housing-units
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-budget-explorer-datasets
+  name: 2026 Draft Budget Explorer - Datasets (Ottawa)
+  description: CSV datasets behind the City of Ottawa 2026 Draft Budget Explorer, showing how the budget is built and what it contains.
+  url: https://open.ottawa.ca/datasets/e88c52d7727e4a9dba6d427c9bd6445c
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.ottawa.ca/pages/open-data-licence
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-cultural-funding-results
+  name: City of Ottawa Cultural Funding Results
+  description: Cultural grants awarded by the City of Ottawa to not-for-profit arts and heritage organizations and individual artists.
+  url: https://open.ottawa.ca/datasets/fafb2e2d06ce4d31a4d409ecfecb3321_0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - government_and_politics
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://open.ottawa.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-fire-incidents
+  name: Toronto Fire Services fire incidents
+  description: Fire incidents (OFM definition) attended by Toronto Fire Services, with cause, property, losses, alarms and response details.
+  url: https://open.toronto.ca/dataset/fire-incidents/
+  type: dataset
+  publisher: City of Toronto (Toronto Fire Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-fire-emergency-incidents
+  name: Toronto Fire Services emergency incident basic detail
+  description: All Toronto Fire emergency incidents with response time intervals and units, aggregated to intersections for privacy.
+  url: https://open.toronto.ca/dataset/fire-services-emergency-incident-basic-detail/
+  type: dataset
+  publisher: City of Toronto (Toronto Fire Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - GeoJSON
+    - GPKG
+    - SHP
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-mls-investigations
+  name: Toronto by-law enforcement investigation activity (ML&S)
+  description: Active and closed Municipal Licensing and Standards by-law investigations from complaints and proactive enforcement in Toronto.
+  url: https://open.toronto.ca/dataset/municipal-licensing-and-standards-investigation-activity/
+  type: dataset
+  publisher: City of Toronto (Municipal Licensing and Standards)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - law
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-police-reported-crimes
+  name: 'Toronto Police annual statistical report: reported crimes'
+  description: All crime offences reported to Toronto Police aggregated by division and year, from the TPS Annual Statistical Report.
+  url: https://open.toronto.ca/dataset/police-annual-statistical-report-reported-crimes/
+  type: dataset
+  publisher: Toronto Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-police-regulated-interactions
+  name: Toronto Police regulated interactions (street checks)
+  description: Annual counts of regulated interactions (street checks/carding under O. Reg. 58/16) reported by Toronto Police.
+  url: https://open.toronto.ca/dataset/police-annual-statistical-report-regulated-interactions/
+  type: dataset
+  publisher: Toronto Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - law
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-police-shootings
+  name: Toronto Police shootings and firearm discharges
+  description: All shooting-related occurrences reported to Toronto Police since 2004, with injuries and deaths, offset to intersections.
+  url: https://open.toronto.ca/dataset/shootings-firearm-discharges/
+  type: dataset
+  publisher: Toronto Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - law
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - GeoJSON
+    - GPKG
+    - SHP
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-police-data-portal
+  name: Ottawa Police Community Safety Data Portal
+  description: 'Ottawa Police open data: criminal offences, dispatched calls for service, hate crime, shootings, traffic stops race data, overdose calls.'
+  url: https://data.ottawapolice.ca/
+  type: portal
+  publisher: Ottawa Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - law
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.ottawapolice.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-durham-police-csdp
+  name: Durham Regional Police Community Safety Data Portal
+  description: 'Durham Regional Police open data layers: assaults, robbery, break and enter, auto theft, theft over $5,000, shootings, drugs, collisions.'
+  url: https://open-data-drps.hub.arcgis.com/
+  type: portal
+  publisher: Durham Regional Police Service
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Durham Region
+  subjects:
+    - law
+  licence: terms-of-use
+  openness_note: DRPS Terms of Use (preliminary, unverified data; no warranty); no open licence named.
+  formats:
+    - CSV
+    - GeoJSON
+    - API (ArcGIS REST)
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-york-police-csdp
+  name: York Regional Police Community Safety Data Portal
+  description: York Regional Police occurrence data (year-to-date and historical 2021-2025 by UCR category) and road safety data.
+  url: https://community-safety-portal-datayrp.hub.arcgis.com/
+  type: portal
+  publisher: York Regional Police
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - law
+    - transport
+  licence: terms-of-use
+  openness_note: Use implies agreement to YRP terms and conditions; no open licence named.
+  formats:
+    - CSV
+    - GeoJSON
+    - API (ArcGIS REST)
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-waterloo-police-occurrence-data
+  name: Waterloo Regional Police annual occurrence data extracts
+  description: Annual WRPS occurrence data extracts (CSV) from 2019 on, plus criminal offence summaries, published for public research.
+  url: https://wrps.ca/front-page/statistics-and-data
+  type: dataset
+  publisher: Waterloo Regional Police Service
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Waterloo Region
+  subjects:
+    - law
+  licence: terms-of-use
+  openness_note: Page says data is open to the public but names no licence.
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
   auth: none
   verified:
     date: '2026-12-02'

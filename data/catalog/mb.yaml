@@ -741,3 +741,58 @@
     status: ok
     code: 200
     via: http
+- id: mb-school-enrolments-winnipeg-portal
+  name: Province of Manitoba - public and independent schools enrolments
+  description: September 30 enrolment statistics for Manitoba public and independent schools, published as a provincial pilot on the Winnipeg portal.
+  url: https://data.winnipeg.ca/d/ukha-ify8
+  type: dataset
+  publisher: Manitoba Education and Training
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - education_and_training
+  licence: ca-ogl-lgo
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: ukha-ify8
+  metadata_modified: '2020-04-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Education-and-Training/Province-of-Manitoba-Public-And-Independent-School/ukha-ify8
+- id: mb-property-assessment-information
+  name: Manitoba Property Assessment Information
+  description: Boundaries and summary assessment data for all assessed property in Manitoba (outside Winnipeg's own roll), for GIS use.
+  url: https://geoportal.gov.mb.ca/datasets/8106acf39b124422a5f03a5c4e55d269_0
+  type: dataset
+  publisher: Government of Manitoba (Property Assessment)
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: mb-omb
+  openness_note: Item licence field carries a disclaimer only; OpenMB licence assumed from the Manitoba geoportal.
+  formats:
+    - CSV
+    - GeoJSON
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

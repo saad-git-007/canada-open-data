@@ -1598,9 +1598,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
+    status: timeout
     code: null
-    via: browser
+    via: http
 - id: bc-alc-alr-polygons
   name: ALC Agricultural Land Reserve polygons
   description: Boundaries of BC's Agricultural Land Reserve, land reserved for agriculture based on soil and climate; updated quarterly, via WMS/KML and download.
@@ -2655,6 +2655,1080 @@
   auth: none
   also_listed_at:
     - https://catalogue.data.gov.bc.ca/dataset/nrced
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-fsa-results
+  name: BC Schools - Foundation Skills Assessment (FSA)
+  description: Grade 4 and 7 Foundation Skills Assessment results in numeracy, reading and writing since 2007/08, and numeracy and literacy from 2021/22.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-schools-foundation-skills-assessment-fsa-
+  type: dataset
+  publisher: BC Ministry of Education and Child Care (Education Analytics Office)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - education_and_training
+  licence: bc-oglbc
+  formats:
+    - XLSX
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-schools-foundation-skills-assessment-fsa-
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-six-year-completion-rate
+  name: BC Schools - Six Year Completion Rate
+  description: Six-year Dogwood (high school) completion rates for BC resident students from 1999/2000 to 2024/25.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-schools-six-year-completion-rate
+  type: dataset
+  publisher: BC Ministry of Education and Child Care (Education Analytics Office)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - education_and_training
+  licence: bc-oglbc
+  formats:
+    - XLSX
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-schools-six-year-completion-rate
+  metadata_modified: '2026-05-19'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-graduation-assessments
+  name: BC Graduation Assessments (Numeracy 10, Literacy 10 and 12)
+  description: Results of BC graduation numeracy and literacy assessments for first-time Grade 10 and 12 writers, by performance level and jurisdiction.
+  url: https://catalogue.data.gov.bc.ca/dataset/graduation-assessments
+  type: dataset
+  publisher: BC Ministry of Education and Child Care (Education Analytics Office)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - education_and_training
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - XLSX
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: graduation-assessments
+  metadata_modified: '2026-03-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-k12-schools-locations
+  name: BC Schools - K-12 with Francophone Indicators
+  description: Locations and current details for every BC K-12 school, with flags for Core French, early and late French immersion and Francophone programs.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-schools-k-12-with-francophone-indicators
+  type: dataset
+  publisher: BC Ministry of Education and Child Care (Education Analytics Office)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - education_and_training
+    - language_and_linguistics
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+    - CSV
+    - TXT
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-schools-k-12-with-francophone-indicators
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-enrolment-student-programs
+  name: BC Enrolments in Student Programs
+  description: Enrolment in Aboriginal language/culture and support programs, English language learning, core French, French immersion, Francophone and career programs.
+  url: https://catalogue.data.gov.bc.ca/dataset/enrolments-in-student-programs
+  type: dataset
+  publisher: BC Ministry of Education and Child Care (Education Analytics Office)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - education_and_training
+    - language_and_linguistics
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - XLSX
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: enrolments-in-student-programs
+  metadata_modified: '2026-03-19'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-class-size
+  name: BC Schools - Class Size
+  description: Average class size by grade band and class composition (education assistants, students with designations) from 2006/07 to 2025/26 by district and school.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-schools-class-size
+  type: dataset
+  publisher: BC Ministry of Education and Child Care (Education Analytics Office)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - education_and_training
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - XLSX
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-schools-class-size
+  metadata_modified: '2026-04-16'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-student-satisfaction-survey
+  name: BC Schools - Satisfaction Survey - Consolidated
+  description: Consolidated results of the BC schools satisfaction survey, a provincial survey of students, parents and staff.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-schools-satisfaction-survey-consolidated
+  type: dataset
+  publisher: BC Ministry of Education and Child Care (Education Analytics Office)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - education_and_training
+    - society_and_culture
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-schools-satisfaction-survey-consolidated
+  metadata_modified: '2022-04-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-strongstart-centres
+  name: StrongStart BC Centre locations
+  description: Contact and location points for StrongStart BC early learning drop-in centres operated in BC schools.
+  url: https://catalogue.data.gov.bc.ca/dataset/strongstart-bc-centre-locations
+  type: dataset
+  publisher: BC Ministry of Education and Child Care (Education Analytics Office)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - education_and_training
+    - society_and_culture
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - CSV
+    - WMS
+    - KML
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: strongstart-bc-centre-locations
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-child-care-map-data
+  name: BC Child Care Map data
+  description: Ministry-funded licensed child care in BC by city, address, licence type and services offered, as shown on the Child Care Programs Map.
+  url: https://catalogue.data.gov.bc.ca/dataset/child-care-map-data
+  type: dataset
+  publisher: BC Ministry of Education and Child Care (Child Care Programs and Services)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - education_and_training
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - CSV
+    - WMS
+    - KML
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: child-care-map-data
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-child-care-spaces-over-time
+  name: BC Child Care Facilities and Spaces Over Time
+  description: Monthly count of licensed child care facilities and spaces enrolled in Child Care Operating Funding or the $10 a Day ChildCareBC program.
+  url: https://catalogue.data.gov.bc.ca/dataset/child-care-facilities-and-spaces-over-time
+  type: dataset
+  publisher: BC Ministry of Education and Child Care (Child Care Modelling and Analysis)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - education_and_training
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - XLSX
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: child-care-facilities-and-spaces-over-time
+  metadata_modified: '2026-07-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-student-outcomes-data-viewer
+  name: BC Student Outcomes Program data viewer file
+  description: 'Survey results of former BC post-secondary students one to two years after study: educational experiences, employment and further studies.'
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-student-outcomes-program-data-viewer-file
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - education_and_training
+    - labour
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-student-outcomes-program-data-viewer-file
+  metadata_modified: '2026-04-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-psi-fte-enrolments
+  name: Full-Time Equivalent Enrolments at B.C. Public Post-Secondary Institutions
+  description: Full-time equivalent enrolments at each BC public post-secondary institution, by year.
+  url: https://catalogue.data.gov.bc.ca/dataset/full-time-equivalent-enrolments-at-b-c-public-post-secondary-institutions
+  type: dataset
+  publisher: BC Ministry of Post-Secondary Education and Future Skills
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - education_and_training
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: full-time-equivalent-enrolments-at-b-c-public-post-secondary-institutions
+  metadata_modified: '2026-11-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-psi-credentials
+  name: Credentials at Public Post-Secondary Institutions by Level and Category
+  description: Number of credentials awarded at BC public post-secondary institutions by credential level and category (system level).
+  url: https://catalogue.data.gov.bc.ca/dataset/credentials-at-public-post-secondary-institutions-by-level-and-category
+  type: dataset
+  publisher: BC Ministry of Post-Secondary Education and Future Skills
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - education_and_training
+  licence: bc-oglbc
+  formats:
+    - XLSX
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: credentials-at-public-post-secondary-institutions-by-level-and-category
+  metadata_modified: '2026-06-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-psi-operating-grants
+  name: Operating Grants at B.C. Public Post-Secondary Institutions
+  description: Provincial operating grants to each BC public post-secondary institution, by year.
+  url: https://catalogue.data.gov.bc.ca/dataset/operating-grants-at-b-c-public-post-secondary-institutions
+  type: dataset
+  publisher: BC Ministry of Post-Secondary Education and Future Skills
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - education_and_training
+    - government_and_politics
+  licence: bc-oglbc
+  formats:
+    - XLSX
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: operating-grants-at-b-c-public-post-secondary-institutions
+  metadata_modified: '2026-11-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-psi-locations
+  name: Locations of B.C. Post-Secondary Institutions
+  description: Locations of BC public, private degree-granting and theological post-secondary institutions, as CSV/XLSX and geospatial layers.
+  url: https://catalogue.data.gov.bc.ca/dataset/locations-of-b-c-post-secondary-institutions
+  type: dataset
+  publisher: BC Ministry of Post-Secondary Education and Future Skills
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - education_and_training
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - XLSX
+    - CSV
+    - WMS
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: locations-of-b-c-post-secondary-institutions
+  metadata_modified: '2026-09-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-public-libraries-statistics
+  name: BC Public Libraries Statistics 2002-Present
+  description: Multi-year BC public library survey data since 2002, harmonized to current question wording for cross-year comparison, in one CSV/XLSX file.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-public-libraries-statistics-2002-present
+  type: dataset
+  publisher: BC Ministry of Education and Child Care (Public Libraries Branch)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - arts_music_literature
+    - education_and_training
+  licence: bc-oglbc
+  formats:
+    - XLSX
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-public-libraries-statistics-2002-present
+  metadata_modified: '2026-09-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-public-library-locations
+  name: BC Public Libraries Systems - Branches and Locations
+  description: Service points (branches) of BC public library systems with locations, as CSV/XLSX and BC Geographic Warehouse layers.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-public-libraries-systems-branches-and-locations
+  type: dataset
+  publisher: BC Ministry of Education and Child Care (Public Libraries Branch)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - arts_music_literature
+    - education_and_training
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - CSV
+    - XLSX
+    - KML
+    - WMS
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-public-libraries-systems-branches-and-locations
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-orgbook-api
+  name: OrgBook BC API (verified BC business registrations)
+  name_fr: API OrgBook BC (inscriptions d'entreprises vérifiées de la C.-B.)
+  description: Public API and search over BC registered organizations from BC Registries, with names, status, registration credentials and relationships.
+  url: https://orgbook.gov.bc.ca/api/
+  docs_url: https://orgbook.gov.bc.ca/api/?format=openapi
+  type: api
+  publisher: Government of British Columbia (Digital Identity and Trust)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+    - law
+  licence: terms-of-use
+  licence_url: https://orgbook.gov.bc.ca/about
+  openness_note: BC Data Catalogue record orgbookbcapi lists licence "Access Only", not OGL-BC.
+  formats:
+    - JSON
+    - OpenAPI
+  frequency: P1D
+  auth: none
+  also_listed_at:
+    - https://catalogue.data.gov.bc.ca/dataset/orgbookbcapi
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-labour-market-outlook
+  name: British Columbia Labour Market Outlook (10-year forecast data)
+  name_fr: Perspectives du marché du travail de la Colombie-Britannique (prévisions sur 10 ans)
+  description: BC's annual 10-year forecast of job openings, employment supply and demand by occupation, industry and region (the WorkBC outlook data).
+  url: https://catalogue.data.gov.bc.ca/dataset/labour-market-outlook
+  type: dataset
+  publisher: Government of British Columbia (Labour Market Information, Reporting & Evaluation Office)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - XLSX
+    - PDF
+    - ZIP
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-annual-tourism-indicators
+  name: BC Stats Annual Tourism Indicators
+  name_fr: BC Stats, indicateurs annuels du tourisme
+  description: Annual BC tourism indicators including establishments by region and size, tourism revenue, GDP, employment and prices.
+  url: https://catalogue.data.gov.bc.ca/dataset/annual-tourism-indicators
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-monthly-tourism-indicators
+  name: BC Stats Monthly Tourism Indicators
+  name_fr: BC Stats, indicateurs mensuels du tourisme
+  description: Monthly seasonally adjusted BC tourism indicators (food and drink, accommodation, prices, employment, transit and visitor entries).
+  url: https://catalogue.data.gov.bc.ca/dataset/monthly-tourism-indicators
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-number-of-businesses
+  name: BC Stats Number of Businesses (business location counts)
+  name_fr: BC Stats, nombre d'entreprises
+  description: Counts of BC business locations by size, industry and sub-provincial geography (regional district, economic region, municipality).
+  url: https://catalogue.data.gov.bc.ca/dataset/number-of-businesses
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-annual-business-formations
+  name: BC Stats Annual Business Formations (incorporations)
+  name_fr: BC Stats, créations annuelles d'entreprises (constitutions)
+  description: Annual number of business incorporations in British Columbia by development region, regional district and municipality.
+  url: https://catalogue.data.gov.bc.ca/dataset/annual-business-formations
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - XLSX
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-small-business-profile
+  name: BC Small Business Profile (data tables)
+  name_fr: Profil des petites entreprises de la C.-B. (tableaux de données)
+  description: Data behind BC Stats' annual small business profile - counts, employment, wages, GDP contribution and exports of BC small businesses.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-small-business-profile
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-international-commodity-exports
+  name: BC Stats International Commodity Exports Trade Data
+  name_fr: BC Stats, données sur les exportations internationales de marchandises
+  description: Monthly and annual BC goods exports by commodity and destination market, custom-extracted from StatCan trade data, plus electricity trade.
+  url: https://catalogue.data.gov.bc.ca/dataset/international-commodity-exports-trade-data
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - XLSX
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-indigenous-business-listings
+  name: BC Indigenous Business Listings
+  name_fr: Répertoire des entreprises autochtones de la C.-B.
+  description: Directory of Indigenous-owned businesses in BC with owners, location, industry and website, as CSV and map layers.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-indigenous-business-listings
+  type: dataset
+  publisher: Government of British Columbia (Regional and Indigenous Economic Policy)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - WMS
+    - KML
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-crf-government-transfers
+  name: CRF Detailed Schedules of Payments - Government Transfers
+  description: Recipients of B.C. government transfers (grants) of $25,000 or more per fiscal year, from the Public Accounts detailed schedules.
+  url: https://catalogue.data.gov.bc.ca/dataset/crf-detailed-schedules-of-payments-government-transfers
+  type: dataset
+  publisher: Government of British Columbia (Financial Reporting and Advisory Services)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/903c41c4-09c7-4af9-a43c-af3b6ff5c705
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: crf-detailed-schedules-of-payments-government-transfers
+  metadata_modified: '2026-08-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-crf-supplier-payments
+  name: CRF Detailed Schedules of Payments - Other Supplier Payments
+  description: Suppliers paid $25,000 or more by the B.C. government's Consolidated Revenue Fund each fiscal year, from the Public Accounts.
+  url: https://catalogue.data.gov.bc.ca/dataset/crf-detailed-schedules-of-payments-other-supplier-payments
+  type: dataset
+  publisher: Government of British Columbia (Financial Reporting and Advisory Services)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/f6bad1d5-d1dc-4fdd-a076-650f55cc3fbc
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: crf-detailed-schedules-of-payments-other-supplier-payments
+  metadata_modified: '2026-08-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-ministry-contract-awards
+  name: Ministry Contract Awards - Province of British Columbia
+  description: Contract award summaries posted by B.C. ministries for competitive opportunities published on BC Bid, 2012 onward.
+  url: https://catalogue.data.gov.bc.ca/dataset/ministry-contract-awards-province-of-british-columbia
+  type: dataset
+  publisher: Government of British Columbia (Procurement Services)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www2.gov.bc.ca/gov/content?id=1AAACC9C65754E4D89A118B875E0FBDA
+  openness_note: Catalogue licence is 'Access Only', not the Open Government Licence - BC.
+  formats:
+    - CSV
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: ministry-contract-awards-province-of-british-columbia
+  metadata_modified: '2026-10-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-purchasing-card-transactions
+  name: Purchasing Card Transaction Account Expenditures (B.C.)
+  description: Purchasing card (p-card) transaction data for all B.C. government ministries.
+  url: https://catalogue.data.gov.bc.ca/dataset/purchasing-card-transaction-account-expenditures
+  type: dataset
+  publisher: Government of British Columbia (Procurement Services)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - government_and_politics
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: purchasing-card-transaction-account-expenditures
+  metadata_modified: '2026-11-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-budget-2026
+  name: B.C. Budget 2026 tabular summary
+  description: Tabular summary of B.C. Budget and Fiscal Plan 2026/27-2028/29, including the 2025/26 Third Quarterly Report.
+  url: https://catalogue.data.gov.bc.ca/dataset/budget-2026
+  type: dataset
+  publisher: Government of British Columbia (Treasury Board Staff)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: budget-2026
+  metadata_modified: '2026-04-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-property-transfer-tax-data
+  name: Property Transfer Tax Data 2026 (B.C.)
+  description: B.C. property transfer tax data on market property transactions in the province, monthly and annual files.
+  url: https://catalogue.data.gov.bc.ca/dataset/property-transfer-tax-data-2026
+  type: dataset
+  publisher: Government of British Columbia (Property Taxation)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: bc-oglbc
+  formats:
+    - XLSX
+    - CSV
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: property-transfer-tax-data-2026
+  metadata_modified: '2026-11-16'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-gaming-grants-paid
+  name: Gaming Grants Paid to Community Organizations (B.C.)
+  description: Community gaming grants paid by the Province of B.C. to non-profit organizations, by fiscal year and grant category.
+  url: https://catalogue.data.gov.bc.ca/dataset/gaming-grants-paid-to-community-organizations
+  type: dataset
+  publisher: Government of British Columbia (Community Gaming Grants)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - government_and_politics
+    - society_and_culture
+  licence: bc-oglbc
+  formats:
+    - XLSX
+    - PDF
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/f878ebde-cbee-4bf2-bd5d-4e70c930a143
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: gaming-grants-paid-to-community-organizations
+  metadata_modified: '2026-08-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-housing-affordability
+  name: B.C. Housing Affordability (BC Stats)
+  description: Quarterly BC Stats overview of housing affordability in B.C., in CSV.
+  url: https://catalogue.data.gov.bc.ca/dataset/b-c-housing-affordability
+  type: dataset
+  publisher: Government of British Columbia (BC Stats)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - PDF
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: b-c-housing-affordability
+  metadata_modified: '2026-08-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-non-market-housing
+  name: Non-market Housing (2025), B.C. local governments
+  description: Count of subsidized, transitional, supportive and co-op housing units and rent supplements in each B.C. local government.
+  url: https://catalogue.data.gov.bc.ca/dataset/non-market-housing-2025-
+  type: dataset
+  publisher: Government of British Columbia (Planning and Land Use Management)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www2.gov.bc.ca/gov/content?id=1AAACC9C65754E4D89A118B875E0FBDA
+  openness_note: Catalogue licence is 'Access Only', not the Open Government Licence - BC.
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: non-market-housing-2025-
+  metadata_modified: '2026-11-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-local-government-statistics
+  name: B.C. Local Government Statistics
+  description: 'Statistical schedules compiled from B.C. local governments'' annual financial reporting: municipal and regional district financial statistics and tax rates.'
+  url: https://www2.gov.bc.ca/gov/content/governments/local-governments/facts-framework/statistics
+  type: dataset
+  publisher: Government of British Columbia (Ministry of Housing and Municipal Affairs)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: bc-oglbc
+  openness_note: Licence not stated on the page itself; older catalogue copies are OGL-BC.
+  formats:
+    - XLSX
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-courts-annual-10yr
+  name: 'BC Courts annual report: 10-year comparison'
+  description: 'Ten-year BC court workload by court level, division and class: new cases, scheduled appearances and session hours.'
+  url: https://catalogue.data.gov.bc.ca/dataset/courts-annual-report-10-yr-comparison-
+  type: dataset
+  publisher: BC Court Services Branch
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - law
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - XLSX
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-courts-appearances-provincial
+  name: 'BC Courts scheduled appearances: 5-year provincial report'
+  description: Five-year counts of scheduled court appearances in BC by court level, division and class, as shown in the Courts Dashboard.
+  url: https://catalogue.data.gov.bc.ca/dataset/courts-appearances-5-yr-provincial-report-dashboard-
+  type: dataset
+  publisher: BC Court Services Branch
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - law
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - XLSX
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-corrections-custody-count
+  name: BC Corrections custody centre inmate count by demographics
+  description: Monthly first-day counts of people in BC adult custody centres by centre, gender, ethnicity, marital status and age group.
+  url: https://catalogue.data.gov.bc.ca/dataset/custody-centre-inmate-count-demographics
+  type: dataset
+  publisher: BC Corrections
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - law
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-community-corrections-count
+  name: BC Community Corrections client count by demographics
+  description: Monthly first-day counts of adults on community supervision in BC by office region and demographics.
+  url: https://catalogue.data.gov.bc.ca/dataset/community-corrections-client-count-demographics
+  type: dataset
+  publisher: BC Corrections
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - law
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
   verified:
     date: '2026-12-02'
     status: ok

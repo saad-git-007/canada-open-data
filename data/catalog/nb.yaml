@@ -644,3 +644,61 @@
     status: ok
     code: 200
     via: http
+- id: nb-supplier-grant-payments-2025
+  name: 2025 - Combined Supplier and Grant Payments (New Brunswick)
+  name_fr: 2025 - Paiements aux fournisseurs et subventions combinés
+  description: New Brunswick government supplier, grant, loan and purchase card payments by recipient for fiscal 2024-25; earlier years are separate datasets.
+  url: https://gnb.socrata.com/d/edw7-9596
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://gnb.socrata.com
+    id: edw7-9596
+  metadata_modified: '2025-12-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Public-Accounts/2025-Combined-Supplier-and-Grant-Payments-Paiement/edw7-9596
+- id: nb-property-assessment-data
+  name: Property Assessment Data (New Brunswick)
+  name_fr: Données sur l'évaluation foncière
+  description: Property valuation and taxation data for New Brunswick properties, distributed as a GeoNB bulk download (eVAN).
+  url: https://gnb.socrata.com/datasets/yqr9-tpe4
+  type: dataset
+  publisher: Government of New Brunswick (Service New Brunswick)
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: nb-oglnb
+  formats:
+    - TSV
+    - ZIP
+  frequency: unknown
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/c47bb599-d05c-180a-827c-8adf48671df7
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/GeoNB/Property-Assessment-Data-Donn-es-sur-l-valuation-f/yqr9-tpe4

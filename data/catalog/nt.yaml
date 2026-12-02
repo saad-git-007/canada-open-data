@@ -22,8 +22,8 @@
     endpoint: https://opendata.gov.nt.ca/api/3/action
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: broken
+    code: null
     via: http
 - id: nt-bureau-statistics
   name: NWT Bureau of Statistics
@@ -45,9 +45,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 200
-    via: http
-    final_url: https://www.statsnwt.ca/en
+    code: 504
+    via: manual
 - id: nt-geomatics
   name: NWT Centre for Geomatics
   description: 'Territorial spatial data and imagery: base maps, permafrost, fire history and land administration.'
@@ -69,8 +68,9 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 504
-    via: browser
+    code: 200
+    via: http
+    final_url: https://www.geomatics.gov.nt.ca/en
 - id: nt-discovery-portal
   name: NWT Discovery Portal
   description: GNWT catalogue of environmental monitoring data, reports and traditional knowledge for the NWT, incl. all NWT CIMP project results.
@@ -118,8 +118,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: broken
+    code: 504
     via: http
 - id: nt-mvlwb-registry
   name: Mackenzie Valley Land and Water Board public registry
@@ -300,8 +300,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: broken
+    code: 504
     via: http
 - id: nt-fire-history
   name: NWT Fire History
@@ -352,8 +352,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: broken
+    code: 504
     via: http
 - id: nt-species-at-risk-data
   name: NWT Species at Risk Data
