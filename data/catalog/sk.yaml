@@ -209,3 +209,221 @@
     status: ok
     code: 200
     via: http
+- id: cnsc-eastern-athabasca-monitoring
+  name: Eastern Athabasca Regional Monitoring Program
+  name_fr: Programme de surveillance régionale de l’est de l’Athabasca
+  description: CNSC database of environmental monitoring results from samples collected near northern Saskatchewan communities in the eastern Athabasca uranium region.
+  url: https://open.canada.ca/data/en/dataset/c372958b-9610-4153-9370-9583eb8d0a6b
+  type: dataset
+  publisher: Canadian Nuclear Safety Commission
+  jurisdiction:
+    level: federal
+    region: SK
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+    - economics_and_industry
+    - information_and_communications
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+    - ESRI REST
+    - WMS
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c372958b-9610-4153-9370-9583eb8d0a6b
+  metadata_modified: '2025-11-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: sk-well-facility-bulletins
+  name: Saskatchewan Well and Facility Bulletins, Data Files and Drilling Activity Report
+  description: Daily CSV files of Saskatchewan oil and gas drilling activity, licensed-well bulletins and new, active and suspended facility lists.
+  url: https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/oil-and-gas/oil-and-gas-news-and-bulletins/well-and-facility-bulletins-data-files-and-drilling-activity-report
+  type: bulk
+  publisher: Saskatchewan Ministry of Energy and Resources
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.saskatchewan.ca/terms-of-use
+  openness_note: Files posted on saskatchewan.ca under the site terms of use; no open data licence stated.
+  formats:
+    - CSV
+    - TXT
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: sk-uranium-deposit-footprints
+  name: Saskatchewan Uranium Deposit Footprints
+  description: Footprints of uranium deposits in Saskatchewan (Athabasca Basin and elsewhere) from the Resource Map of Saskatchewan.
+  url: https://open.canada.ca/data/en/dataset/9c2f1cde-5e4f-dd05-ec62-6eca9ad41655
+  type: dataset
+  publisher: Saskatchewan Ministry of Energy and Resources
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+    - form_descriptors
+    - nature_and_environment
+  licence: sk-suudl
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9c2f1cde-5e4f-dd05-ec62-6eca9ad41655
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: superdarn-canada
+  name: SuperDARN Canada radar data
+  description: HF radar ionospheric convection data (FITACF, RAWACF) from Canadian SuperDARN radars since 1993, with inventories, real-time plots and FRDR archives.
+  url: https://superdarn.ca/data-download
+  type: bulk
+  publisher: SuperDARN Canada (University of Saskatchewan)
+  jurisdiction:
+    level: public-institution
+    region: SK
+  subjects:
+    - science_and_technology
+  licence: terms-of-use
+  licence_url: https://superdarn.ca/data-download
+  openness_note: Publications must include a set SuperDARN acknowledgement; block-listed files need PI approval; wide-beam data via Globus.
+  formats:
+    - FITACF
+    - RAWACF
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: aafc-thematic-soil-maps-saskatchewan
+  name: Thematic Soil Maps of Saskatchewan
+  name_fr: Cartes pédologiques thématiques de la Saskatchewan
+  description: Condensed Saskatchewan detailed soils database with slope, drainage, agricultural capability, erosion and salinity themes; for farm and land-use planning.
+  url: https://open.canada.ca/data/en/dataset/ed36f4f3-2fb9-4241-8e29-6741e8b9e400
+  type: dataset
+  publisher: Agriculture and Agri-Food Canada
+  jurisdiction:
+    level: federal
+    region: SK
+  subjects:
+    - agriculture
+    - nature_and_environment
+    - form_descriptors
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - GPKG
+    - FGDB/GDB
+    - PDF
+    - ESRI REST
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: ed36f4f3-2fb9-4241-8e29-6741e8b9e400
+  metadata_modified: '2026-05-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: sk-crop-report
+  name: Saskatchewan Crop Report
+  description: 'Saskatchewan Agriculture''s in-season crop report: seeding/harvest progress, crop and topsoil moisture conditions, rainfall maps and tables by crop district.'
+  url: https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/market-and-trade-statistics/crops-statistics/crop-report
+  type: dataset
+  publisher: Saskatchewan Ministry of Agriculture
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - agriculture
+  licence: terms-of-use
+  licence_url: https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/market-and-trade-statistics/crops-statistics/crop-report
+  openness_note: Government web publication; no open licence stated.
+  formats:
+    - PDF
+    - HTML
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: sk-scic-sask-management-plus
+  name: Sask Management Plus average yield data (SCIC)
+  description: Saskatchewan Crop Insurance yields by crop and variety across soil zones and risk areas (Sask Management Plus), for variety selection and farm planning.
+  url: https://www.scic.ca/resources/sask-management-plus
+  type: dataset
+  publisher: Saskatchewan Crop Insurance Corporation
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - agriculture
+  licence: terms-of-use
+  licence_url: https://www.scic.ca/resources/sask-management-plus
+  openness_note: Crown corporation publication; no open licence stated.
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: sk-sksis-soil-information
+  name: Saskatchewan Soil Information System (SKSIS)
+  description: 'Soils of Saskatchewan portal and SKSIS: soil survey maps, soil classification, texture, salinity, slope and agricultural capability for Saskatchewan.'
+  url: https://soilsofsask.ca/saskatchewan-soil-information-system.php
+  type: portal
+  publisher: Soils of Saskatchewan (University of Saskatchewan and partners)
+  jurisdiction:
+    level: public-institution
+    region: SK
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://soilsofsask.ca/saskatchewan-soil-information-system.php
+  openness_note: No open licence stated on the portal.
+  formats:
+    - Web map
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

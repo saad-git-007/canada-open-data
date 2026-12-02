@@ -21,8 +21,7 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: yt-511
   name: 511 Yukon developer API
   description: Live road conditions, events and cameras on Yukon highways.
@@ -67,8 +66,7 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: yt-geoyukon
   name: GeoYukon
   description: 'Yukon spatial data viewer with downloadable layers: land, mining claims, environment and infrastructure.'
@@ -116,8 +114,7 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: yt-yesab-registry
   name: YESAB Online Registry
   description: Public registry of Yukon environmental and socio-economic assessments - project proposals, documents, comments and recommendations.
@@ -166,3 +163,181 @@
     code: 200
     via: http
     final_url: https://apps.gov.yk.ca/waterline/f?p=127:LOGIN
+- id: yt-yec-generating-stations
+  name: Yukon Energy power generating stations
+  description: Locations and attributes of Yukon Energy Corporation generating stations (hydro, thermal, wind, solar); companion layers cover YEC power lines and substations.
+  url: https://open.canada.ca/data/en/dataset/278f681a-1720-4cd2-bc50-88f9e818856d
+  type: dataset
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+    - form_descriptors
+    - nature_and_environment
+  licence: yk-oglyk
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 278f681a-1720-4cd2-bc50-88f9e818856d
+  metadata_modified: '2026-11-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: yt-oil-gas-wells
+  name: Yukon Oil and Gas Wells
+  description: Point locations of all historic and active Yukon oil and gas wells with identifier, status, well name, date drilled, company and product.
+  url: https://open.canada.ca/data/en/dataset/69cca69f-6f5c-491d-b7d1-5035984dae3a
+  type: dataset
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - economics_and_industry
+    - form_descriptors
+    - nature_and_environment
+    - science_and_technology
+  licence: yk-oglyk
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 69cca69f-6f5c-491d-b7d1-5035984dae3a
+  metadata_modified: '2026-11-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: yt-geothermal-dataset
+  name: Yukon Geothermal Dataset
+  description: Yukon Geological Survey compilation of geothermal potential data, including boreholes, thermal springs and historical subsurface thermal data.
+  url: https://open.canada.ca/data/en/dataset/b4eb9f20-a3ee-4b69-ac55-42f54192c0c3
+  type: dataset
+  publisher: Yukon Geological Survey
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+    - form_descriptors
+    - nature_and_environment
+  licence: yk-oglyk
+  formats:
+    - ZIP
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b4eb9f20-a3ee-4b69-ac55-42f54192c0c3
+  metadata_modified: '2026-08-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: yt-aerial-imagery
+  name: Yukon Aerial Imagery service
+  description: Government of Yukon dynamic image service of aerial photographs and LiDAR-derived imagery for Yukon locations, with footprint shapefiles.
+  url: https://mapservices.gov.yk.ca/imagery/rest/services/Aerial/Aerial_Imagery/ImageServer
+  docs_url: https://map-data.service.yukon.ca/GeoYukon/Imagery/Aerials/
+  type: api
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - science_and_technology
+    - society_and_culture
+  licence: yk-oglyk
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/799f52a3-d742-4afc-8f7a-c0c967e27833
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 799f52a3-d742-4afc-8f7a-c0c967e27833
+  metadata_modified: '2026-11-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: yt-high-res-satellite-imagery
+  name: Yukon high resolution satellite imagery service
+  description: Government of Yukon dynamic image service of high-resolution satellite imagery for Yukon locations, in Yukon Albers projection.
+  url: https://mapservices.gov.yk.ca/imagery/rest/services/Satellites/Satellites_HighRes_Update/ImageServer
+  type: api
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - science_and_technology
+    - form_descriptors
+    - nature_and_environment
+  licence: yk-oglyk
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/4489e94d-3078-4857-a752-e3c0a1f6646e
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4489e94d-3078-4857-a752-e3c0a1f6646e
+  metadata_modified: '2026-11-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: yt-air-photo-library
+  name: Yukon aerial photographs locator (EMR Library)
+  description: Locator for the 100,000+ aerial photographs of Yukon held by the Energy, Mines and Resources Library, via GeoYukon and a file share.
+  url: https://mapservices.gov.yk.ca/GeoYukon/Index.html?layerTheme=Air%20Photo%20Library
+  type: portal
+  publisher: Government of Yukon (Energy, Mines and Resources Library)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - science_and_technology
+    - history_and_archaeology
+    - economics_and_industry
+    - nature_and_environment
+  licence: yk-oglyk
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/945af905-49d7-418a-a4f2-c37d05b32bee
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 945af905-49d7-418a-a4f2-c37d05b32bee
+  metadata_modified: '2026-08-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

@@ -838,10 +838,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: error
-    code: 406
-    via: browser
-    note: page rendered without content
+    status: ok
+    code: 200
+    via: http
 - id: on-ocj-statistics
   name: Ontario Court of Justice statistics
   description: 'Criminal and family caseload statistics for the Ontario Court of Justice: cases received, disposed, pending and time to disposition, by region and court location.'
@@ -985,10 +984,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: blocked
-    code: 403
-    via: browser
-    note: human verification required
+    status: ok
+    code: 200
+    via: http
 - id: on-ontario-health-performance
   name: Ontario Health system performance reporting
   description: Public indicators on Ontario wait times, ED time, cancer and primary care performance (formerly Health Quality Ontario / CSQI).
@@ -1165,6 +1163,837 @@
     - CSV
     - HTML
   frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ieso-smart-meter-data-sharing
+  name: Ontario Smart Metering Entity – de-identified smart meter data requests
+  description: Process for governments and eligible Canadian organizations to obtain de-identified, aggregated Ontario smart meter (MDM/R) electricity consumption data.
+  url: https://www.ieso.ca/Sector-Participants/Smart-Metering-Entity/Data-Sharing
+  type: dataset
+  publisher: Independent Electricity System Operator (Smart Metering Entity)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: restricted
+  openness_note: Access by application to the IESO as Smart Metering Entity; data use agreements and possible cost-recovery fees; not openly downloadable.
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: application
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ewrb-large-buildings
+  name: Energy and water usage of large buildings in Ontario (EWRB)
+  name_fr: Consommation d’énergie et d’eau des grands immeubles en Ontario
+  description: Ontario Energy and Water Reporting and Benchmarking data on energy and water use intensity, GHG emissions and property type for buildings over 50,000 sq ft.
+  url: https://data.ontario.ca/dataset/energy-and-water-usage-of-large-buildings-in-ontario
+  type: dataset
+  publisher: Ontario Ministry of Energy and Mines
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: energy-and-water-usage-of-large-buildings-in-ontario
+  metadata_modified: '2026-10-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-bps-energy-use
+  name: Energy use and greenhouse gas emissions for the Broader Public Sector
+  name_fr: La consommation d’énergie et les émissions de gaz à effet de serre dans le secteur parapublic
+  description: Annual energy use and GHG emissions reported by Ontario hospitals, school boards, municipalities and other public bodies under O. Reg. 25/23.
+  url: https://data.ontario.ca/dataset/energy-use-and-greenhouse-gas-emissions-for-the-broader-public-sector
+  type: dataset
+  publisher: Ontario Ministry of Energy and Mines
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: energy-use-and-greenhouse-gas-emissions-for-the-broader-public-sector
+  metadata_modified: '2026-10-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ev-by-fsa
+  name: Electric vehicles in Ontario by forward sortation area
+  name_fr: Véhicules électriques en Ontario – par région de tri d’acheminement ou RTA
+  description: Quarterly counts of battery-electric and plug-in hybrid vehicles registered in Ontario by postal forward sortation area.
+  url: https://data.ontario.ca/dataset/electric-vehicles-in-ontario-by-forward-sortation-area
+  type: dataset
+  publisher: Ontario Ministry of Transportation
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - transport
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: electric-vehicles-in-ontario-by-forward-sortation-area
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ldc-boundaries
+  name: Ontario local distribution company (LDC) service territory boundaries
+  name_fr: Carte des limites des SDL
+  description: Spatial boundaries of the service territories of Ontario's electricity local distribution companies, for mapping which utility serves an area.
+  url: https://data.ontario.ca/dataset/ontario-ldc-boundaries-map
+  type: dataset
+  publisher: Ontario Ministry of Energy and Mines
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: on-oglo
+  formats:
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: ontario-ldc-boundaries-map
+  metadata_modified: '2026-08-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-electricity-import-emission-factors
+  name: Default emission factors for electricity imports in Ontario
+  name_fr: Facteurs d’émission par défaut pour les importations d’électricité en Ontario
+  description: Annual default GHG emission factors for electricity imported into Ontario, with methodology, for emissions reporting.
+  url: https://data.ontario.ca/dataset/default-emission-factors-for-electricity-imports-in-ontario
+  type: dataset
+  publisher: Ontario Ministry of the Environment, Conservation and Parks
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: default-emission-factors-for-electricity-imports-in-ontario
+  metadata_modified: '2026-08-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-renewable-energy-approvals
+  name: Renewable Energy Approval (REA) projects
+  name_fr: Autorisations de projet d’énergie renouvelable
+  description: Ontario wind, solar and bioenergy projects subject to Renewable Energy Approval, with project type, approval status and location.
+  url: https://data.ontario.ca/dataset/renewable-energy-approval-projects
+  type: dataset
+  publisher: Ontario Ministry of the Environment, Conservation and Parks
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - CSV
+    - PDF
+  frequency: not_planned
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/9d3cf9bc-4aad-4177-9698-95f79349b551
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: renewable-energy-approval-projects
+  metadata_modified: '2026-02-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-wholesale-fuel-prices
+  name: Ontario Wholesale Fuel Prices
+  name_fr: Prix de gros des carburants
+  description: Weekly wholesale gasoline and diesel prices (cents/L) comparing Toronto with New York Harbor and Thunder Bay with Edmonton.
+  url: https://data.ontario.ca/dataset/wholesale-gasoline-prices-toronto-and-new-york-harbor
+  type: dataset
+  publisher: Ontario Ministry of Energy and Mines
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: wholesale-gasoline-prices-toronto-and-new-york-harbor
+  metadata_modified: '2026-08-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-gasoline-report-canadian-prices
+  name: Gasoline Report - Canadian Gasoline Prices
+  name_fr: Rapport sur l’essence — prix de l'essence au Canada
+  description: Monthly, quarterly and annual pump prices, taxes and ex-tax prices for gasoline in 11 Canadian cities from Ontario's gasoline report.
+  url: https://data.ontario.ca/dataset/gasoline-report-canadian-gasoline-prices
+  type: dataset
+  publisher: Ontario Ministry of Energy and Mines
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: gasoline-report-canadian-gasoline-prices
+  metadata_modified: '2026-08-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-gasoline-report-international-prices
+  name: Gasoline Report - International Gasoline Prices
+  name_fr: Rapport sur l’essence — prix de l’essence à l’international
+  description: Monthly gasoline pump prices, taxes and ex-tax prices in Canada, USA, France, Germany, Britain and Japan, in Canadian cents per litre.
+  url: https://data.ontario.ca/dataset/gasoline-report-international-gasoline-prices
+  type: dataset
+  publisher: Ontario Ministry of Energy and Mines
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: gasoline-report-international-gasoline-prices
+  metadata_modified: '2026-08-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-petroleum-wells
+  name: Ontario Petroleum Wells
+  name_fr: Puits de pétrole
+  description: Locations of wells drilled in Ontario for oil, gas, salt or hydrocarbon storage, with status, from Land Information Ontario.
+  url: https://data.ontario.ca/dataset/petroleum-wells
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: petroleum-wells
+  metadata_modified: '2025-11-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-eps-compliance-data
+  name: Ontario Emissions Performance Standards (EPS) Program Compliance Data
+  name_fr: Données agrégées sur la conformité au Programme des normes de rendement à l’égard des émissions (NRE)
+  description: Aggregated compliance data for Ontario's Emissions Performance Standards program, which prices GHG emissions from large industrial facilities.
+  url: https://data.ontario.ca/dataset/emissions-performance-standards-eps-program-aggregated-compliance-data
+  type: dataset
+  publisher: Ontario Ministry of the Environment, Conservation and Parks
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - PDF
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: emissions-performance-standards-eps-program-aggregated-compliance-data
+  metadata_modified: '2026-07-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-carbon-storage-reference-zones
+  name: Ontario Carbon Storage Offshore Reference Zones
+  name_fr: Zones de référence extracôtières pour le stockage de carbone
+  description: Reference zones of Crown land and public pore space in southwestern Ontario for proposing geologic carbon storage sites.
+  url: https://data.ontario.ca/dataset/carbon-storage-offshore-reference-zones
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: carbon-storage-offshore-reference-zones
+  metadata_modified: '2026-09-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-designated-gas-storage-areas
+  name: Ontario Designated Gas Storage Areas
+  name_fr: Secteurs de stockage de gaz désigné
+  description: Land areas designated by the Ontario Energy Board containing geological formations used for underground natural gas storage.
+  url: https://data.ontario.ca/dataset/designated-gas-storage-area
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: designated-gas-storage-area
+  metadata_modified: '2025-10-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-geospatial-ontario-imagery
+  name: Geospatial Ontario imagery
+  description: High-resolution orthophotography and satellite imagery of Ontario from provincial acquisition projects (about every five years for settled areas), via Ontario GeoHub.
+  url: https://data.ontario.ca/dataset/open-ontario-imagery
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources (Geospatial Ontario)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - science_and_technology
+  licence: on-oglo
+  formats:
+    - HTML
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-dtm-lidar
+  name: Ontario Digital Terrain Model (Lidar-Derived)
+  description: Bare-earth digital terrain model rasters in 1 km tiles derived from Ontario's classified lidar point cloud, for terrain, flood and forestry analysis.
+  url: https://data.ontario.ca/dataset/ontario-digital-terrain-model-lidar-derived
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources (Geospatial Ontario)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - HTML
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-dem-imagery-derived
+  name: Ontario Digital Elevation Model (Imagery-Derived)
+  description: 2 m digital elevation models generated from point clouds built from Geospatial Ontario stereo aerial photography.
+  url: https://data.ontario.ca/dataset/ontario-digital-elevation-model-imagery-derived
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources (Geospatial Ontario)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - HTML
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-radar-dsm
+  name: Ontario radar digital surface model
+  description: Province-wide digital surface model from 1 arc-second spaceborne C-band interferometric SAR, with EGM96 and CGVD28 vertical datums.
+  url: https://data.ontario.ca/dataset/ontario-radar-digital-surface-model
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - science_and_technology
+  licence: on-oglo
+  formats:
+    - ZIP
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-satellite-disturbance-mapping
+  name: Ontario provincial satellite-derived disturbance mapping
+  description: Satellite-mapped areas of vegetation disturbance in Ontario (burns, harvest cuts, weather, infrastructure, pests and disease) for forest management.
+  url: https://data.ontario.ca/dataset/provincial-satellite-derived-disturbance-mapping
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: on-oglo
+  formats:
+    - HTML
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-soil-survey-complex
+  name: Ontario soil survey complex
+  name_fr: Prospection des sols
+  description: 'Consolidated county-based soil survey mapping for Ontario (1920s-1990s surveys) in a standardized digital product: soil series, texture, drainage, capability.'
+  url: https://data.ontario.ca/dataset/soil-survey
+  docs_url: https://geohub.lio.gov.on.ca/datasets/ontarioca11::soil-survey-complex
+  type: dataset
+  publisher: Ontario Ministry of Agriculture, Food and Agribusiness
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - Web (GeoHub)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 538bc077-334c-41a7-8a5e-283dd06efd32
+  metadata_modified: '2022-01-10'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-agricultural-resource-inventory
+  name: Ontario Agricultural Resource Inventory (1983)
+  name_fr: Inventaire des ressources agricoles
+  description: Historical 1983 inventory of Ontario agricultural land use (crop systems) and drainage, mapped by OMAFRA; baseline for farmland change studies.
+  url: https://data.ontario.ca/dataset/agricultural-resource-inventory
+  docs_url: https://geohub.lio.gov.on.ca/datasets/agricultural-resource-inventory-final
+  type: dataset
+  publisher: Ontario Ministry of Agriculture, Food and Agribusiness
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - agriculture
+  licence: on-oglo
+  formats:
+    - Web (GeoHub)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 77934fa1-2844-4f23-879a-9ab0268cb647
+  metadata_modified: '2025-08-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-tile-drainage-area
+  name: Ontario tile drainage area
+  name_fr: Zone de drainage au moyen de tuyaux
+  description: Locations of agricultural tile drainage installed by licensed contractors and reported to OMAFA; for drainage, nutrient loss and water quality studies.
+  url: https://data.ontario.ca/dataset/tile-drainage-area
+  docs_url: https://geohub.lio.gov.on.ca/maps/ontarioca11::tile-drainage-area
+  type: dataset
+  publisher: Ontario Ministry of Agriculture, Food and Agribusiness
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: e9936477-864d-4567-a388-052e60f96add
+  metadata_modified: '2024-08-22'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-field-crop-production
+  name: Historical Ontario field crop production by crop
+  name_fr: Production passée des grandes cultures en Ontario, par culture
+  description: OMAFA estimates of harvested area, yield, production, price and farm value of Ontario field crops (corn, soybeans, wheat, etc.) over many years.
+  url: https://data.ontario.ca/dataset/ontario-field-crops-production-estimate-by-crop
+  type: dataset
+  publisher: Ontario Ministry of Agriculture, Food and Agribusiness
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - agriculture
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: e12b6c1b-8319-429e-8440-50a7edf0d840
+  metadata_modified: '2025-12-10'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-livestock-inventories
+  name: Ontario livestock inventories
+  name_fr: Stocks de bétail en Ontario
+  description: Number of cattle, pigs, sheep and lambs on Ontario farms, from OMAFA statistics.
+  url: https://data.ontario.ca/dataset/ontario-livestock-counts
+  type: dataset
+  publisher: Ontario Ministry of Agriculture, Food and Agribusiness
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - agriculture
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 4d2854a0-8b8c-45d9-82ed-065c5394cedf
+  metadata_modified: '2026-09-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-livestock-prices
+  name: Ontario livestock prices
+  name_fr: Prix du bétail en Ontario
+  description: Annual average prices received by Ontario farmers for cattle, calves, hogs, sheep, lambs, milk, chicken, turkey and eggs.
+  url: https://data.ontario.ca/dataset/ontario-livestock-prices
+  type: dataset
+  publisher: Ontario Ministry of Agriculture, Food and Agribusiness
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.ontario.ca/page/terms-use
+  openness_note: Record licence is 'Ontario.ca Terms of Use' rather than OGL-Ontario.
+  formats:
+    - XLS
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 3199756f-41d1-4cc9-a1fd-10f37bacdb36
+  metadata_modified: '2026-05-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-fruit-production
+  name: Ontario fruit production and farm value
+  name_fr: Production actuelle et valeur à la ferme des fruits
+  description: Area harvested, marketed production, average price and farm value of Ontario commercial fruit crops.
+  url: https://data.ontario.ca/dataset/ontario-commercial-fruit-crops-production
+  type: dataset
+  publisher: Ontario Ministry of Agriculture, Food and Agribusiness
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - agriculture
+  licence: on-oglo
+  formats:
+    - XLS
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 62998e7f-2575-42e4-a8b7-0cb7e7dcfea5
+  metadata_modified: '2026-09-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-vegetable-production
+  name: Ontario vegetable production and farm value
+  name_fr: Production actuelle et valeur à la ferme des légumes
+  description: Area harvested, marketed production, average price and farm value of Ontario commercial vegetable crops.
+  url: https://data.ontario.ca/dataset/ontario-commercial-vegetable-crops-production
+  type: dataset
+  publisher: Ontario Ministry of Agriculture, Food and Agribusiness
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - agriculture
+  licence: on-oglo
+  formats:
+    - XLS
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: d2e8ae9c-625b-434e-8986-4c492e1dc9cf
+  metadata_modified: '2026-09-14'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-farm-cash-receipts-by-county
+  name: Ontario farm cash receipts by county and commodity
+  name_fr: Recettes monétaires agricoles estimatives par comté et produits en Ontario
+  description: Farm cash receipts by commodity for each Ontario county, compiled by OMAFA; for local agri-economy profiles.
+  url: https://data.ontario.ca/dataset/ontario-farm-cash-receipts-by-county-and-crop
+  type: dataset
+  publisher: Ontario Ministry of Agriculture, Food and Agribusiness
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: d4461f70-cab3-46c0-8adc-f4d77945a273
+  metadata_modified: '2026-06-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-agri-food-trade-by-commodity
+  name: Ontario agri-food trade by commodity group
+  name_fr: Échanges agroalimentaires de l’Ontario, par groupe de marchandises
+  description: Ontario agri-food exports and imports by commodity group (live animals, meats, fish, dairy, grains, fruit, vegetables, etc.).
+  url: https://data.ontario.ca/dataset/ontario-agri-food-trade-by-commodity
+  type: dataset
+  publisher: Ontario Ministry of Agriculture, Food and Agribusiness
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 69f0dc2a-7662-40a7-beb3-b949a328c659
+  metadata_modified: '2026-06-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-livestock-community-sales-facilities
+  name: Ontario livestock community sales facilities
+  name_fr: Établissements de vente à l’encan en Ontario
+  description: List of licensed livestock auction facilities in Ontario with name, address, county and class, under the Livestock Community Sales Act.
+  url: https://data.ontario.ca/dataset/ontarios-livestock-community-sales-facilities
+  type: dataset
+  publisher: Ontario Ministry of Agriculture, Food and Agribusiness
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 7d2ab894-d94d-4365-8fc0-a0f388a148ca
+  metadata_modified: '2026-11-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-gocrops-variety-trials
+  name: GoCrops Ontario field crop performance trials
+  description: Third-party variety and hybrid performance trial results for Ontario cereals, corn, pulses, soybeans and canola from the Ontario crop committees.
+  url: https://gocrops.ca/
+  type: portal
+  publisher: Ontario field crop committees (OCCC, OCC, OPCC, OSACC)
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - agriculture
+    - science_and_technology
+  licence: terms-of-use
+  licence_url: https://gocrops.ca/
+  openness_note: Industry committee site; no open licence stated.
+  formats:
+    - HTML
+  frequency: P1Y
   auth: none
   verified:
     date: '2026-12-02'

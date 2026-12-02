@@ -6,27 +6,28 @@ Measured 2026-12-02 by `scripts/harvest.py` against the portals' own catalogue A
 
 | Portal | Where | Platform | Datasets (API count) | Publishers | Featured here | Query |
 |---|---|---|---|---|---|---|
-| GEO.ca (Canadian Geospatial Data Infrastructure) | Canada | geocore | 103441 | – | 57 |  |
-| Open Government Portal (open.canada.ca) | Canada | ckan | 48379 | 133 | 181 |  |
-| BC Data Catalogue | British Columbia | ckan | 3373 | 164 | 17 |  |
-| Alberta Open Government Portal | Alberta | ckan | 3021 | 51 | 5 | `type:opendata` |
-| Données Québec | Quebec | ckan | 1621 | 121 | 35 |  |
-| Edmonton Open Data Portal | Alberta | socrata | 1426 | – | 8 |  |
-| Ontario Data Catalogue | Ontario | ckan | 1148 | 28 | 24 | `access_level:open` |
+| GEO.ca (Canadian Geospatial Data Infrastructure) | Canada | geocore | 103499 | – | 57 |  |
+| Open Government Portal (open.canada.ca) | Canada | ckan | 48447 | 133 | 387 |  |
+| BC Data Catalogue | British Columbia | ckan | 3373 | 164 | 28 |  |
+| Alberta Open Government Portal | Alberta | ckan | 3021 | 51 | 21 | `type:opendata` |
+| Données Québec | Quebec | ckan | 1621 | 121 | 57 |  |
+| Edmonton Open Data Portal | Alberta | socrata | 1426 | – | 9 |  |
+| Ontario Data Catalogue | Ontario | ckan | 1148 | 28 | 53 | `access_level:open` |
 | Oil Sands Monitoring Program Data Catalogue | Alberta | ckan | 977 | 10 | 0 |  |
-| Nova Scotia Open Data Portal | Nova Scotia | socrata | 712 | – | 9 |  |
-| City of Toronto Open Data | Ontario | ckan | 557 | 1 | 10 |  |
+| Nova Scotia Open Data Portal | Nova Scotia | socrata | 712 | – | 18 |  |
+| City of Toronto Open Data | Ontario | ckan | 557 | 1 | 13 |  |
+| Niagara Open Data | Ontario | ckan | 549 | 11 | 0 |  |
 | City of Waterloo Open Data | Ontario | arcgis-hub | 437 | 4 | 0 |  |
 | Cambridge GeoHub | Ontario | arcgis-hub | 437 | 4 | 0 |  |
-| Open Calgary | Alberta | socrata | 414 | – | 9 |  |
-| Portail données ouvertes de Montréal | Quebec | ckan | 405 | – | 8 |  |
+| Open Calgary | Alberta | socrata | 414 | – | 13 |  |
+| Portail données ouvertes de Montréal | Quebec | ckan | 405 | – | 10 |  |
 | City of Windsor Open Data Portal | Ontario | arcgis-hub | 355 | 4 | 0 |  |
 | GNWT Open Data Portal | Northwest Territories | ckan | 341 | 10 | 0 |  |
 | City of Markham Open Data | Ontario | arcgis-hub | 321 | 3 | 0 |  |
-| City of Oshawa Open Data | Ontario | arcgis-hub | 314 | 11 | 0 |  |
-| Open Ottawa | Ontario | arcgis-hub | 302 | 1 | 0 |  |
-| Halifax Open Data | Nova Scotia | arcgis-hub | 248 | 2 | 0 |  |
-| Ontario GeoHub (Land Information Ontario) | Ontario | arcgis-hub | 246 | 17 | 0 |  |
+| City of Oshawa Open Data | Ontario | arcgis-hub | 314 | 10 | 0 |  |
+| Open Ottawa | Ontario | arcgis-hub | 302 | 1 | 1 |  |
+| Halifax Open Data | Nova Scotia | arcgis-hub | 249 | 1 | 0 |  |
+| Ontario GeoHub (Land Information Ontario) | Ontario | arcgis-hub | 246 | 18 | 0 |  |
 | Mississauga Open Data | Ontario | arcgis-hub | 241 | 1 | 0 |  |
 | Winnipeg Open Data | Manitoba | socrata | 237 | – | 6 |  |
 | Saint John Open Data | New Brunswick | arcgis-hub | 231 | 1 | 1 |  |
@@ -37,10 +38,10 @@ Measured 2026-12-02 by `scripts/harvest.py` against the portals' own catalogue A
 | City of Abbotsford Open Data Hub | British Columbia | arcgis-hub | 136 | 1 | 0 |  |
 | London Open Data | Ontario | arcgis-hub | 131 | 2 | 0 |  |
 | Saskatchewan GeoHub | Saskatchewan | arcgis-hub | 128 | 6 | 0 |  |
-| Manitoba GeoPortal | Manitoba | arcgis-hub | 122 | 27 | 0 |  |
+| Manitoba GeoPortal | Manitoba | arcgis-hub | 122 | 27 | 3 |  |
 | City of Barrie Open Data | Ontario | arcgis-hub | 116 | 1 | 0 |  |
 | District of Squamish Open Data | British Columbia | arcgis-hub | 101 | 3 | 0 |  |
-| Prince Edward Island Open Data | Prince Edward Island | arcgis-hub | 90 | 4 | 0 |  |
+| Prince Edward Island Open Data | Prince Edward Island | arcgis-hub | 90 | 4 | 4 |  |
 | Township of Langley Open Data | British Columbia | arcgis-hub | 75 | 1 | 0 |  |
 | Toronto Police Service Public Safety Data Portal | Ontario | arcgis-hub | 71 | 1 | 0 |  |
 | Burnaby Open Data | British Columbia | arcgis-hub | 66 | 3 | 0 |  |
@@ -51,32 +52,31 @@ Measured 2026-12-02 by `scripts/harvest.py` against the portals' own catalogue A
 | Saanich Open Data Portal | British Columbia | arcgis-hub | 51 | 1 | 0 |  |
 | Greater Sudbury Open Data | Ontario | arcgis-hub | 51 | 2 | 0 |  |
 | Metro Vancouver Open Data Portal | British Columbia | arcgis-hub | 47 | 3 | 0 |  |
-| Ville de Trois-Rivières open data | Quebec | ckan | 42 | 1 | 35 | `organization:ville-de-trois-rivieres` |
+| Ville de Trois-Rivières open data | Quebec | ckan | 42 | 1 | 57 | `organization:ville-de-trois-rivieres` |
 | Alberta Geological Survey Open Data | Alberta | arcgis-hub | 41 | 2 | 0 |  |
 | Medicine Hat Open Data | Alberta | arcgis-hub | 40 | 1 | 0 |  |
 | City of Airdrie Open Data | Alberta | arcgis-hub | 39 | 2 | 0 |  |
 | St. Albert Open Data | Alberta | arcgis-hub | 39 | 4 | 0 |  |
-| Ville de Repentigny open data | Quebec | ckan | 39 | 1 | 35 | `organization:ville-de-repentigny` |
+| Ville de Repentigny open data | Quebec | ckan | 39 | 1 | 57 | `organization:ville-de-repentigny` |
 | Municipality of the County of Cumberland Open Data and Mapping GeoHub | Nova Scotia | arcgis-hub | 32 | 3 | 0 |  |
-| Ville de Longueuil open data | Quebec | ckan | 31 | 1 | 35 | `organization:ville-de-longueuil` |
-| Ville de Saguenay open data | Quebec | ckan | 27 | 1 | 35 | `organization:ville-de-saguenay` |
-| Ville de Saint-Hyacinthe open data | Quebec | ckan | 27 | 1 | 35 | `organization:ville-de-saint-hyacinthe` |
-| Ville de Rimouski open data | Quebec | ckan | 26 | 1 | 35 | `organization:ville-de-rimouski` |
+| Ville de Longueuil open data | Quebec | ckan | 31 | 1 | 57 | `organization:ville-de-longueuil` |
+| Ville de Saguenay open data | Quebec | ckan | 27 | 1 | 57 | `organization:ville-de-saguenay` |
+| Ville de Saint-Hyacinthe open data | Quebec | ckan | 27 | 1 | 57 | `organization:ville-de-saint-hyacinthe` |
+| Ville de Rimouski open data | Quebec | ckan | 26 | 1 | 57 | `organization:ville-de-rimouski` |
 | Hydro-Québec open data | Quebec | opendatasoft | 26 | 1 | 2 |  |
 | Government of Newfoundland and Labrador GeoHub | Newfoundland and Labrador | arcgis-hub | 25 | 1 | 0 |  |
-| Ville de Shawinigan open data | Quebec | ckan | 23 | 1 | 35 | `organization:ville-de-shawinigan` |
-| Ville de Rouyn-Noranda open data | Quebec | ckan | 20 | 1 | 35 | `organization:ville-de-rouyn-noranda` |
+| Ville de Shawinigan open data | Quebec | ckan | 23 | 1 | 57 | `organization:ville-de-shawinigan` |
+| Ville de Rouyn-Noranda open data | Quebec | ckan | 20 | 1 | 57 | `organization:ville-de-rouyn-noranda` |
+| TRCA open data | Ontario | ckan | 19 | 4 | 0 |  |
 | Edmundston open data / Données ouvertes Edmundston | New Brunswick | arcgis-hub | 18 | 1 | 0 |  |
 | City of Delta Open Data | British Columbia | arcgis-hub | 17 | 1 | 0 |  |
 | St. Catharines Open Data | Ontario | arcgis-hub | 15 | 4 | 0 |  |
-| Ville de Lévis open data | Quebec | ckan | 15 | 1 | 35 | `organization:ville-de-levis` |
-| Communauté métropolitaine de Québec open data | Quebec | ckan | 11 | 1 | 35 | `organization:cm-quebec` |
+| Ville de Lévis open data | Quebec | ckan | 15 | 1 | 57 | `organization:ville-de-levis` |
+| Communauté métropolitaine de Québec open data | Quebec | ckan | 11 | 1 | 57 | `organization:cm-quebec` |
 | Town of Happy Valley-Goose Bay Open Data Portal | Newfoundland and Labrador | arcgis-hub | 9 | 2 | 0 |  |
-| Ville de Sherbrooke open data | Quebec | ckan | 7 | 1 | 35 | `organization:ville-de-sherbrooke` |
+| Ville de Sherbrooke open data | Quebec | ckan | 7 | 1 | 57 | `organization:ville-de-sherbrooke` |
 | Coquitlam Open Data | British Columbia | arcgis-hub | – | – | 0 |  |
 | New Westminster Open Data Portal | British Columbia | arcgis-hub | – | – | 0 |  |
-| TRCA open data | Ontario | ckan | – | – | 0 |  |
-| Niagara Open Data | Ontario | ckan | – | – | 0 |  |
 
 Notes:
 - Alberta's portal also holds about 35,000 publications. The count above is filtered to `type:opendata`.
@@ -85,7 +85,7 @@ Notes:
 
 ## What the national portal contains
 
-open.canada.ca holds 48,379 records: 36,331 federal, 11,762 provincial (harvested from provincial portals) and 286 municipal. Harvested copies are listed here at their original publisher.
+open.canada.ca holds 48,447 records: 36,331 federal, 11,830 provincial (harvested from provincial portals) and 286 municipal. Harvested copies are listed here at their original publisher.
 
 ## Largest federal-portal publishers
 
@@ -93,35 +93,35 @@ Publishers ranked by record count on open.canada.ca, and how many entries here c
 
 | Publisher | Records on open.canada.ca | Entries here |
 |---|---|---|
-| Statistics Canada | 10,273 | 26 |
-| Natural Resources Canada | 10,257 | 47 |
-| Health Canada | 2,987 | 11 |
-| Government of Yukon | 2,965 | 3 |
-| Government of Alberta | 2,901 | 6 |
+| Statistics Canada | 10,273 | 67 |
+| Natural Resources Canada | 10,257 | 95 |
+| Health Canada | 2,987 | 14 |
+| Government of Yukon | 2,965 | 8 |
+| Government of Alberta | 2,902 | 10 |
 | Global Affairs Canada | 2,316 | 3 |
-| Government of British Columbia | 1,685 | 6 |
+| Government of British Columbia | 1,685 | 12 |
 | Government and Municipalities of Québec | 1,529 | 2 |
-| Environment and Climate Change Canada | 1,224 | 21 |
-| Government of Ontario | 993 | 4 |
-| Fisheries and Oceans Canada | 938 | 11 |
+| Environment and Climate Change Canada | 1,224 | 37 |
+| Government of Ontario | 998 | 4 |
+| Fisheries and Oceans Canada | 938 | 26 |
 | Public Health Agency of Canada | 761 | 3 |
-| Government of Nova Scotia | 751 | 11 |
+| Government of Nova Scotia | 751 | 13 |
 | Parks Canada | 599 | 3 |
 | Department of Justice Canada | 551 | 2 |
 | Transportation Safety Board of Canada | 451 | 2 |
-| Government of Saskatchewan | 413 | 2 |
-| Agriculture and Agri-Food Canada | 401 | 6 |
+| Government of Saskatchewan | 416 | 2 |
+| Agriculture and Agri-Food Canada | 401 | 47 |
 | Office of the Auditor General of Canada | 382 | 0 |
 | Canada Revenue Agency | 349 | 3 |
 | Communications Security Establishment Canada | 341 | 0 |
+| Government of Manitoba | 322 | 4 |
 | Treasury Board of Canada Secretariat | 316 | 14 |
-| Canadian Food Inspection Agency | 292 | 0 |
+| Canadian Food Inspection Agency | 292 | 12 |
 | Correctional Service of Canada | 285 | 0 |
 | Employment and Social Development Canada | 269 | 10 |
-| Government of Manitoba | 264 | 3 |
 | Public Services and Procurement Canada | 242 | 4 |
-| Government of New Brunswick | 234 | 6 |
-| Canadian Nuclear Safety Commission | 204 | 3 |
+| Government of New Brunswick | 235 | 8 |
+| Canadian Nuclear Safety Commission | 204 | 12 |
 | National Defence | 176 | 1 |
 
 ## Most downloaded federal datasets
@@ -233,7 +233,7 @@ Source: the portal's own [Open Government Analytics](https://open.canada.ca/data
 
 ## Most viewed on GEO.ca
 
-Source: the [GEO.ca](https://geo.ca/) search API (`geocore.api.geo.ca`), sorted by its own popularity score. GEO.ca indexes the federal, provincial and territorial records of the Canadian Geospatial Data Infrastructure. **58 listed, 42 excluded with a reason, 0 missing.**
+Source: the [GEO.ca](https://geo.ca/) search API (`geocore.api.geo.ca`), sorted by its own popularity score. GEO.ca indexes the federal, provincial and territorial records of the Canadian Geospatial Data Infrastructure. **61 listed, 39 excluded with a reason, 0 missing.**
 
 | Rank | Record | Publisher | Status |
 |---|---|---|---|
@@ -245,7 +245,7 @@ Source: the [GEO.ca](https://geo.ca/) search API (`geocore.api.geo.ca`), sorted 
 | 6 | [Record - S1A-EW-GRDM-1SDH-20240523T063959-20240523T064104-053995-069068-596B-Sentinel-1](https://app.geo.ca/en-ca/map-browser/record/eodms-sentinel-1-885aa4c3-a4cc-46de-9da3-f8277ce77612) | Government of Canada | excluded: Single Sentinel-1 scene; the collection is listed as eodms |
 | 7 | [National Hydro Network - NHN - GeoBase Series](https://app.geo.ca/en-ca/map-browser/record/a4b190fe-e090-4e6d-881e-b87956c07977) | Government of Canada | listed as `ogp-national-hydro-network` |
 | 8 | [Floods in Canada - Cartographic Product Collection](https://app.geo.ca/en-ca/map-browser/record/08b810c2-7c81-40f1-adb1-c32c8a2c9f50) | Government of Canada | listed as `ogp-floods-collection` |
-| 9 | [Canadian Digital Elevation Model, 1945-2011](https://app.geo.ca/en-ca/map-browser/record/7f245e4d-76c2-4caa-951a-45d1d2051333) | Government of Canada | excluded: Superseded by the Medium Resolution DEM (ogp-mrdem) |
+| 9 | [Canadian Digital Elevation Model, 1945-2011](https://app.geo.ca/en-ca/map-browser/record/7f245e4d-76c2-4caa-951a-45d1d2051333) | Government of Canada | listed as `nrcan-cdem` |
 | 10 | [Temporal Series of the National Air Photo Library (NAPL) - Regina, Saskatchewan (1947-1967)](https://app.geo.ca/en-ca/map-browser/record/03ccfb5c-a06e-43e3-80fd-09d4f8f69703) | Government of Canada | excluded: One city of the NAPL temporal series (ogp-napl-temporal-series) |
 | 11 | [Land Surface Evapotranspiration for Canada's Landmass](https://app.geo.ca/en-ca/map-browser/record/0005301b-624e-4000-8dad-a1a1ac6b46c2) | Government of Canada | listed as `ogp-evapotranspiration` |
 | 12 | [High Resolution Digital Elevation Model (HRDEM) - CanElevation Series](https://app.geo.ca/en-ca/map-browser/record/957782bf-847c-4644-a757-e383c0057995) | Government of Canada | listed as `ogp-hrdem` |
@@ -257,7 +257,7 @@ Source: the [GEO.ca](https://geo.ca/) search API (`geocore.api.geo.ca`), sorted 
 | 18 | [Temporal Series of the National Air Photo Library (NAPL) - Ottawa River, Ontario/Quebec (1950-2001)](https://app.geo.ca/en-ca/map-browser/record/f129611d-7ca1-418b-8390-ebac5adf958e) | Government of Canada | excluded: One area of the NAPL temporal series (ogp-napl-temporal-series) |
 | 19 | [National Road Network - NRN - GeoBase Series](https://app.geo.ca/en-ca/map-browser/record/3d282116-e556-400c-9306-ca1a3cada77f) | Government of Canada | listed as `ogp-national-road-network` |
 | 20 | [Federal Electoral Districts - Canada 2019](https://app.geo.ca/en-ca/map-browser/record/5931f6f0-0008-4b0c-94d7-a1ff596182c5) | Government of Canada | excluded: Boundaries of the 2013 representation order, replaced for elections from 2025 |
-| 21 | [Orthoimages of Canada, 1999-2003](https://app.geo.ca/en-ca/map-browser/record/560351c7-061f-442f-9539-e38bb453ccbf) | Government of Canada | excluded: Earlier edition of the orthoimage series (ogp-orthoimages-2005-2010) |
+| 21 | [Orthoimages of Canada, 1999-2003](https://app.geo.ca/en-ca/map-browser/record/560351c7-061f-442f-9539-e38bb453ccbf) | Government of Canada | listed as `nrcan-orthoimages-1999-2003` |
 | 22 | [Maps of reporting facilities – criteria air contaminants](https://app.geo.ca/en-ca/map-browser/record/274ede77-27b9-46b8-96c8-4d7d4a706f08) | Government of Canada | excluded: Map rendering of NPRI data (ogp-npri-releases) |
 | 23 | [Extreme Weather Indices: Precipitation](https://app.geo.ca/en-ca/map-browser/record/0a2e22a2-a7a1-47d4-9249-3eaafe1c815b) | Government of Canada | listed as `ogp-extreme-weather-indices` |
 | 24 | [Canada's National Earthquake Scenario Catalogue](https://app.geo.ca/en-ca/map-browser/record/085024ac-5a48-427a-a2ea-d62af73f2142) | Government of Canada | listed as `ogp-earthquake-scenarios` |
@@ -283,7 +283,7 @@ Source: the [GEO.ca](https://geo.ca/) search API (`geocore.api.geo.ca`), sorted 
 | 44 | [Extreme Flow Statistics](https://app.geo.ca/en-ca/map-browser/record/126ba69b-f646-4f3b-8c2d-6984f2af82d7) | Government of Ontario | listed as `on-extreme-flow-statistics` |
 | 45 | [National Railway Network - NRWN - GeoBase Series](https://app.geo.ca/en-ca/map-browser/record/ac26807e-a1e8-49fa-87bf-451175a859b8) | Government of Canada | listed as `ogp-national-railway-network` |
 | 46 | [Airports](https://app.geo.ca/en-ca/map-browser/record/3a1eb6ef-6054-4f9d-b1f6-c30322cd7abf) | Government of Canada | listed as `ogp-airports` |
-| 47 | [Acquisition plans of the RADARSAT Constellation Mission](https://app.geo.ca/en-ca/map-browser/record/d2a5bf2b-064c-4baf-b69e-0986ae6922cf) | Government of Canada | excluded: Operational acquisition schedule; the imagery is in eodms |
+| 47 | [Acquisition plans of the RADARSAT Constellation Mission](https://app.geo.ca/en-ca/map-browser/record/d2a5bf2b-064c-4baf-b69e-0986ae6922cf) | Government of Canada | listed as `csa-rcm-acquisition-plans` |
 | 48 | [The Canadian Radiological Monitoring Network – Tritium in Drinking Water](https://app.geo.ca/en-ca/map-browser/record/0f45b62a-b4f6-4eaa-ad84-2fca80108d0b) | Government of Canada | excluded: Sibling series of the radiological network (ogp-radiological-monitoring) |
 | 49 | [Hydrology: Hydrometric Watershed Boundaries (Historical)](https://app.geo.ca/en-ca/map-browser/record/02c0e328-e871-4d05-a672-8faf99ebfc11) | Government of British Columbia | excluded: Historical BC watershed boundaries, no longer maintained |
 | 50 | [Mineral Occurrence](https://app.geo.ca/en-ca/map-browser/record/058b74e9-de96-77c5-f196-e679a3d7ea38) | Government of New Brunswick | listed as `nb-mineral-occurrence` |

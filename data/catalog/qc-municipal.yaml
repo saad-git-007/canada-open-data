@@ -80,7 +80,7 @@
     platform: ckan
     endpoint: https://donnees.montreal.ca/api/3/action
     id: requete-311
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -140,7 +140,7 @@
     platform: ckan
     endpoint: https://donnees.montreal.ca/api/3/action
     id: arbres
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -200,7 +200,7 @@
     platform: ckan
     endpoint: https://donnees.montreal.ca/api/3/action
     id: cyclistes
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -648,8 +648,7 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: exo-gtfs
   name: exo GTFS feeds
   name_fr: Données ouvertes exo (GTFS)
@@ -931,6 +930,91 @@
     - SOAP
   frequency: realtime
   auth: free-key
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-municipal-buildings-energy
+  name: Energy consumption and GHG emissions of Montréal municipal buildings (2,000 m² and over)
+  name_fr: Consommation d'énergie et émissions de gaz à effet de serre des bâtiments municipaux de 2000 m² et plus
+  description: Annual energy use and GHG emissions of City of Montréal buildings of 2,000 m² and over, disclosed under By-law 21-042 on large-building GHG disclosure.
+  url: https://donnees.montreal.ca/dataset/consommation-emissions-batiments-municipaux
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: cc-by-4.0
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: consommation-emissions-batiments-municipaux
+  metadata_modified: '2026-05-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-rooftop-pv-potential
+  name: Technical rooftop solar PV potential, Montréal
+  name_fr: Potentiel technique de production solaire photovoltaïque des toits
+  description: Per-building estimate of usable roof area, installable PV capacity and annual solar production for every building on the island of Montréal.
+  url: https://donnees.montreal.ca/dataset/potentiel-photovoltaique-technique-sur-toit
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - GPKG
+  frequency: irregular
+  auth: none
+  also_listed_at:
+    - https://www.donneesquebec.ca/recherche/dataset/vmtl-potentiel-photovoltaique-technique-sur-toit
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: potentiel-photovoltaique-technique-sur-toit
+  metadata_modified: '2026-05-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-aerial-photo-library
+  name: Photographies aériennes - Photothèque (Ville de Montréal)
+  name_fr: Photographies aériennes - Photothèque
+  description: Montréal's archive of over 22,000 aerial photographs (mostly 1950-2003, earliest 1930) with an interactive map for downloading images.
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-phototheque
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - history_and_archaeology
+    - science_and_technology
+  licence: qc-cc-by
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
   verified:
     date: '2026-12-02'
     status: ok

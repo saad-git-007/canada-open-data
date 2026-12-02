@@ -46,8 +46,7 @@
     date: '2026-12-02'
     status: blocked
     code: 200
-    via: browser
-    note: human verification required
+    via: http
 - id: pe-gis-data-catalogue
   name: Prince Edward Island GIS data catalogue
   description: Provincial GIS layers for PEI (property parcels, civic addresses, roads, hydrography, land use, orthophotos); some free, some at cost.
@@ -91,3 +90,110 @@
     - PDF
   frequency: irregular
   auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pe-corporate-land-use-inventory-2020
+  name: PEI Corporate Land Use Inventory 2020
+  description: Province-wide 2020 land use and land cover polygons for PEI (agriculture, forest, wetland, etc.) with cover and history fields; for farmland and land-use change studies.
+  url: https://data.princeedwardisland.ca/datasets/8cdbb4c526e7438986634b6d431285b8_0
+  docs_url: https://gis.princeedwardisland.ca/server/rest/services/Hosted/CLUI2020_OpenData/FeatureServer
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: pei-oglpei
+  openness_note: Item licence field is blank; 2010 edition on the same portal states the Open Government Licence - PEI.
+  formats:
+    - ESRI REST
+    - SHP
+    - CSV
+    - GeoJSON
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pe-soils
+  name: PEI Soils
+  description: Soil survey polygons for Prince Edward Island (soil series, texture, drainage) as an ArcGIS feature service; for farm planning and erosion risk.
+  url: https://data.princeedwardisland.ca/datasets/576af49a64a94665a89a655b8990a137_0
+  docs_url: https://gis.princeedwardisland.ca/server/rest/services/Hosted/Soils/FeatureServer
+  type: dataset
+  publisher: Government of Prince Edward Island (Resource Inventory and Modeling Section)
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: pei-oglpei
+  openness_note: Item licence field blank; published on the PEI open data hub.
+  formats:
+    - ESRI REST
+    - SHP
+    - CSV
+    - GeoJSON
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pe-mussel-monitoring
+  name: PEI Mussel Monitoring Program
+  description: PEI mussel larvae concentration and size, water temperature, Pseudo-nitzschia and tunicate observations by site and date; for mussel spat collection timing.
+  url: https://data.princeedwardisland.ca/datasets/8a40ddae1f554f90829872ce9ef3f1b2_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: pei-oglpei
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pe-oyster-monitoring
+  name: PEI Oyster Monitoring Program results
+  description: PEI oyster larvae counts, concentration class, size range and water temperature by site and date; for oyster spat collection timing.
+  url: https://data.princeedwardisland.ca/datasets/968d606d569143c2aa69222d23696279_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: pei-oglpei
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

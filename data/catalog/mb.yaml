@@ -263,3 +263,219 @@
     status: ok
     code: 200
     via: http
+- id: mb-oil-gas-statistics
+  name: Manitoba Oil and Gas Statistics and Weekly Well Activity
+  description: Manitoba petroleum statistics (licences, wells drilled, production, spills since 1990), weekly well activity reports and UWI well list.
+  url: https://www.gov.mb.ca/iem/petroleum/stats/index.html
+  docs_url: https://www.gov.mb.ca/iem/petroleum/wwar/index.html
+  type: dataset
+  publisher: Manitoba Economic Development, Investment, Trade and Natural Resources
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.gov.mb.ca/legal/copyright.html
+  openness_note: Free statistics and weekly reports; the full digital well dataset is sold (page lists an annual purchase price).
+  formats:
+    - HTML
+    - PDF
+    - XLSX
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mb-lidar-tracker
+  name: Manitoba LiDAR Tracker
+  description: Footprints of LiDAR acquisitions by the Government of Manitoba, as CSV, GeoJSON, GeoPackage, KML and ArcGIS feature service, to find available elevation data.
+  url: https://geoportal.gov.mb.ca/datasets/manitoba::manitoba-lidar-tracker
+  type: dataset
+  publisher: Government of Manitoba
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: mb-omb
+  formats:
+    - CSV
+    - ESRI REST
+    - GDB
+    - GEOJSON
+    - GPKG
+    - KML
+    - SHP
+    - TXT
+  frequency: unknown
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/2bd40be2-8077-f1a1-6a07-b87f69793d03
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2bd40be2-8077-f1a1-6a07-b87f69793d03
+  metadata_modified: '2025-02-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: aafc-thematic-soil-maps-manitoba
+  name: Thematic Soil Maps of Manitoba
+  name_fr: Cartes pédologiques thématiques du Manitoba
+  description: Condensed Manitoba detailed soils database with slope, drainage, agricultural capability, erosion and salinity themes; for farm and land-use planning.
+  url: https://open.canada.ca/data/en/dataset/812ae6be-42bb-4ccf-8d0e-d94cace1c698
+  type: dataset
+  publisher: Agriculture and Agri-Food Canada
+  jurisdiction:
+    level: federal
+    region: MB
+  subjects:
+    - agriculture
+    - nature_and_environment
+    - form_descriptors
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - GPKG
+    - FGDB/GDB
+    - PDF
+    - ESRI REST
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 812ae6be-42bb-4ccf-8d0e-d94cace1c698
+  metadata_modified: '2026-05-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mb-soil-survey
+  name: Soil Survey Manitoba
+  description: Manitoba Agriculture detailed soil survey polygons with soil series, texture, drainage, agricultural capability and interpretations, as an ArcGIS feature service.
+  url: https://geoportal.gov.mb.ca/datasets/45fe2e7537ce499bbfe90c15cca2f6f4_0
+  docs_url: https://services.arcgis.com/mMUesHYPkXjaFGfS/arcgis/rest/services/Soil_Survey_MB/FeatureServer
+  type: api
+  publisher: Manitoba Agriculture
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://www.gov.mb.ca/legal/copyright.html
+  openness_note: Item licence text is a use disclaimer pointing to Manitoba copyright notice, not an open data licence.
+  formats:
+    - ESRI REST
+    - SHP
+    - CSV
+    - GeoJSON
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mb-agrimaps
+  name: Manitoba AgriMaps
+  description: Manitoba Agriculture web app combining soil survey data, agricultural interpretations and other public agricultural layers for farm and land-use planning.
+  url: https://experience.arcgis.com/experience/90713dfec03b47d6a754628191cbeb4a
+  type: portal
+  publisher: Manitoba Agriculture
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: mb-omb
+  formats:
+    - Web map
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mb-food-safety-inspection-data
+  name: Manitoba Agriculture food safety and inspection data
+  description: Dashboards of Manitoba food-establishment inspections, violations, top violations and escalating enforcement over the last five years.
+  url: https://geoportal.gov.mb.ca/datasets/1cb0a58717344fb49eebfa3c405495b5
+  type: dataset
+  publisher: Manitoba Agriculture (Food Safety and Inspection Branch)
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - health_and_safety
+    - agriculture
+  licence: mb-omb
+  formats:
+    - Dashboard
+    - ESRI REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mb-masc-mmpp-yield-data
+  name: Manitoba Management Plus Program (MMPP) yield data
+  description: MASC crop insurance yield data by crop, variety, soil type and risk area (Yield Manitoba, variety and soil browsers), for variety and agronomic decisions.
+  url: https://www.masc.mb.ca/insurance/tools-resources/manitoba-management-plus-program-mmpp/
+  docs_url: https://data.winnipeg.ca/d/5ctu-8526
+  type: dataset
+  publisher: Manitoba Agricultural Services Corporation
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - agriculture
+  licence: terms-of-use
+  licence_url: https://www.masc.mb.ca/insurance/tools-resources/manitoba-management-plus-program-mmpp/
+  openness_note: MASC site has no open licence; an older 'MASC Crop Yield And Acreage By Variety' copy on data.winnipeg.ca (last updated 2021) is under OGL-Canada.
+  formats:
+    - HTML
+    - PDF
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mb-crop-report
+  name: Manitoba Crop Report
+  description: 'Manitoba Agriculture weekly crop reports in season: seeding, crop development, pests, moisture and harvest progress by region, with archive.'
+  url: https://www.gov.mb.ca/agriculture/crops/seasonal-reports/crop-report-archive/index.html
+  type: dataset
+  publisher: Manitoba Agriculture
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - agriculture
+  licence: terms-of-use
+  licence_url: https://www.gov.mb.ca/legal/copyright.html
+  formats:
+    - PDF
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

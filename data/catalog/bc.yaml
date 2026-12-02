@@ -70,10 +70,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: error
-    code: null
-    via: browser
-    note: page rendered without content
+    status: ok
+    code: 200
+    via: http
 - id: bc-drivebc-open511
   name: DriveBC Open511 API
   description: Road events, closures and construction on BC highways using the Open511 standard, no key required.
@@ -115,10 +114,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: error
-    code: null
-    via: browser
-    note: page rendered without content
+    status: ok
+    code: 200
+    via: http
 - id: bc-crf-salaries
   name: CRF Detailed Schedules of Payments - Employees with a gross salary of $75,000 or more
   description: BC public servants paid $75,000 or more, with remuneration and expenses, from the Public Accounts.
@@ -535,10 +533,9 @@
   auth: free-key
   verified:
     date: '2026-12-02'
-    status: error
-    code: null
-    via: browser
-    note: page rendered without content
+    status: ok
+    code: 200
+    via: http
 - id: bc-imapbc
   name: iMapBC
   description: Province of BC web map viewer for browsing, querying and exporting BC Geographic Warehouse layers (land, resource, admin data).
@@ -1173,6 +1170,600 @@
     - CSV
   frequency: P1D
   auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-png-tenure-registry-extract
+  name: Provincial Oil and Gas Tenure Registry Extract (non-confidential records)
+  description: Monthly multi-file snapshot of BC Crown petroleum and natural gas tenure (leases, licences, permits, owners) with data dictionary.
+  url: https://catalogue.data.gov.bc.ca/dataset/provincial-oil-and-gas-tenure-registry-extract-non-confidential-records-
+  type: bulk
+  publisher: Government of British Columbia (Tenure and Resource Stewardship)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - ZIP
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: provincial-oil-and-gas-tenure-registry-extract-non-confidential-records-
+  metadata_modified: '2026-11-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-ghg-industrial-facilities
+  name: BC Greenhouse Gas Emissions Individual Facilities Summary
+  description: Summaries of BC industrial facility GHG emission reports (facilities over 10,000 t CO2e), largely oil and gas processing and LNG.
+  url: https://catalogue.data.gov.bc.ca/dataset/2188fa9f-802d-426f-bfe3-633114f9b68b
+  type: dataset
+  publisher: BC Climate Action Secretariat
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 2188fa9f-802d-426f-bfe3-633114f9b68b
+  metadata_modified: '2022-04-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: chime-frb-catalogs
+  name: CHIME/FRB fast radio burst catalogs
+  description: Catalogs of fast radio bursts detected by the CHIME telescope (DRAO, BC), with positions, fluence and dispersion; CSV, JSON and FITS downloads, raw data at CANFAR.
+  url: https://chime-frb.ca/
+  docs_url: https://chime-frb.ca/catalogs/catalog1
+  type: dataset
+  publisher: CHIME/FRB Collaboration
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - science_and_technology
+  licence: terms-of-use
+  licence_url: https://chime-frb.ca/catalogs/catalog1
+  openness_note: No explicit licence seen on the catalog pages; each release has a DOI and a "How to cite" section.
+  formats:
+    - CSV
+    - JSON
+    - FITS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-lidarbc
+  name: LidarBC Open LiDAR Data Portal
+  description: British Columbia's portal for open LiDAR point clouds, DEMs and related products collected by the provincial government, with map-based tile download.
+  url: https://lidar.gov.bc.ca/
+  docs_url: https://catalogue.data.gov.bc.ca/dataset/lidarbc-open-lidar-data-portal
+  type: portal
+  publisher: Government of British Columbia (GeoBC)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - LAZ
+    - GeoTIFF
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-imagery-wms
+  name: BC Imagery Web Map Service
+  description: WMS imagery service from GeoBC serving provincial orthophoto and satellite image mosaics for viewing in GIS and web maps.
+  url: https://catalogue.data.gov.bc.ca/dataset/imagery-web-map-service
+  type: api
+  publisher: Government of British Columbia (GeoBC)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - science_and_technology
+  licence: terms-of-use
+  licence_url: https://www2.gov.bc.ca/gov/content/home/copyright
+  openness_note: Catalogue licence is "Access Only" (view via service; not an open licence).
+  formats:
+    - WMS
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-air-photo-viewer
+  name: BC Air Photo Viewer
+  description: Viewer to display, download reduced-resolution copies of and order BC government air photos taken 1996-2012.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-air-photo-viewer
+  type: portal
+  publisher: Government of British Columbia (GeoBC)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - science_and_technology
+    - history_and_archaeology
+  licence: terms-of-use
+  licence_url: https://www2.gov.bc.ca/gov/content/home/copyright
+  openness_note: Reduced-resolution images may be viewed, downloaded and printed but full copyright remains with the Province; full-resolution photos are ordered.
+  formats:
+    - KML
+    - JPEG
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-mascot-geodetic-control
+  name: MASCOT geodetic control monuments (BC)
+  description: Locations and attributes of BC geodetic control monuments (MASCOT) with accurately determined coordinates and elevations for referencing surveys and imagery.
+  url: https://catalogue.data.gov.bc.ca/dataset/mascot-geodetic-control-monuments
+  type: dataset
+  publisher: Government of British Columbia (GeoBC)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - science_and_technology
+  licence: bc-oglbc
+  formats:
+    - WMS
+    - KML
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-burn-severity-same-year
+  name: BC fire burn severity - same year
+  description: Current-year burn severity classes for large BC wildfires (over 100 ha) mapped from pre/post-fire Sentinel-2 or Landsat imagery.
+  url: https://catalogue.data.gov.bc.ca/dataset/fire-burn-severity-same-year
+  type: dataset
+  publisher: Government of British Columbia (Forest Analysis and Inventory Branch)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: bc-oglbc
+  formats:
+    - WMS
+    - KML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-pacific-commercial-licences
+  name: Commercial Fisheries - Licences - Pacific Region Licences
+  name_fr: Pêche commerciale - Permis - Permis du Région du Pacifique
+  description: Statistics on commercial fishing licences and registered vessels in DFO Pacific Region, from 1985.
+  url: https://open.canada.ca/data/en/dataset/f7c5e851-02d5-4f33-b361-38a33f619375
+  type: dataset
+  publisher: Fisheries and Oceans Canada
+  jurisdiction:
+    level: federal
+    region: BC
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f7c5e851-02d5-4f33-b361-38a33f619375
+  metadata_modified: '2026-05-08'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-pacific-salmon-inseason-catch
+  name: Pacific Region Commercial Salmon Fishery In-season Catch Estimates
+  name_fr: Pêche commerciale au saumon dans la région du Pacifique Estimations des prises en saison
+  description: In-season catch estimates for Pacific commercial salmon fisheries by area, gear and species from DFO's Fishery Operations System.
+  url: https://open.canada.ca/data/en/dataset/7ac5fe02-308d-4fff-b805-80194f8ddeb4
+  type: dataset
+  publisher: Fisheries and Oceans Canada
+  jurisdiction:
+    level: federal
+    region: BC
+  subjects:
+    - agriculture
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - CSV
+    - ESRI REST
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 7ac5fe02-308d-4fff-b805-80194f8ddeb4
+  metadata_modified: '2026-08-21'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-bc-salmon-farm-fish-health
+  name: Managing transfers and fish health at British Columbia salmon farms
+  name_fr: Transfert du saumon et maintien de sa santé dans les fermes salmonicoles de la Colombie-Britannique
+  description: Quarterly fish health and transfer management data for British Columbia salmon farms, reported under aquaculture licence conditions.
+  url: https://open.canada.ca/data/en/dataset/700fe290-7653-49e1-b961-741dc1ead924
+  type: dataset
+  publisher: Fisheries and Oceans Canada
+  jurisdiction:
+    level: federal
+    region: BC
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 700fe290-7653-49e1-b961-741dc1ead924
+  metadata_modified: '2026-11-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-bc-aquaculture-mortality-events
+  name: Mortality events at British Columbia marine finfish aquaculture sites
+  name_fr: Épisodes de mortalité dans des sites de piscicultures marine de la Colombie-Britannique
+  description: Mortality events reported by British Columbia marine finfish aquaculture sites when deaths exceed licence thresholds, with causes.
+  url: https://open.canada.ca/data/en/dataset/7fbb2662-391a-4df7-99b4-3343fa68fc93
+  type: dataset
+  publisher: Fisheries and Oceans Canada
+  jurisdiction:
+    level: federal
+    region: BC
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 7fbb2662-391a-4df7-99b4-3343fa68fc93
+  metadata_modified: '2026-10-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-bc-sea-lice-counts
+  name: Industry sea lice counts at BC marine finfish aquaculture sites
+  name_fr: Le dénombrement des poux du poisson par l'industrie aux sites d'aquaculture de poissons marins de la C.-B.
+  description: Industry sea lice counts at British Columbia marine finfish aquaculture sites, reported under DFO licence conditions; for wild-farmed salmon interaction studies.
+  url: https://open.canada.ca/data/en/dataset/3cafbe89-c98b-4b44-88f1-594e8d28838d
+  type: dataset
+  publisher: Fisheries and Oceans Canada
+  jurisdiction:
+    level: federal
+    region: BC
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - TXT
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3cafbe89-c98b-4b44-88f1-594e8d28838d
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-bc-groundfish-catch-effort
+  name: British Columbia Commercial Groundfish Fishery Catch and Effort Estimates
+  name_fr: Estimations des prises et de l’effort dans le secteur de la pêche commerciale aux poissons de fond en Colombie-Britannique
+  description: Catch and effort for all species in the BC commercial groundfish fishery from commercial monitoring programs; for stock assessment.
+  url: https://open.canada.ca/data/en/dataset/f820f448-5ff5-4fae-97a7-5c89a3de2ef5
+  type: dataset
+  publisher: Fisheries and Oceans Canada
+  jurisdiction:
+    level: federal
+    region: BC
+  subjects:
+    - agriculture
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+    - CSV
+    - ESRI REST
+    - DOCX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f820f448-5ff5-4fae-97a7-5c89a3de2ef5
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-georgia-strait-creel-survey
+  name: Recreational Catch Statistics - Georgia Strait Creel Summary
+  name_fr: Statistiques sur les prises récréatives - Enquête par interrogation des pêcheurs dans le détroit de Georgia
+  description: Annual summaries of recreational catch and effort from DFO's Strait of Georgia creel survey.
+  url: https://open.canada.ca/data/en/dataset/e0e22b54-29ac-432c-b208-7b10f3fc6ad5
+  type: dataset
+  publisher: Fisheries and Oceans Canada
+  jurisdiction:
+    level: federal
+    region: BC
+  subjects:
+    - agriculture
+    - nature_and_environment
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e0e22b54-29ac-432c-b208-7b10f3fc6ad5
+  metadata_modified: '2026-05-08'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: dfo-pacific-shellfish-closures
+  name: Bivalve shellfish contamination closures in BC
+  description: DFO Pacific Region notices and maps of shellfish harvesting closures for biotoxins (PSP, DSP, ASP), sanitary contamination and Vibrio, by area and subarea.
+  url: https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/index-eng.html
+  type: dataset
+  publisher: Fisheries and Oceans Canada (Pacific Region)
+  jurisdiction:
+    level: federal
+    region: BC
+  subjects:
+    - health_and_safety
+    - agriculture
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  formats:
+    - HTML
+    - Web map
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: timeout
+    code: null
+    via: http
+- id: bc-alc-alr-polygons
+  name: ALC Agricultural Land Reserve polygons
+  description: Boundaries of BC's Agricultural Land Reserve, land reserved for agriculture based on soil and climate; updated quarterly, via WMS/KML and download.
+  url: https://catalogue.data.gov.bc.ca/dataset/alc-agricultural-land-reserve-polygons
+  type: dataset
+  publisher: Agricultural Land Commission
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - agriculture
+    - government_and_politics
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 92e17599-ac8a-47c8-877c-107768cb373c
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-soil-mapping-data-packages
+  name: BC Soil Mapping Data Packages
+  description: Downloadable BC soil survey maps with soil names, layer files and agriculture capability, as shapefile, FGDB and KMZ; data behind the SIFT viewer.
+  url: https://catalogue.data.gov.bc.ca/dataset/soil-mapping-data-packages
+  type: bulk
+  publisher: BC Ministry of Water, Land and Resource Stewardship (Knowledge Management)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - SHP
+    - FGDB
+    - KMZ
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 4e205b8d-f259-44a2-89ab-4d02d287136f
+  metadata_modified: '2026-11-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-agriculture-capability
+  name: BC Agriculture Capability Mapping
+  description: Digitized BC agriculture capability ratings (classes and limitations, unimproved and improved) from legacy 1:50k/1:20k maps, as shapefile, FGDB, KMZ and CSV.
+  url: https://catalogue.data.gov.bc.ca/dataset/agriculture-capability-mapping
+  type: dataset
+  publisher: BC Ministry of Agriculture and Food
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - FGDB
+    - SHP
+    - KMZ
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 582a6147-4e24-468c-a048-762302139afc
+  metadata_modified: '2026-10-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-seafood-production
+  name: BC Seafood Production
+  description: Annual BC seafood harvest volume, landed value and wholesale value of processed products by species and source (wild fisheries or aquaculture).
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-seafood-production-2023-2024
+  type: dataset
+  publisher: BC Ministry of Agriculture and Food
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: e591a756-6b99-4986-b8ce-f341bd47228f
+  metadata_modified: '2026-06-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-bee-production
+  name: BC bee survey and production statistics
+  description: 'Annual BC beekeeper survey results: farm-gate value of honey, wax, pollen, bee stock and pollination services.'
+  url: https://catalogue.data.gov.bc.ca/dataset/bee-survey-and-production-statistics
+  type: dataset
+  publisher: BC Ministry of Agriculture and Food
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - agriculture
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 0b2ea1ff-dcdb-4d0f-9c7d-a51624486621
+  metadata_modified: '2024-02-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-agri-food-establishments
+  name: BC primary agriculture and food and beverage manufacturing establishments by region
+  description: Counts of BC primary agriculture and food/beverage manufacturing establishments by NAICS product category and regional district.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-primary-agriculture-establishments-and-food-and-beverage-manufacturing-establishments-by-region
+  type: dataset
+  publisher: BC Ministry of Agriculture and Food
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 0f07e372-5f8b-4594-a576-8dedfa4a0e3f
+  metadata_modified: '2024-05-28'
   verified:
     date: '2026-12-02'
     status: ok

@@ -378,3 +378,58 @@
     status: ok
     code: 200
     via: http
+- id: nl-isolated-electricity-systems
+  name: Isolated electricity systems in Newfoundland and Labrador
+  description: Annual electricity generation and consumption for NL's isolated (off-grid, mostly diesel) electricity systems by community.
+  url: https://open.canada.ca/data/en/dataset/4b82c2b7-df90-3353-6313-209e9396f404
+  type: dataset
+  publisher: Government of Newfoundland and Labrador
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: nl-oglnl
+  formats:
+    - XLS
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4b82c2b7-df90-3353-6313-209e9396f404
+  metadata_modified: '2026-04-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nl-regulated-fuel-prices
+  name: Newfoundland and Labrador Regulated Fuel Prices
+  description: Maximum regulated petroleum product prices set by the NL Board of Commissioners of Public Utilities under the Petroleum Products Act.
+  url: https://open.canada.ca/data/en/dataset/79014c2e-9ecb-8d4e-3cb9-75ee5da13ddb
+  type: dataset
+  publisher: Newfoundland and Labrador Board of Commissioners of Public Utilities
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: nl-oglnl
+  formats:
+    - DOCX
+    - XLS
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 79014c2e-9ecb-8d4e-3cb9-75ee5da13ddb
+  metadata_modified: '2026-04-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

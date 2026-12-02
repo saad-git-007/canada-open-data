@@ -52,7 +52,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: building-permits-active-permits
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -200,7 +200,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: dinesafe
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -262,7 +262,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: address-points-municipal-toronto-one-address-repository
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -694,8 +694,8 @@
     endpoint: https://data.trca.ca/api/3/action
   verified:
     date: '2026-12-02'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: on-grand-river-grin
   name: Grand River Information Network (GRIN)
@@ -748,10 +748,9 @@
     endpoint: https://niagaraopendata.ca/api/3/action
   verified:
     date: '2026-12-02'
-    status: blocked
-    code: 403
-    via: browser
-    note: human verification required
+    status: ok
+    code: 200
+    via: http
 - id: markham-open-data
   name: City of Markham Open Data
   description: City of Markham ArcGIS Hub with about 321 items covering planning, property, transportation and municipal services.
@@ -1313,8 +1312,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: on-bike-share-toronto-gbfs
   name: Bike Share Toronto GBFS
@@ -1405,6 +1404,126 @@
   formats:
     - JSON
   frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-renewable-energy-installations
+  name: Renewable energy installations on City of Toronto buildings
+  description: Locations and details of solar PV, solar thermal, geothermal and other renewable energy systems installed on City-owned buildings in Toronto.
+  url: https://open.toronto.ca/dataset/renewable-energy-installations/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+    - XLSX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: renewable-energy-installations
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-city-buildings-energy
+  name: Annual energy consumption, City of Toronto owned/operated buildings
+  description: Annual energy consumption and GHG emissions of City of Toronto facilities, reported under Ontario Regulation 25/23.
+  url: https://open.toronto.ca/dataset/annual-energy-consumption/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: annual-energy-consumption
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-solarto
+  name: SolarTO rooftop solar potential
+  description: LiDAR-based rooftop solar PV potential for buildings across Toronto (from the SolarTO map), for solar siting and planning.
+  url: https://open.toronto.ca/dataset/solarto/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: solarto
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-better-buildings-benchmarking
+  name: Better Buildings Ottawa 2022 (building energy benchmarking)
+  description: Disclosed building energy and water benchmarking for Ottawa properties - ENERGY STAR score, site/source EUI, GHG intensity and water use intensity.
+  url: https://open.ottawa.ca/datasets/ottawa::better-buildings-ottawa-2022
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+  frequency: P1Y
   auth: none
   verified:
     date: '2026-12-02'

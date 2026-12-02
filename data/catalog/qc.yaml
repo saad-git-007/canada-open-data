@@ -96,9 +96,9 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
+    status: blocked
     code: 403
-    via: browser
+    via: http
 - id: qc-land-occupation
   name: Cartographie de l’occupation des terres du Québec
   name_fr: Cartographie de l’occupation des terres du Québec
@@ -216,7 +216,7 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: registre-des-entreprises
-  metadata_modified: '2026-11-16'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -280,7 +280,7 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: licencesactives
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -372,7 +372,7 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: repertoire-des-municipalites-du-quebec
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -1260,8 +1260,7 @@
     date: '2026-12-02'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: qc-erudit
   name: Érudit
   description: French- and English-language Canadian scholarly journals, books and theses with metadata harvestable via OAI-PMH.
@@ -1310,3 +1309,715 @@
     status: ok
     code: 200
     via: http
+- id: qc-hq-production-consumption-history
+  name: Hydro-Québec historical electricity production and consumption data
+  name_fr: Historique des données de production et de consommation d’électricité au Québec
+  description: Annual Hydro-Québec data on electricity production, purchases and distribution in Québec, as filed with the Régie de l'énergie.
+  url: https://www.donneesquebec.ca/recherche/dataset/historique-production-consommation
+  type: dataset
+  publisher: Hydro-Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+  licence: cc-by-4.0
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-hq-emission-factors
+  name: Hydro-Québec direct GHG emission factors for import and export markets
+  name_fr: Facteurs d’émission directe de gaz à effet de serre des sources énergétiques sur les marchés d’importation et d’exportation
+  description: Annual direct GHG emission factors of energy sources in Québec's electricity import and export markets, for carbon accounting of traded power.
+  url: https://www.donneesquebec.ca/recherche/dataset/facteurs-emission-directe-ges
+  type: dataset
+  publisher: Hydro-Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-spede-covered-emissions
+  name: GHG Emissions Covered by Quebec's Cap-and-Trade System (RSPEDE)
+  name_fr: Émissions de gaz à effet de serre couvertes par le RSPEDE
+  description: Annual GHG emissions of emitters covered by Quebec's cap-and-trade system (SPEDE), for which emission allowances must be surrendered.
+  url: https://www.donneesquebec.ca/recherche/dataset/emissions-de-gaz-a-effet-de-serre-couvertes-par-le-rspede
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - XLSX
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: emissions-de-gaz-a-effet-de-serre-couvertes-par-le-rspede
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-spede-auction-results
+  name: Quebec Cap-and-Trade Auction Results and Statistics
+  name_fr: Résultats et statistiques des ventes aux enchères d'unités d'émission de GES
+  description: Results and statistics of the up to four Quebec cap-and-trade (SPEDE) GHG emission unit auctions held each year.
+  url: https://www.donneesquebec.ca/recherche/dataset/resultats-et-statistiques-des-ventes-aux-encheres-d-unites-d-emission
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - XLS
+    - CSV
+    - PDF
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: resultats-et-statistiques-des-ventes-aux-encheres-d-unites-d-emission
+  metadata_modified: '2026-10-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-offset-credits-registry
+  name: Quebec Offset Credits Registry
+  name_fr: Registre des crédits compensatoires
+  description: Registry of offset credit projects and credits issued under Quebec's cap-and-trade system (SPEDE).
+  url: https://www.donneesquebec.ca/recherche/dataset/registre-des-credits-compensatoires
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - XLSX
+    - CSV
+    - PDF
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: registre-des-credits-compensatoires
+  metadata_modified: '2026-10-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-rbq-petroleum-equipment-permits
+  name: Quebec High-Risk Petroleum Equipment Permits
+  name_fr: Liste des permis d'équipements pétroliers à risque élevé
+  description: Monthly list of Régie du bâtiment du Québec permits for high-risk petroleum equipment (fuel stations, storage tanks) across Quebec.
+  url: https://www.donneesquebec.ca/recherche/dataset/permisep
+  type: dataset
+  publisher: Régie du bâtiment du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: permisep
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-regie-petroleum-prices
+  name: Régie de l'énergie Petroleum Product Price Surveys
+  name_fr: Relevés des prix des produits pétroliers
+  description: Quebec daily and weekly gasoline, diesel and heating-oil price surveys by region, minimum rack prices and historical price tables.
+  url: https://www.regie-energie.qc.ca/fr/consommateurs/informations-pratiques/prix-des-produits-petroliers
+  type: dataset
+  publisher: Régie de l'énergie du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  openness_note: Published on the Régie website without an open licence.
+  formats:
+    - HTML
+    - PDF
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-landsat-annual-mosaics
+  name: Mosaïques annuelles Landsat du Québec
+  name_fr: Mosaïques annuelles Landsat du Québec
+  description: Annual Landsat mosaics covering all of Quebec over more than 40 years, for analysing land, forest, urban and agricultural change; GeoTIFF and WMS.
+  url: https://www.donneesquebec.ca/recherche/dataset/mosaiques-annuelles-landsat-du-quebec
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - GeoTIFF
+    - WMS
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/84540326-ac97-4ce7-83e2-3ec0eb753693
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-satellite-mosaics
+  name: Mosaïques d'images satellite (Québec)
+  name_fr: Mosaïques d'images satellite
+  description: Quebec government satellite image mosaics of the province distributed as ECW with WMS and index files, for mapping and forest inventory.
+  url: https://www.donneesquebec.ca/recherche/dataset/mosaique-satellites
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - science_and_technology
+  licence: qc-cc-by
+  formats:
+    - ECW
+    - WMS
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sentinel2-mosaics
+  name: Images satellitaires - Mosaïques Sentinel-2 (Québec)
+  name_fr: Images satellitaires - Mosaïques Sentinel-2
+  description: Three province-wide Sentinel-2 mosaics of Quebec (2018, 2019, 2020) with blue, near-infrared and shortwave-infrared bands; GeoTIFF and WMS.
+  url: https://www.donneesquebec.ca/recherche/dataset/images-satellitaires-mosaiques-sentinel-2
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - science_and_technology
+  licence: qc-cc-by
+  formats:
+    - GeoTIFF
+    - WMS
+    - PDF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-forest-cover-change-satellite
+  name: Changement du couvert forestier détecté par imagerie satellitaire
+  name_fr: Changement du couvert forestier détecté par imagerie satellitaire
+  description: Annual forest cover change in Quebec detected from satellite imagery, as file geodatabase and GeoPackage, for forest monitoring.
+  url: https://www.donneesquebec.ca/recherche/dataset/changement-du-couvert-forestier
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: qc-cc-by
+  formats:
+    - FGDB
+    - GPKG
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-forest-vigour-index-satellite
+  name: Indice de vigueur de la végétation forestière issu d'images satellite
+  name_fr: Indice de vigueur de la végétation forestière issu d'images satellite
+  description: Annual satellite-derived forest vegetation vigour index for Quebec, used to detect forest health decline and disturbance.
+  url: https://www.donneesquebec.ca/recherche/dataset/indice-vigueur-vegetation-forestiere-issus-images-satellite
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - FGDB
+    - ZIP
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-gnss-data
+  name: Données GNSS (Québec active GNSS network)
+  name_fr: Données GNSS
+  description: RINEX observation data and station services from Quebec's network of permanent GNSS stations, for precise positioning and surveying.
+  url: https://www.donneesquebec.ca/recherche/dataset/donnees-gnss
+  type: bulk
+  publisher: Ministère des Ressources naturelles et des Forêts du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - science_and_technology
+  licence: qc-cc-by
+  formats:
+    - RINEX
+    - ESRI REST
+    - WMS
+    - PDF
+  frequency: continual
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/74f2472e-5bb9-4d2d-8be5-0931c96eeeff
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-geodetic-points
+  name: Points géodésiques du Québec
+  name_fr: Points géodésiques
+  description: Locations of Quebec geodetic control points (approximate coordinates) as interactive map and downloadable vector files, for surveying and geo-referencing.
+  url: https://www.donneesquebec.ca/recherche/dataset/points-geodesiques
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - science_and_technology
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - JSON
+    - ESRI REST
+    - WMS
+    - PDF
+  frequency: P1D
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/b75d8ae7-130d-442d-8ba2-1a991dccd36e
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: aafc-agro-pedological-atlas-quebec
+  name: Agro-Pedological Atlas of Quebec
+  name_fr: Atlas agropédologique du Québec
+  description: 'Agro-Pedological Atlas of Quebec: soil characteristics, fertility, drainage, degradation vulnerability and agricultural potential of farmland in southern Quebec.'
+  url: https://open.canada.ca/data/en/dataset/bd7689d5-c2ce-4671-b009-6502c89aab64
+  type: dataset
+  publisher: Agriculture and Agri-Food Canada
+  jurisdiction:
+    level: federal
+    region: QC
+  subjects:
+    - agriculture
+    - nature_and_environment
+    - form_descriptors
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - FGDB/GDB
+    - GEOJSON
+    - PDF
+    - ESRI REST
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: bd7689d5-c2ce-4671-b009-6502c89aab64
+  metadata_modified: '2026-05-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-fadq-bdppad
+  name: Base de données des parcelles et productions agricoles déclarées (BDPPAD)
+  name_fr: Base de données des parcelles et productions agricoles déclarées (BDPPAD)
+  description: Field parcel polygons declared to La Financière agricole du Québec since 2003, with the crop grown each insurance year; Quebec's field-level crop map.
+  url: https://www.donneesquebec.ca/recherche/dataset/base-de-donnees-des-parcelles-et-productions-agricoles-declarees-bdppad
+  type: dataset
+  publisher: La Financière agricole du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - agriculture
+  licence: qc-cc-by
+  formats:
+    - SHP
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 1995c916-81e5-4eed-9142-c3763423dfc8
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-cptaq-zone-agricole
+  name: Zone agricole transposée au cadastre du Québec
+  name_fr: Zone agricole transposée au Cadastre du Québec
+  description: Quebec's protected agricultural zone (CPTAQ) transposed onto the cadastre, as shapefile and WMS; for farmland protection and land-use planning.
+  url: https://www.donneesquebec.ca/recherche/dataset/zone-agricole-transposee
+  type: dataset
+  publisher: Commission de protection du territoire agricole du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - agriculture
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - PDF
+    - SHP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 27ad6922-03a9-42ca-b11d-eef63537cc5a
+  metadata_modified: '2025-09-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-cptaq-decisions
+  name: Décisions de la CPTAQ
+  name_fr: Décisions de la CPTAQ
+  description: Locations and details of CPTAQ decisions on applications to use, subdivide, include or exclude land in Quebec's agricultural zone; updated daily.
+  url: https://www.donneesquebec.ca/recherche/dataset/decisions-de-la-cptaq
+  type: dataset
+  publisher: Commission de protection du territoire agricole du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - agriculture
+    - law
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - PDF
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 02bdd89e-fe1e-49b0-abb5-011cbf24ac27
+  metadata_modified: '2026-05-19'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mapaq-food-inspections
+  name: Activités d'inspection des aliments (vente au détail et restauration)
+  name_fr: 'Activités d’inspection des aliments : secteur de la vente au détail et de la restauration'
+  description: MAPAQ monthly food inspection activity data for Quebec retail and restaurant establishments; for food safety oversight analysis.
+  url: https://www.donneesquebec.ca/recherche/dataset/rapport-cumulatif-inspection-aliments-csv
+  type: dataset
+  publisher: Ministère de l'Agriculture, des Pêcheries et de l'Alimentation du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - agriculture
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 49ab4c18-843f-46c3-8b2c-9e6901808b10
+  metadata_modified: '2026-11-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mapaq-permit-suspensions
+  name: Suspensions de permis ou des opérations (établissements alimentaires)
+  name_fr: Suspensions de permis ou des opérations
+  description: Quebec food establishments whose permit or operations were suspended by MAPAQ under the Food Products Act for health risk; updated daily.
+  url: https://www.donneesquebec.ca/recherche/dataset/suspension-permis
+  type: dataset
+  publisher: Ministère de l'Agriculture, des Pêcheries et de l'Alimentation du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - agriculture
+    - law
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 5f3f1ffd-ce4a-4637-9daf-a00bad2637b3
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mapaq-sites-maricoles
+  name: Sites maricoles
+  name_fr: Sites maricoles
+  description: Locations of mariculture sites in Quebec marine waters (mussels, scallops, algae, sea urchins) authorized by MAPAQ.
+  url: https://www.donneesquebec.ca/recherche/dataset/sites-maricoles
+  type: dataset
+  publisher: Ministère de l'Agriculture, des Pêcheries et de l'Alimentation du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 88ec85e1-9a66-4c78-a15f-c81cb0048518
+  metadata_modified: '2025-04-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mapaq-relief-agricole-lidar
+  name: Relief agricole issu du LiDAR
+  name_fr: Relief agricole issu du LiDAR
+  description: High-resolution LiDAR-derived relief limited to cultivated parcels in Quebec, for modelling surface drainage and erosion on farmland.
+  url: https://www.donneesquebec.ca/recherche/dataset/relief-agricole-issu-du-lidar
+  type: dataset
+  publisher: Ministère de l'Agriculture, des Pêcheries et de l'Alimentation du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - GEOJSON
+    - PDF
+    - LYR
+    - QML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 46f9e38c-7802-4a78-80bb-a0d7faa46b78
+  metadata_modified: '2025-05-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-phosphorus-balance
+  name: Pressions agricoles - Bilans de phosphore
+  name_fr: Pressions agricoles - Bilans de phosphore
+  description: Phosphorus loads available for spreading and soil phosphorus saturation on farm parcels, aggregated by MRC; for agricultural water-quality pressure analysis.
+  url: https://www.donneesquebec.ca/recherche/dataset/pressions-agricoles-bilans-de-phosphore
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+    - SHP
+    - WEB
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 943bf975-e796-4236-a5b0-c46bc1afd6b1
+  metadata_modified: '2026-05-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-irda-soil-data
+  name: IRDA données pédologiques (études de sols)
+  description: 'IRDA soil survey data for Quebec farmland: pedological studies, soil maps and soil series information, for agronomy and land management.'
+  url: https://irda.qc.ca/fr/outils/donnees-pedologiques-sols/
+  type: portal
+  publisher: Institut de recherche et de développement en agroenvironnement (IRDA)
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - agriculture
+    - nature_and_environment
+    - science_and_technology
+  licence: terms-of-use
+  licence_url: https://irda.qc.ca/fr/outils/donnees-pedologiques-sols/
+  openness_note: Research institute site; licence terms not stated on the landing page.
+  formats:
+    - HTML
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-agrireseau-rap
+  name: Réseau d'avertissements phytosanitaires (RAP)
+  description: 'Quebec''s crop pest warning network: bulletins and alerts on insects, diseases and weeds for field crops, fruit, vegetables and greenhouses.'
+  url: https://www.agrireseau.net/rap
+  type: portal
+  publisher: Agri-Réseau / MAPAQ (Réseau d'avertissements phytosanitaires)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - agriculture
+    - science_and_technology
+  licence: terms-of-use
+  licence_url: https://www.agrireseau.net/rap
+  openness_note: Bulletins free to read; no open licence stated.
+  formats:
+    - HTML
+    - PDF
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-agrometeo
+  name: Agrométéo Québec
+  description: 'Agricultural weather for Quebec: station data, degree-days, frost and precipitation, and crop and pest development models for growers and advisors.'
+  url: https://www.agrometeo.org/
+  type: portal
+  publisher: Agrométéo Québec (MAPAQ, CRAAQ and partners)
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://www.agrometeo.org/
+  openness_note: No open licence stated on the site.
+  formats:
+    - HTML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: redirected
+    code: 200
+    via: http
+    final_url: https://agrometeo.solutions-mesonet.org/

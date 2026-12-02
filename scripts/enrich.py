@@ -10,6 +10,7 @@ Usage: python scripts/enrich.py [--refresh]
 """
 from __future__ import annotations
 
+import re
 import sys
 import time
 
@@ -43,6 +44,17 @@ FREQ_WORDS = {
     "irrégulier": "irregular", "au besoin": "as_needed", "ponctuelle": "as_needed", "aucune": "not_planned",
 }
 
+
+
+def fit(title, limit):
+    """Keep catalogue titles within the schema's length limits: drop a trailing
+    parenthetical first, then cut at a word boundary."""
+    if not title or len(title) <= limit:
+        return title
+    title = re.sub(r"\s*\([^()]*\)\s*$", "", title).strip()
+    if len(title) <= limit:
+        return title
+    return title[: limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:–-") + "…"
 
 def map_licence(*texts) -> str | None:
     for t in texts:
@@ -93,8 +105,8 @@ def ckan(entry):
         licence = "qc-cc-by"
     fmts = clean_formats([res.get("format") for res in d.get("resources", [])])
     return {
-        "name": tt.get("en") or d.get("title"),
-        "name_fr": tt.get("fr") or (d.get("title") if "donneesquebec" in src["endpoint"] or "montreal" in src["endpoint"] else None),
+        "name": fit(tt.get("en") or d.get("title"), 160),
+        "name_fr": fit(tt.get("fr") or (d.get("title") if "donneesquebec" in src["endpoint"] or "montreal" in src["endpoint"] else None), 200),
         "publisher": publisher,
         "licence": licence,
         "formats": fmts,

@@ -298,7 +298,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: 24uj-dj8v
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -360,7 +360,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: qhi4-bdpu
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok
@@ -778,3 +778,162 @@
     status: ok
     code: 200
     via: http
+- id: calgary-benchmarkyyc-existing-buildings
+  name: Calgary existing buildings – performance metrics (BenchmarkYYC)
+  description: Aggregated building energy, emissions and water benchmarking results from Calgary's BenchmarkYYC program, by reporting year and property type.
+  url: https://data.calgary.ca/d/d8hh-bd5j
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: d8hh-bd5j
+  metadata_modified: '2026-09-16'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Environment/Calgary-Existing-Buildings-Performance-Metrics/d8hh-bd5j
+- id: calgary-corporate-energy-consumption
+  name: City of Calgary corporate energy consumption
+  description: Monthly energy consumption at City of Calgary facilities, for municipal energy management and benchmarking analysis.
+  url: https://data.calgary.ca/d/crbp-innf
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: crbp-innf
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Environment/Corporate-Energy-Consumption/crbp-innf
+- id: calgary-solar-production
+  name: City of Calgary monthly solar energy production
+  description: Monthly kWh output of each City of Calgary solar PV installation since 2011; companion dataset lists solar production sites.
+  url: https://data.calgary.ca/d/iric-4rrc
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: iric-4rrc
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Environment/Monthly-Solar-Energy-Production-KWh-/iric-4rrc
+- id: calgary-clean-energy-improvement-program
+  name: Calgary Residential Clean Energy Improvement Program results
+  description: Per-home records of completed Clean Energy Improvement Program (PACE-style) retrofits in Calgary single-family homes since 2023.
+  url: https://data.calgary.ca/d/2jxp-s4bx
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: irregular
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: 2jxp-s4bx
+  metadata_modified: '2026-08-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Environment/Residential-Clean-Energy-Improvement-Program-Resul/2jxp-s4bx
+- id: edmonton-public-ev-charging
+  name: Edmonton public charging stations for electric vehicles
+  description: Weekly-updated list of public EV charging stations in Edmonton with location, connector and network details, sourced from the US national lab station database.
+  url: https://data.edmonton.ca/d/xzhy-xe8z
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: xzhy-xe8z
+  metadata_modified: '2026-03-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Environmental-Services/Public-Charging-Stations-for-Electric-Vehicles/xzhy-xe8z

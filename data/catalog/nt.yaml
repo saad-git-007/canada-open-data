@@ -69,8 +69,9 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: null
-    via: browser
+    code: 200
+    via: http
+    final_url: https://www.geomatics.gov.nt.ca/en
 - id: nt-discovery-portal
   name: NWT Discovery Portal
   description: GNWT catalogue of environmental monitoring data, reports and traditional knowledge for the NWT, incl. all NWT CIMP project results.
@@ -239,4 +240,67 @@
     date: '2026-12-02'
     status: ok
     code: 200
+    via: http
+- id: cirnac-pemt-beaufort
+  name: Petroleum and Environmental Management Tool (PEMT) - Beaufort Sea and Mackenzie Delta
+  name_fr: Outil de gestion de l’environnement et des ressources pétrolières (OGERP) – Mer de Beaufort et delta du Mackenzie
+  description: Archived PEMT layers on petroleum potential and environmental sensitivities in the Beaufort Sea and Mackenzie Delta (tool retired 2019).
+  url: https://open.canada.ca/data/en/dataset/16404476-97cf-480c-83ad-7ef0a8f117d1
+  type: dataset
+  publisher: Crown-Indigenous Relations and Northern Affairs Canada
+  jurisdiction:
+    level: federal
+    region: NT
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+    - form_descriptors
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - WFS
+    - FGDB/GDB
+    - SHP
+    - CSV
+    - PDF
+    - ESRI REST
+    - WMS
+    - KML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 16404476-97cf-480c-83ad-7ef0a8f117d1
+  metadata_modified: '2025-02-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nt-orogo-well-data
+  name: OROGO Well Data and Public Registry
+  description: NWT oil and gas regulator's searchable well data (onshore wells outside federal areas) and public registry of authorizations and approvals.
+  url: https://www.orogo.gov.nt.ca/en/well-data
+  docs_url: https://www.orogo.gov.nt.ca/en/registry
+  type: dataset
+  publisher: Office of the Regulator of Oil and Gas Operations (NWT)
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - economics_and_industry
+    - law
+  licence: terms-of-use
+  licence_url: https://www.orogo.gov.nt.ca/en/terms-use
+  openness_note: Provided 'as is' under GNWT website terms; no open data licence stated.
+  formats:
+    - HTML
+    - PDF
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: timeout
+    code: null
     via: http

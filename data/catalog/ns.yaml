@@ -593,3 +593,345 @@
     status: ok
     code: 200
     via: http
+- id: ns-solarhomes-installations
+  name: Residential SolarHomes program installations in Nova Scotia
+  description: Residential solar PV installations funded under Nova Scotia's SolarHomes rebate program, with capacity and location by community.
+  url: https://data.novascotia.ca/d/fsvq-ermw
+  type: dataset
+  publisher: Nova Scotia Department of Energy
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/204e8fb3-07b0-8b69-52c8-d959f3f85f1b
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: fsvq-ermw
+  metadata_modified: '2025-08-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Environment-and-Energy/Residential-SolarHomes-Program-Installations-in-No/fsvq-ermw
+- id: ns-ev-registrations
+  name: Electric vehicle registration data (Nova Scotia)
+  description: Counts of registered battery-electric and plug-in hybrid vehicles in Nova Scotia, updated twice a year.
+  url: https://data.novascotia.ca/d/avxy-ifhs
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - transport
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P6M
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/cd0fd5c3-f449-01c4-3371-c4c76158af23
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: avxy-ifhs
+  metadata_modified: '2026-07-22'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Permits-and-Licensing/Electric-Vehicle-Registration-Data/avxy-ifhs
+- id: ns-ev-rebates
+  name: Rebates for new and used electric vehicles in Nova Scotia
+  description: Quarterly data on provincial rebates issued for new and used electric vehicles in Nova Scotia, for tracking EV incentive uptake.
+  url: https://data.novascotia.ca/d/fwin-zgki
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - transport
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P3M
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/d70e2d11-60f0-031b-7c3d-ec05f1f4886b
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: fwin-zgki
+  metadata_modified: '2025-05-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Mines-and-Minerals/Rebates-for-New-and-Used-Electric-Vehicles-in-Nova/fwin-zgki
+- id: nrcan-cnsoer-oil-gas-activity
+  name: Canada-Nova Scotia Offshore Energy Regulator - Oil and Gas Activity
+  name_fr: Régie Canada-Nouvelle-Écosse de l’énergie extracôtière - Activités pétrolières et gazières
+  description: Boundaries of significant discovery and production licences, drilled wells, major pipelines and the CNSOER jurisdiction offshore Nova Scotia.
+  url: https://open.canada.ca/data/en/dataset/6278d435-fdd6-4889-a3fb-7f31134cf8eb
+  type: dataset
+  publisher: Natural Resources Canada / Canada-Nova Scotia Offshore Energy Regulator
+  jurisdiction:
+    level: federal
+    region: NS
+  subjects:
+    - economics_and_industry
+    - form_descriptors
+    - government_and_politics
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - SHP
+    - CSV
+    - PDF
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 6278d435-fdd6-4889-a3fb-7f31134cf8eb
+  metadata_modified: '2025-09-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ns-onshore-petroleum-wells
+  name: Nova Scotia Onshore Petroleum Wells
+  description: List and locations of petroleum wells drilled onshore in Nova Scotia (as of February 2016), for resource and land-use analysis.
+  url: https://data.novascotia.ca/d/5q4c-27fh
+  type: dataset
+  publisher: Nova Scotia Department of Natural Resources and Renewables
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 5q4c-27fh
+  metadata_modified: '2020-11-19'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Environment-and-Energy/Onshore-Petroleum-Wells/5q4c-27fh
+- id: dfo-maritimes-fisheries-atlas
+  name: 'Maritimes Region Fisheries Atlas: Catch Weight Landings Mapping (2014–2018)'
+  name_fr: 'Atlas des pêches dans la région des Maritimes : cartographie des débarquements (en poids) des prises (2014 à 2018)'
+  description: 'Maritimes Region Fisheries Atlas: gridded commercial catch-weight landings by species on the Scotian Shelf, Bay of Fundy and Georges Bank.'
+  url: https://open.canada.ca/data/en/dataset/44ef4d33-20b7-45fc-974c-d73a0a8fbae8
+  type: dataset
+  publisher: Fisheries and Oceans Canada
+  jurisdiction:
+    level: federal
+    region: NS
+  subjects:
+    - agriculture
+    - nature_and_environment
+    - economics_and_industry
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - KMZ
+    - FGDB/GDB
+    - MXD
+    - CSV
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 44ef4d33-20b7-45fc-974c-d73a0a8fbae8
+  metadata_modified: '2026-03-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ns-farm-registration-by-commodity
+  name: Nova Scotia farm registration by commodity
+  description: Number of registered farms in Nova Scotia by main commodity and year, from the provincial farm registration program.
+  url: https://data.novascotia.ca/d/kg43-4efs
+  type: dataset
+  publisher: Nova Scotia Department of Agriculture
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - agriculture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: kg43-4efs
+  metadata_modified: '2026-10-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Agriculture-and-Agri-business/Farm-Registration-by-Commodity/kg43-4efs
+- id: ns-marine-aquaculture-leases
+  name: Nova Scotia marine aquaculture leases
+  description: All issued marine aquaculture leases in Nova Scotia with geometry, species, waterbody, county, site status and hectares; for coastal planning.
+  url: https://data.novascotia.ca/d/h57h-p9mm
+  type: dataset
+  publisher: Nova Scotia Department of Fisheries and Aquaculture
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: h57h-p9mm
+  metadata_modified: '2026-11-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Fishing-and-Aquaculture/Nova-Scotia-Marine-Aquaculture-Leases/h57h-p9mm
+- id: ns-aquaculture-production-by-county
+  name: Nova Scotia aquaculture production, value and employment by county
+  description: Nova Scotia aquaculture production volume (kg), value and full- and part-time employment by county and year, as reported by licensed aquaculturists.
+  url: https://data.novascotia.ca/d/v2ex-ev63
+  type: dataset
+  publisher: Nova Scotia Department of Fisheries and Aquaculture
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: v2ex-ev63
+  metadata_modified: '2024-12-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/Aquaculture-Production-Value-Employment-Data-by-Co/v2ex-ev63
+- id: ns-crop-insurance-operations
+  name: Nova Scotia crop insurance operations by year
+  description: 'Nova Scotia crop and animal insurance operations by crop year: number of contracts, total coverage, premiums, claims paid and loss ratio.'
+  url: https://data.novascotia.ca/d/i5jv-f88u
+  type: dataset
+  publisher: Nova Scotia Crop and Livestock Insurance Commission
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: i5jv-f88u
+  metadata_modified: '2026-06-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Agriculture-and-Agri-business/Crop-Insurance-Operations-by-Year/i5jv-f88u
+- id: ns-agri-food-exporters
+  name: Nova Scotia agri-food exporters
+  description: Directory of Nova Scotia agri-food and beverage exporters with products and markets, for buyers and trade development.
+  url: https://data.novascotia.ca/d/imrd-gftp
+  type: dataset
+  publisher: Nova Scotia Department of Agriculture
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: imrd-gftp
+  metadata_modified: '2026-05-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Agriculture-and-Agri-business/Nova-Scotia-Agri-food-Exporters/imrd-gftp

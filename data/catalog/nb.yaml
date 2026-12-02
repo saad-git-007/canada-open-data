@@ -408,3 +408,63 @@
     status: ok
     code: 200
     via: http
+- id: nb-lidar
+  name: New Brunswick lidar data (GeoNB)
+  description: Classified lidar point clouds for New Brunswick with tile-based download through the GeoNB LiDAR download map; companion DEM and index layers.
+  url: https://geonb.snb.ca/li/
+  type: bulk
+  publisher: Government of New Brunswick (Service New Brunswick / GeoNB)
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+    - form_descriptors
+  licence: nb-oglnb
+  formats:
+    - HTML (links to files)
+  frequency: unknown
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/3812f14e-8bef-5ba2-57fe-54a350610aa7
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3812f14e-8bef-5ba2-57fe-54a350610aa7
+  metadata_modified: '2025-01-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nb-imagery
+  name: New Brunswick orthoimagery (GeoNB)
+  description: Orthorectified aerial imagery of New Brunswick at various resolutions in NB Stereographic Double projection, downloadable from the GeoNB imagery site.
+  url: https://geonb.snb.ca/nbimagery/index.html
+  type: bulk
+  publisher: Government of New Brunswick (Service New Brunswick / GeoNB)
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - science_and_technology
+    - form_descriptors
+    - nature_and_environment
+  licence: nb-oglnb
+  formats:
+    - HTML (links to files)
+  frequency: unknown
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/3b2d289f-ac63-a822-c5d6-4e7ddd0e875a
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3b2d289f-ac63-a822-c5d6-4e7ddd0e875a
+  metadata_modified: '2025-01-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

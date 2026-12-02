@@ -737,6 +737,11 @@
   harvest:
     platform: arcgis-hub
     endpoint: https://data.squamish.ca
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
 - id: north-vancouver-district-geoweb
   name: District of North Vancouver GEOweb open data
   description: District of North Vancouver GIS open data downloads (parcels, zoning, utilities, contours, orthophotos) via the GEOweb site.

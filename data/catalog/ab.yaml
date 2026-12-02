@@ -678,3 +678,542 @@
     status: ok
     code: 200
     via: http
+- id: ab-uca-historic-utility-rates
+  name: Utilities Consumer Advocate historic utility rates
+  description: Historic regulated electricity and natural gas rates in Alberta dating back to 2002, from the Utilities Consumer Advocate.
+  url: https://open.alberta.ca/opendata/utilities-consumer-advocate-historic-rates-information
+  docs_url: https://ucahelps.alberta.ca/utility-choices/understanding-rates/historic-rates/
+  type: dataset
+  publisher: Government of Alberta (Utilities Consumer Advocate)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - OTHERS
+  frequency: P1M
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/46d80d38-bf82-41c4-99e6-72df1d05e2af
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: utilities-consumer-advocate-historic-rates-information
+  metadata_modified: '2026-06-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-oil-sands-source-emissions
+  name: Source Emissions Monitoring, Oil Sands Region
+  name_fr: Surveillance des sources d'émissions, région des sables bitumineux
+  description: Measurements of air emissions from oil sands sources (stacks, tailings ponds, mine fleets, dust) under the Canada-Alberta oil sands monitoring plan.
+  url: https://open.canada.ca/data/en/dataset/f2df0d49-6873-4248-8f14-8a5ad51e9131
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: AB
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f2df0d49-6873-4248-8f14-8a5ad51e9131
+  metadata_modified: '2024-05-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-oil-sands-royalty-data
+  name: Alberta Oil Sands Royalty Data
+  description: Project-level oil sands royalty data that industry must supply, published under Alberta's Modernized Royalty Framework (in force 2017).
+  url: https://open.alberta.ca/opendata/alberta-oil-sands-royalty-data1
+  type: dataset
+  publisher: Alberta Energy and Minerals
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - XLSX
+    - XLS
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-historical-royalty-revenue
+  name: Alberta Historical Royalty Revenue
+  description: Annual Alberta royalty revenue since 1970 by source (natural gas and by-products, oil, oil sands and others); unaudited summary data.
+  url: https://open.alberta.ca/opendata/historical-royalty-revenue
+  type: dataset
+  publisher: Alberta Energy and Minerals
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - XLSX
+    - XLS
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-natural-gas-reference-price
+  name: Natural Gas Reference Price, Alberta
+  description: Monthly Alberta gas reference price (average plant-gate price from NGX Alberta hub purchases) used to calculate gas royalties.
+  url: https://open.alberta.ca/opendata/natural-gas-reference-price-alberta
+  type: dataset
+  publisher: Alberta Energy
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - CSV
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-png-public-offerings
+  name: Alberta Petroleum and Natural Gas Public Offerings and Results
+  description: Schedule and results of Alberta Crown petroleum and natural gas rights sales (parcels, bonuses, buyers), held every two weeks.
+  url: https://open.alberta.ca/opendata/petroleum-and-natural-gas-public-offerings-and-sales-results
+  type: dataset
+  publisher: Alberta Energy and Minerals
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - HTML
+  frequency: P2W
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-oil-sands-public-offerings
+  name: Alberta Oil Sands Public Offerings and Results
+  description: Schedule and results of Alberta Crown oil sands rights sales, for tracking land acquisition and bonus bids.
+  url: https://open.alberta.ca/opendata/oil-sands-public-offerings-and-results
+  type: dataset
+  publisher: Alberta Energy and Minerals
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - HTML
+  frequency: P2W
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-bitumen-assay-program
+  name: Bitumen Assay Program (BAP) Aggregate Assay Information
+  description: Aggregated bitumen quality assays by oil sands region and recovery technology, used in royalty bitumen valuation.
+  url: https://open.alberta.ca/opendata/bitumen-assay-program-bap-aggregate-assay-information
+  type: dataset
+  publisher: Alberta Energy
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-energy-prices
+  name: Alberta Energy Prices (WTI, WCS, Natural Gas)
+  description: Monthly WTI and Western Canadian Select oil prices (US$/bbl) and Alberta natural gas prices (C$/GJ) since 1986.
+  url: https://open.alberta.ca/opendata/energy-prices
+  type: dataset
+  publisher: Alberta Economic Development and Trade
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - CSV
+    - JSON
+    - XLS
+    - XML
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-energy-industry-activity-reports
+  name: Alberta Energy Industry Activity Reports
+  description: 'Alberta drilling activity data: new well licences, spuds, rig activity, well completions and land sales.'
+  url: https://open.alberta.ca/opendata/alberta-energy-industry-activity-reports
+  type: dataset
+  publisher: Alberta Energy and Minerals
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://open.alberta.ca/licence
+  openness_note: open.alberta.ca lists this record with licence 'No licence' (OGNL), so reuse terms are not stated.
+  formats:
+    - XLSX
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-oil-sands-ghg-intensity
+  name: Alberta Oil Sands Greenhouse Gas Emission Intensity Analysis
+  description: Annual GHG emission intensity of Alberta oil sands facilities from TIER compliance reports, 2011 onward.
+  url: https://open.alberta.ca/opendata/alberta-oil-sands-greenhouse-gas-emission-intensity-analysis
+  type: dataset
+  publisher: Alberta Environment and Protected Areas
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-oil-sands-fugitive-emissions
+  name: Area Fugitive Emissions from Oil Sands Mines
+  description: GHG area fugitive emissions from tailings ponds and mine faces at Alberta oil sands mines, reported under TIER and predecessors.
+  url: https://open.alberta.ca/opendata/area-fugitive-emissions-from-oil-sands-mines
+  type: dataset
+  publisher: Alberta Environment and Protected Areas
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - XLSM
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-specified-gas-reporting-summary
+  name: Alberta Specified Gas Reporting Regulation Summary
+  description: Summary GHG emissions for Alberta facilities reporting under the Specified Gas Reporting Program, including oil, gas and oil sands sites.
+  url: https://open.alberta.ca/opendata/specified-gas-reporting-regulation-summary
+  type: dataset
+  publisher: Alberta Environment and Parks
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-quest-ccs-reports
+  name: Quest Carbon Capture and Storage Project Reports
+  description: 'Annual and knowledge-sharing reports for the Quest CCS project: CO2 capture ratio, pipeline operations, storage and monitoring results.'
+  url: https://open.alberta.ca/publications/quest-carbon-capture-and-storage-project-annual-report-2025
+  type: dataset
+  publisher: Alberta Energy and Minerals
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://open.alberta.ca/licence
+  openness_note: Publication record listed with 'No licence' (OGNL); report data is in PDF only.
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-carbon-registries
+  name: Alberta Carbon Registries (Emission Offsets and EPCs)
+  description: Public listings of Alberta emission offset projects and Emission Performance Credits used for TIER compliance, with serials and ownership.
+  url: https://alberta.csaregistries.ca/
+  type: dataset
+  publisher: CSA Group for the Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: Registry listing viewable without sign-in; no open data licence or bulk download confirmed.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: petrinex-public-data
+  name: Petrinex Public Data (AB, SK, BC, MB)
+  description: Daily-updated public extracts of conventional well and facility volumetrics, licences, infrastructure and codes for Alberta, Saskatchewan, BC and Manitoba.
+  url: https://www.petrinex.ca/public-data/
+  type: bulk
+  publisher: Petrinex (Alberta, Saskatchewan, BC and Manitoba governments and regulators)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.petrinex.ca/terms
+  openness_note: Terms allow non-commercial reuse with Crown copyright acknowledged; commercial reuse needs prior consent from the Government of Alberta.
+  formats:
+    - CSV
+    - PDF
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-owa-orphan-inventory
+  name: Orphan Well Association Site-Specific Inventory
+  description: List and interactive map of every designated orphan oil and gas site in Alberta, with closure stage (decommissioning, reclamation, closed).
+  url: https://www.orphanwell.ca/inventory/site-specific-inventory
+  type: dataset
+  publisher: Orphan Well Association
+  jurisdiction:
+    level: public-institution
+    region: AB
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: Published by a non-profit delegated by the AER; no open licence stated on the page.
+  formats:
+    - XLSX
+    - HTML
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ucalgary-space-remote-sensing
+  name: UCalgary Space Remote Sensing Open Science Platform
+  description: Archive and real-time streams from 130 operational auroral imagers, riometers and other space-physics sensors (TREx, THEMIS ASI and more), with AuroraX tools.
+  url: https://data.phys.ucalgary.ca/
+  docs_url: https://data.phys.ucalgary.ca/data/data_policy.html
+  type: portal
+  publisher: University of Calgary
+  jurisdiction:
+    level: public-institution
+    region: AB
+  subjects:
+    - science_and_technology
+  licence: terms-of-use
+  licence_url: https://data.phys.ucalgary.ca/data/data_policy.html
+  openness_note: Data policy says data are open and freely available but may not be redistributed without written consent of the PI/instrument team; citation required.
+  formats:
+    - HTML
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-high-precision-network
+  name: Alberta Provincial High Precision Network data
+  description: Spreadsheet of Alberta's High Precision Network survey control markers with NAD83(CSRS)v7 epoch 2010 coordinates, for high-accuracy surveying.
+  url: https://open.alberta.ca/opendata/3c0cb956-8068-41c6-bf1d-2a86ad2a4cc1
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - science_and_technology
+  licence: ab-ogla
+  formats:
+    - XLS
+    - PDF
+  frequency: unknown
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/3c0cb956-8068-41c6-bf1d-2a86ad2a4cc1
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://open.alberta.ca/opendata/nad83-csrsv7_e2010_cgvd2013_provincial_hpn_data-xlsx
+- id: ab-ascm-nad83csrs-v7
+  name: Alberta Survey Control Markers, NAD83(CSRS)v7 epoch 2010 / CGVD2013
+  description: Coordinates and elevations of 32,971 published Alberta Survey Control Markers in NAD83(CSRS)v7 epoch 2010 and CGVD2013, from the provincial readjustment.
+  url: https://open.alberta.ca/opendata/dec76d3c-e636-427a-b741-77af6f3add33
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - science_and_technology
+  licence: ab-ogla
+  formats:
+    - XLSX
+    - PDF
+  frequency: not_planned
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/dec76d3c-e636-427a-b741-77af6f3add33
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://open.alberta.ca/opendata/nad83-csrs-v7_e2010_cgvd2013_data-xlsx
+- id: ab-alberta-crop-report
+  name: Alberta Crop Report
+  description: 'Alberta Agriculture''s in-season crop reports: seeding and harvest progress, crop conditions, soil moisture and yield estimates by region.'
+  url: https://www.alberta.ca/alberta-crop-reports
+  docs_url: https://open.alberta.ca/dataset/2830245
+  type: dataset
+  publisher: Alberta Agriculture and Irrigation
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - agriculture
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: P2W
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-weekly-crop-market-review
+  name: Alberta weekly crop market review
+  description: Weekly Alberta prices for feed grain bids, elevator bids, special crop cash bids and ICE futures, compiled by Alberta Agriculture and Irrigation.
+  url: https://open.alberta.ca/dataset/3479492
+  type: dataset
+  publisher: Alberta Agriculture and Irrigation
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-agrasid-soil-viewer
+  name: Alberta Soil Information Viewer (AGRASID)
+  description: 'Map viewer for Alberta''s agricultural soil inventory (AGRASID 4.x): soil polygons, landscape models, soil series and land suitability ratings.'
+  url: https://soil.agric.gov.ab.ca/agrasidviewer/
+  docs_url: https://open.alberta.ca/dataset/agrasid-version-1
+  type: portal
+  publisher: Alberta Agriculture and Irrigation
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://www.alberta.ca/disclaimer
+  openness_note: Viewer has no stated open licence; the legacy AGRASID v1 database on open.alberta.ca is OGLA but marked outdated.
+  formats:
+    - Web map
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
