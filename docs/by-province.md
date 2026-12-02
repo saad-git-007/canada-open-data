@@ -2,7 +2,7 @@
 
 Generated from `data/catalog/`. National sources apply everywhere and are listed in the [main README](../README.md).
 
-**Link column** (checked 2026-12-01): ✓ reachable · ↪ redirects to another site · ⊘ still behind a human-verification page · ✗ broken · … timed out · ! connection error. Each link is tried over plain HTTP first. Statistics Canada tables are confirmed through Statistics Canada's Web Data Service (WDS). Anything still unconfirmed is opened in a real Chromium without a WebDriver (browser). Links that only a person could confirm show the date of that check (manual). **Licence**: ⚠ marks sources that are public but not under an open licence; read the linked terms before reuse.
+**Link column** (checked 2026-12-02): ✓ reachable · ↪ redirects to another site · ⊘ still behind a human-verification page · ✗ broken · … timed out · ! connection error. Each link is tried over plain HTTP first. Statistics Canada tables are confirmed through Statistics Canada's Web Data Service (WDS). Anything still unconfirmed is opened in a real Chromium without a WebDriver (browser). Links that only a person could confirm show the date of that check (manual). **Licence**: ⚠ marks sources that are public but not under an open licence; read the linked terms before reuse.
 
 [Alberta](#alberta) · [British Columbia](#british-columbia) · [Manitoba](#manitoba) · [New Brunswick](#new-brunswick) · [Newfoundland and Labrador](#newfoundland-and-labrador) · [Nova Scotia](#nova-scotia) · [Northwest Territories](#northwest-territories) · [Nunavut](#nunavut) · [Ontario](#ontario) · [Prince Edward Island](#prince-edward-island) · [Quebec](#quebec) · [Saskatchewan](#saskatchewan) · [Yukon](#yukon)
 
@@ -270,7 +270,7 @@ Generated from `data/catalog/`. National sources apply everywhere and are listed
 |---|---|---|---|---|---|
 | **[GNWT Open Data Portal](https://opendata.gov.nt.ca/)** | Northwest Territories catalogue of territorial government datasets, with a CKAN API. | Portal | [OGL-NT](https://www.gov.nt.ca/en/open-government-licence-northwest-territories) | CKAN API, CSV, XLSX · Continual | ✓ |
 | **[NWT Bureau of Statistics](https://www.statsnwt.ca/)** | Population, labour, prices, health and community statistics for the Northwest Territories. | Portal | [OGL-NT](https://www.gov.nt.ca/en/open-government-licence-northwest-territories) | XLSX, CSV · Monthly | ✓ |
-| **[NWT Centre for Geomatics](https://www.geomatics.gov.nt.ca/)** | Territorial spatial data and imagery: base maps, permafrost, fire history and land administration. | Portal | [OGL-NT](https://www.gov.nt.ca/en/open-government-licence-northwest-territories) | SHP, WMS, GeoTIFF · As Needed | ✓ |
+| **[NWT Centre for Geomatics](https://www.geomatics.gov.nt.ca/)** | Territorial spatial data and imagery: base maps, permafrost, fire history and land administration. | Portal | [OGL-NT](https://www.gov.nt.ca/en/open-government-licence-northwest-territories) | SHP, WMS, GeoTIFF · As Needed | ✓ (browser) |
 
 ### Municipal and regional
 
@@ -289,7 +289,7 @@ Generated from `data/catalog/`. National sources apply everywhere and are listed
 
 | Name | What it is | Type | Licence | Formats · updates | Link |
 |---|---|---|---|---|---|
-| **[Nunavut Bureau of Statistics](https://www.gov.nu.ca/en/nunavummit-kiglisiniartiit-nunavut-bureau-statistics)** | Nunavut has no open data portal; its statistics agency publishes population, labour, economic and social tables. | Portal | [Terms of use ⚠](https://www.gov.nu.ca/copyright) | XLSX, PDF · Annually | ⊘ |
+| **[Nunavut Bureau of Statistics](https://www.gov.nu.ca/en/nunavummit-kiglisiniartiit-nunavut-bureau-statistics)** | Nunavut has no open data portal; its statistics agency publishes population, labour, economic and social tables. | Portal | [Terms of use ⚠](https://www.gov.nu.ca/copyright) | XLSX, PDF · Annually | ⊘ (browser) |
 | **[Nunavut Planning Commission public registry](https://lupit.nunavut.ca/portal/registry.php)** | Public registry of land-use project proposals and conformity determinations in the Nunavut Settlement Area. | Dataset | [Terms of use ⚠](https://www.nunavut.ca/) | HTML, PDF, SHP · Continual | ✓ |
 
 ## Ontario
@@ -427,7 +427,7 @@ Generated from `data/catalog/`. National sources apply everywhere and are listed
 
 | Name | What it is | Type | Licence | Formats · updates | Link |
 |---|---|---|---|---|---|
-| **[PEI Statistics Bureau](https://www.princeedwardisland.ca/en/topic/statistics)** | Population, economic and annual statistical review tables for Prince Edward Island. | Portal | [OGL-PE](https://www.princeedwardisland.ca/en/information/finance/open-government-licence-prince-edward-island) | XLSX, PDF · Monthly | ⊘ |
+| **[PEI Statistics Bureau](https://www.princeedwardisland.ca/en/topic/statistics)** | Population, economic and annual statistical review tables for Prince Edward Island. | Portal | [OGL-PE](https://www.princeedwardisland.ca/en/information/finance/open-government-licence-prince-edward-island) | XLSX, PDF · Monthly | ⊘ (browser) |
 | **[Prince Edward Island Open Data](https://data.princeedwardisland.ca/)** | PEI government open data catalogue covering health, environment, transport and finance. | Portal | [OGL-PE](https://www.princeedwardisland.ca/en/information/finance/open-government-licence-prince-edward-island) | CSV, JSON, SHP · Continual | ✓ |
 
 ### Municipal and regional
@@ -457,7 +457,7 @@ Generated from `data/catalog/`. National sources apply everywhere and are listed
 | **[Géobase des bathymétries de lac du Québec (GBLQ)](https://www.donneesquebec.ca/recherche/dataset/bathymetries-lacs)** | Bathymetric surveys of Québec lakes, consolidated in a single geobase. | Dataset | [CC BY 4.0 (QC)](https://www.donneesquebec.ca/fr/licence/) | FGDB, GPKG, GEOJSON, CSV · As Needed | ✓ |
 | **[Indices of deprivation](https://open.canada.ca/data/en/dataset/004de02c-19f1-4da0-9af8-33f893e41972)** | Material and social deprivation indices for small areas of Québec, calculated from census data. | Dataset | [CC BY 4.0 (QC)](https://www.donneesquebec.ca/fr/licence/) | CSV, FGDB/GDB, GEOJSON, GPKG · Annually | ✓ |
 | **[Liste des licences actives de la Régie du bâtiment du Québec](https://www.donneesquebec.ca/recherche/dataset/licencesactives)** | Active licences issued by the Régie du bâtiment du Québec to contractors. | Dataset | [CC BY 4.0 (QC)](https://www.donneesquebec.ca/fr/licence/) | JSON, PDF, CSV · Daily | ✓ |
-| **[Québec 511](https://www.quebec511.info/en/)** | Road conditions, closures and construction in Québec; underlying data published on Données Québec. | Dataset | [CC BY 4.0 (QC)](https://www.donneesquebec.ca/fr/licence/) | HTML, GeoJSON · Real time | ⊘ |
+| **[Québec 511](https://www.quebec511.info/en/)** | Road conditions, closures and construction in Québec; underlying data published on Données Québec. | Dataset | [CC BY 4.0 (QC)](https://www.donneesquebec.ca/fr/licence/) | HTML, GeoJSON · Real time | ✓ (browser) |
 | **[Registre des entreprises](https://www.donneesquebec.ca/recherche/dataset/registre-des-entreprises)** | Québec enterprise register: every registered business with status, address and activity. | Dataset | [CC BY 4.0 (QC)](https://www.donneesquebec.ca/fr/licence/) | ZIP, PDF · Unknown | ✓ |
 | **[Répertoire des municipalités du Québec](https://www.donneesquebec.ca/recherche/dataset/repertoire-des-municipalites-du-quebec)** | Directory of Québec municipalities with codes, population, area and contacts. | Dataset | [CC BY 4.0 (QC)](https://www.donneesquebec.ca/fr/licence/) | CSV, XML · Daily | ✓ |
 | **[Rôle d'évaluation foncière du Québec](https://www.donneesquebec.ca/recherche/dataset/roles-d-evaluation-fonciere-du-quebec)** | Municipal property assessment rolls for all of Québec. | Dataset | [CC BY 4.0 (QC)](https://www.donneesquebec.ca/fr/licence/) | FGDB, GPKG, CSV, ZIP · Annually | ✓ |
@@ -534,8 +534,8 @@ Generated from `data/catalog/`. National sources apply everywhere and are listed
 
 | Name | What it is | Type | Licence | Formats · updates | Link |
 |---|---|---|---|---|---|
-| **[Yukon Bureau of Statistics](https://yukon.ca/en/statistics-and-data)** | Population, labour, prices and business statistics for Yukon. | Portal | [OGL-YT](https://open.yukon.ca/open-government-licence-yukon) | XLSX, PDF · Monthly | ⊘ |
-| **[Yukon Open Government](https://open.yukon.ca/data)** | Yukon's catalogue of datasets and publications; about 3,000 records are also harvested to open.canada.ca. | Portal | [OGL-YT](https://open.yukon.ca/open-government-licence-yukon) | CSV, XLSX, SHP · Continual | ⊘ |
+| **[Yukon Bureau of Statistics](https://yukon.ca/en/statistics-and-data)** | Population, labour, prices and business statistics for Yukon. | Portal | [OGL-YT](https://open.yukon.ca/open-government-licence-yukon) | XLSX, PDF · Monthly | ⊘ (browser) |
+| **[Yukon Open Government](https://open.yukon.ca/data)** | Yukon's catalogue of datasets and publications; about 3,000 records are also harvested to open.canada.ca. | Portal | [OGL-YT](https://open.yukon.ca/open-government-licence-yukon) | CSV, XLSX, SHP · Continual | ⊘ (browser) |
 | **[511 Yukon developer API](https://511yukon.ca/developers/doc)** | Live road conditions, events and cameras on Yukon highways. | API | [Terms of use ⚠](https://open.canada.ca/en/open-government-licence-canada) | JSON, XML · Real time · free key | ✓ |
 | **[GeoYukon](https://mapservices.gov.yk.ca/GeoYukon/)** | Yukon spatial data viewer with downloadable layers: land, mining claims, environment and infrastructure. | Dataset | [OGL-YT](https://open.yukon.ca/open-government-licence-yukon) | SHP, KML · Continual | ✓ |
 

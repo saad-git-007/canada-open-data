@@ -21,7 +21,7 @@
     platform: ckan
     endpoint: https://opendata.gov.nt.ca/api/3/action
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -43,7 +43,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -67,8 +67,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
-    code: 200
-    via: http
-    final_url: https://www.geomatics.gov.nt.ca/en
+    code: 504
+    via: browser

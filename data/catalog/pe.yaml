@@ -18,7 +18,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -40,7 +40,8 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: blocked
     code: 200
-    via: http
+    via: browser
+    note: human verification required

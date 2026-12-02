@@ -22,7 +22,7 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -46,7 +46,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -72,7 +72,7 @@
     platform: opendatasoft
     endpoint: https://donnees.hydroquebec.com
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -95,10 +95,10 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-01'
-    status: blocked
+    date: '2026-12-02'
+    status: ok
     code: 403
-    via: http
+    via: browser
 - id: qc-land-occupation
   name: Cartographie de l’occupation des terres du Québec
   name_fr: Cartographie de l’occupation des terres du Québec
@@ -127,7 +127,7 @@
     id: cartographie-de-l-occupation-des-terres-du-quebec
   metadata_modified: '2026-11-30'
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -158,7 +158,7 @@
     id: bathymetries-lacs
   metadata_modified: '2026-10-29'
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -190,7 +190,7 @@
     id: zone-potentiellement-exposee-aux-glissements-de-terrain-zpegt
   metadata_modified: '2026-02-23'
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -218,7 +218,7 @@
     id: registre-des-entreprises
   metadata_modified: '2026-11-16'
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -253,7 +253,7 @@
     id: roles-d-evaluation-fonciere-du-quebec
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -282,7 +282,7 @@
     id: licencesactives
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -313,7 +313,7 @@
     id: eau-souterraines-sih-index
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -346,7 +346,7 @@
     id: feux-de-foret
   metadata_modified: '2026-11-30'
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -374,7 +374,7 @@
     id: repertoire-des-municipalites-du-quebec
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -402,7 +402,7 @@
     id: chirurgies-portrait-de-la-liste-d-attente
   metadata_modified: '2026-11-13'
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -438,7 +438,7 @@
     id: 12c51ab4-e22a-4abd-bf90-eaeb274a98c9
   metadata_modified: '2026-06-19'
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
@@ -476,7 +476,7 @@
     id: 004de02c-19f1-4da0-9af8-33f893e41972
   metadata_modified: '2026-11-25'
   verified:
-    date: '2026-12-01'
+    date: '2026-12-02'
     status: ok
     code: 200
     via: http
