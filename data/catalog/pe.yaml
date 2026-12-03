@@ -21,7 +21,7 @@
     platform: arcgis-hub
     endpoint: https://data.princeedwardisland.ca
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -43,7 +43,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: blocked
     code: 200
     via: http
@@ -68,7 +68,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: blocked
     code: 200
     via: http
@@ -91,8 +91,8 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
-    status: blocked
+    date: '2026-12-03'
+    status: ok
     code: 200
     via: http
 - id: pe-corporate-land-use-inventory-2020
@@ -118,7 +118,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -145,7 +145,7 @@
   frequency: not_planned
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -169,7 +169,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -193,7 +193,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -219,7 +219,7 @@
     id: 76cb05f5-ba3a-b91f-4dec-f50217c475f0
   metadata_modified: '2024-04-22'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -246,7 +246,7 @@
     id: 8870c600-c424-5eb3-627d-eb185dfd8b4d
   metadata_modified: '2026-04-17'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -272,7 +272,7 @@
     id: d6350c44-d13a-b521-0c2a-690f29c062f9
   metadata_modified: '2026-04-17'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -296,7 +296,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -320,7 +320,7 @@
   frequency: unknown
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -344,7 +344,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -368,7 +368,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -391,7 +391,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: blocked
     code: 200
     via: http
@@ -415,7 +415,7 @@
   also_listed_at:
     - https://open.canada.ca/data/en/dataset/3042c282-8e0c-9ac9-7e25-60023031fc5d
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -439,7 +439,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -463,7 +463,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -486,7 +486,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -509,7 +509,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -533,7 +533,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -556,7 +556,368 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-victim-services-referrals
+  name: PEI new referrals to the Victim Services Program
+  description: Annual number of new referrals to the Prince Edward Island Victim Services Program (open data table OD0018).
+  url: https://data.princeedwardisland.ca/datasets/265f2d1210b348b2971c18b5fd4a2372_0/about
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - law
+    - society_and_culture
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-adult-custody-bed-days
+  name: PEI adult custody offender bed days
+  description: Annual adult custody offender bed days in Prince Edward Island correctional facilities (open data table OD0017).
+  url: https://data.princeedwardisland.ca/datasets/29fb39d6f026488781d51a62d5fb0375_0/about
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - law
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-legislation
+  name: Prince Edward Island legislation
+  description: Consolidated Prince Edward Island acts and regulations from the Legislative Counsel Office.
+  url: https://www.princeedwardisland.ca/en/legislation
+  type: portal
+  publisher: Government of Prince Edward Island (Legislative Counsel Office)
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - law
+  licence: terms-of-use
+  openness_note: Consolidated laws are published for public access; reuse is governed by the publisher's copyright terms, not an open licence.
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: blocked
+    code: 200
+    via: http
+- id: pe-revenue-by-source-estimates
+  name: OD0048 Revenue by Source (Budget Estimates and Forecasts) (Prince Edward Island)
+  description: Prince Edward Island government revenue by source from the annual budget estimates and forecasts; companion to the expenditure estimates dataset (OD0047).
+  url: https://data.princeedwardisland.ca/datasets/aa23b886717248b093690cf535df0ab9_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GEOJSON
+    - ESRI REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-enhanced-forest-inventory-2020
+  name: PEI Enhanced Forest Inventory 2020 (EFI2020)
+  description: Lidar-derived forest metrics for Prince Edward Island (top height, basal area, volume and more) from 2020 lidar and ground plots.
+  url: https://data.princeedwardisland.ca/datasets/8a7638bdc09648358e0b6fd14be6117a_0
+  type: dataset
+  publisher: Government of Prince Edward Island (Forests, Fish and Wildlife)
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - nature_and_environment
+  licence: pei-oglpei
+  formats:
+    - ESRI REST
+    - CSV
+    - SHP
+    - GeoJSON
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-seafood-buying-processing-licences
+  name: PEI Seafood Buying and Processing Licences (OD0025)
+  description: Number of licences approved for buying and processing seafood on Prince Edward Island since 2009.
+  url: https://data.princeedwardisland.ca/datasets/4a903aa6f6c840aea534d6e4a0723bd7_0
+  type: dataset
+  publisher: Government of Prince Edward Island (Fisheries)
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - economics_and_industry
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - ESRI REST
+    - GeoJSON
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-school-enrolment-by-grade
+  name: PEI official school enrolment by grade from 1999 (OD0010)
+  description: Official enrolment of each PEI school by grade and school year since 1999.
+  url: https://data.princeedwardisland.ca/datasets/7c4b9ecad882468491b9a03cc31d251c_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - education_and_training
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-school-enrolment
+  name: PEI official school enrolment from 1999 (OD0009)
+  description: Total official enrolment by PEI school and school year since 1999.
+  url: https://data.princeedwardisland.ca/datasets/e787cce54aaa46249a7f2e922dbad1b6_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - education_and_training
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-public-school-locations
+  name: PEI public school locations (OD0055)
+  description: Locations of all Public Schools Branch and Commission scolaire de langue française schools in Prince Edward Island.
+  url: https://data.princeedwardisland.ca/datasets/eba22ec2a7de4c2e86837754c37d3dbb_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - education_and_training
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-student-loan-grant-awards
+  name: PEI student loan and grant assessments and awards (OD0011)
+  description: Canada and provincial student loans and grants received by Island students from 2012-13 onward.
+  url: https://data.princeedwardisland.ca/datasets/ff3cb1fbf1a544ab909c68c630269f27_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - education_and_training
+    - economics_and_industry
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-student-loan-defaults
+  name: PEI student loan defaults and rehabilitations (OD0066)
+  description: PEI student loan defaults and rehabilitations (loans brought back into good standing) by fiscal year from 2016-17.
+  url: https://data.princeedwardisland.ca/datasets/8fde990ac26049cd816ec846bf2c06bb_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - education_and_training
+    - economics_and_industry
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-child-care-subsidy-caseload
+  name: PEI Child Care Subsidy Program monthly caseload (OD0057)
+  description: Monthly number of open Child Care Subsidy Program cases in PEI since 2010.
+  url: https://data.princeedwardisland.ca/datasets/8dc414ba9a7d45718a643f9fd1748bf4_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - education_and_training
+    - society_and_culture
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-physician-hospital-nursing-home-stats
+  name: Physician, hospital and nursing home statistics (PEI, OD0030)
+  description: Statistics on physicians, hospitals and nursing homes in Prince Edward Island from 2009.
+  url: https://open.canada.ca/data/en/dataset/5995d7f6-404a-d3f2-26ea-85d21b24889a
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - health_and_safety
+  licence: pei-oglpei
+  formats:
+    - HTML (links to files)
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 5995d7f6-404a-d3f2-26ea-85d21b24889a
+  metadata_modified: '2026-04-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-acute-care-hospital-expenditures
+  name: Acute care hospital expenditures (PEI, OD0028)
+  description: Government funding of acute and community hospitals in PEI, including lab and diagnostic imaging, from 2010/11.
+  url: https://open.canada.ca/data/en/dataset/a99ba8ca-a73c-09dc-dd7e-2953984a864a
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - health_and_safety
+    - economics_and_industry
+  licence: pei-oglpei
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a99ba8ca-a73c-09dc-dd7e-2953984a864a
+  metadata_modified: '2026-04-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-physician-services
+  name: Physician services (PEI, OD0029)
+  description: Number, cost and growth of physician services in Prince Edward Island from 2010/11.
+  url: https://open.canada.ca/data/en/dataset/e2ef1cd5-3c09-54bf-cf18-905be0063901
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - health_and_safety
+  licence: pei-oglpei
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e2ef1cd5-3c09-54bf-cf18-905be0063901
+  metadata_modified: '2026-04-17'
+  verified:
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http

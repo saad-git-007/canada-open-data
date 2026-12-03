@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "portals": [
   {
    "id": "calgary-open-data",
@@ -9,7 +9,7 @@
    "platform": "socrata",
    "api": "https://data.calgary.ca",
    "filter": "",
-   "featured": 74,
+   "featured": 86,
    "datasets": 416,
    "publishers": null
   },
@@ -21,7 +21,7 @@
    "platform": "socrata",
    "api": "https://data.edmonton.ca",
    "filter": "",
-   "featured": 67,
+   "featured": 81,
    "datasets": 1426,
    "publishers": null
   },
@@ -81,7 +81,7 @@
    "platform": "ckan",
    "api": "https://open.alberta.ca/api/3/action",
    "filter": "type:opendata",
-   "featured": 87,
+   "featured": 133,
    "datasets": 3021,
    "publishers": 51
   },
@@ -117,7 +117,7 @@
    "platform": "opendatasoft",
    "api": "https://opendata.vancouver.ca",
    "filter": "",
-   "featured": 42,
+   "featured": 44,
    "datasets": 200,
    "publishers": 2
   },
@@ -165,9 +165,9 @@
    "platform": "arcgis-hub",
    "api": "https://mydata-kamloops.opendata.arcgis.com",
    "filter": "",
-   "featured": 2,
+   "featured": 4,
    "datasets": 156,
-   "publishers": 1
+   "publishers": 2
   },
   {
    "id": "prince-george-open-data",
@@ -273,7 +273,7 @@
    "platform": "ckan",
    "api": "https://catalogue.data.gov.bc.ca/api/3/action",
    "filter": "",
-   "featured": 161,
+   "featured": 253,
    "datasets": 3373,
    "publishers": 165
   },
@@ -285,7 +285,7 @@
    "platform": "ckan",
    "api": "https://open.canada.ca/data/api/action",
    "filter": "",
-   "featured": 945,
+   "featured": 1099,
    "datasets": 48500,
    "publishers": 133
   },
@@ -309,7 +309,7 @@
    "platform": "socrata",
    "api": "https://data.winnipeg.ca",
    "filter": "",
-   "featured": 53,
+   "featured": 60,
    "datasets": 237,
    "publishers": null
   },
@@ -321,7 +321,7 @@
    "platform": "arcgis-hub",
    "api": "https://geoportal.gov.mb.ca",
    "filter": "",
-   "featured": 13,
+   "featured": 18,
    "datasets": 122,
    "publishers": 27
   },
@@ -345,7 +345,7 @@
    "platform": "arcgis-hub",
    "api": "https://catalogue-saintjohn.opendata.arcgis.com",
    "filter": "",
-   "featured": 7,
+   "featured": 8,
    "datasets": 231,
    "publishers": 1
   },
@@ -405,7 +405,7 @@
    "platform": "arcgis-hub",
    "api": "https://data-hrm.hub.arcgis.com",
    "filter": "",
-   "featured": 23,
+   "featured": 24,
    "datasets": 250,
    "publishers": 2
   },
@@ -429,7 +429,7 @@
    "platform": "socrata",
    "api": "https://data.novascotia.ca",
    "filter": "",
-   "featured": 115,
+   "featured": 169,
    "datasets": 711,
    "publishers": null
   },
@@ -453,7 +453,7 @@
    "platform": "ckan",
    "api": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action",
    "filter": "",
-   "featured": 134,
+   "featured": 180,
    "datasets": 557,
    "publishers": 1
   },
@@ -477,7 +477,7 @@
    "platform": "arcgis-hub",
    "api": "https://open.ottawa.ca",
    "filter": "",
-   "featured": 57,
+   "featured": 61,
    "datasets": 302,
    "publishers": 1
   },
@@ -489,7 +489,7 @@
    "platform": "arcgis-hub",
    "api": "https://data.mississauga.ca",
    "filter": "",
-   "featured": 11,
+   "featured": 14,
    "datasets": 241,
    "publishers": 1
   },
@@ -501,7 +501,7 @@
    "platform": "arcgis-hub",
    "api": "https://opendata.london.ca",
    "filter": "",
-   "featured": 7,
+   "featured": 10,
    "datasets": 131,
    "publishers": 2
   },
@@ -526,8 +526,8 @@
    "api": "https://niagaraopendata.ca/api/3/action",
    "filter": "",
    "featured": 0,
-   "datasets": 549,
-   "publishers": 11
+   "datasets": null,
+   "publishers": null
   },
   {
    "id": "markham-open-data",
@@ -537,7 +537,7 @@
    "platform": "arcgis-hub",
    "api": "https://data-markham.opendata.arcgis.com",
    "filter": "",
-   "featured": 0,
+   "featured": 1,
    "datasets": 321,
    "publishers": 3
   },
@@ -561,7 +561,7 @@
    "platform": "arcgis-hub",
    "api": "https://opendatakingston.cityofkingston.ca",
    "filter": "",
-   "featured": 7,
+   "featured": 8,
    "datasets": 201,
    "publishers": 3
   },
@@ -573,7 +573,7 @@
    "platform": "arcgis-hub",
    "api": "https://open-data-portal-citywindsor.hub.arcgis.com",
    "filter": "",
-   "featured": 10,
+   "featured": 11,
    "datasets": 355,
    "publishers": 4
   },
@@ -609,7 +609,7 @@
    "platform": "arcgis-hub",
    "api": "https://geohub.cambridge.ca",
    "filter": "",
-   "featured": 1,
+   "featured": 2,
    "datasets": 437,
    "publishers": 4
   },
@@ -621,7 +621,7 @@
    "platform": "arcgis-hub",
    "api": "https://city-oshawa.opendata.arcgis.com",
    "filter": "",
-   "featured": 0,
+   "featured": 1,
    "datasets": 314,
    "publishers": 11
   },
@@ -657,7 +657,7 @@
    "platform": "ckan",
    "api": "https://data.ontario.ca/api/3/action",
    "filter": "access_level:open",
-   "featured": 179,
+   "featured": 260,
    "datasets": 1149,
    "publishers": 28
   },
@@ -671,7 +671,7 @@
    "filter": "",
    "featured": 1,
    "datasets": 246,
-   "publishers": 18
+   "publishers": 19
   },
   {
    "id": "pe-open-data",
@@ -681,7 +681,7 @@
    "platform": "arcgis-hub",
    "api": "https://data.princeedwardisland.ca",
    "filter": "",
-   "featured": 17,
+   "featured": 28,
    "datasets": 90,
    "publishers": 4
   },
@@ -693,7 +693,7 @@
    "platform": "ckan",
    "api": "https://donnees.montreal.ca/api/3/action",
    "filter": "",
-   "featured": 68,
+   "featured": 71,
    "datasets": 405,
    "publishers": null
   },
@@ -705,7 +705,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "organization:ville-de-longueuil",
-   "featured": 235,
+   "featured": 313,
    "datasets": 31,
    "publishers": 1
   },
@@ -717,7 +717,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "organization:ville-de-levis",
-   "featured": 235,
+   "featured": 313,
    "datasets": 15,
    "publishers": 1
   },
@@ -729,7 +729,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "organization:ville-de-trois-rivieres",
-   "featured": 235,
+   "featured": 313,
    "datasets": 42,
    "publishers": 1
   },
@@ -741,7 +741,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "organization:ville-de-saguenay",
-   "featured": 235,
+   "featured": 313,
    "datasets": 27,
    "publishers": 1
   },
@@ -753,7 +753,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "organization:ville-de-repentigny",
-   "featured": 235,
+   "featured": 313,
    "datasets": 39,
    "publishers": 1
   },
@@ -765,7 +765,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "organization:ville-de-sherbrooke",
-   "featured": 235,
+   "featured": 313,
    "datasets": 7,
    "publishers": 1
   },
@@ -777,7 +777,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "organization:ville-de-saint-hyacinthe",
-   "featured": 235,
+   "featured": 313,
    "datasets": 27,
    "publishers": 1
   },
@@ -789,7 +789,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "organization:ville-de-rimouski",
-   "featured": 235,
+   "featured": 313,
    "datasets": 26,
    "publishers": 1
   },
@@ -801,7 +801,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "organization:ville-de-shawinigan",
-   "featured": 235,
+   "featured": 313,
    "datasets": 23,
    "publishers": 1
   },
@@ -813,7 +813,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "organization:ville-de-rouyn-noranda",
-   "featured": 235,
+   "featured": 313,
    "datasets": 20,
    "publishers": 1
   },
@@ -825,7 +825,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "organization:cm-quebec",
-   "featured": 235,
+   "featured": 313,
    "datasets": 11,
    "publishers": 1
   },
@@ -837,7 +837,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "",
-   "featured": 235,
+   "featured": 313,
    "datasets": 1621,
    "publishers": 121
   },
@@ -861,12 +861,13 @@
    "platform": "arcgis-hub",
    "api": "https://geohub.saskatchewan.ca",
    "filter": "",
-   "featured": 4,
+   "featured": 9,
    "datasets": 128,
    "publishers": 6
   }
  ],
  "errors": [
+  "on-niagara-open-data: Expecting value: line 1 column 1 (char 0)",
   "on-conservation-ontario-open-data-hub: Expecting value: line 1 column 1 (char 0)"
  ],
  "ogp_jurisdictions": {
@@ -878,27 +879,27 @@
   {
    "org": "Statistics Canada",
    "records": 10273,
-   "catalog_entries": 408
+   "catalog_entries": 538
   },
   {
    "org": "Natural Resources Canada",
    "records": 10257,
-   "catalog_entries": 116
+   "catalog_entries": 141
   },
   {
    "org": "Health Canada",
    "records": 2987,
-   "catalog_entries": 47
+   "catalog_entries": 59
   },
   {
    "org": "Government of Yukon",
    "records": 2965,
-   "catalog_entries": 27
+   "catalog_entries": 39
   },
   {
    "org": "Government of Alberta",
    "records": 2904,
-   "catalog_entries": 59
+   "catalog_entries": 73
   },
   {
    "org": "Global Affairs Canada",
@@ -908,7 +909,7 @@
   {
    "org": "Government of British Columbia",
    "records": 1690,
-   "catalog_entries": 64
+   "catalog_entries": 89
   },
   {
    "org": "Government and Municipalities of Québec",
@@ -918,37 +919,37 @@
   {
    "org": "Environment and Climate Change Canada",
    "records": 1224,
-   "catalog_entries": 77
+   "catalog_entries": 79
   },
   {
    "org": "Government of Ontario",
    "records": 1003,
-   "catalog_entries": 26
+   "catalog_entries": 28
   },
   {
    "org": "Fisheries and Oceans Canada",
    "records": 938,
-   "catalog_entries": 45
+   "catalog_entries": 59
   },
   {
    "org": "Public Health Agency of Canada",
    "records": 761,
-   "catalog_entries": 20
+   "catalog_entries": 50
   },
   {
    "org": "Government of Nova Scotia",
    "records": 757,
-   "catalog_entries": 62
+   "catalog_entries": 69
   },
   {
    "org": "Parks Canada",
    "records": 599,
-   "catalog_entries": 19
+   "catalog_entries": 21
   },
   {
    "org": "Department of Justice Canada",
    "records": 551,
-   "catalog_entries": 2
+   "catalog_entries": 4
   },
   {
    "org": "Transportation Safety Board of Canada",
@@ -958,7 +959,7 @@
   {
    "org": "Government of Saskatchewan",
    "records": 451,
-   "catalog_entries": 12
+   "catalog_entries": 20
   },
   {
    "org": "Agriculture and Agri-Food Canada",
@@ -973,22 +974,22 @@
   {
    "org": "Canada Revenue Agency",
    "records": 349,
-   "catalog_entries": 8
+   "catalog_entries": 9
   },
   {
    "org": "Communications Security Establishment Canada",
    "records": 341,
-   "catalog_entries": 1
+   "catalog_entries": 2
   },
   {
    "org": "Government of Manitoba",
    "records": 322,
-   "catalog_entries": 17
+   "catalog_entries": 26
   },
   {
    "org": "Treasury Board of Canada Secretariat",
    "records": 316,
-   "catalog_entries": 26
+   "catalog_entries": 49
   },
   {
    "org": "Canadian Food Inspection Agency",
@@ -1003,17 +1004,17 @@
   {
    "org": "Employment and Social Development Canada",
    "records": 269,
-   "catalog_entries": 40
+   "catalog_entries": 46
   },
   {
    "org": "Public Services and Procurement Canada",
    "records": 242,
-   "catalog_entries": 10
+   "catalog_entries": 16
   },
   {
    "org": "Government of New Brunswick",
    "records": 234,
-   "catalog_entries": 19
+   "catalog_entries": 29
   },
   {
    "org": "Canadian Nuclear Safety Commission",
@@ -1023,17 +1024,17 @@
   {
    "org": "National Defence",
    "records": 176,
-   "catalog_entries": 32
+   "catalog_entries": 33
   },
   {
    "org": "Government of Northwest Territories",
    "records": 168,
-   "catalog_entries": 5
+   "catalog_entries": 7
   },
   {
    "org": "Canadian Heritage",
    "records": 137,
-   "catalog_entries": 12
+   "catalog_entries": 17
   },
   {
    "org": "Public Service Commission of Canada",
@@ -1058,7 +1059,7 @@
   {
    "org": "Shared Services Canada",
    "records": 117,
-   "catalog_entries": 3
+   "catalog_entries": 9
   },
   {
    "org": "Department of Finance Canada",
@@ -1068,12 +1069,12 @@
   {
    "org": "Royal Canadian Mounted Police",
    "records": 104,
-   "catalog_entries": 3
+   "catalog_entries": 4
   },
   {
    "org": "Innovation, Science and Economic Development Canada",
    "records": 98,
-   "catalog_entries": 13
+   "catalog_entries": 16
   }
  ],
  "ogp_top_downloads": {
@@ -2536,8 +2537,8 @@
     "title": "Mines, Energy and Communication Networks in Canada - CanVec Series - Resources Management Features",
     "popularity": 60599,
     "publisher": "Government of Canada",
-    "entry": null,
-    "excluded": "One theme of CanVec (ogp-canvec)"
+    "entry": "nrcan-canvec-resource-management",
+    "excluded": null
    },
    {
     "rank": 72,
@@ -2801,8 +2802,8 @@
     "excluded": null
    }
   ],
-  "covered": 62,
-  "excluded": 38,
+  "covered": 63,
+  "excluded": 37,
   "missing": 0
  }
 }

@@ -18,7 +18,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -41,7 +41,7 @@
   frequency: realtime
   auth: free-key
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -64,7 +64,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -91,7 +91,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -120,7 +120,7 @@
     platform: arcgis-hub
     endpoint: https://geohub-gnl.hub.arcgis.com
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -149,7 +149,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -176,7 +176,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -201,7 +201,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -225,7 +225,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -249,7 +249,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -278,7 +278,7 @@
     platform: arcgis-hub
     endpoint: https://petroleum-development-mapping-application-hub-dem-gis.hub.arcgis.com
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -302,7 +302,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -325,7 +325,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -350,7 +350,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -374,7 +374,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -401,7 +401,7 @@
     id: 4b82c2b7-df90-3353-6313-209e9396f404
   metadata_modified: '2026-04-17'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -429,7 +429,7 @@
     id: 79014c2e-9ecb-8d4e-3cb9-75ee5da13ddb
   metadata_modified: '2026-04-17'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -451,7 +451,7 @@
   frequency: unknown
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -474,7 +474,352 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nl-provincial-court-statistics
+  name: Newfoundland and Labrador Provincial Court statistics
+  description: Provincial Court of Newfoundland and Labrador caseload statistics published on the NL open data portal, with documentation.
+  url: https://opendata.gov.nl.ca/public/opendata/page/?page-id=datasetdetails&id=71
+  type: dataset
+  publisher: Government of Newfoundland and Labrador
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - law
+  licence: nl-oglnl
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nl-crime-by-offence-type
+  name: Newfoundland and Labrador crime by offence type
+  description: Police-reported incidents, persons charged and incidents cleared by offence type, for youth, adults and total, in Newfoundland and Labrador.
+  url: https://opendata.gov.nl.ca/public/opendata/page/?page-id=datasetdetails&id=68
+  type: dataset
+  publisher: Government of Newfoundland and Labrador
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - law
+  licence: nl-oglnl
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nl-legislation
+  name: Newfoundland and Labrador consolidated legislation
+  description: Consolidated statutes and subordinate legislation of Newfoundland and Labrador from the House of Assembly.
+  url: https://www.assembly.nl.ca/legislation/
+  type: portal
+  publisher: House of Assembly of Newfoundland and Labrador
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - law
+  licence: terms-of-use
+  openness_note: Consolidated laws are published for public access; reuse is governed by the publisher's copyright terms, not an open licence.
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nl-mineral-exploration-statistics
+  name: Newfoundland and Labrador Mineral Exploration Statistics
+  description: Mineral claims in good standing, claims staked, diamond drilling metres and exploration expenditures by year for Labrador and Newfoundland (file covers 1981-2015).
+  url: https://opendata.gov.nl.ca/public/opendata/page/?page-id=datasetdetails&id=448
+  type: dataset
+  publisher: Government of Newfoundland and Labrador (Industry, Energy and Technology)
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - economics_and_industry
+  licence: nl-oglnl
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nl-gross-value-mineral-shipments
+  name: Newfoundland and Labrador Gross Value of Mineral Shipments
+  description: Gross value in dollars of mineral shipments from Newfoundland and Labrador by major commodity.
+  url: https://opendata.gov.nl.ca/public/opendata/page/?page-id=datasetdetails&id=453
+  type: dataset
+  publisher: Government of Newfoundland and Labrador (Industry, Energy and Technology)
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - economics_and_industry
+  licence: nl-oglnl
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nl-mining-companies-commodities
+  name: Newfoundland and Labrador Mining Companies and Commodities
+  description: Past and present mining companies in Newfoundland and Labrador with production status, mineral commodities and company profiles.
+  url: https://opendata.gov.nl.ca/public/opendata/page/?page-id=datasetdetails&id=449
+  type: dataset
+  publisher: Government of Newfoundland and Labrador (Industry, Energy and Technology)
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - economics_and_industry
+  licence: nl-oglnl
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nl-licensed-fish-processors
+  name: Newfoundland and Labrador Licensed Fish Processors
+  description: List of licensed fish processing plants in Newfoundland and Labrador.
+  url: https://opendata.gov.nl.ca/public/opendata/page/?page-id=datasetdetails&id=101
+  type: dataset
+  publisher: Government of Newfoundland and Labrador (Industry, Energy and Technology)
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - economics_and_industry
+  licence: nl-oglnl
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nl-prescription-drug-program-claims
+  name: Newfoundland and Labrador Prescription Drug Program claim data
+  description: 'Paid NLPDP claims: number of claims, unique beneficiaries and total cost under the provincial drug program.'
+  url: https://open.canada.ca/data/en/dataset/22cde3d1-d918-9296-9a43-08937c8276c7
+  type: dataset
+  publisher: Newfoundland and Labrador Department of Health and Community Services
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - health_and_safety
+    - economics_and_industry
+  licence: nl-oglnl
+  formats:
+    - CSV
+    - XLSX
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 22cde3d1-d918-9296-9a43-08937c8276c7
+  metadata_modified: '2026-04-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nl-hospitals
+  name: Hospitals (Newfoundland and Labrador)
+  description: Locations of hospitals in Newfoundland and Labrador as a KMZ layer.
+  url: https://open.canada.ca/data/en/dataset/c268232c-0a10-8222-924c-6a730d7be3a9
+  type: dataset
+  publisher: Government of Newfoundland and Labrador
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - health_and_safety
+    - form_descriptors
+    - nature_and_environment
+    - science_and_technology
+  licence: nl-oglnl
+  formats:
+    - KMZ
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c268232c-0a10-8222-924c-6a730d7be3a9
+  metadata_modified: '2024-04-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nl-health-centres
+  name: Health centres (Newfoundland and Labrador)
+  description: Locations of community health care centres in Newfoundland and Labrador as a KMZ layer.
+  url: https://open.canada.ca/data/en/dataset/45caf4da-deed-5d93-bfd7-48b1926985b7
+  type: dataset
+  publisher: Government of Newfoundland and Labrador
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - health_and_safety
+    - form_descriptors
+    - nature_and_environment
+    - science_and_technology
+  licence: nl-oglnl
+  formats:
+    - KMZ
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 45caf4da-deed-5d93-bfd7-48b1926985b7
+  metadata_modified: '2024-04-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nl-hospital-morbidity
+  name: Hospital morbidity (Newfoundland and Labrador)
+  description: Hospital morbidity statistics for Newfoundland and Labrador, as CSV.
+  url: https://open.canada.ca/data/en/dataset/e1a599a1-bfa4-454d-4781-b0dddc5f39af
+  type: dataset
+  publisher: Government of Newfoundland and Labrador
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - health_and_safety
+  licence: nl-oglnl
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e1a599a1-bfa4-454d-4781-b0dddc5f39af
+  metadata_modified: '2026-04-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nl-deaths-by-age
+  name: Deaths by ages (Newfoundland and Labrador)
+  description: Deaths in Newfoundland and Labrador by age group, as CSV.
+  url: https://open.canada.ca/data/en/dataset/87da8f90-67e1-f371-d587-516816da934d
+  type: dataset
+  publisher: Government of Newfoundland and Labrador
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - health_and_safety
+    - persons
+  licence: nl-oglnl
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 87da8f90-67e1-f371-d587-516816da934d
+  metadata_modified: '2026-04-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nl-births-age-of-mother
+  name: Births by age of mother (Newfoundland and Labrador)
+  description: Births in Newfoundland and Labrador by age group of mother, as CSV.
+  url: https://open.canada.ca/data/en/dataset/e207191a-69f3-bffb-1156-be25b1a91f30
+  type: dataset
+  publisher: Government of Newfoundland and Labrador
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - health_and_safety
+    - persons
+  licence: nl-oglnl
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e207191a-69f3-bffb-1156-be25b1a91f30
+  metadata_modified: '2026-04-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nl-health-regions
+  name: Health regions (Newfoundland and Labrador)
+  description: Spatial boundaries of the coverage regions of health boards in Newfoundland and Labrador.
+  url: https://open.canada.ca/data/en/dataset/9a3b2304-4aaf-19ec-2cca-2ef4db2a2432
+  type: dataset
+  publisher: Government of Newfoundland and Labrador
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - health_and_safety
+    - form_descriptors
+    - nature_and_environment
+    - science_and_technology
+  licence: nl-oglnl
+  formats:
+    - KMZ
+    - SHP
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9a3b2304-4aaf-19ec-2cca-2ef4db2a2432
+  metadata_modified: '2024-04-04'
+  verified:
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http

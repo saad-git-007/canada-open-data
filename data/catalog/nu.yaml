@@ -19,7 +19,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: blocked
     code: 403
     via: http
@@ -43,7 +43,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -66,7 +66,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -89,7 +89,132 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nu-legislation
+  name: Nunavut legislation
+  description: Consolidated Nunavut acts and regulations, including those inherited from the Northwest Territories.
+  url: https://www.nunavutlegislation.ca/
+  type: portal
+  publisher: Government of Nunavut (Department of Justice)
+  jurisdiction:
+    level: territorial
+    region: NU
+  subjects:
+    - law
+  licence: terms-of-use
+  openness_note: Consolidated laws are published for public access; reuse is governed by the publisher's copyright terms, not an open licence.
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: blocked
+    code: 403
+    via: http
+- id: cirnac-nunavut-mineral-claims
+  name: Mineral Tenure in Nunavut - Mineral Claims
+  name_fr: Tenure minière au Nunavut - Claims miniers
+  description: Extent of mineral claims held in Nunavut under the Nunavut Mining Regulations, updated daily; CSV, SHP, KML, FGDB and WMS/WFS.
+  url: https://open.canada.ca/data/en/dataset/2e6f97df-eeae-462b-902d-4453a1c1034b
+  type: dataset
+  publisher: Crown-Indigenous Relations and Northern Affairs Canada
+  jurisdiction:
+    level: federal
+    region: NU
+  subjects:
+    - economics_and_industry
+    - law
+  licence: ca-ogl-lgo
+  formats:
+    - WMS
+    - ESRI REST
+    - WFS
+    - FGDB/GDB
+    - SHP
+    - CSV
+    - KML
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2e6f97df-eeae-462b-902d-4453a1c1034b
+  metadata_modified: '2025-03-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cirnac-nunavut-mining-leases
+  name: Mineral Tenure in Nunavut - Mining Leases
+  name_fr: Tenure minière au Nunavut - Baux miniers
+  description: Extent of surveyed mineral leases in Nunavut, updated daily; CSV, SHP, KML, FGDB and WMS/WFS.
+  url: https://open.canada.ca/data/en/dataset/49fbab13-1a5a-4fed-8ca5-ce6e4d92576d
+  type: dataset
+  publisher: Crown-Indigenous Relations and Northern Affairs Canada
+  jurisdiction:
+    level: federal
+    region: NU
+  subjects:
+    - economics_and_industry
+    - law
+  licence: ca-ogl-lgo
+  formats:
+    - WMS
+    - ESRI REST
+    - WFS
+    - FGDB/GDB
+    - SHP
+    - CSV
+    - KML
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 49fbab13-1a5a-4fed-8ca5-ce6e4d92576d
+  metadata_modified: '2025-02-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cirnac-nunavut-prospecting-permits
+  name: Mineral Tenure in Nunavut - Prospecting Permits
+  name_fr: Tenure minière au Nunavut - Permis de prospection
+  description: Extent of prospecting permits in Nunavut granting exclusive prospecting rights over large areas for three or five years, updated daily.
+  url: https://open.canada.ca/data/en/dataset/823c63da-a4f8-4dce-a0fb-2de2dcdd1d63
+  type: dataset
+  publisher: Crown-Indigenous Relations and Northern Affairs Canada
+  jurisdiction:
+    level: federal
+    region: NU
+  subjects:
+    - economics_and_industry
+    - law
+  licence: ca-ogl-lgo
+  formats:
+    - WMS
+    - ESRI REST
+    - WFS
+    - FGDB/GDB
+    - SHP
+    - CSV
+    - KML
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 823c63da-a4f8-4dce-a0fb-2de2dcdd1d63
+  metadata_modified: '2025-03-26'
+  verified:
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http

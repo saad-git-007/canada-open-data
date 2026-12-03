@@ -19,7 +19,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -46,7 +46,7 @@
     platform: arcgis-hub
     endpoint: https://open.moncton.ca
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -73,7 +73,7 @@
     platform: arcgis-hub
     endpoint: https://catalogue-saintjohn.opendata.arcgis.com
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -96,7 +96,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -120,7 +120,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -151,7 +151,7 @@
     platform: arcgis-hub
     endpoint: https://data-edmundston.opendata.arcgis.com
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -173,7 +173,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -199,7 +199,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -224,7 +224,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -250,7 +250,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -276,7 +276,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -301,7 +301,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -327,7 +327,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -353,7 +353,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -379,7 +379,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -404,7 +404,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -430,7 +430,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -456,7 +456,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -482,7 +482,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -508,7 +508,56 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nb-moncton-heritage-properties
+  name: Moncton Heritage Properties
+  description: City of Moncton heritage properties layer (designated and listed).
+  url: https://www.arcgis.com/home/item.html?id=46d29a4c0e7243dc8b69896ad230827e
+  type: dataset
+  publisher: City of Moncton
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Moncton
+  subjects:
+    - history_and_archaeology
+  licence: municipal-ogl
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-cell-towers
+  name: Cell Towers (Greater Saint John)
+  description: Point locations of cell towers in the Greater Saint John region.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/fcfbec255e2c4d9ba872f2ea3edb97f3_0
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - information_and_communications
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - Shapefile
+    - Esri REST
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http

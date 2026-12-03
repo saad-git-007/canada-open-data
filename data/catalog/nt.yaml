@@ -21,7 +21,7 @@
     platform: ckan
     endpoint: https://opendata.gov.nt.ca/api/3/action
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -43,10 +43,11 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
-    code: 504
-    via: manual
+    code: 200
+    via: http
+    final_url: https://www.statsnwt.ca/en
 - id: nt-geomatics
   name: NWT Centre for Geomatics
   description: 'Territorial spatial data and imagery: base maps, permafrost, fire history and land administration.'
@@ -66,9 +67,9 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
-    status: timeout
-    code: null
+    date: '2026-12-03'
+    status: broken
+    code: 504
     via: http
 - id: nt-discovery-portal
   name: NWT Discovery Portal
@@ -91,7 +92,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -116,7 +117,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -139,7 +140,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -162,7 +163,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -187,7 +188,7 @@
   frequency: irregular
   auth: application
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -211,7 +212,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -235,7 +236,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -272,7 +273,7 @@
     id: 16404476-97cf-480c-83ad-7ef0a8f117d1
   metadata_modified: '2025-02-28'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -298,7 +299,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -326,7 +327,7 @@
     id: ac108ef2-0095-d5fb-5ce0-e45b214d61c0
   metadata_modified: '2026-10-28'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -350,7 +351,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -377,7 +378,7 @@
     id: 41c05c4a-b3d7-6750-52fe-8ba22d11b8b9
   metadata_modified: '2026-11-11'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -400,7 +401,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -427,7 +428,7 @@
     id: 369e9cb8-27f9-70c4-a3ef-0684692a5cb7
   metadata_modified: '2026-10-28'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -454,7 +455,7 @@
     id: e9e34afd-7bb6-c999-b248-90771f74681a
   metadata_modified: '2026-12-02'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -482,7 +483,62 @@
     id: 91e8231f-b849-15d0-31f5-65d8fd11fc55
   metadata_modified: '2026-12-02'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-mineral-tenure-all
+  name: NWT Mineral Tenure (all mineral rights)
+  description: All mineral tenure data for the Northwest Territories as a downloadable GIS package from the NWT Centre for Geomatics.
+  url: https://open.canada.ca/data/en/dataset/a800e17b-5c79-f46b-532f-c119b2bb7b42
+  docs_url: https://www.geomatics.gov.nt.ca/en/mineral-tenure-viewer-user-manual
+  type: bulk
+  publisher: Government of Northwest Territories (Mining Recorder's Office)
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - economics_and_industry
+    - law
+  licence: nwt-tno
+  formats:
+    - HTML (links to files)
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a800e17b-5c79-f46b-532f-c119b2bb7b42
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-decline-aboriginal-language-map
+  name: Decline of Aboriginal Language in NWT (map)
+  description: NWT Centre for Geomatics map showing the decline of Indigenous language speaking among Indigenous people 15+ by region, 1994-2014.
+  url: https://open.canada.ca/data/en/dataset/716b3feb-a49f-b9d7-17cf-059a99ccfbd1
+  type: dataset
+  publisher: Government of Northwest Territories
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - language_and_linguistics
+    - society_and_culture
+  licence: nwt-tno
+  formats:
+    - HTML (links to files)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 716b3feb-a49f-b9d7-17cf-059a99ccfbd1
+  metadata_modified: '2026-11-25'
+  verified:
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http

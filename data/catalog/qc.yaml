@@ -22,7 +22,7 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -46,9 +46,9 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
-    status: timeout
-    code: null
+    date: '2026-12-03'
+    status: ok
+    code: 200
     via: http
 - id: qc-hydro-quebec
   name: Hydro-Québec open data
@@ -73,7 +73,7 @@
     platform: opendatasoft
     endpoint: https://donnees.hydroquebec.com
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -96,7 +96,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: blocked
     code: 403
     via: http
@@ -128,7 +128,7 @@
     id: cartographie-de-l-occupation-des-terres-du-quebec
   metadata_modified: '2026-11-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -159,7 +159,7 @@
     id: bathymetries-lacs
   metadata_modified: '2026-10-29'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -191,7 +191,7 @@
     id: zone-potentiellement-exposee-aux-glissements-de-terrain-zpegt
   metadata_modified: '2026-02-23'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -219,7 +219,7 @@
     id: registre-des-entreprises
   metadata_modified: '2026-12-02'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -254,7 +254,7 @@
     id: roles-d-evaluation-fonciere-du-quebec
   metadata_modified: '2026-12-02'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -281,9 +281,9 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: licencesactives
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -314,7 +314,7 @@
     id: eau-souterraines-sih-index
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -347,7 +347,7 @@
     id: feux-de-foret
   metadata_modified: '2026-11-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -373,9 +373,9 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: repertoire-des-municipalites-du-quebec
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -403,7 +403,7 @@
     id: chirurgies-portrait-de-la-liste-d-attente
   metadata_modified: '2026-11-13'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -439,7 +439,7 @@
     id: 12c51ab4-e22a-4abd-bf90-eaeb274a98c9
   metadata_modified: '2026-06-19'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -477,7 +477,7 @@
     id: 004de02c-19f1-4da0-9af8-33f893e41972
   metadata_modified: '2026-12-02'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -500,7 +500,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -522,7 +522,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -544,7 +544,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -568,7 +568,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -592,7 +592,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -617,7 +617,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -640,7 +640,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -663,7 +663,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -686,7 +686,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -709,7 +709,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -732,7 +732,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -755,7 +755,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -779,7 +779,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -801,7 +801,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -825,7 +825,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -847,7 +847,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -870,7 +870,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -894,7 +894,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -918,7 +918,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -941,7 +941,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -965,7 +965,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -988,7 +988,7 @@
   frequency: P1W
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1011,7 +1011,7 @@
   frequency: not_planned
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1034,7 +1034,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1060,7 +1060,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1086,7 +1086,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1113,7 +1113,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1138,7 +1138,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1163,7 +1163,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1187,7 +1187,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1212,7 +1212,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1237,7 +1237,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1259,7 +1259,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: blocked
     code: 403
     via: http
@@ -1284,7 +1284,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1307,7 +1307,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1329,7 +1329,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1353,7 +1353,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1383,7 +1383,7 @@
     id: emissions-de-gaz-a-effet-de-serre-couvertes-par-le-rspede
   metadata_modified: '2026-12-02'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1413,7 +1413,7 @@
     id: resultats-et-statistiques-des-ventes-aux-encheres-d-unites-d-emission
   metadata_modified: '2026-10-05'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1443,7 +1443,7 @@
     id: registre-des-credits-compensatoires
   metadata_modified: '2026-10-28'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1472,7 +1472,7 @@
     id: permisep
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1496,7 +1496,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1522,7 +1522,7 @@
   also_listed_at:
     - https://open.canada.ca/data/en/dataset/84540326-ac97-4ce7-83e2-3ec0eb753693
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1547,7 +1547,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1571,7 +1571,7 @@
   frequency: not_planned
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1596,7 +1596,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1621,7 +1621,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1648,7 +1648,7 @@
   also_listed_at:
     - https://open.canada.ca/data/en/dataset/74f2472e-5bb9-4d2d-8be5-0931c96eeeff
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1676,7 +1676,7 @@
   also_listed_at:
     - https://open.canada.ca/data/en/dataset/b75d8ae7-130d-442d-8ba2-1a991dccd36e
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1709,7 +1709,7 @@
     id: bd7689d5-c2ce-4671-b009-6502c89aab64
   metadata_modified: '2026-05-26'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1736,7 +1736,7 @@
     id: 1995c916-81e5-4eed-9142-c3763423dfc8
   metadata_modified: '2023-06-26'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1765,7 +1765,7 @@
     id: 27ad6922-03a9-42ca-b11d-eef63537cc5a
   metadata_modified: '2025-09-26'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1794,7 +1794,7 @@
     id: 02bdd89e-fe1e-49b0-abb5-011cbf24ac27
   metadata_modified: '2026-05-19'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1822,7 +1822,7 @@
     id: 49ab4c18-843f-46c3-8b2c-9e6901808b10
   metadata_modified: '2026-11-05'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1849,9 +1849,9 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: 5f3f1ffd-ce4a-4637-9daf-a00bad2637b3
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1880,7 +1880,7 @@
     id: 88ec85e1-9a66-4c78-a15f-c81cb0048518
   metadata_modified: '2025-04-17'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1912,7 +1912,7 @@
     id: 46f9e38c-7802-4a78-80bb-a0d7faa46b78
   metadata_modified: '2025-05-05'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1943,7 +1943,7 @@
     id: 943bf975-e796-4236-a5b0-c46bc1afd6b1
   metadata_modified: '2026-05-07'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1969,7 +1969,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -1994,7 +1994,7 @@
   frequency: P1W
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2018,7 +2018,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: redirected
     code: 200
     via: http
@@ -2047,7 +2047,7 @@
     id: b7e297c3-ff0f-4e11-bc0f-2add3cffdd76
   metadata_modified: '2026-09-13'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2075,7 +2075,7 @@
     id: 103148dd-6efe-4413-9dc7-bb52d9b279e1
   metadata_modified: '2026-10-15'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2103,7 +2103,7 @@
     id: 25dabc10-e61a-491c-a0de-98b4d788b4d2
   metadata_modified: '2026-04-29'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2132,7 +2132,7 @@
     id: 51998b55-7d4c-4381-8c20-0ac1cd9c1b87
   metadata_modified: '2026-10-28'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2160,7 +2160,7 @@
     id: 660b82c5-71c0-4b2a-b51f-520bbdf65f74
   metadata_modified: '2026-08-13'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2188,7 +2188,7 @@
     id: 54b2218a-2a94-4b27-9fbf-1b19f70e124c
   metadata_modified: '2026-04-29'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2217,7 +2217,7 @@
     id: 116d2518-57eb-415e-8d1f-d958e8fac4df
   metadata_modified: '2026-04-29'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2245,7 +2245,7 @@
     id: a2073e4a-9426-4946-95b5-c560d43c216e
   metadata_modified: '2026-12-02'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2275,7 +2275,7 @@
     id: ee83edb0-771e-4e68-9f97-2a2e736d4112
   metadata_modified: '2026-07-24'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2305,7 +2305,7 @@
     id: 54ff3620-ef80-47fc-b0da-b67deef3ae7a
   metadata_modified: '2026-07-24'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2336,7 +2336,7 @@
     id: c69d8357-061a-4122-b8b9-51bcbc786aa7
   metadata_modified: '2026-07-24'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2368,7 +2368,7 @@
     id: d0f70d65-fc42-4bcc-8f9b-7a9ac8d0127c
   metadata_modified: '2026-11-28'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2390,7 +2390,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: blocked
     code: 403
     via: http
@@ -2417,7 +2417,7 @@
     id: stq-gtfs-pour-les-traverses
   metadata_modified: '2025-12-05'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2448,9 +2448,9 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: structure
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2480,9 +2480,9 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: camera-de-circulation
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2515,7 +2515,7 @@
     id: condition-routiere-hivernale-du-reseau-routier-mtq
   metadata_modified: '2026-12-03'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2548,7 +2548,7 @@
     id: avertissement-routier
   metadata_modified: '2026-12-03'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2581,7 +2581,7 @@
     id: convivialite-velo
   metadata_modified: '2026-05-22'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2609,7 +2609,7 @@
     id: interventions-controle-transport-routier
   metadata_modified: '2023-12-18'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2639,7 +2639,7 @@
     id: inventaire-quebecois-des-emissions-de-gaz-a-effet-de-serre
   metadata_modified: '2026-05-27'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2672,7 +2672,7 @@
     id: rsesq
   metadata_modified: '2026-11-27'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2701,7 +2701,7 @@
     id: rscq-donnees-meteorologiques-horaires-recentes
   metadata_modified: '2026-12-03'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2729,7 +2729,7 @@
     id: donnees-hydrometeorologiques
   metadata_modified: '2023-06-26'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2762,7 +2762,7 @@
     id: atlas-hydroclimatique-2022
   metadata_modified: '2025-12-05'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2789,7 +2789,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2821,7 +2821,7 @@
     id: f0250998-eac1-46a8-8e0c-d7278ae85506
   metadata_modified: '2026-09-23'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2853,7 +2853,7 @@
     id: d1d4ea08-a533-4447-9144-89e091f02e20
   metadata_modified: '2026-11-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2886,7 +2886,7 @@
     id: 640ba2cf-e1e1-4618-84d6-874f0d657dd3
   metadata_modified: '2026-05-29'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2915,7 +2915,7 @@
     id: eafec419-d67d-449e-a157-d22230314d36
   metadata_modified: '2025-05-07'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2945,7 +2945,7 @@
     id: adb12ba6-4e55-4e4a-8a63-235c48be7865
   metadata_modified: '2026-11-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -2978,7 +2978,7 @@
     id: 41b6f76b-3682-48a5-bf2b-68e7438281bd
   metadata_modified: '2026-11-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3010,7 +3010,7 @@
     id: 1dad27d7-5111-49bb-8809-a8d3e86ad9ce
   metadata_modified: '2026-11-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3039,7 +3039,7 @@
     id: 62e6b027-a79f-48fd-83da-4f82086c4ab8
   metadata_modified: '2026-09-04'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3071,7 +3071,7 @@
     id: 31f841b6-a544-47f9-93fb-b111a46fc654
   metadata_modified: '2026-11-12'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3105,7 +3105,7 @@
     id: b9d09b21-a972-4cb4-89aa-268edd22f659
   metadata_modified: '2026-11-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3136,7 +3136,7 @@
     id: 75eecd68-eb35-42ff-9ca0-ca518845cc9f
   metadata_modified: '2026-10-14'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3165,7 +3165,7 @@
     id: 53d2e529-25e4-4d30-b914-069147ad5402
   metadata_modified: '2026-11-24'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3197,7 +3197,7 @@
     id: b90d077d-5df7-47b1-90c7-00c323ac25a4
   metadata_modified: '2026-07-24'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3232,7 +3232,7 @@
     id: 37d944eb-335b-40fe-8d80-835ff77bc5cb
   metadata_modified: '2026-11-25'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3261,7 +3261,7 @@
     id: 45a08291-6328-430b-874a-22cda898f69b
   metadata_modified: '2026-03-09'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3289,7 +3289,7 @@
     id: 231a38a8-f28e-4bef-82ea-dc98a14c1b6f
   metadata_modified: '2026-11-03'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3316,7 +3316,7 @@
     id: a5a36aa3-1b1a-4dd1-a78b-23008e368ef7
   metadata_modified: '2025-09-18'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3342,7 +3342,7 @@
   also_listed_at:
     - https://www.donneesquebec.ca/recherche/dataset/liste-non-regroupee-des-arrets-de-travail-au-quebec
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3366,7 +3366,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3390,7 +3390,7 @@
   frequency: P3M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3414,7 +3414,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3439,7 +3439,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3464,7 +3464,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3487,7 +3487,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3518,7 +3518,7 @@
     id: systeme-electronique-dappel-doffres-seao
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3548,7 +3548,7 @@
     id: registre-des-entreprises-non-admissibles-aux-contrats-publics-rena
   metadata_modified: '2026-11-06'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3577,7 +3577,7 @@
     id: budget-de-depenses
   metadata_modified: '2026-03-24'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3605,7 +3605,7 @@
     id: comptes-publics-du-gouvernement-volume-2
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3633,9 +3633,9 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: rapport-financier-des-organismes-municipaux-et-autres-documents
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3665,7 +3665,7 @@
     id: profil-financier-des-municipalites-locales
   metadata_modified: '2026-12-02'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3694,7 +3694,7 @@
     id: richesse-fonciere-uniformisee
   metadata_modified: '2026-10-08'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3723,7 +3723,7 @@
     id: echelles-traitement
   metadata_modified: '2026-08-31'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3749,7 +3749,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3774,7 +3774,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3798,11 +3798,11 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
-    final_url: https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do;jsessionid=93A0700A5933BD5470D56AD79BF6E222?methode=afficher
+    final_url: https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do;jsessionid=1997480C2D772D42BECA2CCA18BF6479?methode=afficher
 - id: qc-mcc-classified-heritage-buildings
   name: Heritage buildings classified by the Québec Minister of Culture
   name_fr: Immeubles patrimoniaux classés par le ministre de la Culture et des Communications
@@ -3823,7 +3823,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3847,7 +3847,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3872,7 +3872,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3896,7 +3896,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3918,7 +3918,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3940,7 +3940,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3963,7 +3963,7 @@
   frequency: P1W
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -3986,7 +3986,7 @@
   frequency: not_planned
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4010,7 +4010,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4034,7 +4034,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4057,7 +4057,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4080,7 +4080,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4105,7 +4105,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4130,7 +4130,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4153,7 +4153,7 @@
   frequency: P2Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4176,7 +4176,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4199,7 +4199,7 @@
   frequency: P6M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4223,7 +4223,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4245,7 +4245,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4268,7 +4268,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4291,7 +4291,7 @@
   frequency: P3M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4314,7 +4314,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4336,7 +4336,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4359,7 +4359,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4388,7 +4388,7 @@
     id: 9cd6f8a1-e660-4e78-89a8-6e3f781da556
   metadata_modified: '2026-02-27'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4418,7 +4418,7 @@
     id: 8d60214b-70a2-44d4-80ae-f4a37326c178
   metadata_modified: '2026-05-05'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4448,7 +4448,7 @@
     id: 2795816c-7cd6-43f1-addf-5aaebe35f7bb
   metadata_modified: '2023-06-26'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4478,7 +4478,7 @@
     id: 3aa1dce8-9d07-4274-b9d0-a92d5e066141
   metadata_modified: '2026-08-27'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4503,7 +4503,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4528,7 +4528,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4553,7 +4553,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4578,7 +4578,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4603,7 +4603,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4628,7 +4628,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4653,7 +4653,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4678,7 +4678,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4701,7 +4701,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4724,7 +4724,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4748,7 +4748,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4776,7 +4776,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4810,7 +4810,7 @@
     id: evenements-de-securite-civile
   metadata_modified: '2026-12-02'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4844,7 +4844,7 @@
     id: observations-terrain-historiques-devenements-archives
   metadata_modified: '2024-09-12'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4878,7 +4878,7 @@
     id: historique-publique-d-embacles-repertories-au-msp
   metadata_modified: '2026-11-19'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4912,7 +4912,7 @@
     id: niveaux-deau-inondation-msp
   metadata_modified: '2026-10-13'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4946,7 +4946,7 @@
     id: d023eed0-4e87-48da-9e9f-375dca06b8b5
   metadata_modified: '2026-03-04'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4970,7 +4970,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -4994,7 +4994,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5018,7 +5018,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5042,7 +5042,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5066,7 +5066,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5090,7 +5090,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5113,7 +5113,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5142,7 +5142,7 @@
     id: 1c1c7eb6-c0f9-4478-abc4-8a8e6993f775
   metadata_modified: '2026-11-04'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5171,7 +5171,7 @@
     id: f52b5e97-32d1-45c0-b0f0-65a422251c84
   metadata_modified: '2026-11-04'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5200,7 +5200,7 @@
     id: 7c8bceec-f9d8-4d4e-9aaa-70dce981ddef
   metadata_modified: '2026-11-04'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5229,7 +5229,7 @@
     id: 2991db70-8aff-4bba-a288-4491696f6cd4
   metadata_modified: '2026-10-27'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5258,7 +5258,7 @@
     id: 31c59350-cdf0-44c4-bb1d-0a78035b68ee
   metadata_modified: '2025-03-28'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5287,7 +5287,7 @@
     id: e94a2143-ae0c-49fa-88ae-fde868ab21cf
   metadata_modified: '2024-10-15'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5316,7 +5316,7 @@
     id: e21987a2-c003-489f-aafe-f0d3b53825df
   metadata_modified: '2024-10-15'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5345,7 +5345,7 @@
     id: b0e72152-6240-4608-9e84-88ee778df811
   metadata_modified: '2024-10-15'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5374,7 +5374,7 @@
     id: dd2328a3-6033-4389-acdd-48ff87580a76
   metadata_modified: '2025-11-25'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5402,7 +5402,7 @@
     id: 23f8d075-4574-4238-a3d1-f3ba5674fce0
   metadata_modified: '2026-11-13'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5432,7 +5432,7 @@
     id: 4d6686fb-ab52-43b0-ba80-84e45b5dfdb2
   metadata_modified: '2026-10-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5468,7 +5468,7 @@
     id: territoires-fauniques-structures
   metadata_modified: '2026-11-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5500,7 +5500,7 @@
     id: couche-des-territoires-recreatifs-du-quebec
   metadata_modified: '2026-11-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5529,7 +5529,7 @@
     id: sentiers-hivernaux
   metadata_modified: '2023-06-26'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5561,7 +5561,7 @@
     id: refuge-biologique-designe-et-en-projet
   metadata_modified: '2026-11-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5595,7 +5595,7 @@
     id: habitats-fauniques
   metadata_modified: '2026-11-30'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5621,9 +5621,9 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: 515374ee-ce34-464f-9875-7d1af3fa9b2a
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5658,7 +5658,7 @@
     id: d9564fe0-6d50-4f89-b12e-47a461e1f68e
   metadata_modified: '2026-10-29'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5691,7 +5691,7 @@
     id: 3b9ee7ff-1c08-4282-9d2a-c8654729aed5
   metadata_modified: '2026-01-07'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5719,7 +5719,7 @@
     id: 2474b4f2-c4aa-436e-b1fd-830f4a70cede
   metadata_modified: '2026-09-11'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5749,7 +5749,7 @@
     id: 64372248-d60b-4a2b-a326-bf34c721e568
   metadata_modified: '2026-08-18'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5784,7 +5784,7 @@
     id: 8b23b631-8261-4076-81b2-3cd3f27f5ba0
   metadata_modified: '2026-01-05'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5817,7 +5817,7 @@
     id: acc203e6-4769-4881-baa3-c30dc4df5ead
   metadata_modified: '2026-01-05'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5846,7 +5846,7 @@
     id: ecocentres-et-points-de-depot-municipaux
   metadata_modified: '2026-02-09'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5879,7 +5879,7 @@
     id: historique-consommation-secteur-activite-mun-mois
   metadata_modified: '2024-11-18'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5913,7 +5913,7 @@
     id: evenements-pointe
   metadata_modified: '2026-12-03'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5947,7 +5947,7 @@
     id: calendrier-travaux-degagement-distribution-json
   metadata_modified: '2026-09-04'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
@@ -5981,8 +5981,1556 @@
     id: consommation-clients-evenements-pointe
   metadata_modified: '2024-11-27'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
     code: 200
     via: http
     final_url: https://donnees.hydroquebec.com/explore/assets/consommation-clients-evenements-pointe/
+- id: qc-bottin-services-police
+  name: Bottin des services de police du Québec
+  name_fr: Bottin des services de police
+  description: Directory of Quebec police organizations, including the Sûreté du Québec, municipal and Indigenous police services.
+  url: https://www.donneesquebec.ca/recherche/dataset/bottin-des-services-de-police
+  type: dataset
+  publisher: Gouvernement du Québec (Ministère de la Sécurité intérieure)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - law
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-constats-radar-photographique
+  name: Quebec photo radar statements of offence served
+  name_fr: Statistiques constats signifiés (radar-photographique)
+  description: Monthly statistics on statements of offence (tickets) served from photo radar devices in Quebec.
+  url: https://www.donneesquebec.ca/recherche/dataset/statistiques-constats-signifies-radar-photographique
+  type: dataset
+  publisher: Ministère de la Justice du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - law
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-environment-convictions-register
+  name: Quebec register of environmental offence convictions
+  name_fr: Registre des déclarations de culpabilité
+  description: Register of convictions for offences under Quebec environment and wildlife laws and regulations, with offender, law and penalty.
+  url: https://www.donneesquebec.ca/recherche/dataset/extrait-du-registre-des-declarations-de-culpabilite-2023-2024-2025
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - law
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P2Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-bei
+  name: Bureau des enquêtes indépendantes du Québec
+  name_fr: Bureau des enquêtes indépendantes
+  description: 'Quebec civilian body investigating police incidents causing death or serious injury: ongoing investigations, statistics and reports.'
+  url: https://www.bei.gouv.qc.ca/
+  type: portal
+  publisher: Bureau des enquêtes indépendantes
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - law
+  licence: terms-of-use
+  openness_note: Web publications only; no open licence or bulk data.
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-coroner-reports
+  name: Bureau du coroner du Québec investigation reports
+  name_fr: Bureau du coroner du Québec
+  description: Quebec coroner office site with searchable public investigation reports and recommendations on deaths.
+  url: https://www.coroner.gouv.qc.ca/
+  type: portal
+  publisher: Bureau du coroner du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - law
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Reports are published for consultation; no open licence or bulk data.
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-lobbyisme-registre
+  name: Quebec lobbyists registry (Lobbyisme Québec)
+  description: 'Quebec lobbyist registry: mandates of enterprise, organization and consultant lobbyists, targeted institutions and subjects, via the Commissaire au lobbyisme.'
+  url: https://lobbyisme.quebec/
+  type: portal
+  publisher: Commissaire au lobbyisme du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - government_and_politics
+  licence: terms-of-use
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-assnat-documents-deposes
+  name: Documents tabled in the National Assembly of Québec
+  name_fr: Documents déposés à l'Assemblée
+  description: List of documents tabled in the Assemblée nationale (reports, answers, petitions) for the current and previous legislatures, refreshed continuously.
+  url: https://www.donneesquebec.ca/recherche/dataset/documents-deposes-a-l-assemblee
+  type: dataset
+  publisher: Assemblée nationale du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - government_and_politics
+  licence: cc-by-nc-4.0
+  formats:
+    - CSV
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: documents-deposes-a-l-assemblee
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-assnat-deputes-en-fonction
+  name: Sitting Members of the National Assembly of Québec
+  name_fr: Députées et députés en fonction
+  description: Current MNAs with their ridings, parties and parliamentary and ministerial functions, from the Assemblée nationale.
+  url: https://www.donneesquebec.ca/recherche/dataset/deputees-et-deputes-en-fonction
+  type: dataset
+  publisher: Assemblée nationale du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - government_and_politics
+  licence: cc-by-nc-4.0
+  formats:
+    - CSV
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: deputees-et-deputes-en-fonction
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-comptes-publics-volume-1
+  name: Québec Public Accounts - Volume 1 (consolidated financial statements)
+  name_fr: Comptes publics du gouvernement – Volume 1
+  description: 'Consolidated financial statements of the Québec government: expenses by mission, tax-funded spending, loan guarantees, reporting entity and segment data.'
+  url: https://www.donneesquebec.ca/recherche/dataset/depenses-consolidees-par-mission
+  type: dataset
+  publisher: Ministère des Finances du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: depenses-consolidees-par-mission
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-dette-brute
+  name: Gross debt of the Government of Québec
+  name_fr: Dette brute du gouvernement du Québec
+  description: Composition of Québec's gross debt (direct debt, pension liabilities, net of Generations Fund) at budget and update points since 2021.
+  url: https://www.donneesquebec.ca/recherche/dataset/dette-du-gouvernement-du-quebec
+  type: dataset
+  publisher: Ministère des Finances du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: dette-du-gouvernement-du-quebec
+  metadata_modified: '2024-08-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-atlas-elections
+  name: Atlas des élections au Québec (results since 1867)
+  name_fr: Atlas des élections au Québec
+  description: Riding-level results of every Québec general election since 1867 from Pierre Drouilly's atlas, one CSV per election, for long-run electoral analysis.
+  url: https://www.donneesquebec.ca/recherche/dataset/atlas-des-elections-au-quebec
+  type: dataset
+  publisher: Fondation Lionel-Groulx
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - government_and_politics
+    - history_and_archaeology
+  licence: terms-of-use
+  openness_note: Licensed CC BY-SA 4.0 (share-alike), which is not in the catalogue licence vocabulary.
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: atlas-des-elections-au-quebec
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-ministeres-organismes-codes
+  name: 'Québec ministries and public bodies: codes, names and acronyms'
+  name_fr: Code, nom et acronyme des ministères et organismes publics dont le gouvernement ou l'Assemblée nationale procède à la nomination de membres
+  description: Reference list of active Québec ministries and public bodies whose members are appointed by government or the National Assembly, with codes and acronyms.
+  url: https://www.donneesquebec.ca/recherche/dataset/code-nom-et-acronyme-des-ministeres-et-organismes
+  type: dataset
+  publisher: Ministère du Conseil exécutif
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - government_and_politics
+  licence: cc-by-nc-4.0
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: code-nom-et-acronyme-des-ministeres-et-organismes
+  metadata_modified: '2026-11-11'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mineral-occurrences-mines-quarries
+  name: Québec mineral showings, deposits, mines and quarries
+  name_fr: Indices, gîtes, mines et carrières
+  description: SIGÉOM extract of mineral showings, deposits, mines and quarries in Québec (metallic, non-metallic and building stone), continuously updated.
+  url: https://www.donneesquebec.ca/recherche/dataset/indices-gites-et-gisements
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - SHP
+    - GPKG
+    - FGDB
+    - WMS
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-bedrock-geology
+  name: Québec bedrock geology (SIGÉOM)
+  name_fr: Géologie du socle
+  description: 'Québec bedrock geology from SIGÉOM: geological zones, contacts, faults, folds, lineaments, isograds and outcrops.'
+  url: https://www.donneesquebec.ca/recherche/dataset/geologie-du-socle
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - science_and_technology
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - SHP
+    - GPKG
+    - FGDB
+    - WMS
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-geochemistry
+  name: Québec geochemistry samples (SIGÉOM)
+  name_fr: Géochimie
+  description: Rock and sediment geochemistry sample locations and analyses for Québec from SIGÉOM.
+  url: https://www.donneesquebec.ca/recherche/dataset/geochimie
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - science_and_technology
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - SHP
+    - GPKG
+    - FGDB
+    - WMS
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-diamond-drill-holes
+  name: Québec diamond drill holes (SIGÉOM)
+  name_fr: Sondages
+  description: Locations and information on diamond drill holes from mineral exploration in Québec, from SIGÉOM.
+  url: https://www.donneesquebec.ca/recherche/dataset/sondages
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - science_and_technology
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - SHP
+    - GPKG
+    - FGDB
+    - WMS
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mining-activities
+  name: Québec mining activities (active mines, advanced projects, exploration properties)
+  name_fr: Activités minières
+  description: Active mines, advanced mineral exploration projects and exploration properties in Québec, with GeoJSON/CSV downloads and WMS.
+  url: https://www.donneesquebec.ca/recherche/dataset/activites-minieres
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - JSON
+    - SHP
+    - GPKG
+    - FGDB
+    - WMS
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-forest-management-units
+  name: Québec forest management units (UA)
+  name_fr: Unité d'aménagement (UA)
+  description: Boundaries of Québec's forest management units on public forest land under the Sustainable Forest Development Act.
+  url: https://www.donneesquebec.ca/recherche/dataset/unite-d-amenagement
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - SHP
+    - GPKG
+    - FGDB
+    - WMS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-lidar-forest-metrics-map
+  name: Québec lidar forest metrics map
+  name_fr: Carte dendrométrique lidar
+  description: Lidar-derived forest mensuration (dendrometric) maps for Québec, with access to the data repository.
+  url: https://www.donneesquebec.ca/recherche/dataset/carte_dendrometrique_lidar
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: qc-cc-by
+  formats:
+    - ZIP
+    - CSV
+    - GeoJSON
+    - WMS
+  frequency: P6M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-forest-biomass-carbon
+  name: Forest biomass and carbon of southern Québec
+  name_fr: Biomasse et carbone forestiers du Québec méridional
+  description: Maps of forest biomass and carbon stocks across southern Québec's forests, updated annually.
+  url: https://www.donneesquebec.ca/recherche/dataset/biomasse-et-carbone-forestiers-du-quebec-meridional
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - FGDB
+    - GPKG
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-forest-rights-territories
+  name: Québec territories with granted forest rights (TDC)
+  name_fr: Territoires de droits consentis (TDC)
+  description: Public forest areas where rights including timber volume allocations have been granted by the MRNF, by type of right.
+  url: https://www.donneesquebec.ca/recherche/dataset/territoire-de-droits-consentis-tdc
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - SHP
+    - GPKG
+    - FGDB
+    - WMS
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-forest-activity-reports-ratf
+  name: Québec forest operations technical and financial activity reports (RATF)
+  name_fr: Rapport d'activité technique et financier (RATF)
+  description: Annual technical and financial reports on forestry work carried out, submitted by holders for each element of their authorized annual program in Québec.
+  url: https://www.donneesquebec.ca/recherche/dataset/rapport-d-activite-technique-et-financier-ratf
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - FGDB
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-forest-infrastructure
+  name: Québec forest infrastructure
+  name_fr: Infrastructures en milieu forestier
+  description: Infrastructure on Québec forest land (Infrastructures en milieu forestier), updated annually; FGDB, GPKG and XLSX downloads.
+  url: https://www.donneesquebec.ca/recherche/dataset/infrastructures-en-milieu-forestier
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - transport
+  licence: qc-cc-by
+  formats:
+    - FGDB
+    - GPKG
+    - XLSX
+    - WMS
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-pafio-harvest-plans
+  name: Québec operational forest management plans under public consultation (PAFIO)
+  name_fr: Projets de plans d'aménagement forestier opérationnels ou spéciaux soumis en consultation publique
+  description: Planned harvest sectors, silviculture and roads in operational forest management plans submitted for public consultation in Québec.
+  url: https://www.donneesquebec.ca/recherche/dataset/pafio-consultes
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - FGDB
+    - GPKG
+    - PDF
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-forest-certification
+  name: Québec forest certification areas
+  name_fr: Certification forestière
+  description: Public forest areas in Québec certified by an accredited, independent registrar as meeting sustainable forest management standards.
+  url: https://www.donneesquebec.ca/recherche/dataset/certification-forestiere
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - SHP
+    - GPKG
+    - FGDB
+    - WMS
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-hq-electricity-generation-sources
+  name: Sources of electricity produced in Québec (hourly)
+  name_fr: Sources de l'électricité produite au Québec
+  description: Hourly breakdown of electricity produced in Québec by source, in MW of actual or estimated output, from Hydro-Québec.
+  url: https://www.donneesquebec.ca/recherche/dataset/sources-production-electricite-quebec
+  type: dataset
+  publisher: Hydro-Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+  licence: cc-by-nc-4.0
+  openness_note: 'Hydro-Québec publishes its open data under CC BY-NC 4.0: free to reuse with attribution, but not for commercial purposes.'
+  formats:
+    - CSV
+    - JSON
+    - XLSX
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: prdh-quebec-historical-demography
+  name: PRDH - Programme de recherche en démographie historique
+  description: 'Université de Montréal database reconstructing the French-Canadian population of Quebec from parish registers (1621-1849): baptisms, marriages, burials and families.'
+  url: https://www.prdh-igd.com/
+  type: portal
+  publisher: Université de Montréal (PRDH)
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - persons
+    - history_and_archaeology
+  licence: restricted
+  openness_note: Subscription/paid access for record-level searches; research data not openly licensed.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: account
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: balsac-population-register
+  name: BALSAC population register (Quebec)
+  description: Université du Québec à Chicoutimi database of linked Quebec civil and parish records (17th-20th c.) for genealogical, demographic and genetic research.
+  url: https://www.balsac.ca/
+  type: portal
+  publisher: Université du Québec à Chicoutimi (Projet BALSAC)
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - persons
+    - history_and_archaeology
+  licence: restricted
+  openness_note: Research access by application and agreement; not openly downloadable.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: application
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-ctq-official-odonyms
+  name: Official odonyms of Quebec (Commission de toponymie)
+  name_fr: Odonymes officiels
+  description: Commission de toponymie list of official names of Quebec roads and communication routes, a companion to its official place names file.
+  url: https://www.donneesquebec.ca/recherche/dataset/odonymes-officiels
+  type: dataset
+  publisher: Commission de toponymie du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - language_and_linguistics
+    - history_and_archaeology
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - DOCX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: odonymes-officiels
+  metadata_modified: '2026-10-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-ctq-deofficialized-place-names
+  name: De-officialized place names of Quebec
+  name_fr: Toponymes désofficialisés
+  description: Place names whose official status was withdrawn by the Commission de toponymie, useful for reconciling historical documents and maps.
+  url: https://www.donneesquebec.ca/recherche/dataset/toponymes-desofficialises
+  type: dataset
+  publisher: Commission de toponymie du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - language_and_linguistics
+    - history_and_archaeology
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - DOCX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: toponymes-desofficialises
+  metadata_modified: '2026-10-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-ctq-demonyms
+  name: Quebec demonyms (gentilés)
+  name_fr: Gentilés
+  description: Commission de toponymie list of gentilés, the names for inhabitants of Quebec places (e.g. Montréalais), for language and NLP resources.
+  url: https://www.donneesquebec.ca/recherche/dataset/gentiles
+  type: dataset
+  publisher: Commission de toponymie du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - language_and_linguistics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+    - DOCX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: gentiles
+  metadata_modified: '2025-04-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-oqlf-vitrine-linguistique-data
+  name: OQLF linguistic and terminology data from the Vitrine linguistique
+  name_fr: Données linguistiques et terminologiques tirées de la Vitrine linguistique
+  description: OQLF corpus of French/English terms with definitions and domains plus sentences labelled grammatical or not, from the Vitrine linguistique (incl. GDT).
+  url: https://www.donneesquebec.ca/recherche/dataset/donnees-linguistiques
+  type: dataset
+  publisher: Office québécois de la langue française
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - language_and_linguistics
+  licence: terms-of-use
+  licence_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  openness_note: Licensed CC BY-NC-SA 4.0 (non-commercial, share-alike).
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: donnees-linguistiques
+  metadata_modified: '2026-07-10'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mcc-classified-heritage-sites
+  name: Heritage sites classified by the Quebec Minister of Culture
+  name_fr: Sites patrimoniaux classés par le ministre de la Culture et des Communications
+  description: Boundaries and records of heritage sites classified by the Quebec Minister of Culture under the Cultural Heritage Act.
+  url: https://www.donneesquebec.ca/recherche/dataset/sites-patrimoniaux-classes-par-la-ministre-de-la-culture-et-des-communications
+  type: dataset
+  publisher: Ministère de la Culture et des Communications du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - history_and_archaeology
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: sites-patrimoniaux-classes-par-la-ministre-de-la-culture-et-des-communications
+  metadata_modified: '2026-05-11'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mcc-municipally-cited-heritage-sites
+  name: Heritage sites cited by Quebec municipalities and Indigenous communities
+  name_fr: Sites patrimoniaux cités par les municipalités et les communautés autochtones
+  description: Heritage sites (areas) cited by Quebec municipalities and Indigenous communities under the Cultural Heritage Act, compiled by the Ministry of Culture.
+  url: https://www.donneesquebec.ca/recherche/dataset/sites-patrimoniaux-cites-par-les-municipalites-et-les-communautes-autochtones
+  type: dataset
+  publisher: Ministère de la Culture et des Communications du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - history_and_archaeology
+  licence: qc-cc-by
+  formats:
+    - KML
+    - CSV
+    - WMS
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: sites-patrimoniaux-cites-par-les-municipalites-et-les-communautes-autochtones
+  metadata_modified: '2024-02-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mcc-national-heritage-site
+  name: National heritage site declared under Quebec's Cultural Heritage Act
+  name_fr: Site patrimonial national déclaré par la Loi sur le patrimoine culturel
+  description: Boundary of the site patrimonial national (Battlefields Park area, Quebec City) declared by the Government of Quebec under the Cultural Heritage Act.
+  url: https://www.donneesquebec.ca/recherche/dataset/site-patrimonial-national-declare-par-la-loi-sur-le-patrimoine-culturel-par-le-gouvernement-du-
+  type: dataset
+  publisher: Ministère de la Culture et des Communications du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - history_and_archaeology
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - WMS
+    - KML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: site-patrimonial-national-declare-par-la-loi-sur-le-patrimoine-culturel-par-le-gouvernement-du-
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-banq-isni-authors
+  name: Authors (people and organizations) who published in Quebec - BAnQ ISNI
+  name_fr: Auteurs (personnes et organismes) ayant publié au Québec
+  description: BAnQ list of authors of legal-deposit books published in Quebec with their ISNI identifiers and ISBNs, for authority control and linked data.
+  url: https://www.donneesquebec.ca/recherche/dataset/auteurs-personnes-et-organismes-ayant-publie-au-quebec
+  type: dataset
+  publisher: Bibliothèque et Archives nationales du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - persons
+    - arts_music_literature
+  licence: cc-by-nc-4.0
+  formats:
+    - CSV
+    - PDF
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: auteurs-personnes-et-organismes-ayant-publie-au-quebec
+  metadata_modified: '2026-11-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-banq-films-physical-media
+  name: Films available at BAnQ on physical media
+  name_fr: Films disponibles à BAnQ (sur support physique)
+  description: Catalogue list of films on DVD and Blu-ray held by BAnQ for loan, including Quebec cinema heritage titles.
+  url: https://www.donneesquebec.ca/recherche/dataset/films-disponibles-a-banq-sur-support-physique
+  type: dataset
+  publisher: Bibliothèque et Archives nationales du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - arts_music_literature
+    - history_and_archaeology
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: films-disponibles-a-banq-sur-support-physique
+  metadata_modified: '2026-11-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-cinematheque-legal-deposit-works
+  name: Works received by the Cinémathèque québécoise through legal deposit
+  name_fr: Œuvres reçues par la Cinémathèque québécoise dans le cadre du dépôt légal
+  description: Films and audiovisual works deposited with the Cinémathèque québécoise under Quebec legal deposit, a register of the province's moving-image heritage.
+  url: https://www.donneesquebec.ca/recherche/dataset/oeuvres-recues-par-la-cinematheque-quebecoise-dans-le-cadre-du-depot-legal
+  type: dataset
+  publisher: Cinémathèque québécoise
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - arts_music_literature
+    - history_and_archaeology
+  licence: terms-of-use
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+  openness_note: Licensed CC BY-SA 4.0 (share-alike).
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: oeuvres-recues-par-la-cinematheque-quebecoise-dans-le-cadre-du-depot-legal
+  metadata_modified: '2024-08-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mcn-it-project-health-dashboard
+  name: Tableau de bord de l’état de santé des projets en ressources informationnelles de l’administration publique
+  name_fr: Tableau de bord de l’état de santé des projets en ressources informationnelles de l’administration publique
+  description: Monthly status (budget, schedule, health indicators) of major information-technology projects across Québec's public administration.
+  url: https://www.donneesquebec.ca/recherche/dataset/tableau-de-bord-de-letat-de-sante-des-projets-en-ressources-informationnelles-de-ladministratio
+  type: dataset
+  publisher: Ministère de la Cybersécurité et du Numérique (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - information_and_communications
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 1076a4fb-b217-4703-921b-dd92671dc03d
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mcn-ai-uses-public-administration
+  name: Portrait public des utilisations de l’IA dans l’administration publique québécoise
+  name_fr: Portrait public des utilisations de l’IA dans l’administration publique québécoise
+  description: 'Public register of artificial-intelligence uses in Québec government bodies: system, purpose, organization and status.'
+  url: https://www.donneesquebec.ca/recherche/dataset/portrait-public-des-utilisations-de-l-ia-dans-l-administration-publique-quebecoise
+  type: dataset
+  publisher: Ministère de la Cybersécurité et du Numérique (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - information_and_communications
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 1c9131d2-ab2a-4513-9a46-945b2bc96e1b
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mcn-it-workforce-consultants
+  name: Portraits de la main-d’œuvre et du recours à des consultantes et des consultants affectés aux ressources informationnelles
+  name_fr: Portraits de la main-d’œuvre et du recours à des consultantes et des consultants affectés aux ressources informationnelles
+  description: Annual portrait of the Québec public service IT workforce and use of external IT consultants, by organization.
+  url: https://www.donneesquebec.ca/recherche/dataset/portrait-de-la-main-d-oeuvre-en-ti-de-la-fonction-publique-du-quebec
+  type: dataset
+  publisher: Ministère de la Cybersécurité et du Numérique (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - information_and_communications
+    - labour
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 0633ff50-ac61-494b-9290-c9bf7cd15550
+  metadata_modified: '2026-05-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mcn-municipal-high-value-datasets
+  name: Portrait de la diffusion des jeux de données municipaux à haute valeur
+  name_fr: Portrait de la diffusion des jeux de données municipaux à haute valeur
+  description: Which Québec municipalities publish each high-value municipal open dataset; a snapshot of municipal open data coverage.
+  url: https://www.donneesquebec.ca/recherche/dataset/portrait-de-la-diffusion-des-jeux-de-donnees-municipaux-a-haute-valeur
+  type: dataset
+  publisher: Ministère de la Cybersécurité et du Numérique (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - government_and_politics
+    - information_and_communications
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 20ed36e5-85fb-4409-b272-b1fa1d8c92b3
+  metadata_modified: '2025-08-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mcn-it-annual-results
+  name: Bilan annuel des réalisations en ressources informationnelles
+  name_fr: Bilan annuel des réalisations en ressources informationnelles
+  description: Annual report data on information-resource (IT) investments and achievements of Québec public bodies.
+  url: https://www.donneesquebec.ca/recherche/dataset/bilan-annuel-des-realisations-en-ressources-informationnelles
+  type: dataset
+  publisher: Ministère de la Cybersécurité et du Numérique (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - information_and_communications
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - PDF
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: b751fab8-2ff8-4ca2-bb96-4ca636837b02
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-msp-911-centre-service-areas
+  name: Desserte des centres d'urgences 9-1-1
+  name_fr: Desserte des centres d'urgences 9-1-1
+  description: Territories served by each certified 9-1-1 emergency call centre in Québec (WMS/WFS, GeoJSON, SHP).
+  url: https://www.donneesquebec.ca/recherche/dataset/desserte-des-centres-durgences-9-1-1
+  type: dataset
+  publisher: Ministère de la Sécurité publique (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - information_and_communications
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - GEOJSON
+    - WMS
+    - WFS
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 6a052cb5-42e6-4735-8626-02f62f1294d0
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mediafilm-radio-canada-feature-films
+  name: Longs métrages diffusés à Radio-Canada
+  name_fr: Longs métrages diffusés à Radio-Canada
+  description: Feature films broadcast on Radio-Canada television with titles, broadcast dates and Mediafilm ratings; for broadcasting history research.
+  url: https://www.donneesquebec.ca/recherche/dataset/longs-metrages-diffuses-a-radio-canada
+  type: dataset
+  publisher: Mediafilm
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - information_and_communications
+    - arts_music_literature
+  licence: cc-by-nc-4.0
+  openness_note: Published under CC BY-NC 4.0 (non-commercial).
+  formats:
+    - CSV
+    - XLSX
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 9034125f-4a15-401f-bb25-05ea5f1c7f08
+  metadata_modified: '2026-11-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-frq-funding-awarded
+  name: Fonds de recherche du Québec - list of funding awarded
+  name_fr: Liste du financement accordé par le Fonds de recherche du Québec
+  description: Grants and awards by the Fonds de recherche du Québec with holder, institution, program, research fields, keywords and amounts.
+  url: https://www.donneesquebec.ca/recherche/dataset/liste-du-financement-accorde-par-le-fonds-de-recherche-du-quebec-2024-2025
+  type: dataset
+  publisher: Fonds de recherche du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - education_and_training
+    - science_and_technology
+  licence: cc-by-nc-4.0
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: liste-du-financement-accorde-par-le-fonds-de-recherche-du-quebec-2024-2025
+  metadata_modified: '2026-11-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-rq-child-care-expense-credit
+  name: Quebec tax credit for child-care expenses, 2014 to 2023
+  name_fr: Crédit d'impôt pour frais de garde d'enfants, 2014 à 2023
+  description: Number of individuals receiving Quebec's refundable child-care expense tax credit and average amount, by age, sex, marital status and region.
+  url: https://www.donneesquebec.ca/recherche/dataset/credit-d-impot-pour-frais-de-garde-d-enfants-2014-a-2023
+  type: dataset
+  publisher: Revenu Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - education_and_training
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: credit-d-impot-pour-frais-de-garde-d-enfants-2014-a-2023
+  metadata_modified: '2024-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-conservatoire-establishments
+  name: Conservatoire de musique et d'art dramatique du Québec establishments
+  name_fr: Établissements du Conservatoire de musique et d'art dramatique du Québec
+  description: List and geolocation of the Conservatoire de musique et d'art dramatique du Québec's music and drama schools.
+  url: https://www.donneesquebec.ca/recherche/dataset/etablissements-du-conservatoire-de-musique-et-d-art-dramatique-du-quebec
+  type: dataset
+  publisher: Ministère de la Culture et des Communications du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - education_and_training
+    - arts_music_literature
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: etablissements-du-conservatoire-de-musique-et-d-art-dramatique-du-quebec
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-higher-arts-training-organizations
+  name: Higher arts training organizations supported by Quebec's operating aid program
+  name_fr: Organismes de formation supérieure en arts soutenus au fonctionnement
+  description: List and locations of higher-education arts training organizations funded by Quebec's Ministère de la Culture operating aid program.
+  url: https://www.donneesquebec.ca/recherche/dataset/organismes-de-formation-superieure-en-arts-soutenus-au-fonctionnement
+  type: dataset
+  publisher: Ministère de la Culture et des Communications du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - education_and_training
+    - arts_music_literature
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: organismes-de-formation-superieure-en-arts-soutenus-au-fonctionnement
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-msss-territorial-boundaries
+  name: Québec health territorial boundaries (RSS, RLS, CLSC, RTS)
+  name_fr: Limites territoriales
+  description: Boundaries of Québec health and social services regions (RSS), local service networks (RLS), CLSC territories and RTS, for mapping health data.
+  url: https://www.donneesquebec.ca/recherche/dataset/limites-territoriales
+  type: dataset
+  publisher: Ministère de la Santé et des Services sociaux (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - SHP
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: a9bbb44a-7036-42e9-8d03-bdad2d592deb
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-med-echo-s07-departures-by-hospital
+  name: 'MED-ÉCHO report S07: hospital discharges by hospital centre (Québec)'
+  name_fr: MED-ÉCHO – Rapport S07 - Nombre de départs par centre hospitalier
+  description: Number of hospital discharges by type of care for each Québec hospital centre, from the MED-ÉCHO hospital stays database.
+  url: https://www.donneesquebec.ca/recherche/dataset/med-echo-rapport-s07-nombre-de-departs-par-centre-hospitalier
+  type: dataset
+  publisher: Ministère de la Santé et des Services sociaux (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 6d824ae0-b2fe-4e8c-a7ac-9762654d9511
+  metadata_modified: '2026-10-15'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-med-echo-s15-deliveries-births
+  name: 'MED-ÉCHO report S15: deliveries, caesareans and births by region (Québec)'
+  name_fr: MED-ÉCHO – Rapport S15 - Accouchements, césariennes, naissances par région de traitement
+  description: Hospital deliveries, caesarean sections, live births and stillbirths by Québec health region of treatment.
+  url: https://www.donneesquebec.ca/recherche/dataset/med-echo-rapport-s15-distribution-accouch-cesar-naiss-vivantes-mortinaiss-par-region-traitement
+  type: dataset
+  publisher: Ministère de la Santé et des Services sociaux (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: cbb3329b-11c3-4340-b145-7de0b31d3a7d
+  metadata_modified: '2026-10-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-med-echo-s18-icu-days
+  name: 'MED-ÉCHO report S18: intensive care days by hospital centre (Québec)'
+  name_fr: MED-ÉCHO - Rapport S18 - Nombre de jours aux soins intensifs par centre hospitalier
+  description: Discharges, total and average length of stay, and intensive care stays by Québec hospital centre.
+  url: https://www.donneesquebec.ca/recherche/dataset/med-echo-rapport-s18-nombre-de-jours-aux-soins-intensifs-par-centre-hospitalier
+  type: dataset
+  publisher: Ministère de la Santé et des Services sociaux (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 0be79cff-9cdf-4d4a-a4e7-f09ba7e8dddf
+  metadata_modified: '2026-10-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-m02-capacity-services-by-facility
+  name: Capacity and permitted services by facility (M02 directory, Québec)
+  name_fr: Répartition des capacités et des services par installation
+  description: Bed capacities and services authorized on the permit of each Québec health and social services facility, from the M02 directory.
+  url: https://www.donneesquebec.ca/recherche/dataset/m02-repartition-des-capacites-et-des-services-autorises-au-permis-par-installation
+  type: dataset
+  publisher: Ministère de la Santé et des Services sociaux (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: e442a663-e069-4209-a4ba-7bd60f6c5fb4
+  metadata_modified: '2026-09-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-home-care-spending
+  name: Home care spending by program and region (Québec)
+  name_fr: Contour financier - Dépenses de services à domicile par programme et par région
+  description: Spending on home care services by program and health region in Québec (MSSS financial outline).
+  url: https://www.donneesquebec.ca/recherche/dataset/contour-financier-depenses-de-services-a-domicile-par-programme-et-par-region
+  type: dataset
+  publisher: Ministère de la Santé et des Services sociaux (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: db19916d-02bd-4684-b951-9035fa3c9544
+  metadata_modified: '2026-04-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-perinatal-care-services
+  name: Perinatal health care and services (Québec, archived)
+  name_fr: Soins et services en santé périnatale
+  description: 'Archived tables on perinatal care in Québec: birth attendants, obstetric interventions by delivery type and related statistics.'
+  url: https://www.donneesquebec.ca/recherche/dataset/soins-et-services-en-sante-perinatale
+  type: dataset
+  publisher: Ministère de la Santé et des Services sociaux (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - ZIP
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: f1588ffa-1398-4de9-be91-5733030cf5ea
+  metadata_modified: '2024-03-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-frqs-funding
+  name: Funding awarded by the Fonds de recherche du Québec - Santé
+  name_fr: Liste du financement accordé par le Fonds de recherche du Québec - Santé
+  description: List of research funding awarded by the Fonds de recherche du Québec - Santé.
+  url: https://www.donneesquebec.ca/recherche/dataset/liste-du-financement-accorde-par-le-fonds-de-recherche-du-quebec-sante
+  type: dataset
+  publisher: Fonds de recherche du Québec - Santé
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - science_and_technology
+  licence: cc-by-nc-4.0
+  formats:
+    - PDF
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: f6bbdfe1-b9df-4dba-a2bd-5e9bbace8ed5
+  metadata_modified: '2026-01-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
