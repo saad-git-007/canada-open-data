@@ -823,3 +823,78 @@
     status: ok
     code: 200
     via: http
+- id: nl-commercial-vehicles-weighed
+  name: Newfoundland and Labrador commercial vehicles weighed
+  description: Number of commercial vehicles weighed at each fixed weigh scale in Newfoundland and Labrador, by fiscal year.
+  url: https://open.canada.ca/data/en/dataset/c1bf1aca-cc9c-2d31-9796-80f3bd9fd7cb
+  type: dataset
+  publisher: Government of Newfoundland and Labrador
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - transport
+  licence: nl-oglnl
+  formats:
+    - XLS
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c1bf1aca-cc9c-2d31-9796-80f3bd9fd7cb
+  metadata_modified: '2026-04-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nl-big-game-management-areas
+  name: Newfoundland and Labrador Big Game Management Areas
+  description: Boundaries of moose, caribou and black bear management areas maintained by the NL Wildlife Division.
+  url: https://geohub-gnl.hub.arcgis.com/datasets/c7ded4e3901f492294a7a74316b69ed7
+  type: dataset
+  publisher: Government of Newfoundland and Labrador (Wildlife Division)
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - nature_and_environment
+  licence: nl-oglnl
+  formats:
+    - ESRI REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nl-environmental-assessment-projects
+  name: Newfoundland and Labrador Environmental Assessment projects since 2000
+  description: List of projects registered under NL environmental assessment since March 2000, with registrations, guidelines and decisions.
+  url: https://www.gov.nl.ca/ecc/env-assessment/projects-list/
+  type: portal
+  publisher: Government of Newfoundland and Labrador (Environment and Climate Change)
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - nature_and_environment
+    - law
+  licence: terms-of-use
+  openness_note: Document listing on a government web page; no open data licence.
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://www.gov.nl.ca/eccc/env-assessment/projects-list/

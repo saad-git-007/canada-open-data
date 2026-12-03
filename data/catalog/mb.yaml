@@ -1326,3 +1326,260 @@
     status: ok
     code: 200
     via: http
+- id: mb-mhtis-traffic-counts
+  name: Manitoba Highway Traffic Information System (MHTIS) traffic counts
+  description: Manitoba provincial highway AADT, continuous and short-count station data, flow maps, turning movement counts and annual traffic reports.
+  url: https://www.gov.mb.ca/mti/traffic/counts.html
+  docs_url: https://www.gov.mb.ca/mti/traffic/mhtis_about.html
+  type: dataset
+  publisher: Manitoba Transportation and Infrastructure / University of Manitoba
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - transport
+  licence: terms-of-use
+  licence_url: https://www.gov.mb.ca/legal/disclaimer.html
+  openness_note: Government web pages and PDF reports; no open data licence stated on the MHTIS pages.
+  formats:
+    - HTML
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mb-road-network
+  name: Manitoba road network (2023)
+  description: Manitoba road network GIS layer from Manitoba Transportation and Infrastructure; yearly versions are published from 2016.
+  url: https://geoportal.gov.mb.ca/datasets/cb0d37e639ff4382be1033dfdfa962a8_0
+  type: dataset
+  publisher: Manitoba Transportation and Infrastructure
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - transport
+  licence: mb-omb
+  formats:
+    - ESRI REST
+    - SHP
+    - CSV
+    - GEOJSON
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mb-contaminated-sites-registry
+  name: Manitoba contaminated sites registry map
+  description: Locations of sites in Manitoba's Contaminated Sites Registry classed as designated contaminated, designated impacted or not designated.
+  url: https://open.canada.ca/data/en/dataset/2d943e73-c852-ac79-4c3b-63b6b5c61423
+  docs_url: https://geoportal.gov.mb.ca/apps/fdb34ac36084481cb2eb0d46489337a7
+  type: dataset
+  publisher: Government of Manitoba (Environment and Climate Change)
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: mb-omb
+  formats:
+    - HTML (links to files)
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2d943e73-c852-ac79-4c3b-63b6b5c61423
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mb-game-hunting-areas
+  name: Manitoba Game Hunting Areas
+  description: Game Hunting Areas defined under Manitoba's Hunting Areas and Zones Regulation, used to manage hunting seasons and quotas.
+  url: https://geoportal.gov.mb.ca/datasets/432b94732cb14b66900fbbe303c19eb9_1
+  type: dataset
+  publisher: Government of Manitoba
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - nature_and_environment
+  licence: mb-omb
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/e6a3d8b4-8836-7a26-9ddb-a20ac1e2b327
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mb-provincially-significant-peatlands
+  name: Manitoba Provincially Significant Peatlands
+  description: Peatlands designated as provincially significant in Manitoba (polygons).
+  url: https://geoportal.gov.mb.ca/datasets/be00d423f1524a78ae090d9e23669e77_0
+  type: dataset
+  publisher: Government of Manitoba
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - nature_and_environment
+  licence: mb-omb
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/96e6697b-2ae1-4725-a310-425d70b2bdda
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mb-chronic-wasting-disease-dashboard
+  name: Manitoba Chronic Wasting Disease (CWD) Dashboard
+  description: Dashboard of chronic wasting disease sampling results in Manitoba cervids by species, season and location.
+  url: https://open.canada.ca/data/en/dataset/492eb711-8b09-2205-1612-f99b32a28068
+  type: dataset
+  publisher: Government of Manitoba
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+    - society_and_culture
+  licence: mb-omb
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 492eb711-8b09-2205-1612-f99b32a28068
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mb-wildlife-lands-map
+  name: Manitoba Wildlife Lands map
+  description: Interactive map of Manitoba refuges, special conservation areas, wildlife management areas, managed hunting areas and game hunting areas.
+  url: https://open.canada.ca/data/en/dataset/2cbe48f7-6284-7dbe-8d78-1cf5a385764f
+  type: dataset
+  publisher: Government of Manitoba
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - nature_and_environment
+  licence: mb-omb
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2cbe48f7-6284-7dbe-8d78-1cf5a385764f
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mb-environment-act-public-registry
+  name: Manitoba Environment Act Public Registry
+  description: Manitoba public registry of developments licensed under The Environment Act, with proposals and documents open for public review and comment.
+  url: https://www.gov.mb.ca/sd/eal/registries/index.html
+  type: portal
+  publisher: Government of Manitoba (Environment and Climate Change)
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - nature_and_environment
+    - law
+  licence: terms-of-use
+  licence_url: https://www.gov.mb.ca/legal/copyright.html
+  openness_note: Document registry on a government web page; no open data licence.
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mb-companies-office
+  name: Manitoba Companies Office (business name and corporation search)
+  description: Manitoba Companies Office services to search registered corporations, business names and partnerships.
+  url: https://companiesoffice.gov.mb.ca/
+  type: portal
+  publisher: Manitoba Companies Office
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - economics_and_industry
+    - law
+  licence: terms-of-use
+  openness_note: Registry search service; searches or documents may carry fees; no bulk open data.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mb-economic-dashboard
+  name: Manitoba Economic Dashboard
+  name_fr: Tableau de bord économique du Manitoba
+  description: 'Manitoba Finance dashboard of timely economic indicators used in quarterly fiscal and economic updates: industry, labour, housing and more.'
+  url: https://gov.mb.ca/finance/economicdashboard/index.html
+  type: dataset
+  publisher: Manitoba Finance
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.gov.mb.ca/legal/copyright.html
+  openness_note: Web dashboard under Manitoba government copyright terms; no data download or open licence confirmed.
+  formats:
+    - HTML
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

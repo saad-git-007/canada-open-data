@@ -75,3 +75,26 @@
     status: ok
     code: 200
     via: http
+- id: nt-yellowknife-transit-gtfs
+  name: Yellowknife Transit GTFS
+  description: Static GTFS schedule for Yellowknife Transit, published from the City of Yellowknife's City Explorer server.
+  url: https://cityexplorer.yellowknife.ca/gtfs/google_transit.zip
+  type: bulk
+  publisher: City of Yellowknife
+  jurisdiction:
+    level: municipal
+    region: NT
+    place: Yellowknife
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: No licence statement found with the feed; listed as the official feed in the MobilityData catalogue. Check agency terms before reuse.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: timeout
+    code: null
+    via: http

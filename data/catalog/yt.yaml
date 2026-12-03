@@ -1173,3 +1173,223 @@
     status: ok
     code: 200
     via: http
+- id: yt-highway-weight-restriction-history
+  name: Yukon highway weight restrictions history
+  description: Historical dates when seasonal weight restrictions were put in place and removed on major Yukon highways (Alaska, Klondike, Haines, Campbell and others).
+  url: https://open.canada.ca/data/en/dataset/4decb4ab-fb99-44a3-a302-8501aeed12f7
+  type: dataset
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - transport
+    - economics_and_industry
+  licence: yk-oglyk
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4decb4ab-fb99-44a3-a302-8501aeed12f7
+  metadata_modified: '2026-08-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: yt-contaminated-sites
+  name: Yukon contaminated sites
+  description: Government of Yukon compilation of contamination information for sites in Yukon, distributed through GeoYukon as an ArcGIS REST layer.
+  url: https://open.canada.ca/data/en/dataset/f8d2056e-5e84-4ab8-9a0d-71be83577ca1
+  docs_url: https://mapservices.gov.yk.ca/arcgis/rest/services/GeoYukon/GY_EnvironmentalMonitoring/MapServer/11
+  type: dataset
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+    - form_descriptors
+    - science_and_technology
+  licence: yk-oglyk
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f8d2056e-5e84-4ab8-9a0d-71be83577ca1
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: yt-human-wildlife-conflict
+  name: Yukon human-wildlife conflict data
+  description: 'Monthly-updated data behind Yukon''s human-wildlife conflict dashboard: attractants, collisions and other conflict occurrences.'
+  url: https://open.canada.ca/data/en/dataset/2c5b5977-ed34-4ece-a49f-8f37b57b2486
+  docs_url: https://human-wildlife-conflict.service.yukon.ca/
+  type: dataset
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - nature_and_environment
+  licence: yk-oglyk
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2c5b5977-ed34-4ece-a49f-8f37b57b2486
+  metadata_modified: '2026-08-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: yt-cdc-species-of-conservation-concern
+  name: Yukon CDC Species of Conservation Concern
+  description: Known locations of rare plants and animals in Yukon mapped by the Yukon Conservation Data Centre as NatureServe element occurrences.
+  url: https://open.canada.ca/data/en/dataset/4dc219ae-acce-437a-bcd8-a78be4dc84c5
+  type: dataset
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - nature_and_environment
+    - form_descriptors
+    - science_and_technology
+  licence: yk-oglyk
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4dc219ae-acce-437a-bcd8-a78be4dc84c5
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: yt-bioclimate-zones
+  name: Yukon Bioclimate Zones and Subzones
+  description: Yukon Bioclimate Zones and Subzones v1.0 derived from a 30 m DEM and rule-polygons with elevation limits.
+  url: https://open.canada.ca/data/en/dataset/68794d1d-16bd-4297-b0ad-9d42ad6f8d70
+  type: dataset
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - nature_and_environment
+    - society_and_culture
+  licence: yk-oglyk
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 68794d1d-16bd-4297-b0ad-9d42ad6f8d70
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: yt-ecoregions-2014
+  name: Ecoregions of Yukon 2014 (1:1M)
+  description: 2014 update of the Yukon portion of the National Ecological Framework ecoregions.
+  url: https://open.canada.ca/data/en/dataset/b63d7686-2fd0-45c0-aeb9-e11e0ddf160e
+  type: dataset
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - nature_and_environment
+    - society_and_culture
+  licence: yk-oglyk
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b63d7686-2fd0-45c0-aeb9-e11e0ddf160e
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: yt-corporate-online
+  name: Yukon Corporate Online registry (YCOR)
+  description: Yukon corporate registry for searching and filing corporations, societies and business names.
+  url: https://ycor-reey.gov.yk.ca/
+  type: portal
+  publisher: Government of Yukon (Corporate Affairs)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - economics_and_industry
+    - law
+  licence: terms-of-use
+  openness_note: Registry search service; searches or documents may carry fees; no bulk open data.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: blocked
+    code: 403
+    via: http
+- id: yt-community-economic-statistics
+  name: Yukon economic statistics (Community Statistics)
+  name_fr: Statistiques économiques du Yukon
+  description: 'Yukon Bureau of Statistics community series: building permits, spatial price index, motor and heating fuel prices, rents, businesses and real estate.'
+  url: https://open.canada.ca/data/en/dataset/4586fed6-dfa8-4bb2-8b72-e28f9cdb2b69
+  docs_url: https://community-statistics.service.yukon.ca/
+  type: dataset
+  publisher: Government of Yukon (Yukon Bureau of Statistics)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - economics_and_industry
+    - labour
+    - society_and_culture
+    - transport
+  licence: yk-oglyk
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4586fed6-dfa8-4bb2-8b72-e28f9cdb2b69
+  metadata_modified: '2026-08-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

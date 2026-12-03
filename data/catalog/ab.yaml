@@ -270,7 +270,7 @@
     platform: ckan
     endpoint: https://open.alberta.ca/api/3/action
     id: fish-stocking-list
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -1119,9 +1119,10 @@
     - https://open.canada.ca/data/en/dataset/3c0cb956-8068-41c6-bf1d-2a86ad2a4cc1
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
+    final_url: https://open.alberta.ca/opendata/nad83-csrsv7_e2010_cgvd2013_provincial_hpn_data-xlsx
 - id: ab-ascm-nad83csrs-v7
   name: Alberta Survey Control Markers, NAD83(CSRS)v7 epoch 2010 / CGVD2013
   description: Coordinates and elevations of 32,971 published Alberta Survey Control Markers in NAD83(CSRS)v7 epoch 2010 and CGVD2013, from the provincial readjustment.
@@ -1188,8 +1189,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: ab-agrasid-soil-viewer
   name: Alberta Soil Information Viewer (AGRASID)
@@ -1240,9 +1241,10 @@
   metadata_modified: '2026-11-19'
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
+    final_url: https://open.alberta.ca/opendata/deaths-cause-by-gender-and-age
 - id: ab-childhood-immunization-coverage
   name: Childhood Immunization Coverage Rates, 2023 (Alberta)
   description: Childhood immunization coverage by age two for Alberta local geographic areas, from the Primary Health Care Community Profiles.
@@ -1349,9 +1351,10 @@
   metadata_modified: '2026-10-21'
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
+    final_url: https://open.alberta.ca/opendata/continuing-care-accommodation-standards-compliance-reporting
 - id: ab-respiratory-virus-dashboard
   name: Alberta respiratory virus dashboard
   description: Interactive aggregate data on influenza, COVID-19 and RSV cases, hospitalizations and outbreaks in Alberta.
@@ -2013,8 +2016,8 @@
   metadata_modified: '2026-10-15'
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: ab-elections-financial-disclosure
   name: Elections Alberta Financial Disclosure
@@ -2314,8 +2317,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: ab-visitor-profiles
   name: Alberta visitor profiles
@@ -3296,9 +3299,10 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
+    final_url: https://open.alberta.ca/opendata/gda-6ea3e750-b271-4d21-bbc7-a4e92a53c56e
 - id: ab-police-jurisdiction-map
   name: Alberta 1M police jurisdiction map
   description: Province-wide map of police jurisdictions in Alberta (municipal police services, RCMP detachments) at 1:1,000,000 scale.
@@ -3421,7 +3425,7 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.albertalobbyistregistry.ca/apex/f?p=171:CMS:10380090005749::::CMS_SITE%2CCMS_PAGE:ABLBY%2CHOME
+    final_url: https://www.albertalobbyistregistry.ca/apex/f?p=171:CMS:3534739263195::::CMS_SITE%2CCMS_PAGE:ABLBY%2CHOME
 - id: ab-purchasing-connection
   name: Alberta Purchasing Connection
   description: Alberta's public tendering portal for government, MASH-sector and agency opportunities, with addenda and award information.
@@ -4395,9 +4399,10 @@
   metadata_modified: '2026-05-25'
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
+    final_url: https://open.alberta.ca/opendata/alberta-health-care-insurance-plan-ahcip-statistical-supplement-combined
 - id: ab-physician-headcount-specialty
   name: Physician headcount by specialty for FFS, ARP and blended payment (Alberta)
   description: Annual counts of Alberta physicians by specialty and payment model (fee-for-service, alternative relationship plan, blended) under AHCIP.
@@ -4421,9 +4426,10 @@
   metadata_modified: '2026-05-22'
   verified:
     date: '2026-12-03'
-    status: broken
-    code: 502
+    status: ok
+    code: 200
     via: http
+    final_url: https://open.alberta.ca/opendata/physician-headcount-by-specialty
 - id: ab-ffs-utilization-health-service-code
   name: Fee-for-service utilization by health service code (Alberta)
   description: Payment and service statistics by health service (billing) code for Alberta physicians paid fee-for-service under AHCIP.
@@ -4448,9 +4454,10 @@
   metadata_modified: '2026-05-25'
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
+    final_url: https://open.alberta.ca/opendata/fee-for-service-utilization-by-health-service-code
 - id: ab-community-profiles-dashboard
   name: Alberta Health community profiles dashboard
   description: 'Interactive primary health care community profiles for 132 local geographic areas: zone and LGA indicators and maps of health services.'
@@ -4501,9 +4508,10 @@
   metadata_modified: '2026-06-12'
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
+    final_url: https://open.alberta.ca/opendata/primary-health-care-indicators-of-community-primary-care-need-2022
 - id: ab-annual-births-totals
   name: Alberta annual births totals
   description: Total number of live births occurring in Alberta, by year, from Vital Statistics.
@@ -4528,9 +4536,10 @@
   metadata_modified: '2026-08-11'
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
+    final_url: https://open.alberta.ca/opendata/alberta-annual-births-totals
 - id: ab-annual-deaths-totals
   name: Alberta annual deaths totals
   description: Total number of deaths occurring in Alberta, by year, from Vital Statistics.
@@ -4555,9 +4564,10 @@
   metadata_modified: '2026-08-11'
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
+    final_url: https://open.alberta.ca/opendata/alberta-annual-deaths-totals
 - id: ab-mercury-in-fish
   name: 'Chemical monitoring in local foods: mercury in fish (Alberta)'
   description: Mercury concentrations measured in fish from Alberta waters, 1997 to 2024, from Alberta Health chemical monitoring of local foods.
@@ -4586,3 +4596,563 @@
     code: 200
     via: http
     final_url: https://open.alberta.ca/opendata/chemical-monitoring-in-local-foods-mercury-in-fish
+- id: ab-bridge-inventory
+  name: Alberta bridge inventory data
+  description: Inventory of bridges and bridge-related structures across Alberta from the TEC Bridge Information System, as CSV.
+  url: https://open.alberta.ca/opendata/bridge-inventory-data
+  type: dataset
+  publisher: Alberta Transportation and Economic Corridors
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - transport
+  licence: ab-ogla
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: bridge-inventory-data
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-drivers-licences-by-municipality
+  name: Driver's licences by municipality, Alberta
+  description: Number of Alberta driver's licences issued through registry agents by year, licence type and municipality.
+  url: https://open.alberta.ca/opendata/drivers-licenses-by-municipality
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - transport
+  licence: ab-ogla
+  formats:
+    - CSV
+    - XLSX
+    - JSON
+    - XML
+    - URI
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: drivers-licenses-by-municipality
+  metadata_modified: '2023-06-08'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-traffic-collision-statistics
+  name: Alberta traffic collision statistics (annual report)
+  description: Annual Alberta report of traffic collisions, casualties and five-year trends by road user, location, time and contributing factors.
+  url: https://open.alberta.ca/opendata/0844-7985
+  type: dataset
+  publisher: Alberta Transportation and Economic Corridors
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - transport
+    - health_and_safety
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 0844-7985
+  metadata_modified: '2026-04-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-vehicle-registrations-fuel-type
+  name: Motorized vehicle registrations by fuel type, Alberta
+  description: Annual counts of motorized vehicles registered in Alberta by fuel type (gasoline, diesel, electric, hybrid and others) as of March 31.
+  url: https://open.alberta.ca/opendata/number-of-registered-motorized-vehicles-by-fuel-type-as-of-march-31
+  type: dataset
+  publisher: Alberta Transportation and Economic Corridors
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - transport
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: number-of-registered-motorized-vehicles-by-fuel-type-as-of-march-31
+  metadata_modified: '2026-11-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-commercial-vehicle-safety-compliance
+  name: Commercial vehicle safety compliance in Alberta
+  description: 'Alberta reports on commercial carrier and vehicle safety compliance: roadside inspections, out-of-service rates, audits and enforcement.'
+  url: https://open.alberta.ca/opendata/commercial-vehicle-safety-compliance-in-alberta
+  type: dataset
+  publisher: Alberta Transportation and Economic Corridors
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - transport
+    - health_and_safety
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: commercial-vehicle-safety-compliance-in-alberta
+  metadata_modified: '2026-04-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aeir-air-emission-rates
+  name: Alberta Annual Emissions Inventory Report (AEIR) air emission rates
+  description: Industrial source air emission rates reported under Alberta's Annual Emissions Inventory Reporting program, as yearly XLSX datasets.
+  url: https://open.alberta.ca/opendata/aeirairemissionrates
+  type: dataset
+  publisher: Alberta Environment and Protected Areas
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: aeirairemissionrates
+  metadata_modified: '2026-05-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-ghg-emissions-by-municipality
+  name: Alberta greenhouse gas emissions by municipality (large facilities)
+  description: CO2-equivalent emissions from facilities over 10 kt reporting to the federal GHGRP, summed by year and Alberta municipality, from the Regional Dashboard.
+  url: https://open.alberta.ca/opendata/greenhouse-gas-emissions-by-municipality
+  type: dataset
+  publisher: Government of Alberta (Jobs, Economy and Northern Development)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - CSV
+    - XLSX
+    - JSON
+    - XML
+    - URI
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: greenhouse-gas-emissions-by-municipality
+  metadata_modified: '2026-04-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-tier-industrial-ghg-compliance
+  name: Alberta industrial greenhouse gas compliance reports (TIER)
+  description: Annual reports summarizing compliance under Alberta's Technology Innovation and Emissions Reduction (TIER) regulation, including regulated emissions and credit use by sector.
+  url: https://open.alberta.ca/publications/alberta-industrial-greenhouse-gas-compliance
+  type: dataset
+  publisher: Alberta Environment and Protected Areas
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+    - law
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-wildlife-management-units
+  name: Alberta Wildlife Management Units
+  description: Polygons of Alberta's wildlife management units under the Wildlife Act, used for hunting seasons, draws and harvest reporting.
+  url: https://open.alberta.ca/opendata/gda-937714ca-daad-4b7b-be9f-35a4b9cbd3c0
+  type: dataset
+  publisher: Government of Alberta (Environment and Protected Areas)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - XML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 25460f33-cba1-423d-80ea-b46064a4b246
+  metadata_modified: '2026-09-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-grassland-vegetation-inventory
+  name: Grassland Vegetation Inventory (GVI)
+  description: Alberta's inventory of native grassland, parkland and other vegetation in the White Area, with site, soil and land-use attributes.
+  url: https://open.alberta.ca/opendata/gda-d3ab9031-8ec0-4589-9335-c1e50ae05992
+  type: dataset
+  publisher: Government of Alberta (Environment and Protected Areas)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - XML
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 80674f56-2912-4019-900d-94588a94d145
+  metadata_modified: '2026-09-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-satellite-land-cover
+  name: Alberta Satellite Land Cover (ASLC)
+  description: Province-wide land cover raster mosaic for Alberta assembled from satellite classification projects.
+  url: https://open.alberta.ca/opendata/gda-f4c86e0b-be22-4b94-a6a3-754d17518e9d
+  type: dataset
+  publisher: Government of Alberta (Environment and Protected Areas)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - XML
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: c0511ea4-bee5-40f6-ab4d-59de37bbbe66
+  metadata_modified: '2026-09-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-avi-crown
+  name: Alberta Vegetation Inventory (AVI) Crown
+  description: Photo-based digital inventory of vegetation type, extent and condition on Alberta Crown land, consolidated into one layer.
+  url: https://open.alberta.ca/opendata/gda-3dbcfa02-e97a-4059-9414-1ed8e0700e80
+  type: dataset
+  publisher: Government of Alberta (Forestry and Parks)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 64b0e73a-da5f-4f7f-bca1-b656b6e86c94
+  metadata_modified: '2026-10-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-native-cover-indicator
+  name: Native Cover Indicator for Alberta
+  description: Province-wide indicator of native cover (land free of visible human alteration), developed by Alberta EPA and ABMI.
+  url: https://open.alberta.ca/opendata/gda-a582d6fe-b340-4f9b-9e7c-c7adeedbce7d
+  type: dataset
+  publisher: Government of Alberta (Environment and Protected Areas)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 8bcb877c-df63-4488-b07d-f8e03a4a67e3
+  metadata_modified: '2026-10-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-incorporations-by-municipality
+  name: Incorporations by municipality (Alberta)
+  description: Annual number of new incorporations under the Business Corporations Act by Alberta municipality and municipal district (Regional Dashboard).
+  url: https://open.alberta.ca/opendata/incorporations-by-municipality
+  docs_url: https://regionaldashboard.alberta.ca/
+  type: dataset
+  publisher: Government of Alberta (Jobs, Economy and Northern Development)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - CSV
+    - XLSX
+    - JSON
+    - XML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-bankruptcies-by-municipality
+  name: Bankruptcies by municipality (Alberta)
+  description: Annual consumer and business bankruptcies by Alberta municipality and municipal district from the Regional Dashboard.
+  url: https://open.alberta.ca/opendata/bankruptcies-by-municipality
+  docs_url: https://regionaldashboard.alberta.ca/
+  type: dataset
+  publisher: Government of Alberta (Jobs, Economy and Northern Development)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - CSV
+    - XLSX
+    - JSON
+    - XML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aglc-cannabis-licensee-search
+  name: AGLC cannabis licensee search (Alberta cannabis retail stores)
+  description: AGLC search of licensed cannabis retail stores in Alberta by name, city and licence status.
+  url: https://aglc.ca/cannabis/retail-cannabis/cannabis-licensee-search
+  type: portal
+  publisher: Alberta Gaming, Liquor and Cannabis
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Search tool only; no bulk download or open licence.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-activity-index
+  name: Alberta Activity Index (AAX) data table
+  name_fr: Indice d'activité de l'Alberta
+  description: Monthly Alberta Activity Index, a weighted composite of nine indicators (employment, earnings, retail, manufacturing, housing starts, rigs and more).
+  url: https://open.alberta.ca/opendata/alberta-activity-index-data-tables
+  type: dataset
+  publisher: Alberta Treasury Board and Finance
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: alberta-activity-index-data-tables
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-economy-indicators-at-a-glance
+  name: Alberta Economic Review and Indicators at a Glance data tables
+  name_fr: 'Économie de l''Alberta : indicateurs en bref'
+  description: 'Data in the tables and charts of Alberta Economy: Indicators at a Glance and the Weekly Economic Review, refreshed every Friday afternoon.'
+  url: https://open.alberta.ca/opendata/alberta-economy-indicators-at-a-glance-data-tables
+  type: dataset
+  publisher: Alberta Treasury Board and Finance
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: alberta-economy-indicators-at-a-glance-data-tables
+  metadata_modified: '2026-11-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-spatial-price-survey
+  name: Alberta Spatial Price Survey
+  name_fr: Enquête sur les prix spatiaux de l'Alberta
+  description: Price differences for a basket of goods and services across Alberta communities, indexed to Edmonton = 100 (2016, 2018 and 2024 editions).
+  url: https://open.alberta.ca/opendata/alberta-spatial-price-survey
+  type: dataset
+  publisher: Alberta Treasury Board and Finance
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: alberta-spatial-price-survey
+  metadata_modified: '2026-05-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-economic-multipliers
+  name: Alberta economic multipliers by industry and commodity
+  name_fr: Multiplicateurs économiques de l'Alberta
+  description: Input-output multipliers for Alberta industries and commodities (output, GDP, employment, labour income) for economic impact assessment.
+  url: https://open.alberta.ca/opendata/alberta-economic-multipliers-by-industry-and-commodity
+  type: dataset
+  publisher: Alberta Treasury Board and Finance
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - XLSX
+    - XLS
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: alberta-economic-multipliers-by-industry-and-commodity
+  metadata_modified: '2026-05-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-net-corporate-income-tax-revenue
+  name: Alberta net corporate income tax revenue by industry
+  name_fr: Recettes nettes de l'impôt sur le revenu des sociétés de l'Alberta
+  description: Alberta corporate income tax revenue by 2-digit NAICS industry group, fiscal years 2002-03 to 2025-26.
+  url: https://open.alberta.ca/opendata/net-corporate-income-tax-revenue
+  type: dataset
+  publisher: Alberta Treasury Board and Finance
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: net-corporate-income-tax-revenue
+  metadata_modified: '2026-11-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

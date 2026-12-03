@@ -230,7 +230,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: daily-shelter-overnight-service-occupancy-capacity
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -1614,7 +1614,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: 80ce0bd7-adb2-4568-b9d7-712f6ba38e4e
-  metadata_modified: '2026-11-26'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -4917,7 +4917,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: multi-tenant-house-licences
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -8396,7 +8396,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: 4e0989b8-57b9-4629-a5bd-cc672f537593
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -8459,7 +8459,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: 27541197-21d8-4577-94ea-a391c44f68a6
-  metadata_modified: '2026-11-27'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -11540,6 +11540,3478 @@
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: long-term-care-locations-city-operated
   metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-red-light-camera-locations
+  name: Ottawa red light camera locations
+  description: Coordinates of City of Ottawa red light cameras, for mapping enforcement sites against collision and volume data.
+  url: https://open.ottawa.ca/datasets/adf1e7bd0338404196dc0d552aa6c79b_0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - transport
+    - law
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-ase-camera-locations
+  name: Ottawa automated speed enforcement camera locations
+  description: Coordinates of City of Ottawa automated speed enforcement (photo radar) cameras, mostly in school and community safety zones.
+  url: https://open.ottawa.ca/datasets/d709c922c64b4c389afac3fb21d481fb_0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - transport
+    - law
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  openness_note: Ontario banned municipal speed cameras in November 2025 (per City of Toronto ASE dataset notice); locations may be historical.
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-cycling-network
+  name: Ottawa cycling network
+  description: City of Ottawa cycling facilities (bike lanes, cycle tracks, paved shoulders, pathways) by type, for route planning and network gap analysis.
+  url: https://open.ottawa.ca/datasets/b06c4432d6e64aaaba0640eca9d4ff86_3
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - KML
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-bicycle-trip-counters
+  name: Ottawa bicycle trip counters
+  description: Daily bike trip counts from City of Ottawa automatic bicycle counters on pathways and bike lanes, for cycling trend and seasonality analysis.
+  url: https://open.ottawa.ca/datasets/f218592c7fe74788906cc6a0eb190af9
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - XLSX
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-paid-parking-spaces
+  name: Ottawa paid on-street parking spaces
+  description: Locations and attributes of City of Ottawa paid on-street parking spaces, for curb management and parking supply studies.
+  url: https://open.ottawa.ca/datasets/61ce3f5ad3b549dfa0464b9d3c28d262_2
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-road-centrelines
+  name: Ottawa road centrelines
+  description: Road centreline network with street names for the City of Ottawa, for geocoding, routing and linking traffic and collision data.
+  url: https://open.ottawa.ca/datasets/d82d0bd5fbc54343a42598f7075a298b_3
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-pedestrian-network
+  name: Ottawa pedestrian network (sidewalks, paths and multi-use pathways)
+  description: Existing sidewalks, paths and multi-use pathways in Ottawa from the Pedestrian Plan, for walkability and accessibility analysis.
+  url: https://open.ottawa.ca/datasets/7b77723f54674979b3a5c54295cc1162_0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-traffic-signals
+  name: Toronto traffic signals (tabular)
+  description: All City of Toronto traffic signal locations with control system, accessible pedestrian signals, countdown timers and other attributes.
+  url: https://open.toronto.ca/dataset/traffic-signals-tabular/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - SHP
+    - GPKG
+    - CSV
+    - XLSX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: traffic-signals-tabular
+  metadata_modified: '2026-11-28'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-traffic-signal-timing
+  name: Toronto traffic signal timing
+  description: Signal phasing and interval sequences in effect over the past seven days at about 2,300 Toronto signals on the TransSuite control system.
+  url: https://open.toronto.ca/dataset/traffic-signal-timing/
+  type: bulk
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - ZIP
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: traffic-signal-timing
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-traffic-control-devices
+  name: Toronto traffic control devices (upcoming and recently activated)
+  description: Upcoming and recently activated Toronto traffic signals, pedestrian crossovers (PXO) and beacons from the Traffic Systems Delivery map.
+  url: https://open.toronto.ca/dataset/traffic-control-devices/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - SHP
+    - GPKG
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: traffic-control-devices
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-pedestrian-network
+  name: Toronto pedestrian network (pednet)
+  description: Routable pedestrian network built from Toronto's sidewalk inventory and centrelines, linked to intersections, signals, crosswalks and crossovers.
+  url: https://open.toronto.ca/dataset/pedestrian-network/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+    - XLSX
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: pedestrian-network
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ttc-subway-delay-data
+  name: TTC subway delay data
+  description: Incident-level TTC subway (and former Scarborough RT) service delays with station, cause code and minutes of delay, for reliability analysis.
+  url: https://open.toronto.ca/dataset/ttc-subway-delay-data/
+  type: dataset
+  publisher: Toronto Transit Commission
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+    - CSV
+    - XML
+    - JSON
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: ttc-subway-delay-data
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ttc-bus-delay-data
+  name: TTC bus delay data
+  description: Incident-level TTC bus service delays with route, location, incident type and delay and gap minutes, for on-time performance analysis.
+  url: https://open.toronto.ca/dataset/ttc-bus-delay-data/
+  type: dataset
+  publisher: Toronto Transit Commission
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+    - CSV
+    - XML
+    - JSON
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: ttc-bus-delay-data
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ttc-streetcar-delay-data
+  name: TTC streetcar delay data
+  description: Incident-level TTC streetcar service delays by route, location and incident type, for streetcar reliability and transit priority studies.
+  url: https://open.toronto.ca/dataset/ttc-streetcar-delay-data/
+  type: dataset
+  publisher: Toronto Transit Commission
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+    - CSV
+    - XML
+    - JSON
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: ttc-streetcar-delay-data
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-ptc-trip-data
+  name: Toronto private transportation companies (ride-hailing) summary and trip data
+  description: Daily summary metrics and trip-level records reported by ride-hailing companies (PTCs) operating in Toronto since 2018.
+  url: https://open.toronto.ca/dataset/private-transportation-companies-summary-and-trip-data/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - PDF
+    - CSV
+    - XML
+    - JSON
+    - ZIP
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: private-transportation-companies-summary-and-trip-data
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-school-safety-zone-wysp-locations
+  name: Toronto School Safety Zone Watch Your Speed Program locations
+  description: Locations of permanent driver-feedback speed display signs in Toronto school safety zones, companion to the detailed speed counts.
+  url: https://open.toronto.ca/dataset/school-safety-zone-watch-your-speed-program-locations/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: school-safety-zone-watch-your-speed-program-locations
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-high-capacity-bicycle-parking
+  name: Toronto high-capacity bicycle parking (outdoor)
+  description: Locations of City of Toronto bike corrals, bike shelters and other high-capacity outdoor bicycle parking.
+  url: https://open.toronto.ca/dataset/bicycle-parking-high-capacity-outdoor/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: bicycle-parking-high-capacity-outdoor
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-ase-locations
+  name: Toronto automated speed enforcement camera locations
+  description: Locations and active periods of Toronto automated speed enforcement cameras; frozen after Ontario's November 2025 speed camera ban.
+  url: https://open.toronto.ca/dataset/automated-speed-enforcement-locations/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: automated-speed-enforcement-locations
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-bicycle-micromobility-cordon-count
+  name: Toronto bicycle and micromobility cordon count
+  description: Counts and classification of cyclists, e-bikes, e-scooters and other micromobility users crossing Toronto cordon boundaries (2022, 2024).
+  url: https://open.toronto.ca/dataset/bicycle-and-micromobility-cordon-count/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XLSX
+    - SHP
+    - GPKG
+    - GEOJSON
+    - XML
+    - JSON
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: bicycle-and-micromobility-cordon-count
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-parking-authority-occupancy
+  name: Toronto Parking Authority off-street parking occupancy
+  description: Utilization data for City-owned off-street parking facilities run by the Toronto Parking Authority (Green P), for parking demand analysis.
+  url: https://open.toronto.ca/dataset/parking-occupancy/
+  type: dataset
+  publisher: Toronto Parking Authority
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: parking-occupancy
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-milton-transit-gtfs
+  name: Milton Transit GTFS
+  description: Static GTFS schedule for Milton Transit (Town of Milton, Ontario), hosted on Metrolinx's feed server.
+  url: http://metrolinx.tmix.se/gtfs/gtfs-milton.zip
+  type: bulk
+  publisher: Town of Milton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Milton
+  subjects:
+    - transport
+  licence: terms-of-use
+  licence_url: https://discover-milton.hub.arcgis.com/pages/disclaimer-and-terms-of-use
+  openness_note: Licence per MobilityData points to Milton open data hub disclaimer and terms of use.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://metrolinx.tmix.se/gtfs/gtfs-milton.zip
+- id: on-orangeville-transit-gtfs
+  name: Orangeville Transit GTFS
+  description: Static GTFS schedule for Orangeville Transit, hosted on Metrolinx's feed server.
+  url: http://metrolinx.tmix.se/gtfs/gtfs-orangeville.zip
+  type: bulk
+  publisher: Town of Orangeville
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Orangeville
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: No licence statement found with the feed; listed as the official feed in the MobilityData catalogue. Check agency terms before reuse.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://metrolinx.tmix.se/gtfs/gtfs-orangeville.zip
+- id: on-orillia-transit-gtfs
+  name: Orillia Transit GTFS
+  description: Static GTFS schedule for Orillia Transit, hosted on Metrolinx's feed server.
+  url: http://metrolinx.tmix.se/gtfs/gtfs-orillia.zip
+  type: bulk
+  publisher: City of Orillia
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Orillia
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: No licence statement found with the feed; listed as the official feed in the MobilityData catalogue. Check agency terms before reuse.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://metrolinx.tmix.se/gtfs/gtfs-orillia.zip
+- id: on-kawartha-lakes-lindsay-transit-gtfs
+  name: Lindsay Transit (Kawartha Lakes) GTFS
+  description: Static GTFS schedule for Lindsay Transit in the City of Kawartha Lakes, hosted on Metrolinx's feed server.
+  url: http://metrolinx.tmix.se/gtfs/gtfs-kawartha.zip
+  type: bulk
+  publisher: City of Kawartha Lakes
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kawartha Lakes
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: No licence statement found with the feed; listed as the official feed in the MobilityData catalogue. Check agency terms before reuse.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://metrolinx.tmix.se/gtfs/gtfs-kawartha.zip
+- id: on-stratford-transit-gtfs
+  name: Stratford Transit GTFS
+  description: Static GTFS schedule for Stratford Transit, hosted on Metrolinx's feed server.
+  url: http://metrolinx.tmix.se/gtfs/gtfs-stratford.zip
+  type: bulk
+  publisher: City of Stratford
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Stratford
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: No licence statement found with the feed; listed as the official feed in the MobilityData catalogue. Check agency terms before reuse.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://metrolinx.tmix.se/gtfs/gtfs-stratford.zip
+- id: on-st-thomas-railway-city-transit-gtfs
+  name: Railway City Transit (St. Thomas) GTFS
+  description: Static GTFS schedule for Railway City Transit in St. Thomas, hosted on Metrolinx's feed server.
+  url: http://metrolinx.tmix.se/gtfs/gtfs-stthomas.zip
+  type: bulk
+  publisher: City of St. Thomas
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: St. Thomas
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: No licence statement found with the feed; listed as the official feed in the MobilityData catalogue. Check agency terms before reuse.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://metrolinx.tmix.se/gtfs/gtfs-stthomas.zip
+- id: on-temiskaming-transit-gtfs
+  name: Temiskaming Transit GTFS
+  description: Static GTFS schedule for Temiskaming Transit (Temiskaming Shores), hosted on Metrolinx's feed server.
+  url: http://metrolinx.tmix.se/gtfs/gtfs-temiskaming.zip
+  type: bulk
+  publisher: City of Temiskaming Shores
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Temiskaming Shores
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: No licence statement found with the feed; listed as the official feed in the MobilityData catalogue. Check agency terms before reuse.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://metrolinx.tmix.se/gtfs/gtfs-temiskaming.zip
+- id: on-midland-penetanguishene-transit-gtfs
+  name: Midland Penetanguishene Transit GTFS
+  description: Static GTFS schedule for the Midland Penetanguishene Transit Service.
+  url: https://midland.usetransit.com/api/1/public/gtfs/2/gtfs.zip?token=64186b9ee7bea60d7638268206162c0c9c1a3f49e
+  type: bulk
+  publisher: Town of Midland
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Midland
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: No licence statement found with the feed; listed as the official feed in the MobilityData catalogue. Check agency terms before reuse.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-chatham-kent-ride-ck-gtfs
+  name: Chatham-Kent Transit (Ride CK) GTFS
+  description: Static GTFS schedule for Ride CK, the Municipality of Chatham-Kent's transit service.
+  url: https://ck.usetransit.com/api/1/public/gtfs/5/gtfs.zip?token=eddbcb1b954b64461%21%219687922751%24-%24%409cc77671a2df2f%5E
+  type: bulk
+  publisher: Municipality of Chatham-Kent
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Chatham-Kent
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: No licence statement found with the feed; listed as the official feed in the MobilityData catalogue. Check agency terms before reuse.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-lime-ottawa-gbfs
+  name: Lime Ottawa shared e-scooter/e-bike GBFS feed
+  description: Real-time GBFS feed of available Lime shared vehicles in Ottawa, with system information and vehicle status.
+  url: https://data.lime.bike/api/partners/v2/gbfs/ottawa/gbfs.json
+  type: api
+  publisher: Lime
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - transport
+  licence: terms-of-use
+  licence_url: https://www.li.me/gbfs-terms
+  openness_note: Private operator feed under Lime's GBFS terms (license_url in system_information).
+  formats:
+    - GBFS
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-lime-mississauga-gbfs
+  name: Lime Mississauga shared e-scooter/e-bike GBFS feed
+  description: Real-time GBFS feed of available Lime shared vehicles in Mississauga, with system information and vehicle status.
+  url: https://data.lime.bike/api/partners/v2/gbfs/mississauga/gbfs.json
+  type: api
+  publisher: Lime
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - transport
+  licence: terms-of-use
+  licence_url: https://www.li.me/gbfs-terms
+  openness_note: Private operator feed under Lime's GBFS terms (license_url in system_information).
+  formats:
+    - GBFS
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-bird-ottawa-gbfs
+  name: Bird Ottawa shared e-scooter GBFS feed
+  description: Real-time GBFS feed of available Bird shared e-scooters in Ottawa.
+  url: https://mds.bird.co/gbfs/v2/public/ottawa/gbfs.json
+  type: api
+  publisher: Bird
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Private operator feed under Bird's GBFS Data License Agreement.
+  formats:
+    - GBFS
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-bird-hamilton-gbfs
+  name: Bird Hamilton shared e-scooter GBFS feed
+  description: Real-time GBFS feed of available Bird shared e-scooters in Hamilton.
+  url: https://mds.bird.co/gbfs/v2/public/hamilton/gbfs.json
+  type: api
+  publisher: Bird
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Private operator feed under Bird's GBFS Data License Agreement.
+  formats:
+    - GBFS
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-bird-vaughan-gbfs
+  name: Bird Vaughan shared e-scooter GBFS feed
+  description: Real-time GBFS feed of available Bird shared e-scooters in Vaughan.
+  url: https://mds.bird.co/gbfs/v2/public/vaughan/gbfs.json
+  type: api
+  publisher: Bird
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Vaughan
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Private operator feed under Bird's GBFS Data License Agreement.
+  formats:
+    - GBFS
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-mississauga-cycling-network
+  name: Mississauga cycling network
+  description: Cycling routes within the City of Mississauga, for route planning and network analysis.
+  url: https://data.mississauga.ca/datasets/a182a71f5d5b4a2bac2857fbd40bdcc5_0
+  type: dataset
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://mississauga.maps.arcgis.com/sharing/rest/content/items/961c790805c14d8da258ec91bf4117e3/data
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-mississauga-parking-facilities
+  name: Mississauga City-owned parking facilities
+  description: Locations of free and paid City-owned parking facilities in Mississauga.
+  url: https://data.mississauga.ca/datasets/b6475d4c223145e59324b70c111108f4_0
+  type: dataset
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://mississauga.maps.arcgis.com/sharing/rest/content/items/961c790805c14d8da258ec91bf4117e3/data
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-mississauga-street-centrelines
+  name: Mississauga street centrelines
+  description: Centreline network of streets within the City of Mississauga, for routing and address matching.
+  url: https://data.mississauga.ca/datasets/1bd14ff53d334c50ad152718ba95d28f_0
+  type: dataset
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://mississauga.maps.arcgis.com/sharing/rest/content/items/961c790805c14d8da258ec91bf4117e3/data
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-mississauga-parking-tickets
+  name: Mississauga parking tickets (penalty notices)
+  description: Non-identifying records of parking penalty notices issued by the City of Mississauga; yearly layers from 2016 to 2025.
+  url: https://data.mississauga.ca/datasets/94de647ee4324a38a8da638d5cee7271_0
+  type: dataset
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - transport
+    - law
+  licence: municipal-ogl
+  licence_url: https://mississauga.maps.arcgis.com/sharing/rest/content/items/961c790805c14d8da258ec91bf4117e3/data
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-brampton-traffic-volumes
+  name: Brampton traffic volumes
+  description: Traffic volume counts on City of Brampton roads.
+  url: https://geohub.brampton.ca/datasets/8ae2ebdadb8c47829210bd72cc09253d_0
+  type: dataset
+  publisher: City of Brampton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Brampton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://geohub.brampton.ca/pages/terms-of-use
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-brampton-road-closures
+  name: Brampton road closures
+  description: Road closures in Brampton for City or Region of Peel construction, filming and events.
+  url: https://geohub.brampton.ca/datasets/2fa980a7a5b04ffca5d19673e0d823b0_3
+  type: dataset
+  publisher: City of Brampton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Brampton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://geohub.brampton.ca/pages/terms-of-use
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-brampton-sidewalks
+  name: Brampton sidewalks
+  description: Sidewalk network of the City of Brampton.
+  url: https://geohub.brampton.ca/datasets/c12841a99a754aa8aa7080c1521cf0a2_0
+  type: dataset
+  publisher: City of Brampton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Brampton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://geohub.brampton.ca/pages/terms-of-use
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-brampton-street-centreline
+  name: Brampton street centreline
+  description: Single-line street centreline network for the City of Brampton.
+  url: https://geohub.brampton.ca/datasets/3994641ff22d450eaa3435ed74812358_1
+  type: dataset
+  publisher: City of Brampton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Brampton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://geohub.brampton.ca/pages/terms-of-use
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-london-traffic-volumes
+  name: London traffic volumes
+  description: Approximate daily traffic volumes by roadway segment in the City of London, Ontario.
+  url: https://opendata.london.ca/datasets/6e425a70e4e24d2ab47e099c4720a80c_21
+  type: dataset
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.london.ca/pages/terms-of-use
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-london-signalized-intersections
+  name: London signalized intersections
+  description: Existing and proposed signalized intersections in London, Ontario.
+  url: https://opendata.london.ca/datasets/8ee2291c09bc48aaab67b5cf0ad8bc46_14
+  type: dataset
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.london.ca/pages/terms-of-use
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-london-parking-meters
+  name: London parking meters
+  description: Individual on-street parking meters in London, Ontario (master meters in a companion layer).
+  url: https://opendata.london.ca/datasets/7af5408e77a24461a06fca9d8447d8c2_23
+  type: dataset
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.london.ca/pages/terms-of-use
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-london-pedestrian-crossovers
+  name: London pedestrian crossovers
+  description: Designated pedestrian crossovers in London, Ontario, where drivers must yield to pedestrians.
+  url: https://opendata.london.ca/datasets/2ac9c9951f9940c3905c6ee7f9214322_12
+  type: dataset
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://opendata.london.ca/pages/terms-of-use
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-london-sidewalks
+  name: London sidewalks
+  description: City-owned sidewalks in London, Ontario, as polylines.
+  url: https://opendata.london.ca/datasets/6dc013901d03481c822f1e0d0af4e7fa_4
+  type: dataset
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.london.ca/pages/terms-of-use
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-london-speed-limits
+  name: London speed limits
+  description: Speed limit by roadway segment on City of London-managed roads.
+  url: https://opendata.london.ca/datasets/f3f0e2b8488a4b659e725851a26f7a60_15
+  type: dataset
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.london.ca/pages/terms-of-use
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-traffic-collisions
+  name: Kitchener traffic collisions
+  description: Traffic collisions on City of Kitchener roads, updated daily.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/75fa68b17e5b421d9d881f987c2d43fc_0
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-traffic-volumes
+  name: Kitchener traffic volumes
+  description: Traffic volume counts on City of Kitchener roads.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/426089c5166c4f8f8f4000acb2fef840_0
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - transport
+  licence: municipal-ogl
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-traffic-closures
+  name: Kitchener road and traffic closures
+  description: Current City of Kitchener road and lane closures, updated hourly.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/c500d56ecbec41a6b96e3e264ce65d22_0
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - transport
+  licence: municipal-ogl
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-traffic-signals
+  name: Kitchener traffic lights
+  description: Traffic signal locations on City of Kitchener roads.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/45264f28bdf44630837e7886059c0f9a_0
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - transport
+  licence: municipal-ogl
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-traffic-calming
+  name: Kitchener traffic calming
+  description: Traffic calming measures installed on City of Kitchener streets.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/2751362c6d5046d997fe166aa6f6e11a_0
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - transport
+  licence: municipal-ogl
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-waterloo-eco-counters
+  name: City of Waterloo pedestrian and cyclist counters (Eco-Counters)
+  description: Eco-Counter sites counting pedestrians and cyclists along major active transportation routes in the City of Waterloo.
+  url: https://data.waterloo.ca/datasets/a5e1adba2e5545a9b4f0a1d198cd0498_0
+  type: dataset
+  publisher: City of Waterloo
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Waterloo
+  subjects:
+    - transport
+  licence: municipal-ogl
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-york-region-red-light-cameras
+  name: York Region red light cameras
+  description: Locations of red light cameras on York Region regional roads.
+  url: https://insights-york.opendata.arcgis.com/datasets/a94a1fdce44f4bc391ec4dfb693e1a95_1
+  type: dataset
+  publisher: Regional Municipality of York
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - transport
+    - law
+  licence: municipal-ogl
+  licence_url: https://insights-york.opendata.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-york-police-road-safety-data
+  name: York Regional Police road safety occurrences (2021-2025)
+  description: Historical collision and road safety occurrences reported by York Regional Police, with a companion year-to-date layer.
+  url: https://insights-york.opendata.arcgis.com/datasets/7bf50d50b42b43c7b6dbb577eb40c3f4_0
+  type: dataset
+  publisher: York Regional Police
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - transport
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: York Regional Police terms and conditions apply (shown in item licence info).
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-york-region-cordon-counts
+  name: York Region historical cordon count data
+  description: Historical cordon counts of traffic crossing York Region screen points, with yearly layers from 1985 to 2016.
+  url: https://insights-york.opendata.arcgis.com/datasets/ab234ef400d04f95b8d80b120010b057
+  type: dataset
+  publisher: Regional Municipality of York
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://insights-york.opendata.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - ESRI REST
+    - GeoJSON
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-york-region-tts-results
+  name: York Region Transportation Tomorrow Survey results (2016 and historical)
+  description: York Region tabulations of Transportation Tomorrow Survey household travel results, 2016 and earlier cycles.
+  url: https://insights-york.opendata.arcgis.com/datasets/969d881843d54eac98531b7db9386cf7
+  type: dataset
+  publisher: Regional Municipality of York
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://insights-york.opendata.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-markham-bicycle-routes
+  name: Markham bicycle routes
+  description: Bicycle routes in the City of Markham.
+  url: https://insights-york.opendata.arcgis.com/datasets/19e0783e1b1840129fe066e14369920b_0
+  type: dataset
+  publisher: City of Markham
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Markham
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: City of Markham Terms of Use (per item licence info).
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-durham-region-aadt
+  name: Durham Region annual average daily traffic (AADT)
+  description: Annual average daily traffic volumes on Durham Region roads.
+  url: https://opendata.durham.ca/datasets/220f74c8a4214e49b9c43ae5c7413eda_33
+  type: dataset
+  publisher: Regional Municipality of Durham
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Durham Region
+  subjects:
+    - transport
+  licence: municipal-ogl
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-peel-traffic-count-stations
+  name: Peel Region traffic count stations
+  description: Point locations of traffic count stations on Region of Peel regional roads.
+  url: https://data.peelregion.ca/datasets/844846e93de64ddd910c2b6e964105f1_0
+  type: dataset
+  publisher: Regional Municipality of Peel
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Peel Region
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.peelregion.ca/pages/licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-peel-red-light-cameras
+  name: Peel Region red light cameras
+  description: Locations of red light cameras installed on Region of Peel roads.
+  url: https://data.peelregion.ca/datasets/36dbfcb33aa2453c8de55e0a34ccfc6a_0
+  type: dataset
+  publisher: Regional Municipality of Peel
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Peel Region
+  subjects:
+    - transport
+    - law
+  licence: municipal-ogl
+  licence_url: https://data.peelregion.ca/pages/licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-peel-tts-2016
+  name: Peel Region Transportation Tomorrow Survey 2016
+  description: Peel Region summaries of the 2016 Transportation Tomorrow Survey household travel survey (a 2011 layer is also published).
+  url: https://data.peelregion.ca/datasets/8edc5f8da34f45459af6f57fc8cabd41_0
+  type: dataset
+  publisher: Regional Municipality of Peel
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Peel Region
+  subjects:
+    - transport
+  licence: on-oglo
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-guelph-bike-facilities
+  name: Guelph bike facilities
+  description: Cycling facilities in the City of Guelph, for route planning and network analysis.
+  url: https://explore.guelph.ca/datasets/0264e65cbb7e41778c55cc15b94f15fe_1
+  type: dataset
+  publisher: City of Guelph
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Guelph
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://explore.guelph.ca/pages/terms-of-use
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-guelph-sidewalks
+  name: Guelph sidewalks
+  description: Sidewalk network of the City of Guelph.
+  url: https://explore.guelph.ca/datasets/fcf2afab991346f8bdf8e0233680b77d_0
+  type: dataset
+  publisher: City of Guelph
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Guelph
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://explore.guelph.ca/pages/terms-of-use
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-barrie-traffic-counts
+  name: Barrie traffic counts
+  description: Traffic count locations and volumes in the City of Barrie.
+  url: https://opendata.barrie.ca/datasets/63470ecaa72541efb081c1493e25f996_5
+  type: dataset
+  publisher: City of Barrie
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Barrie
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Item licence info states copyright City of Barrie with a disclaimer; no open licence named on the item.
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-burlington-cycling-network
+  name: Burlington cycling network
+  description: City of Burlington cycling network.
+  url: https://navburl-burlington.opendata.arcgis.com/datasets/28c2c17222c54820a4284a7a70b7c61b_0
+  type: dataset
+  publisher: City of Burlington
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Burlington
+  subjects:
+    - transport
+  licence: municipal-ogl
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-burlington-pedestrian-network
+  name: Burlington pedestrian network
+  description: Location and details of pedestrian paths and sidewalks in the City of Burlington.
+  url: https://navburl-burlington.opendata.arcgis.com/datasets/cf47586aa5774fe5a5eb71aea3eb1de6_40
+  type: dataset
+  publisher: City of Burlington
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Burlington
+  subjects:
+    - transport
+  licence: municipal-ogl
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-oakville-sidewalks
+  name: Oakville sidewalks
+  description: Sidewalk network of the Town of Oakville.
+  url: https://portal-exploreoakville.opendata.arcgis.com/datasets/27daf4f02ee74fa3901e351fff214378_23
+  type: dataset
+  publisher: Town of Oakville
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Oakville
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://www.oakville.ca/town-hall/town-studies-plans-projects/town-initiatives/open-data/open-data-licence/
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-snow-plow-routes
+  name: Kingston road snow plow routes and priorities
+  description: Snow plow routes and clearing priorities for City of Kingston roads.
+  url: https://opendatakingston.cityofkingston.ca/datasets/845332faa5ab47fdb14434398f95a838_0
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-windsor-bike-lanes
+  name: Windsor bike lanes
+  description: Bike lane information for the City of Windsor.
+  url: https://open-data-portal-citywindsor.hub.arcgis.com/datasets/08e07c171ed5487fad3d3e3df401c541_3
+  type: dataset
+  publisher: City of Windsor
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Windsor
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.citywindsor.ca/Documents/OpenDataTermsofUse.pdf
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-windsor-road-alley-closures
+  name: Windsor road and alley closures
+  description: Road and alley closures in the City of Windsor.
+  url: https://open-data-portal-citywindsor.hub.arcgis.com/datasets/273e312d5a5f46dd8d1f63c9614e17c8_20
+  type: dataset
+  publisher: City of Windsor
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Windsor
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.citywindsor.ca/Documents/OpenDataTermsofUse.pdf
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-windsor-snow-plow-routes
+  name: Windsor snow plow routes
+  description: Snow plow route data collected by the City of Windsor.
+  url: https://open-data-portal-citywindsor.hub.arcgis.com/datasets/b4cf042dbf674d2e8c78990ac627d415_62
+  type: dataset
+  publisher: City of Windsor
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Windsor
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.citywindsor.ca/Documents/OpenDataTermsofUse.pdf
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-sudbury-traffic-counts
+  name: Greater Sudbury traffic counts
+  description: Traffic counts and intersection counts for City of Greater Sudbury roads.
+  url: https://opendata.greatersudbury.ca/datasets/1595aacdd57c473cbd8ed020b8307431
+  type: dataset
+  publisher: City of Greater Sudbury
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Greater Sudbury
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://www.greatersudbury.ca/city-hall/open-government/open-data/licence/
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-sudbury-bike-routes
+  name: Greater Sudbury bike routes
+  description: Public bike routes in the City of Greater Sudbury.
+  url: https://opendata.greatersudbury.ca/datasets/fdcf26ce924c4c3496c01702625f8b29_0
+  type: dataset
+  publisher: City of Greater Sudbury
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Greater Sudbury
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://www.greatersudbury.ca/city-hall/open-government/open-data/licence/
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-rain-gauge-precipitation
+  name: Toronto rain gauge locations and precipitation
+  description: Locations of Toronto Water's 3-season and 4-season rain gauges with measured precipitation, updated monthly.
+  url: https://open.toronto.ca/dataset/rain-gauge-locations-and-precipitation/
+  type: dataset
+  publisher: City of Toronto (Toronto Water)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - ZIP
+    - DOCX
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: rain-gauge-locations-and-precipitation
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-noise-exemption-permits
+  name: Toronto noise exemption permits
+  description: Noise exemption permits issued under Toronto's Noise Bylaw for events and activities that would otherwise exceed decibel or time limits, refreshed weekly.
+  url: https://open.toronto.ca/dataset/noise-exemption-permits/
+  type: dataset
+  publisher: City of Toronto (Municipal Licensing and Standards)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - nature_and_environment
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: noise-exemption-permits
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-green-roof-permits
+  name: Toronto building permits - green roofs
+  description: Building permits issued under Toronto's Green Roof Bylaw, the first in North America requiring green roofs on new buildings, refreshed weekly.
+  url: https://open.toronto.ca/dataset/building-permits-green-roofs/
+  type: dataset
+  publisher: City of Toronto (Toronto Building)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+    - XLS
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: building-permits-green-roofs
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-ghg-emissions-inventories
+  name: Ottawa greenhouse gas emissions inventories (corporate and community)
+  description: City of Ottawa corporate (buildings, fleet, waste, wastewater) and community (buildings, transport, waste, agriculture) GHG emissions inventories.
+  url: https://open.ottawa.ca/datasets/6a4ad31be088433dbcca02b35965cce6_0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-ncr-climate-projections
+  name: Climate projections for the National Capital Region (NetCDF index files)
+  description: Gridded NetCDF time series of climate indices per model for the National Capital Region from the City of Ottawa's climate projections report; tables also published.
+  url: https://open.ottawa.ca/datasets/ddbe0436d79a459296d42c37dfc82daa
+  docs_url: https://open.ottawa.ca/datasets/2cdd1bf5ef824d358222aba3e743af84
+  type: bulk
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - NetCDF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-air-quality-sensor-readings
+  name: Kitchener air quality sensor pod readings (2021-2022)
+  description: Readings from City of Kitchener AQMesh air quality sensor pods collected in a research initiative April 2021-October 2022, with raw and corrected values.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/ae4902865fee4a89a4cd5cf80b101e25_0
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-tree-inventory
+  name: Kitchener Tree Inventory
+  description: City of Kitchener street and park tree inventory with species, DBH, overhead hydro, ownership, status, years planted and pruned, ward and planning community.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/e42a9601b87a4417b3d3d15a0f596f64_0
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://www.kitchener.ca/en/council-and-city-administration/open-data-licence.aspx
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-tree-canopy-2019
+  name: Kitchener Tree Canopy 2019
+  description: Detailed urban tree canopy cover polygons for Kitchener derived from 2019 LiDAR.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/4ec13ed73f0445399e7aba79c8d97310_1
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://www.kitchener.ca/en/council-and-city-administration/open-data-licence.aspx
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-tree-planting-priority
+  name: Kitchener Tree Planting Priority Areas
+  description: Planning-community boundaries ranked for tree planting priority from Kitchener's tree equity index, with census and planting years.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/c53e6d48ac444ed5b94049e4dcc2c45e_0
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://www.kitchener.ca/en/council-and-city-administration/open-data-licence.aspx
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-waterloo-street-tree-inventory
+  name: Waterloo Street Tree Inventory
+  description: City of Waterloo street trees with common and Latin names, owner, maintainer, tree type, DBH and removal date/reason.
+  url: https://opendata-city-of-waterloo.opendata.arcgis.com/datasets/2447415303e74bb9acdf0f43c2236b72_0
+  type: dataset
+  publisher: City of Waterloo
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Waterloo
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://opendata-city-of-waterloo.opendata.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-cambridge-street-trees
+  name: Cambridge Street Trees
+  description: City of Cambridge tree inventory including street, park and wooded-area trees with species, DBH, trunk integrity, canopy structure and vitality.
+  url: https://geohub.cambridge.ca/datasets/93f699f0aeba49f1acb582cf26b90ed7_7
+  type: dataset
+  publisher: City of Cambridge
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Cambridge
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://maps.cambridge.ca/images/opendata/Open%20data%20licence.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-cambridge-tree-canopy-2018
+  name: Cambridge Tree Canopy 2018
+  description: Urban tree canopy cover for Cambridge derived from Pleiades satellite imagery of 10 July 2018, with forest type and area in hectares.
+  url: https://geohub.cambridge.ca/datasets/eef65e0fc6ca4bb0a29cf57db75815af_0
+  type: dataset
+  publisher: City of Cambridge
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Cambridge
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://maps.cambridge.ca/images/opendata/Open%20data%20licence.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-waterloo-region-significant-woodlands
+  name: Region of Waterloo Significant Woodlands
+  description: Forests greater than 4 ha from Map 4 of the Region of Waterloo Official Plan, a component of regional environmental constraints.
+  url: https://rowopendata-rmw.opendata.arcgis.com/datasets/c0890acaef9d4e62ac14fc52c5ac9044_30
+  type: dataset
+  publisher: Region of Waterloo
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Region of Waterloo
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-london-city-trees
+  name: London City-Managed Trees (Forestry)
+  description: Trees in City of London road allowances and public parks with species, diameter, status and inspection dates.
+  url: https://opendata.london.ca/datasets/005a0ce264154ff884c34eaf5472cd90_0
+  type: dataset
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://london.maps.arcgis.com/sharing/rest/content/items/e31458fd0c7e41dd9f93144a9550781d/data
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-london-aerial-tree-points
+  name: London Trees Identified from Aerial Imagery
+  description: Point layer of trees outside natural forested lands across London identified from aerial imagery, part of the city's topographic base mapping.
+  url: https://opendata.london.ca/datasets/4438232044b941ff8591df6f2d287e95_12
+  type: dataset
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://london.maps.arcgis.com/sharing/rest/content/items/e31458fd0c7e41dd9f93144a9550781d/data
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-barrie-trees
+  name: Barrie Trees
+  description: All tree locations recorded by the City of Barrie with genus, species, common name, status, age, height, DBH, condition, utilities and address.
+  url: https://opendata.barrie.ca/datasets/d053284adf6341d7939486d13bfd6911_37
+  type: dataset
+  publisher: City of Barrie
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Barrie
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: Item licence text is only '© Copyright City of Barrie' with a no-warranty disclaimer; no open licence named on the item.
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-barrie-natural-heritage-resource-classification
+  name: Barrie Official Plan Natural Heritage Resource Classification
+  description: Official Plan Map 3 natural heritage protection overlay polygons for Barrie, with resource rank, status, policy area and area in hectares.
+  url: https://opendata.barrie.ca/datasets/de0957c7eaad4da694dd09f3fd86ac19_16
+  type: dataset
+  publisher: City of Barrie
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Barrie
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: Item licence text is only '© Copyright City of Barrie' with a no-warranty disclaimer; no open licence named on the item.
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-york-region-street-trees
+  name: York Region Street Trees
+  description: Street trees on York Region road rights-of-way with species, year planted, DBH, height, health and municipality; full urban and partial rural coverage.
+  url: https://insights-york.opendata.arcgis.com/datasets/293d80c24bf54a4f8ab66bddaeaab184_0
+  type: dataset
+  publisher: Regional Municipality of York
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://www.arcgis.com/sharing/rest/content/items/78cc02388af248c0b7a30eda6adfade0/data
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-york-region-woodland-cover
+  name: York Region Woodland Cover
+  description: Woodland cover polygons for York Region interpreted from current orthoimagery to estimate regional forest cover (not by-law boundaries).
+  url: https://insights-york.opendata.arcgis.com/datasets/5d7674778df547f1afa5acf7655f6587_1
+  type: dataset
+  publisher: Regional Municipality of York
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://www.arcgis.com/sharing/rest/content/items/78cc02388af248c0b7a30eda6adfade0/data
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-brampton-natural-heritage-system
+  name: Brampton Plan Natural Heritage System (Schedule 6a)
+  description: 'Brampton Plan Schedule 6a Natural Heritage System: valleylands, floodplain, wetlands, woodlands and supporting lands forming Brampton''s interconnected natural network.'
+  url: https://geohub.brampton.ca/datasets/20a3fa4562734a089f195bca32c10ee2_6
+  type: dataset
+  publisher: City of Brampton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Brampton
+  subjects:
+    - nature_and_environment
+  licence: cc-by-4.0
+  licence_url: https://geohub.brampton.ca/pages/terms-of-use
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-brampton-natural-areas-inventory
+  name: Brampton Natural Areas Inventory
+  description: Numbered inventory of environmentally important natural areas in Brampton linked to site-by-site reports, for natural heritage restoration planning.
+  url: https://geohub.brampton.ca/datasets/6bfd230eb6734f0fa5c2a6649a812b3a_7
+  type: dataset
+  publisher: City of Brampton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Brampton
+  subjects:
+    - nature_and_environment
+  licence: cc-by-4.0
+  licence_url: https://geohub.brampton.ca/pages/terms-of-use
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-durham-region-natural-heritage-system
+  name: Durham Region Natural Heritage System (ROP Map 2a)
+  description: 'Regional Natural Heritage System from the Durham Regional Official Plan (2024 consolidation): natural core areas, corridors and linkages such as rivers and woodlands.'
+  url: https://opendata.durham.ca/datasets/f60ec2d9dbe142c7aeb0b89dd2fae994_6
+  type: dataset
+  publisher: Regional Municipality of Durham
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Durham Region
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://durham.ca/en/regional-government/open-data.aspx
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-oakville-trees
+  name: Oakville Trees
+  description: Town of Oakville forestry tree inventory with species, DBH, height, crown, wood and crown condition, wire conflict, planting and warranty dates and status.
+  url: https://portal-exploreoakville.opendata.arcgis.com/datasets/64fabcdb4feb40139ad20d728bfef2d4_0
+  type: dataset
+  publisher: Town of Oakville
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Oakville
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://www.oakville.ca/town-hall/town-studies-plans-projects/town-initiatives/open-data/open-data-licence/
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-oakville-woodlands
+  name: Oakville Woodlands
+  description: Polygon layer of woodlots in the Town of Oakville with woodlot names and areas in hectares.
+  url: https://portal-exploreoakville.opendata.arcgis.com/datasets/40f3883d7fa941a6b08d0fd0f00b87b5_0
+  type: dataset
+  publisher: Town of Oakville
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Oakville
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://www.oakville.ca/town-hall/town-studies-plans-projects/town-initiatives/open-data/open-data-licence/
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-burlington-city-owned-trees
+  name: Burlington City-Owned Trees
+  description: Trees owned by the City of Burlington with common species name, DBH, year planted, status, specialty-tree flag and address.
+  url: https://navburl-burlington.opendata.arcgis.com/datasets/41412ef3188942c7abbe14035004273d_0
+  type: dataset
+  publisher: City of Burlington
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Burlington
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://opendata.burlington.ca/opendata-terms-of-use/City%20of%20Burlington%20-%20Open%20Data%20Terms%20of%20Use.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-guelph-trees
+  name: Guelph Trees
+  description: City of Guelph tree inventory with genus, scientific and common species, DBH, owner, planting date, status, crown area and coordinates.
+  url: https://explore.guelph.ca/datasets/20b0f47ee4ed421d90b78d91fc220c3e_7
+  type: dataset
+  publisher: City of Guelph
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Guelph
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://explore.guelph.ca/pages/open-data-license
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-city-owned-trees
+  name: Kingston City-Owned Trees
+  description: Trees maintained by the City of Kingston (tracked since 2015) with species, stems, DBH, ownership, memorial-tree flag and retirement date.
+  url: https://opendatakingston.cityofkingston.ca/datasets/511fd5299053486daf48c6466332320c_0
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-trees-orthophoto
+  name: Kingston Individual Trees from Orthophotos
+  description: Individual deciduous and coniferous trees on public and private land in Kingston mapped from seasonal Nearmap orthoimagery; dense stands are in the Tree Group layer.
+  url: https://opendatakingston.cityofkingston.ca/datasets/45217b60b0f94b819b30b658518b576a_262
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: P6M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-peterborough-tree-inventory
+  name: Peterborough Tree Inventory
+  description: Urban Forestry inventory of municipally owned (and some private) trees in Peterborough with genus, family, botanical and common names, zone and address.
+  url: https://data-ptbo.opendata.arcgis.com/datasets/b5c84f53b4414d539bca94ba3383292c_0
+  type: dataset
+  publisher: City of Peterborough
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Peterborough
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data-ptbo.opendata.arcgis.com/pages/terms-of-use
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-peterborough-tree-canopy-2015
+  name: Peterborough Tree Canopy 2015
+  description: Tree canopy polygons for Peterborough digitized from 2015 leaf-on aerial photography; a 2011 canopy layer is also published.
+  url: https://data-ptbo.opendata.arcgis.com/datasets/12d3443a0cf34b96b0d13f03ea67f467_0
+  type: dataset
+  publisher: City of Peterborough
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Peterborough
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data-ptbo.opendata.arcgis.com/pages/terms-of-use
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-thunder-bay-trees
+  name: Thunder Bay City Trees
+  description: City of Thunder Bay tree inventory with botanical and common names, civic address, overhead wires and pruning cycle.
+  url: https://opendata.thunderbay.ca/datasets/28aa2232c5654e84827158cf1a4cb073_2
+  type: dataset
+  publisher: City of Thunder Bay
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Thunder Bay
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: No licence text on the item; the City's open data portal says downloads are under its open data licence, which was not confirmed.
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-thunder-bay-natural-heritage-system
+  name: Thunder Bay Official Plan Natural Heritage System
+  description: 'Official Plan 2019 Schedule B natural heritage designations in Thunder Bay: provincially significant wetlands, wetlands, coastal wetlands and natural corridors.'
+  url: https://opendata.thunderbay.ca/datasets/01620134ad464cd391b7ba3d9856171e_0
+  type: dataset
+  publisher: City of Thunder Bay
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Thunder Bay
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: The ArcGIS item names an 'Open Data License' but its linked PDF returned 404; licence text not confirmed.
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-niagara-falls-tree-inventory
+  name: Niagara Falls Trees Inventory
+  description: City of Niagara Falls street and park tree inventory (initial collection 2016) with species, type, DBH, trunks, height range, ownership and coordinates.
+  url: https://open.niagarafalls.ca/datasets/24fa04710ac9481f834aa180ebcabb41_0
+  type: dataset
+  publisher: City of Niagara Falls
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Niagara Falls
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://open.niagarafalls.ca/pages/terms-of-use
+  openness_note: Item licence is only stated as 'Terms of Use'; check the Niagara Falls open data terms before reuse.
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-niagara-falls-woodland-management-inventory
+  name: Niagara Falls Woodland Management Inventory
+  description: Woodlots on City-owned or managed land in Niagara Falls managed by the Woodland Management Committee, clipped from NPCA mapping.
+  url: https://open.niagarafalls.ca/datasets/59a367c2409c4caab1b577994391f503_0
+  type: dataset
+  publisher: City of Niagara Falls
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Niagara Falls
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://open.niagarafalls.ca/pages/terms-of-use
+  openness_note: Item licence is only stated as 'Terms of Use'; check the Niagara Falls open data terms before reuse.
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-niagara-region-significant-woodlands
+  name: Niagara Region Significant Woodlands
+  description: Significant woodlands in the Niagara Region that are ecologically, functionally or economically important, from the regional natural environment system.
+  url: https://open.niagararegion.ca/datasets/5704b9455f694100a0ab3ddada32517c_44
+  type: dataset
+  publisher: Niagara Region
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Niagara Region
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://niagaraopendata.ca/pages/open-government-license-2-0-niagara-region
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-peel-region-woodlands
+  name: Peel Region Woodlands
+  description: Woodlands in the Region of Peel with core and natural area flags and municipality, for natural heritage mapping, analysis and policy.
+  url: https://data.peelregion.ca/datasets/c598a940ba574036957bff76a7d489bb_0
+  type: dataset
+  publisher: Regional Municipality of Peel
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Peel Region
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.peelregion.ca/pages/license
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-whitby-trees
+  name: Whitby Boulevard Trees
+  description: Town of Whitby boulevard trees with common and Latin names, DBH, height, height to crown and age class (excludes park and open-space trees).
+  url: https://geohub-whitby.hub.arcgis.com/datasets/5be6efcf4f264639874bf07009f155d2_0
+  type: dataset
+  publisher: Town of Whitby
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Whitby
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://whitby.maps.arcgis.com/sharing/rest/content/items/223810efc31c40b3aff99dd74f809a97/data
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ajax-town-trees
+  name: Ajax Town Trees
+  description: Town of Ajax boulevard trees and some park trees with species code, DBH, wood and leaf condition, site type, survey and install dates.
+  url: https://opendata.ajax.ca/datasets/c5d5ff5351a54fdb8d3934abbb5cda9a_8
+  type: dataset
+  publisher: Town of Ajax
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ajax
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: http://townofajax.maps.arcgis.com/sharing/rest/content/items/22e2d8e248724d7cb0310dc2db675abd/data
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-greater-sudbury-regreening-tree-planting
+  name: Greater Sudbury Regreening Tree Planting Sites
+  description: Areas planted with tree and shrub seedlings under Greater Sudbury's land reclamation (regreening) program since 1978, with species, counts and year.
+  url: https://opendata.greatersudbury.ca/datasets/def21a588e144ffd82f997aca516832d_1
+  type: dataset
+  publisher: City of Greater Sudbury
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Greater Sudbury
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://www.greatersudbury.ca/city-hall/open-government/open-data/licence/
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-windsor-trees-right-of-way
+  name: Windsor City Trees in Right of Way
+  description: City of Windsor street (right-of-way) trees with species code, classification, ownership, DBH, height, health, planted and removed dates.
+  url: https://open-data-portal-citywindsor.hub.arcgis.com/datasets/3a051d6c7c5d48fcb32b435faba5d84f_1
+  type: dataset
+  publisher: City of Windsor
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Windsor
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://opendata.citywindsor.ca/Documents/OpenDataTermsofUse.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-windsor-trees-in-parks
+  name: Windsor City Trees in Parks
+  description: City of Windsor park trees with species code, classification, ownership, DBH, height, health, planted and removed dates.
+  url: https://open-data-portal-citywindsor.hub.arcgis.com/datasets/ea299984987242f792d4464867e95759_0
+  type: dataset
+  publisher: City of Windsor
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Windsor
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://opendata.citywindsor.ca/Documents/OpenDataTermsofUse.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-business-improvement-areas
+  name: Business Improvement Areas (Toronto)
+  description: Boundaries and names of Toronto's Business Improvement Areas, local boards of commercial property owners and tenants.
+  url: https://open.toronto.ca/dataset/business-improvement-areas/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: business-improvement-areas
+  metadata_modified: '2026-11-13'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-economic-bulletin
+  name: Toronto Economic Bulletin
+  description: 'Monthly snapshot of the Toronto economy: labour market, GDP estimates, real estate, retail sales, transportation and city rankings.'
+  url: https://open.toronto.ca/dataset/toronto-economic-bulletin/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: toronto-economic-bulletin
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-imit-recipients
+  name: Imagination, Manufacturing, Innovation and Technology (IMIT) Program Recipients (Toronto)
+  description: Recipients of Toronto's IMIT business incentive grants for new or expanded buildings in targeted sectors.
+  url: https://open.toronto.ca/dataset/imagination-manufacturing-innovation-and-technology-imit-program-recipients/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: imagination-manufacturing-innovation-and-technology-imit-program-recipients
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-small-business-tax-subclass
+  name: 'Small Business Property Tax Subclass: Eligible Properties (Toronto)'
+  description: Properties eligible for Toronto's reduced small-business property tax rate from 2022 onward.
+  url: https://open.toronto.ca/dataset/small-business-property-tax-subclass-eligible-properties/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XLSX
+    - XML
+    - JSON
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: small-business-property-tax-subclass-eligible-properties
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-accelerators-incubators-coworking
+  name: Accelerators, Incubators & Coworking Spaces (Toronto)
+  description: Locations and details of accelerators, incubators and coworking spaces supporting startups and small businesses in Toronto.
+  url: https://open.toronto.ca/dataset/accelerators-incubators-coworking-spaces/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: accelerators-incubators-coworking-spaces
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-mississauga-business-directory
+  name: Mississauga Business Directory (2025)
+  description: Locations and details of Mississauga businesses that agreed to be listed in the City's business directory.
+  url: https://data.mississauga.ca/datasets/073787e3977e4e2e9c68ff13093b6d9e_0
+  type: dataset
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.mississauga.ca/pages/terms-of-use
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-mississauga-bias
+  name: Mississauga Business Improvement Associations (BIA)
+  description: Boundaries of Business Improvement Associations in Mississauga, updated annually.
+  url: https://data.mississauga.ca/datasets/1ccb4249468c42f3bfbfa2149b5bb6e0_0
+  type: dataset
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.mississauga.ca/pages/terms-of-use
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-brampton-business-directory
+  name: Brampton Business Directory
+  description: Employer census of 9,700+ brick-and-mortar businesses in Brampton with name, description, sector and location.
+  url: https://geohub.brampton.ca/datasets/3cd59a895f404612b57e4c84fc8931be_0
+  type: dataset
+  publisher: City of Brampton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Brampton
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://geohub.brampton.ca/pages/terms-of-use
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-brampton-black-owned-businesses
+  name: Brampton Black Owned Businesses
+  description: Subset of the Brampton Business Directory listing Black-owned businesses, for supplier diversity and community economic development.
+  url: https://geohub.brampton.ca/datasets/ae3b4527d5a74ad68776d86ff827ab6c_2
+  type: dataset
+  publisher: City of Brampton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Brampton
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://geohub.brampton.ca/pages/terms-of-use
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-york-region-business-directory
+  name: York Region Business Directory 2024
+  description: Businesses surveyed in York Region's annual employment survey with location, employment and business type.
+  url: https://insights-york.opendata.arcgis.com/datasets/af0ce4be5afc4864b0c3c1f601ec8fe8_1
+  type: dataset
+  publisher: Regional Municipality of York
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://insights-york.opendata.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-peel-business-establishments
+  name: Business Establishments (Peel Region)
+  description: Canadian Business Counts (December) for Peel Region from 2007, by 2-digit NAICS and employee size, by municipality.
+  url: https://data.peelregion.ca/datasets/f37a1036ccb64baf85d68fc0746901af_0
+  type: dataset
+  publisher: Region of Peel
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Peel Region
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-barrie-business-employer-directory
+  name: Business Employer Directory 2025 (Barrie)
+  description: 'Results of Barrie''s business and employer survey: business locations, sector and employment, for local economic planning.'
+  url: https://opendata.barrie.ca/datasets/327628abbd8e4d6287690157d0e3ad96_0
+  type: dataset
+  publisher: City of Barrie
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Barrie
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  openness_note: Item licence field is a City of Barrie copyright/no-warranty notice rather than an open licence.
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-business-licences
+  name: Business Licenses Non-Temporary (Kitchener)
+  description: Inventory of non-temporary business licences issued by the City of Kitchener, with licence category and location.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/afa18df984864b92959a3e00181ee630_0
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open-kitchenergis.opendata.arcgis.com/pages/terms-of-use
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-london-business-improvement-areas
+  name: Business Improvement Areas (London)
+  description: Boundaries of Business Improvement Areas in the City of London, Ontario.
+  url: https://opendata.london.ca/datasets/c627bb303c664a04ae7225960be761b4_11
+  type: dataset
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://opendata.london.ca/pages/terms-of-use
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+  frequency: as_needed
+  auth: none
   verified:
     date: '2026-12-03'
     status: ok

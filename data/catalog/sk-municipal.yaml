@@ -214,3 +214,27 @@
     status: ok
     code: 200
     via: http
+- id: sk-bird-saskatoon-gbfs
+  name: Bird Saskatoon shared e-scooter GBFS feed
+  description: Real-time GBFS feed of available Bird shared e-scooters in Saskatoon.
+  url: https://mds.bird.co/gbfs/v2/public/saskatoon/gbfs.json
+  type: api
+  publisher: Bird
+  jurisdiction:
+    level: municipal
+    region: SK
+    place: Saskatoon
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Private operator feed under Bird's GBFS Data License Agreement.
+  formats:
+    - GBFS
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

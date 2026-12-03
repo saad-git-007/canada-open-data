@@ -1062,3 +1062,330 @@
     status: ok
     code: 200
     via: http
+- id: sk-official-highway-network
+  name: Saskatchewan official provincial highway network
+  description: Official Saskatchewan provincial highway centrelines from the Ministry of Highways; sibling layers cover ferries, junctions and rail lines.
+  url: https://geohub.saskatchewan.ca/datasets/31af3a34fa60402185f79a98090a99ac_0
+  type: dataset
+  publisher: Saskatchewan Ministry of Highways
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - transport
+  licence: sk-suudl
+  formats:
+    - ESRI REST
+    - SHP
+    - CSV
+    - GEOJSON
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-highway-traffic-volume-map
+  name: Saskatchewan highway traffic volume map (AADT)
+  description: Provincial traffic volume map showing average annual daily traffic on Saskatchewan highways.
+  url: https://geohub.saskatchewan.ca/documents/0eaf225ac741442d94bb0762d10e01cf
+  type: dataset
+  publisher: Saskatchewan Ministry of Highways
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - transport
+  licence: sk-suudl
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-discharge-cases-spills
+  name: Saskatchewan discharge cases (spills), 2015 to present
+  description: Environmental discharges (spills) reported in Saskatchewan since 2015 with location, confirmed substance and quantity; a historic pre-2015 layer is also published.
+  url: https://geohub.saskatchewan.ca/datasets/52fbf23dcd4746328452844a7db2b828_0
+  docs_url: https://geohub.saskatchewan.ca/datasets/837f8e2bcef347ea8f7770cc57c9d5e5_0
+  type: dataset
+  publisher: Saskatchewan Ministry of Environment
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: sk-suudl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-environmentally-impacted-sites
+  name: Saskatchewan environmentally impacted sites
+  description: Environmentally impacted (contaminated) sites regulated by the Saskatchewan Ministry of Environment, with location, confirmed substance and current status.
+  url: https://geohub.saskatchewan.ca/datasets/4c5d8eb1738644a18fe1a5b23ab2bfda_0
+  type: dataset
+  publisher: Saskatchewan Ministry of Environment
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: sk-suudl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-historical-ambient-air-quality
+  name: Saskatchewan historical ambient air quality (validated), by monitoring station
+  description: Validated continuous air pollutant data from Saskatchewan Ministry of Environment stations (Regina, Saskatoon, Prince Albert, Estevan, Swift Current, Buffalo Narrows).
+  url: https://geohub.saskatchewan.ca/datasets/a58bb392b5834769b766ee02d34b794d_0
+  type: dataset
+  publisher: Saskatchewan Ministry of Environment
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: sk-suudl
+  formats:
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-wildlife-management-zones
+  name: Saskatchewan Wildlife Management Zones
+  description: Polygons of Saskatchewan's wildlife management zones as described in legislation, used for hunting seasons and game management.
+  url: https://geohub.saskatchewan.ca/datasets/df164d6d57ad437f82c902098d06463d_0
+  type: dataset
+  publisher: Government of Saskatchewan
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - nature_and_environment
+  licence: sk-suudl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/d24a2deb-2996-bc64-facb-d210b181df23
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-sport-fish-management-zones
+  name: Saskatchewan Sport Fish Management Zones
+  description: The three sport fishing management zones of Saskatchewan as described in Table 5 of the Fisheries Regulations.
+  url: https://geohub.saskatchewan.ca/datasets/cc75157d7a1a44e297bb27131ad621aa_0
+  type: dataset
+  publisher: Government of Saskatchewan
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - nature_and_environment
+  licence: sk-suudl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/d9d0dcd6-3058-b986-922f-427dda7f8068
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-wildlife-habitat-protection-act-lands
+  name: Saskatchewan Wildlife Habitat Protection Act lands
+  description: Land areas in Saskatchewan protected under The Wildlife Habitat Protection Act.
+  url: https://geohub.saskatchewan.ca/datasets/1ffa27744fd04ee6986de4bee7ad4052_0
+  type: dataset
+  publisher: Government of Saskatchewan
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - nature_and_environment
+  licence: sk-suudl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/a5bbe962-fde6-095f-a353-be709d8e5f25
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-fwdf-lands
+  name: Saskatchewan Fish and Wildlife Development Fund Land
+  description: Lands acquired or managed through the Fish and Wildlife Development Fund to conserve fish and wildlife habitat.
+  url: https://geohub.saskatchewan.ca/datasets/d4d1ed6d94ae4cd3ab85b4a86d811283_0
+  type: dataset
+  publisher: Government of Saskatchewan
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - nature_and_environment
+  licence: sk-suudl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - GPKG
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/f32ee22e-9899-74d1-5f13-32e3a3e6c69e
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-woodland-caribou-ranges
+  name: Saskatchewan Woodland Caribou Ranges and Administrative Units
+  description: Woodland caribou conservation units SK1 (Boreal Shield) and SK2 (Boreal Plain) with SK2 East/Central/West administrative units.
+  url: https://geohub.saskatchewan.ca/datasets/61c26278ee28415abc9bce5018e6ec10_0
+  type: dataset
+  publisher: Government of Saskatchewan
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - nature_and_environment
+  licence: sk-suudl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/53070989-c01a-e776-489b-2f9354b0a2ff
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-digital-landcover
+  name: Saskatchewan Digital Landcover
+  description: Interim province-wide land cover raster for Saskatchewan pending integrated national land cover.
+  url: https://geohub.saskatchewan.ca/datasets/a287612147ab4f0a9863148f76170f00
+  type: dataset
+  publisher: Government of Saskatchewan
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - nature_and_environment
+  licence: sk-suudl
+  formats:
+    - HTML
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/8d128830-df2b-1b8a-0899-d9e85b9e6d82
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-environmental-assessment-projects
+  name: Saskatchewan Environmental Assessment projects
+  description: Saskatchewan list of projects under environmental assessment with proposals, EIS documents and decisions.
+  url: https://www.saskatchewan.ca/business/environmental-protection-and-sustainability/environmental-assessment/environmental-assessment-projects
+  type: portal
+  publisher: Government of Saskatchewan (Environment)
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - nature_and_environment
+    - law
+  licence: terms-of-use
+  openness_note: Document listing on a government web page; no open data licence.
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-isc-corporate-registry
+  name: Saskatchewan Corporate Registry (ISC)
+  description: Information Services Corporation online registry for searching and filing Saskatchewan corporations, business names and non-profits.
+  url: https://corporateregistry.isc.ca/
+  type: portal
+  publisher: Information Services Corporation (Government of Saskatchewan)
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - economics_and_industry
+    - law
+  licence: terms-of-use
+  openness_note: Registry search service; searches or documents may carry fees; no bulk open data.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

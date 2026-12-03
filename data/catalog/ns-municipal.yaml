@@ -895,3 +895,469 @@
     status: ok
     code: 200
     via: http
+- id: ns-bird-halifax-gbfs
+  name: Bird Halifax shared e-scooter GBFS feed
+  description: Real-time GBFS feed of available Bird shared e-scooters in Halifax.
+  url: https://mds.bird.co/gbfs/v2/public/halifax/gbfs.json
+  type: api
+  publisher: Bird
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Private operator feed under Bird's GBFS Data License Agreement.
+  formats:
+    - GBFS
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-transit-apc
+  name: Halifax Transit automated passenger counts
+  description: Half-hourly passenger boardings by Halifax Transit bus route from automated passenger counters, for ridership analysis.
+  url: https://data-hrm.hub.arcgis.com/datasets/7ed59c91a92941adb38cc9c8bfd0af80_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-transit-ferry-counts
+  name: Halifax Transit ferry passenger counts
+  description: Hourly passenger boardings by Halifax Transit ferry route.
+  url: https://data-hrm.hub.arcgis.com/datasets/bb19d635f8854b269bac9ec985fdc861_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-transit-overloads
+  name: Halifax Transit passenger overload incidents
+  description: Passenger overload (pass-up) incidents reported by Halifax Transit bus and ferry services since 2020.
+  url: https://data-hrm.hub.arcgis.com/datasets/acf6d64e3ce34fa9b1853ff3fa43b132_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-bicycle-counts
+  name: Halifax bicycle counts
+  description: Counts from permanent bike counters at locations across the Halifax region.
+  url: https://data-hrm.hub.arcgis.com/datasets/45d4ecb0cb48469186e683ebc54eb188_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-traffic-studies
+  name: Halifax traffic studies (counts since 2014)
+  description: Locations and results of traffic data collected by HRM since 2014 across a variety of study types.
+  url: https://data-hrm.hub.arcgis.com/datasets/8b3b76c83b824c5f8da18047eead1da6_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-traffic-control-locations
+  name: Halifax traffic control locations
+  description: Signalized intersections, RA-5 overhead crosswalks and roundabouts across the Halifax Regional Municipality.
+  url: https://data-hrm.hub.arcgis.com/datasets/07e30ae319a24614918f77a3483e8652_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-traffic-calming
+  name: Halifax traffic calming infrastructure
+  description: Traffic calming installations such as speed humps and curb bump-outs in Halifax.
+  url: https://data-hrm.hub.arcgis.com/datasets/e883f163febb43df9097c7ff2a5ce51f_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-bike-infrastructure
+  name: Halifax bike infrastructure and suggested routes
+  description: Existing and suggested bike routes and infrastructure across the Halifax Regional Municipality.
+  url: https://data-hrm.hub.arcgis.com/datasets/460bba0983504ff9a3d74f144128b1ad_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-parking-pay-stations
+  name: Halifax parking pay stations
+  description: Parking pay stations in the road right-of-way across Halifax, with pay zones in a companion layer.
+  url: https://data-hrm.hub.arcgis.com/datasets/a4b02c8ea43c436badd41ab82bcceed2_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-permit-parking-zones
+  name: Halifax permit parking zones
+  description: Areas covered by Halifax resident and visitor permit parking zones.
+  url: https://data-hrm.hub.arcgis.com/datasets/4b6587a038154ef6967d40a7a7c8a360_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-accessible-parking
+  name: Halifax on-street accessible parking spaces
+  description: Approximate locations of known on-street accessible parking spaces in Halifax.
+  url: https://data-hrm.hub.arcgis.com/datasets/90be8d1040e54793a29a80d1f94d942e_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-sidewalk-closures
+  name: Halifax sidewalk closures and disruptions
+  description: Planned sidewalk closures and disruptions in the Halifax right-of-way, for accessible route planning.
+  url: https://data-hrm.hub.arcgis.com/datasets/5d5dac90bfe9404889519b941112d251_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-road-safety-countermeasures
+  name: Halifax road safety countermeasure tracking
+  description: Road safety engineering countermeasures installed in Halifax, with counts of installations.
+  url: https://data-hrm.hub.arcgis.com/datasets/516defebca99470dbf8a819ac1782bd8_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-speed-display-signs
+  name: Halifax speed display signs
+  description: Locations of speed display (driver feedback) signs across Halifax.
+  url: https://data-hrm.hub.arcgis.com/datasets/92b59f263845457391d9207d7f474e6d_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-building-energy-usage
+  name: Halifax (HRM) corporate building energy usage
+  description: HRM corporate building energy cost and use by fuel type for buildings entered in ENERGY STAR Portfolio Manager.
+  url: https://data-hrm.hub.arcgis.com/datasets/a2e521d9aed84c8d824d828ee2c676b8_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-social-value-catering-registry
+  name: Social Value Catering Registry (Halifax)
+  description: Registry of social-value catering suppliers (social enterprises, equity-deserving businesses) for municipal purchasers in Halifax.
+  url: https://data-hrm.hub.arcgis.com/datasets/52fca239c2344c90b9c865542d91b811_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-bid-area-rates
+  name: BID Area Rates (Halifax business improvement districts)
+  description: Polygons of Halifax business improvement district finance areas with their area rates.
+  url: https://data-hrm.hub.arcgis.com/datasets/63a0d70750b940b7b02e5367243daaa9_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

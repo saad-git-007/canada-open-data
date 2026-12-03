@@ -4397,7 +4397,7 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: vmtl-liste-des-fournisseurs
-  metadata_modified: '2026-11-26'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -5156,6 +5156,2828 @@
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: 420ce62e-a8ab-44ff-9c3d-49b787dd6b71
   metadata_modified: '2023-11-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-traffic-signals
+  name: Montréal traffic signal locations
+  name_fr: Feux de circulation – emplacements toutes intersections
+  description: Every traffic signal managed by the Ville de Montréal, with intersection reference number, cross-street names and coordinates.
+  url: https://donnees.montreal.ca/dataset/feux-tous
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: feux-tous
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-realtime-road-obstructions
+  name: Montréal real-time road obstructions (CIFS feed)
+  name_fr: Entraves à la circulation en temps réel
+  description: Real-time road closures and obstructions on Montréal's road network, normalized to the CIFS standard for navigation and traffic apps.
+  url: https://donnees.montreal.ca/dataset/entraves-circulation
+  type: api
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - JSON
+    - XML
+  frequency: realtime
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: entraves-circulation
+  metadata_modified: '2026-08-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-roadworks
+  name: Montréal roadworks and road obstructions in progress
+  name_fr: Entraves et travaux en cours (anciennement Info-travaux)
+  description: Nature, duration and traffic impacts of major roadworks under way on Montréal's road network (formerly Info-travaux).
+  url: https://donnees.montreal.ca/dataset/info-travaux
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - CSV
+    - JSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: info-travaux
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-bluetooth-travel-times
+  name: Montréal road segment travel times (Bluetooth sensors, historical)
+  name_fr: Temps de parcours sur des segments routiers (historique)
+  description: Historical travel times on strategic Montréal road segments measured by Bluetooth sensors, for congestion and reliability analysis.
+  url: https://donnees.montreal.ca/dataset/temps-de-parcours-sur-des-segments-routiers-historique
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: temps-de-parcours-sur-des-segments-routiers-historique
+  metadata_modified: '2026-08-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-paid-parking
+  name: Montréal paid municipal parking, on-street and off-street
+  name_fr: Stationnements municipaux tarifés, sur rue et hors rue
+  description: Pay stations, signs, rules, rates and time periods of paid on-street and off-street spaces run by the Agence de mobilité durable.
+  url: https://donnees.montreal.ca/dataset/stationnements-municipaux-tarifes-sur-rue-et-hors-rue
+  type: dataset
+  publisher: Agence de mobilité durable de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - WEB
+    - CSV
+    - PDF
+    - JPEG
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: stationnements-municipaux-tarifes-sur-rue-et-hors-rue
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-resident-parking-permits
+  name: Montréal resident parking permits (SRRR vignettes)
+  name_fr: Vignettes de stationnement
+  description: Resident-reserved on-street parking (SRRR) permits issued by Montréal's Bureaux Accès Montréal, updated weekly.
+  url: https://donnees.montreal.ca/dataset/vignettes-stationnement
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - WEB
+    - CSV
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: vignettes-stationnement
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-speed-limits
+  name: Montréal posted speed limits
+  name_fr: Limites de vitesse
+  description: Posted speed limits on the Ville de Montréal road network, for road-safety and routing analysis.
+  url: https://donnees.montreal.ca/dataset/limites-vitesse
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - SHP
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: limites-vitesse
+  metadata_modified: '2026-08-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-road-assets
+  name: Montréal road asset inventory (roadways, sidewalks, islands, intersections)
+  name_fr: Actifs de voirie (Base de données complète - Chaussée, Îlot, Intersection, Trottoir, Zone)
+  description: Inventory of Montréal road assets (roadways, sidewalks, islands, intersections, curbs) with geometry and attributes.
+  url: https://donnees.montreal.ca/dataset/voirie-actif
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - ZIP
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: voirie-actif
+  metadata_modified: '2026-11-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-mtl-trajet-trips
+  name: Montréal MTL Trajet trip data (smartphone travel survey)
+  name_fr: Déplacements MTL Trajet
+  description: Anonymized trips recorded by the MTL Trajet smartphone app, with modes and purposes, for travel behaviour research.
+  url: https://donnees.montreal.ca/dataset/mtl-trajet
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - SHP
+    - GEOJSON
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: mtl-trajet
+  metadata_modified: '2025-02-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-dockless-micromobility-parking
+  name: Montréal parking spaces for dockless shared micromobility (VNILSSA)
+  name_fr: Espaces de stationnement des VNILSSA (véhicules non immatriculés en libre-service sans ancrage)
+  description: Authorized parking spaces for dockless shared e-scooters and e-bikes (VNILSSA) in Montréal, for curb and micromobility planning.
+  url: https://donnees.montreal.ca/dataset/stationnements-vnilssa
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: stationnements-vnilssa
+  metadata_modified: '2025-02-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-pedestrian-streets
+  name: Montréal pedestrian and shared streets
+  name_fr: Rues piétonnes et partagées
+  description: Pedestrian and shared streets in Montréal, including projects of the city's pedestrian and shared streets program.
+  url: https://donnees.montreal.ca/dataset/rues-pietonnes
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - KML
+    - CSV
+    - SHP
+    - GEOJSON
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: rues-pietonnes
+  metadata_modified: '2026-08-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-annotated-traffic-camera-images
+  name: Montréal annotated traffic camera images (computer vision dataset)
+  name_fr: Images annotées extraites du flux vidéo des caméras de circulation (archives)
+  description: Frames from Montréal traffic cameras with semantic segmentation and object detection annotations, for training vision models.
+  url: https://donnees.montreal.ca/dataset/images-annotees-cameras-circulation
+  type: bulk
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+    - science_and_technology
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - JPEG
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: images-annotees-cameras-circulation
+  metadata_modified: '2025-02-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-pavement-condition
+  name: Montréal pavement condition indicators
+  name_fr: Indicateurs de condition des chaussées du réseau routier
+  description: Pavement condition indicators for Montréal's road network, used to plan repaving and road maintenance.
+  url: https://donnees.montreal.ca/dataset/condition-chaussees-reseau-routier
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - WEB
+    - CSV
+    - GPKG
+    - GEOJSON
+    - PDF
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: condition-chaussees-reseau-routier
+  metadata_modified: '2026-05-12'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-traffic-signs
+  name: Montréal road signs (excluding parking)
+  name_fr: Signalisation routière (excluant le stationnement)
+  description: Geolocated road signs across Montréal (stops, turn restrictions, etc.), separate from parking signage; updated daily.
+  url: https://donnees.montreal.ca/dataset/panneaux-de-signalisation
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - CSV
+    - GEOJSON
+    - ZIP
+    - JSON
+    - PDF
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: panneaux-de-signalisation
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-quebec-city-wzdx-road-obstructions
+  name: Québec City real-time road obstructions (WZDx feed)
+  name_fr: Entraves à la circulation en temps réel de la Ville de Québec
+  description: Real-time road closures and work zones in Québec City published in the Work Zone Data Exchange (WZDx v3.1) format.
+  url: https://www.donneesquebec.ca/recherche/dataset/entraves-a-la-circulation-en-temps-reel-de-la-ville-de-quebec
+  type: api
+  publisher: Ville de Québec
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Québec
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - WZDX
+  frequency: realtime
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: entraves-a-la-circulation-en-temps-reel-de-la-ville-de-quebec
+  metadata_modified: '2026-11-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-quebec-city-signalized-intersections
+  name: Québec City signalized intersections
+  name_fr: Intersection de voie publique
+  description: Intersections in Québec City equipped with traffic control devices (signals), mapped and updated daily.
+  url: https://www.donneesquebec.ca/recherche/dataset/vque_53
+  type: dataset
+  publisher: Ville de Québec
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Québec
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - KML
+    - GEOJSON
+    - SHP
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: vque_53
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-quebec-city-sidewalks
+  name: Québec City pedestrian infrastructure (sidewalks)
+  name_fr: Infrastructure piétonne
+  description: All pedestrian infrastructure (sidewalks) in Québec City, for walkability and winter maintenance analysis.
+  url: https://www.donneesquebec.ca/recherche/dataset/infrastructure-pietonne
+  type: dataset
+  publisher: Ville de Québec
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Québec
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+    - CSV
+    - KML
+    - SHP
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: infrastructure-pietonne
+  metadata_modified: '2026-11-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-gatineau-traffic-volumes
+  name: Gatineau traffic volumes
+  name_fr: Débits de circulation
+  description: Traffic volume counts on Ville de Gatineau roads, for traffic planning and cross-border Ottawa-Gatineau corridor studies.
+  url: https://www.donneesquebec.ca/recherche/dataset/debits-de-circulation
+  type: dataset
+  publisher: Ville de Gatineau
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Gatineau
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - XLSX
+    - XML
+    - SHP
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: debits-de-circulation
+  metadata_modified: '2025-11-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-gatineau-cycling-network
+  name: Gatineau cycling network
+  name_fr: Pistes cyclables
+  description: Bike paths and lanes in Gatineau, published to the provincial cycling data standard.
+  url: https://www.donneesquebec.ca/recherche/dataset/pistes-cyclables-standard
+  type: dataset
+  publisher: Ville de Gatineau
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Gatineau
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+    - XLSX
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: pistes-cyclables-standard
+  metadata_modified: '2025-11-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-gatineau-sidewalks
+  name: Gatineau sidewalks
+  name_fr: Trottoirs
+  description: Sidewalk network of the Ville de Gatineau, for pedestrian accessibility and maintenance planning.
+  url: https://www.donneesquebec.ca/recherche/dataset/trottoirs
+  type: dataset
+  publisher: Ville de Gatineau
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Gatineau
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XML
+    - XLSX
+    - KML
+    - GEOJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: trottoirs
+  metadata_modified: '2025-04-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sttr-gtfs
+  name: Société de transport de Trois-Rivières GTFS and real-time
+  name_fr: Horaires et positionnement des bus en temps réel (GTFS) - Jeu de données
+  description: Scheduled GTFS and real-time bus data for the Société de transport de Trois-Rivières (STTR).
+  url: https://www.donneesquebec.ca/recherche/dataset/gtsf
+  type: api
+  publisher: Société de transport de Trois-Rivières
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Trois-Rivières
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - GTFS
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: gtsf
+  metadata_modified: '2026-08-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-stsv-gtfs
+  name: Société de transport de Salaberry-de-Valleyfield GTFS
+  name_fr: Horaires planifiées des autobus de la Société de transport de Salaberry-de-Valleyfield (GTFS)
+  description: Scheduled bus service (stops, routes, trip times) of the Société de transport de Salaberry-de-Valleyfield in GTFS.
+  url: https://www.donneesquebec.ca/recherche/dataset/gtfs-stsv
+  type: bulk
+  publisher: Société de transport de Salaberry-de-Valleyfield
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Salaberry-de-Valleyfield
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - ZIP
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: gtfs-stsv
+  metadata_modified: '2026-08-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-rouyn-noranda-transit-gtfs
+  name: Rouyn-Noranda public transit GTFS
+  name_fr: Transport en commun - GTFS
+  description: Schedules and routes of the Ville de Rouyn-Noranda public transit service in GTFS.
+  url: https://www.donneesquebec.ca/recherche/dataset/transport-en-commun-gtfs
+  type: bulk
+  publisher: Ville de Rouyn-Noranda
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Rouyn-Noranda
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: transport-en-commun-gtfs
+  metadata_modified: '2026-02-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-rimouski-transit
+  name: Rimouski public transit (Citébus and Taxibus) stops, routes and GTFS
+  name_fr: Transport collectif
+  description: Citébus and Taxibus stops and Citébus routes in Rimouski, with a GTFS resource, for trip planning.
+  url: https://www.donneesquebec.ca/recherche/dataset/transport-collectif
+  type: dataset
+  publisher: Ville de Rimouski
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Rimouski
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - GTFS
+    - SHP
+    - GEOJSON
+    - CSV
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: transport-collectif
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-stm-metro-incidents
+  name: STM metro network incidents
+  name_fr: Incidents du réseau du métro
+  description: Every incident affecting Montréal metro trains and stations, with cause and duration, for service reliability analysis.
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-incidents-du-reseau-du-metro
+  type: dataset
+  publisher: Société de transport de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: vmtl-incidents-du-reseau-du-metro
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-saguenay-511-roadworks
+  name: Saguenay road obstructions and worksites (511)
+  name_fr: Chantiers - 511
+  description: Street closures, roadworks and storm-related obstructions in Saguenay, refreshed hourly.
+  url: https://www.donneesquebec.ca/recherche/dataset/sag_entrave_a_la_circulation
+  type: dataset
+  publisher: Ville de Saguenay
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Saguenay
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - PDF
+  frequency: realtime
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: sag_entrave_a_la_circulation
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-road-collisions
+  name: Laval road collision locations
+  name_fr: Localisation des accidents de la route
+  description: Road collisions handled by the Laval police service (excluding autoroutes), with location and attributes, updated monthly.
+  url: https://www.donneesquebec.ca/recherche/dataset/accidents-de-la-route
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - transport
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: accidents-de-la-route
+  metadata_modified: '2025-12-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-roadworks
+  name: Laval roadworks and lane obstructions
+  name_fr: Chantiers routiers
+  description: Full and partial obstructions of Laval public roads with geolocation and time periods, updated daily.
+  url: https://www.donneesquebec.ca/recherche/dataset/chantiers-routiers
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: chantiers-routiers
+  metadata_modified: '2026-11-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-cycling-pedestrian-paths
+  name: Laval cycling and pedestrian paths
+  name_fr: Pistes cyclables et piétonnières
+  description: Line network of bike paths and pedestrian paths across Laval, for active transportation planning.
+  url: https://www.donneesquebec.ca/recherche/dataset/pistes-cyclables-et-pietonnieres
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: pistes-cyclables-et-pietonnieres
+  metadata_modified: '2026-04-10'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-bike-counts
+  name: Laval bicycle counts
+  name_fr: Comptages vélos
+  description: Bicycle counts on bike paths and lanes in Laval.
+  url: https://www.donneesquebec.ca/recherche/dataset/comptages-velos
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: comptages-velos
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-longueuil-cycling-network
+  name: Longueuil cycling network
+  name_fr: Pistes cyclables
+  description: Map of bike paths and lanes in the Ville de Longueuil.
+  url: https://www.donneesquebec.ca/recherche/dataset/pistes-cyclables-longueuil
+  type: dataset
+  publisher: Ville de Longueuil
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Longueuil
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+    - KMZ
+    - SHP
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: pistes-cyclables-longueuil
+  metadata_modified: '2026-02-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-longueuil-ev-charging-stations
+  name: Longueuil EV charging stations
+  name_fr: Bornes électriques
+  description: Electric-vehicle charging stations in the Ville de Longueuil.
+  url: https://www.donneesquebec.ca/recherche/dataset/bornes-electriques
+  type: dataset
+  publisher: Ville de Longueuil
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Longueuil
+  subjects:
+    - transport
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+    - KMZ
+    - SHP
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: bornes-electriques
+  metadata_modified: '2026-02-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-longueuil-parking-pay-stations
+  name: Longueuil parking pay stations
+  name_fr: Bornes paiement
+  description: Locations of parking pay stations in the Ville de Longueuil.
+  url: https://www.donneesquebec.ca/recherche/dataset/bornes-paiement
+  type: dataset
+  publisher: Ville de Longueuil
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Longueuil
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+    - KMZ
+    - SHP
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: bornes-paiement
+  metadata_modified: '2026-02-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-levis-cycling-network
+  name: Lévis cycling network
+  name_fr: Piste cyclable
+  description: Bike paths and lanes across the Ville de Lévis.
+  url: https://www.donneesquebec.ca/recherche/dataset/piste-cyclable-levis
+  type: dataset
+  publisher: Ville de Lévis
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Lévis
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+    - SHP
+    - FGDB
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: piste-cyclable-levis
+  metadata_modified: '2026-05-15'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sherbrooke-cycling-network
+  name: Sherbrooke cycling network
+  name_fr: Pistes cyclables
+  description: Bike path and lane alignments in Sherbrooke with name and facility type.
+  url: https://www.donneesquebec.ca/recherche/dataset/9478537c06104aa0a2c7e4634947f382_0
+  type: dataset
+  publisher: Ville de Sherbrooke
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Sherbrooke
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - ESRIREST
+    - GEOJSON
+    - CSV
+    - KML
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 9478537c06104aa0a2c7e4634947f382_0
+  metadata_modified: '2026-06-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sherbrooke-parking-spaces
+  name: Sherbrooke downtown public parking spaces and meters
+  name_fr: Cases de stationnement
+  description: Downtown Sherbrooke public parking spaces with meter number, lot name, type and level.
+  url: https://www.donneesquebec.ca/recherche/dataset/cases-de-stationnement
+  type: dataset
+  publisher: Ville de Sherbrooke
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Sherbrooke
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - ESRIREST
+    - GEOJSON
+    - CSV
+    - KML
+    - ZIP
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: cases-de-stationnement
+  metadata_modified: '2026-06-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sherbrooke-roadworks
+  name: Sherbrooke current roadworks
+  name_fr: Travaux
+  description: Works under way today on Sherbrooke streets, with type, sub-type and description, for detour and traffic information.
+  url: https://www.donneesquebec.ca/recherche/dataset/04880bdf6ffa40ababfa900c2ef45b3c_0
+  type: dataset
+  publisher: Ville de Sherbrooke
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Sherbrooke
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - ESRIREST
+    - GEOJSON
+    - CSV
+    - KML
+    - ZIP
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 04880bdf6ffa40ababfa900c2ef45b3c_0
+  metadata_modified: '2026-06-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-trois-rivieres-cycling-network
+  name: Trois-Rivières cycling network
+  name_fr: Réseau cyclable
+  description: Current active bike paths and lanes in the Ville de Trois-Rivières.
+  url: https://www.donneesquebec.ca/recherche/dataset/piste-cyclable-v3r
+  type: dataset
+  publisher: Ville de Trois-Rivières
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Trois-Rivières
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - SHP
+    - GEOJSON
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: piste-cyclable-v3r
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-trois-rivieres-major-roadworks
+  name: Trois-Rivières major roadworks notices
+  name_fr: Avis de grands travaux
+  description: Current and planned major works obstructing traffic in Trois-Rivières, updated daily.
+  url: https://www.donneesquebec.ca/recherche/dataset/avis-grands-travaux-v3r
+  type: dataset
+  publisher: Ville de Trois-Rivières
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Trois-Rivières
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - CSV
+    - GEOJSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: avis-grands-travaux-v3r
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-rimouski-parking-meters
+  name: Rimouski parking meters
+  name_fr: Parcomètres
+  description: Locations of Rimouski parking meters with maximum parking duration.
+  url: https://www.donneesquebec.ca/recherche/dataset/parcometres
+  type: dataset
+  publisher: Ville de Rimouski
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Rimouski
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: parcometres
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-saguenay-cycling-network
+  name: Saguenay cycling network
+  name_fr: Piste cyclable
+  description: Saguenay bike network with surface type and facility type codes.
+  url: https://www.donneesquebec.ca/recherche/dataset/sag_piste-cyclable
+  type: dataset
+  publisher: Ville de Saguenay
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Saguenay
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: sag_piste-cyclable
+  metadata_modified: '2026-05-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-repentigny-traffic-calming
+  name: Repentigny traffic calming measures
+  name_fr: Mesure d'apaisement de la circulation
+  description: Locations of traffic calming installations (speed humps, etc.) in the Ville de Repentigny.
+  url: https://www.donneesquebec.ca/recherche/dataset/mesure-d-apaisement-de-la-circulation
+  type: dataset
+  publisher: Ville de Repentigny
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Repentigny
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - SHP
+    - KML
+    - JSON
+    - GEOJSON
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: mesure-d-apaisement-de-la-circulation
+  metadata_modified: '2026-11-28'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-shawinigan-transit-gtfs
+  name: Régie de transport en commun de Shawinigan GTFS
+  description: Static GTFS schedule for Shawinigan's public transit authority (RTCS).
+  url: https://app.mecatran.com/urb/ws/feed/c2l0ZT1zaGF3aW5pZ2FuO2NsaWVudD1zZWxmO2V4cGlyZT07dHlwZT1ndGZzO2tleT03MjQxM2QzMTNiMmM1ZTY2MWIwMzJlN2E0YTY4NWU0YTI1MzUwNzZi
+  type: bulk
+  publisher: Régie de transport en commun de Shawinigan
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Shawinigan
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: No licence statement found with the feed; listed as the official feed in the MobilityData catalogue. Check agency terms before reuse.
+  formats:
+    - GTFS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://urb.mecatran.com/urb/ws/feed/c2l0ZT1zaGF3aW5pZ2FuO2NsaWVudD1zZWxmO2V4cGlyZT07dHlwZT1ndGZzO2tleT03MjQxM2QzMTNiMmM1ZTY2MWIwMzJlN2E0YTY4NWU0YTI1MzUwNzZi
+- id: qc-pierre-de-saurel-transit-gtfs
+  name: Société de transport collectif de Pierre-De Saurel GTFS and GTFS-RT
+  description: Static GTFS and real-time GTFS-RT for public transit in the Pierre-De Saurel region (Sorel-Tracy), served via Zenbus.
+  url: https://zenbus.net/gtfs/static/download.zip?dataset=pierre-de-saurel
+  type: api
+  publisher: Société de transport collectif de Pierre-De Saurel
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Sorel-Tracy
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: No licence statement found with the feed; listed as the official feed in the MobilityData catalogue. Check agency terms before reuse.
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mont-tremblant-bus-gtfs
+  name: Bus Mont-Tremblant GTFS and GTFS-RT
+  description: Static GTFS and real-time trip updates and vehicle positions for the Mont-Tremblant local bus, served via Zenbus.
+  url: https://zenbus.net/gtfs/static/download.zip?dataset=tcmt6w8qbuxm
+  type: api
+  publisher: Ville de Mont-Tremblant
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Mont-Tremblant
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: No licence statement found with the feed; listed as the official feed in the MobilityData catalogue. Check agency terms before reuse.
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-linter-laurentides-gtfs
+  name: L'Inter des Laurentides GTFS and GTFS-RT
+  description: Static GTFS and real-time feeds for L'Inter des Laurentides regional bus service, served via Zenbus.
+  url: https://zenbus.net/gtfs/static/download.zip?dataset=linter
+  type: api
+  publisher: L'Inter des Laurentides
+  jurisdiction:
+    level: regional
+    region: QC
+    place: Laurentides
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: No licence statement found with the feed; listed as the official feed in the MobilityData catalogue. Check agency terms before reuse.
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mrc-montcalm-transit-gtfs
+  name: MRC de Montcalm transit GTFS and GTFS-RT
+  description: Static GTFS and real-time feeds for MRC de Montcalm collective transport, served via Zenbus.
+  url: https://zenbus.net/gtfs/static/download.zip?dataset=mrc-montcalm
+  type: api
+  publisher: MRC de Montcalm
+  jurisdiction:
+    level: regional
+    region: QC
+    place: MRC de Montcalm
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: No licence statement found with the feed; listed as the official feed in the MobilityData catalogue. Check agency terms before reuse.
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mrc-haut-saint-laurent-transit-gtfs
+  name: MRC du Haut-Saint-Laurent transit GTFS and GTFS-RT
+  description: Static GTFS and real-time feed for MRC du Haut-Saint-Laurent public transit (Huntingdon area).
+  url: https://gtfs-rt.infra-hubup.fr/mrchsl/current/revision/gtfs
+  type: api
+  publisher: MRC du Haut-Saint-Laurent
+  jurisdiction:
+    level: regional
+    region: QC
+    place: MRC du Haut-Saint-Laurent
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: No licence statement found with the feed; listed as the official feed in the MobilityData catalogue. Check agency terms before reuse.
+  formats:
+    - GTFS
+    - GTFS-RT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gtfs-rt.infra-hubup.fr/gtfs/revision/mrchsl_current.zip
+- id: qc-saint-hyacinthe-transit-gtfs-rt
+  name: Saint-Hyacinthe public transit GTFS-Realtime
+  description: Real-time GTFS-RT feeds for Ville de Saint-Hyacinthe public transit services.
+  url: https://gtfs-rt.infra-hubup.fr/toutenbus/realtime
+  type: api
+  publisher: Ville de Saint-Hyacinthe
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Saint-Hyacinthe
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: No licence statement found with the feed; listed as the official feed in the MobilityData catalogue. Check agency terms before reuse.
+  formats:
+    - GTFS-RT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-saguenay-acces-velo-gbfs
+  name: Accès Vélo (Saguenay) bike share GBFS feed
+  description: Real-time GBFS v3.0 station information and status for Saguenay's Accès Vélo bike share system (PBSC platform).
+  url: https://saguenay.publicbikesystem.net/customer/gbfs/v3.0/gbfs.json
+  type: api
+  publisher: Ville de Saguenay (Accès Vélo)
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Saguenay
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  formats:
+    - GBFS
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-locomotion-sherbrooke-gbfs
+  name: LocoMotion Sherbrooke vehicle-sharing GBFS feed
+  description: GBFS v3.0 feed of LocoMotion community shared vehicles in Sherbrooke, with vehicle types and vehicle status.
+  url: https://locomotion.app/api/gbfs/3.0/sherbrooke/gbfs
+  type: api
+  publisher: LocoMotion
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Sherbrooke
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  formats:
+    - GBFS
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-artm-mobility-data-hub
+  name: ARTM Pôle de données en mobilité (Montréal regional mobility data hub)
+  name_fr: Pôle de données en mobilité
+  description: ARTM's CKAN hub gathering transit ridership, fare validations, travel surveys, GTFS and road data for the Montréal region from many publishers.
+  url: https://donnees.artm.quebec/
+  type: portal
+  publisher: Autorité régionale de transport métropolitain
+  jurisdiction:
+    level: regional
+    region: QC
+    place: Montréal metropolitan region
+  subjects:
+    - transport
+  licence: mixed
+  licence_url: https://donnees.artm.quebec/conditions-utilisation
+  formats:
+    - CSV
+    - GeoJSON
+    - GPKG
+    - GTFS
+    - API
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-artm-fare-validations
+  name: Montréal region daily transit fare validations
+  name_fr: Validations des titres de transport de la région métropolitaine de Montréal
+  description: Daily fare-card validations since 2018 by network (STM bus and metro, RTL, etc.) and by metro and REM station across the Montréal region.
+  url: https://donnees.artm.quebec/catalogue/dataset/validations-des-titres-de-transport-de-la-region-metropolitaine-de-montreal
+  type: dataset
+  publisher: Autorité régionale de transport métropolitain
+  jurisdiction:
+    level: regional
+    region: QC
+    place: Montréal metropolitan region
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.artm.quebec/conditions-utilisation
+  formats:
+    - CSV
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.artm.quebec/catalogue/api/3/action
+    id: validations-des-titres-de-transport-de-la-region-metropolitaine-de-montreal
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-stm-metro-station-entries
+  name: STM metro station entries by day
+  name_fr: Entrants du réseau de métro de la Société de transport de Montréal (STM)
+  description: Turnstile entries by Montréal metro station and operating day since 2018 (transfers between lines excluded).
+  url: https://donnees.artm.quebec/catalogue/dataset/entrants-du-reseau-de-metro-de-la-societe-de-transport-de-montreal-stm
+  type: dataset
+  publisher: Société de transport de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.artm.quebec/conditions-utilisation
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.artm.quebec/catalogue/api/3/action
+    id: entrants-du-reseau-de-metro-de-la-societe-de-transport-de-montreal-stm
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-stm-bus-boardings
+  name: STM bus boardings by day
+  name_fr: Montants à bord des autobus de la Société de transport de Montréal (STM)
+  description: Number of boardings on STM buses by operating date.
+  url: https://donnees.artm.quebec/catalogue/dataset/montants-a-bord-des-autobus-de-la-societe-de-transport-de-montreal-stm
+  type: dataset
+  publisher: Société de transport de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.artm.quebec/conditions-utilisation
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.artm.quebec/catalogue/api/3/action
+    id: montants-a-bord-des-autobus-de-la-societe-de-transport-de-montreal-stm
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-stm-linked-ridership
+  name: STM linked ridership (metro and bus)
+  name_fr: Achalandage lié du réseau régulier de la Société de transport de Montréal
+  description: Monthly and annual linked trips on the STM regular metro and bus network since 2019.
+  url: https://donnees.artm.quebec/catalogue/dataset/achalandage-lie-du-reseau-regulier-de-la-societe-de-transport-de-montreal
+  type: dataset
+  publisher: Société de transport de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.artm.quebec/conditions-utilisation
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.artm.quebec/catalogue/api/3/action
+    id: achalandage-lie-du-reseau-regulier-de-la-societe-de-transport-de-montreal
+  metadata_modified: '2026-10-19'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-rem-ridership
+  name: REM linked ridership
+  name_fr: Achalandage lié des services de transport régulier du Réseau express métropolitain (REM)
+  description: Monthly and annual linked ridership on the Réseau express métropolitain (REM) light metro since it opened in 2023.
+  url: https://donnees.artm.quebec/catalogue/dataset/achalandage-lie-des-services-de-transport-regulier-du-reseau-express-metropolitain
+  type: dataset
+  publisher: Réseau express métropolitain
+  jurisdiction:
+    level: regional
+    region: QC
+    place: Montréal metropolitan region
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.artm.quebec/conditions-utilisation
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.artm.quebec/catalogue/api/3/action
+    id: achalandage-lie-des-services-de-transport-regulier-du-reseau-express-metropolitain
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-rtl-ridership
+  name: RTL (Longueuil) transit linked ridership
+  name_fr: Achalandage lié des services de transport en commun du RTL
+  description: Monthly and annual linked ridership on Réseau de transport de Longueuil services since 2019.
+  url: https://donnees.artm.quebec/catalogue/dataset/achalandage-lie-des-services-de-transport-en-commun-du-rtl
+  type: dataset
+  publisher: Réseau de transport de l'agglomération de Longueuil
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Longueuil
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.artm.quebec/conditions-utilisation
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.artm.quebec/catalogue/api/3/action
+    id: achalandage-lie-des-services-de-transport-en-commun-du-rtl
+  metadata_modified: '2026-10-16'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-stl-ridership
+  name: STL (Laval) transit linked ridership
+  name_fr: Achalandage lié des services de transport régulier de la Société de transport de Laval
+  description: Monthly and annual linked ridership on Société de transport de Laval regular services since 2019.
+  url: https://donnees.artm.quebec/catalogue/dataset/achalandage-lie-des-services-de-transport-regulier-de-la-societe-de-transport-de-laval
+  type: dataset
+  publisher: Société de transport de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - transport
+  licence: terms-of-use
+  licence_url: https://donnees.artm.quebec/conditions-utilisation
+  openness_note: Licence listed as other-at (attribution, not a named open licence).
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.artm.quebec/catalogue/api/3/action
+    id: achalandage-lie-des-services-de-transport-regulier-de-la-societe-de-transport-de-laval
+  metadata_modified: '2026-10-16'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-artm-river-shuttle-ridership
+  name: ARTM river shuttle ridership
+  name_fr: Achalandage non lié du réseau des navettes fluviales
+  description: Monthly and annual unlinked trips on the Montréal region's river shuttle (navette fluviale) network since 2022.
+  url: https://donnees.artm.quebec/catalogue/dataset/achalandage-non-lie-du-reseau-des-navettes-fluviales
+  type: dataset
+  publisher: Autorité régionale de transport métropolitain
+  jurisdiction:
+    level: regional
+    region: QC
+    place: Montréal metropolitan region
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.artm.quebec/conditions-utilisation
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.artm.quebec/catalogue/api/3/action
+    id: achalandage-non-lie-du-reseau-des-navettes-fluviales
+  metadata_modified: '2026-11-16'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-artm-od-survey-2018
+  name: Montréal region origin-destination survey 2018
+  name_fr: Enquête origine-destination 2018
+  description: Tenth Montréal-region household origin-destination travel survey (2018), harmonized with the 2023 survey format.
+  url: https://donnees.artm.quebec/catalogue/dataset/enquete-origine-destination-2018
+  type: dataset
+  publisher: Autorité régionale de transport métropolitain
+  jurisdiction:
+    level: regional
+    region: QC
+    place: Montréal metropolitan region
+  subjects:
+    - transport
+    - society_and_culture
+  licence: restricted
+  licence_url: https://donnees.artm.quebec/conditions-utilisation
+  openness_note: ARTM lists the licence as other-closed; files are published on the hub but are not under an open licence. Check ARTM conditions before reuse.
+  formats:
+    - XLSX
+    - PDF
+    - URL
+    - XLS
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.artm.quebec/catalogue/api/3/action
+    id: enquete-origine-destination-2018
+  metadata_modified: '2026-11-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-artm-mobility-survey-2023
+  name: Montréal region 2023 mobility survey (Perspectives mobilité)
+  name_fr: Enquête métropolitaine 2023 Perspectives mobilité
+  description: Eleventh Montréal-region travel survey (2023), the first at that scale on post-pandemic mobility behaviour.
+  url: https://donnees.artm.quebec/catalogue/dataset/enquete-metropolitaine-2023-perspectives-mobilite
+  type: dataset
+  publisher: Autorité régionale de transport métropolitain
+  jurisdiction:
+    level: regional
+    region: QC
+    place: Montréal metropolitan region
+  subjects:
+    - transport
+    - society_and_culture
+  licence: restricted
+  licence_url: https://donnees.artm.quebec/conditions-utilisation
+  openness_note: ARTM lists the licence as other-closed; files are published on the hub but are not under an open licence. Check ARTM conditions before reuse.
+  formats:
+    - XLSX
+    - GEOPACKAGE
+    - URL
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.artm.quebec/catalogue/api/3/action
+    id: enquete-metropolitaine-2023-perspectives-mobilite
+  metadata_modified: '2026-11-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-artm-transit-accessibility-indicators
+  name: ARTM transit accessibility and urban opportunity indicators
+  name_fr: Indicateurs d'accessibilité au transport en commun et aux opportunités urbaines
+  description: Indicators of transit proximity and frequency and of access to urban opportunities, used by ARTM for transit planning.
+  url: https://donnees.artm.quebec/catalogue/dataset/indicateurs-accessibilite-transport-en-commun-opportunites-urbaines
+  type: dataset
+  publisher: Autorité régionale de transport métropolitain
+  jurisdiction:
+    level: regional
+    region: QC
+    place: Montréal metropolitan region
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.artm.quebec/conditions-utilisation
+  formats:
+    - CSV
+    - GEOPACKAGE
+    - URL
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.artm.quebec/catalogue/api/3/action
+    id: indicateurs-accessibilite-transport-en-commun-opportunites-urbaines
+  metadata_modified: '2026-11-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-artm-bus-priority-measures
+  name: ARTM bus priority measures
+  name_fr: Mesures préférentielles pour autobus
+  description: 'Bus priority measures in the ARTM territory: reserved lanes, bus rapid transit, queue jumps and bus-on-shoulder segments.'
+  url: https://donnees.artm.quebec/catalogue/dataset/mesures-preferentielles-pour-autobus
+  type: dataset
+  publisher: Autorité régionale de transport métropolitain
+  jurisdiction:
+    level: regional
+    region: QC
+    place: Montréal metropolitan region
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.artm.quebec/conditions-utilisation
+  formats:
+    - GEOJSON
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.artm.quebec/catalogue/api/3/action
+    id: mesures-preferentielles-pour-autobus
+  metadata_modified: '2026-11-12'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-artm-terminals-park-and-ride
+  name: ARTM metropolitan bus terminals and park-and-ride lots
+  name_fr: Terminus métropolitains et stationnements incitatifs
+  description: Locations of ARTM-managed bus terminals and all known park-and-ride lots in the Montréal metropolitan territory.
+  url: https://donnees.artm.quebec/catalogue/dataset/terminus-metropolitains-et-stationnements-incitatifs
+  type: dataset
+  publisher: Autorité régionale de transport métropolitain
+  jurisdiction:
+    level: regional
+    region: QC
+    place: Montréal metropolitan region
+  subjects:
+    - transport
+  licence: cc-by-4.0
+  licence_url: https://donnees.artm.quebec/conditions-utilisation
+  formats:
+    - GEOJSON
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.artm.quebec/catalogue/api/3/action
+    id: terminus-metropolitains-et-stationnements-incitatifs
+  metadata_modified: '2026-11-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-climate-vulnerability
+  name: Montréal vulnerability to climate change (heavy rain, heat waves, storms, droughts, floods)
+  name_fr: Vulnérabilité aux changements climatiques
+  description: Polygons of Montréal sectors vulnerable to heavy rain, heat waves, destructive storms, droughts and floods, for adaptation planning.
+  url: https://donnees.montreal.ca/dataset/vulnerabilite-changements-climatiques
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: cc-by-4.0
+  formats:
+    - GPKG
+    - SHP
+    - GEOJSON
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: vulnerabilite-changements-climatiques
+  metadata_modified: '2026-07-13'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-heat-islands
+  name: Montréal urban heat islands
+  name_fr: Îlots de chaleur
+  description: Polygons and rasters of ground-surface heat islands in Montréal, defined by temperature differences between adjacent areas, for greening and heat planning.
+  url: https://donnees.montreal.ca/dataset/ilots-de-chaleur
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: cc-by-4.0
+  formats:
+    - WEB
+    - SHP
+    - GEOJSON
+    - GEOTIFF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: ilots-de-chaleur
+  metadata_modified: '2026-08-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-heat-greening-priority-zones
+  name: Montréal priority zones for greening to reduce heat-wave impacts
+  name_fr: Zones prioritaires à verdir pour diminuer les impacts des vagues de chaleur
+  description: Three-level priority polygons for tree planting and greening across Montréal, targeting heat vulnerability and heat-wave impacts.
+  url: https://donnees.montreal.ca/dataset/zones-prioritaires-verdir-diminuer-impacts-vagues-chaleur
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: cc-by-4.0
+  formats:
+    - GEOJSON
+    - SHP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: zones-prioritaires-verdir-diminuer-impacts-vagues-chaleur
+  metadata_modified: '2026-06-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-surface-thermography
+  name: Montréal surface thermography (day and night surface temperatures)
+  name_fr: Thermographie de surface
+  description: Day and night land surface temperature rasters across Montréal for heat planning and urban design.
+  url: https://donnees.montreal.ca/dataset/thermographie-surface
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+  licence: cc-by-4.0
+  formats:
+    - GEOTIFF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: thermographie-surface
+  metadata_modified: '2025-02-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-oasis-heat-rain-risk
+  name: Montréal Oasis program risk analyses for heat and heavy rain
+  name_fr: Programme Oasis - analyses de risques liés à la chaleur et aux pluies abondantes
+  description: Polygons of Montréal areas most sensitive to heavy rain and heat waves, from three risk matrices produced under Québec's Oasis program.
+  url: https://donnees.montreal.ca/dataset/programme-oasis-analyses-risques-chaleur-pluies-abondantes
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: cc-by-4.0
+  formats:
+    - PDF
+    - SHP
+    - GEOJSON
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: programme-oasis-analyses-risques-chaleur-pluies-abondantes
+  metadata_modified: '2026-06-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-greening-temperature-stations
+  name: Montréal greening impact on air temperature and humidity (monitoring stations)
+  name_fr: Mesure de l'impact des projets de verdissement sur la température de l'air et l'humidité
+  description: Air temperature and humidity measurements from fifteen stations installed for ten summers to study how greening projects affect urban heat.
+  url: https://donnees.montreal.ca/dataset/mesure-impact-projets-verdissement
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: cc-by-4.0
+  formats:
+    - GPKG
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: mesure-impact-projets-verdissement
+  metadata_modified: '2026-07-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-rsqa-annual-reports
+  name: Montréal RSQA annual air quality reports (data)
+  name_fr: RSQA - Bilans annuels de la qualité de l'air
+  description: History of annual air quality summaries from Montréal's air monitoring network (RSQA), with CSV tables and PDF reports.
+  url: https://donnees.montreal.ca/dataset/rsqa-bilans-annuels-qualite-air
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: rsqa-bilans-annuels-qualite-air
+  metadata_modified: '2026-06-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-air-water-emission-offenders
+  name: Montréal offenders under air emission and water discharge bylaws
+  name_fr: Contrevenants aux règlements relatifs aux émissions dans l'air et les rejets dans l'eau
+  description: List of offenders fined under Montréal bylaws on air emissions and discharges to water or sewers, from infraction notices of the environment service.
+  url: https://donnees.montreal.ca/dataset/contrevenants-aux-reglements-relatifs-aux-emissions-air-rejets-eau
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+    - law
+  licence: cc-by-4.0
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: contrevenants-aux-reglements-relatifs-aux-emissions-air-rejets-eau
+  metadata_modified: '2026-05-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-environmental-incident-reports
+  name: Montréal reports of events harmful to the environment
+  name_fr: Signalements des événements nuisibles à l'environnement
+  description: Monthly-updated reports of spills, odours and other events harmful to the environment submitted to Montréal's environment and ecological transition service.
+  url: https://donnees.montreal.ca/dataset/signalements-evenements-nuisibles-environnement
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: cc-by-4.0
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: signalements-evenements-nuisibles-environnement
+  metadata_modified: '2026-10-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-noise-measurements
+  name: Montréal ambient noise level measurements
+  name_fr: Mesures de niveaux acoustiques
+  description: Sound level meter readings collected spot-wise or over extended periods across Montréal to assess background noise levels.
+  url: https://donnees.montreal.ca/dataset/mesures-niveaux-acoustiques
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: cc-by-4.0
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: mesures-niveaux-acoustiques
+  metadata_modified: '2025-02-28'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-contaminated-land-list
+  name: Montréal list of contaminated land
+  name_fr: Liste des terrains contaminés
+  description: Montréal's list of contaminated sites kept under section 31.68 of Québec's Environment Quality Act, continuously updated as JSON.
+  url: https://donnees.montreal.ca/dataset/liste-des-terrains-contamines
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+    - law
+  licence: cc-by-4.0
+  formats:
+    - JSON
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: liste-des-terrains-contamines
+  metadata_modified: '2026-05-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-rain-gauge-precipitation
+  name: Montréal rain gauge precipitation measurements
+  name_fr: Pluviométrie - mesure de la quantité de précipitation
+  description: Tipping-bucket precipitation measurements from Montréal's rain gauge network, for stormwater and sewer overflow analysis.
+  url: https://donnees.montreal.ca/dataset/pluviometrie-quantite-precipitation
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+  licence: cc-by-4.0
+  formats:
+    - CSV
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: pluviometrie-quantite-precipitation
+  metadata_modified: '2026-08-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-gatineau-ghg-inventory-2009
+  name: Gatineau 2009 greenhouse gas emissions inventory
+  name_fr: Inventaire 2009 des émissions de gaz à effet de serre
+  description: Ville de Gatineau's 2009 inventory of greenhouse gas emissions, published as an XLSX workbook on Données Québec.
+  url: https://www.donneesquebec.ca/recherche/dataset/vgat_1430335001
+  type: dataset
+  publisher: Ville de Gatineau
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Gatineau
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: cc-by-4.0
+  formats:
+    - XLSX
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: vgat_1430335001
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-quebec-city-trees
+  name: Ville de Québec inventoried trees (arbres répertoriés)
+  name_fr: Arbres répertoriés
+  description: Map data of trees inventoried by the City of Québec (CSV, GeoJSON, KML, SHP); companion layers for non-inventoried and potentially remarkable trees.
+  url: https://www.donneesquebec.ca/recherche/dataset/vque_26
+  type: dataset
+  publisher: Ville de Québec
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Québec
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 34103a43-3712-4a29-92e1-039e9188e915
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-saguenay-trees
+  name: Saguenay inventoried trees
+  name_fr: Inventaire des arbres répertoriés
+  description: Location and description of trees inventoried in municipal rights-of-way and city-owned land in Saguenay.
+  url: https://www.donneesquebec.ca/recherche/dataset/sag_inventaire-des-arbres-repertories
+  type: dataset
+  publisher: Ville de Saguenay
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Saguenay
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - PDF
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 9d688a5e-1725-4b7e-ad68-21533d6cb36d
+  metadata_modified: '2026-05-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-longueuil-trees
+  name: Longueuil tree inventory
+  name_fr: Arbres
+  description: Trees, mainly municipal, inventoried to date in Longueuil; inventory in progress and not necessarily complete (GeoJSON, KMZ, SHP).
+  url: https://www.donneesquebec.ca/recherche/dataset/arbres
+  type: dataset
+  publisher: Ville de Longueuil
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Longueuil
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+    - KMZ
+    - SHP
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 9ed153b2-4751-4e03-862f-6d4027e6f2a6
+  metadata_modified: '2026-02-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-trois-rivieres-canopy-index
+  name: Trois-Rivières canopy index
+  name_fr: Indice de canopée
+  description: Canopy index layers for the City of Trois-Rivières (urban forest cover).
+  url: https://www.donneesquebec.ca/recherche/dataset/indice-canopee-v3r
+  type: dataset
+  publisher: Ville de Trois-Rivières
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Trois-Rivières
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - CSV
+    - GEOJSON
+    - GPKG
+    - PDF
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 50f402d3-1d60-4735-9a60-3e6ba246f49c
+  metadata_modified: '2026-11-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-gatineau-natural-areas
+  name: Gatineau natural areas (milieux naturels)
+  name_fr: Milieux naturels
+  description: Natural areas mapped by the City of Gatineau (GeoJSON, KML, SHP).
+  url: https://www.donneesquebec.ca/recherche/dataset/milieux-naturels
+  type: dataset
+  publisher: Ville de Gatineau
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Gatineau
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - XML
+    - GEOJSON
+    - KML
+    - XLSX
+    - SHP
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 1121f9b1-3a8c-4249-be8e-a7eaef5c4e0c
+  metadata_modified: '2025-04-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-repentigny-trees
+  name: Repentigny Trees (Arbres)
+  description: 'Location and characteristics of trees in Repentigny: species (French and Latin), DBH, condition, ownership, planting and survey dates.'
+  url: https://www.donneesquebec.ca/recherche/dataset/vrep-arbres
+  type: dataset
+  publisher: Ville de Repentigny
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Repentigny
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GeoJSON
+    - JSON
+    - KML
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-levis-natural-areas-management-plan
+  name: Lévis Natural Areas Management Plan (PGMN)
+  description: Areas Ville de Lévis aims to conserve under its natural areas management plan (map 13 of the land use plan, conservation area for natural environments).
+  url: https://www.donneesquebec.ca/recherche/dataset/plan-gestion-milieux-naturels-levis
+  type: dataset
+  publisher: Ville de Lévis
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Lévis
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - FGDB
+    - GeoJSON
+    - SHP
+    - PDF
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sherbrooke-woodlands-rci
+  name: Sherbrooke Woodlands of Interest (RCI)
+  description: Woodlands of interest and particular ecosystems or habitats covered by Sherbrooke's interim control by-law (RCI Plan nature).
+  url: https://www.donneesquebec.ca/recherche/dataset/milieux-boises-rci
+  type: dataset
+  publisher: Ville de Sherbrooke
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Sherbrooke
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GeoJSON
+    - KML
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-gatineau-wooded-areas
+  name: Gatineau Wooded Areas (Secteurs boisés)
+  description: Wooded areas (secteurs boisés) mapped by the Ville de Gatineau.
+  url: https://www.donneesquebec.ca/recherche/dataset/secteurs-boises
+  type: dataset
+  publisher: Ville de Gatineau
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Gatineau
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GeoJSON
+    - KML
+    - SHP
+    - XLSX
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-municipal-woods-of-interest
+  name: Laval Municipal Woods of Interest
+  description: Woods and forest corridors of interest, exceptional forest ensembles and protected areas from Laval's revised land use and development plan.
+  url: https://www.donneesquebec.ca/recherche/dataset/delimitation-des-bois-d-interet-municipaux
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GeoJSON
+    - KML
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-tree-planting-sites
+  name: Montréal Public Tree Planting Sites
+  description: Spaces reserved for tree planting in Montréal's public domain (street edges, parks and public places), complementing the public tree inventory.
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-emplacements-arbres
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-public-tree-removals
+  name: Montréal Public Tree Removals (Abattage)
+  description: Removals of City-owned street and off-street trees in Montréal since the first 1989-1991 inventory period.
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-abattage-arbres-publics
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-woods
+  name: Montréal Woods (Bois)
+  description: Polygons delimiting woods in the Montréal agglomeration, from aerial photo analysis, field visits and ecological studies, with composition.
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-bois
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-protected-natural-areas
+  name: Montréal Protected Inland Natural Areas
+  description: Inland natural areas protected or in the process of protection in the Montréal agglomeration (excludes large water bodies).
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-milieu-naturel-protege
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - GeoJSON
+    - KML
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-canopy-height-model
+  name: Montréal Canopy Height Model (MNC)
+  description: Raster model of tree canopy height for Montréal, the 3D counterpart of the 2015 2D canopy; can be paired with the digital surface model.
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-modele-numerique-de-canopee-mnc
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - GeoTIFF
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-cmquebec-ai-canopy
+  name: CMQuébec Canopy Detected by AI (12 cm raster)
+  description: Tree canopy raster for the Communauté métropolitaine de Québec extracted by deep learning from 2021 and 2024 NIR aerial imagery at 12 cm resolution.
+  url: https://www.donneesquebec.ca/recherche/dataset/arbres-detectes-par-intelligence-artificielle-cmquebec
+  type: dataset
+  publisher: Communauté métropolitaine de Québec
+  jurisdiction:
+    level: regional
+    region: QC
+    place: Communauté métropolitaine de Québec
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: 'Published under CC BY-NC-SA 4.0: free to reuse with attribution, but not for commercial purposes, and adapted works must use the same licence.'
+  formats:
+    - GeoTIFF
+  frequency: P6M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-commercial-premises
+  name: Locaux commerciaux et statuts d'occupation (Montréal)
+  description: Annual field survey of street-level commercial premises in the Montreal agglomeration with occupancy/vacancy status and activity.
+  url: https://donnees.montreal.ca/dataset/locaux-commerciaux
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - GPKG
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-sdc-boundaries
+  name: Limite des sociétés de développement commercial (SDC) (Montréal)
+  description: Boundaries of Montreal's commercial development corporations (SDC), the local business improvement areas.
+  url: https://donnees.montreal.ca/dataset/limite-des-societes-de-developpement-commercial-sdc
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - GPKG
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-unsatisfactory-suppliers
+  name: Firmes à rendement insatisfaisant (Montréal)
+  description: Firms placed on the City of Montreal list of suppliers with unsatisfactory performance under its supplier evaluation directive.
+  url: https://donnees.montreal.ca/dataset/firmes-a-rendement-insatisfaisant
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sherbrooke-business-directory
+  name: Répertoire des locaux et entreprises du territoire de Sherbrooke
+  description: List of businesses and organizations and their premises in Sherbrooke, maintained by Entreprendre Sherbrooke.
+  url: https://www.donneesquebec.ca/recherche/dataset/repertoire-des-entreprises
+  type: dataset
+  publisher: Entreprendre Sherbrooke
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Sherbrooke
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://www.donneesquebec.ca/licence/
+  openness_note: Released under CC0 1.0 (public domain dedication).
+  formats:
+    - CSV
+  frequency: P2Y
+  auth: none
   verified:
     date: '2026-12-03'
     status: ok

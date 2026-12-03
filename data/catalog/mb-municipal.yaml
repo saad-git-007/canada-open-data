@@ -1927,3 +1927,561 @@
     code: 200
     via: http
     final_url: https://data.winnipeg.ca/Libraries/Library-Incident-Reports/ffe7-mwdv
+- id: mb-winnipeg-traffic-signal-locations
+  name: 'Winnipeg traffic signal inventory: locations'
+  description: Active signalized intersections and flashing pedestrian corridors in Winnipeg, with point locations.
+  url: https://data.winnipeg.ca/d/utdw-xwym
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: utdw-xwym
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Transportation-Planning-Traffic-Management/Traffic-Signal-Inventory-Locations/utdw-xwym
+- id: mb-winnipeg-lane-closures
+  name: Winnipeg current lane and street closures
+  description: Current lane and street closures on Winnipeg roads.
+  url: https://data.winnipeg.ca/d/h367-iifg
+  type: api
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: realtime
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: h367-iifg
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Transportation-Planning-Traffic-Management/Lane-Closure/h367-iifg
+- id: mb-winnipeg-accessibility-disruptions
+  name: Winnipeg sidewalk and transit accessibility disruptions
+  description: Current disruptions to sidewalk accessibility and transit bus routes in Winnipeg, for accessible trip planning.
+  url: https://data.winnipeg.ca/d/fxq5-ign2
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: fxq5-ign2
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Streets/Accessibility-Disruptions/fxq5-ign2
+- id: mb-winnipeg-on-street-paid-parking
+  name: Winnipeg block-by-block on-street paid parking
+  description: Paid parking allocations and restrictions by block face for Winnipeg's pay-by-phone on-street parking.
+  url: https://data.winnipeg.ca/d/rmsh-97k4
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: rmsh-97k4
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Parking/Block-by-Block-On-Street-Paid-Parking/rmsh-97k4
+- id: mb-winnipeg-parking-paystations
+  name: Winnipeg Parking Authority paystations
+  description: On-street and surface-lot parking paystations of the Winnipeg Parking Authority.
+  url: https://data.winnipeg.ca/d/b85e-mbuw
+  type: dataset
+  publisher: City of Winnipeg (Winnipeg Parking Authority)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: b85e-mbuw
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Parking/WPA-Paystation/b85e-mbuw
+- id: mb-winnipeg-bicycle-permanent-counts
+  name: Winnipeg bicycle permanent count station counts
+  description: Cyclist counts from Winnipeg's permanent inductive-loop bicycle count stations.
+  url: https://data.winnipeg.ca/d/rgun-mmqs
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: rgun-mmqs
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Transportation-Planning-Traffic-Management/Bicycle-Permanent-Station-Counts/rgun-mmqs
+- id: mb-winnipeg-transit-passenger-activity
+  name: Winnipeg Transit estimated daily passenger activity
+  description: Estimated boardings and alightings by stop from automatic passenger counters on about 20% of Winnipeg Transit buses.
+  url: https://data.winnipeg.ca/d/bv6q-du26
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: irregular
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: bv6q-du26
+  metadata_modified: '2026-09-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Transit/Estimated-Daily-Passenger-Activity/bv6q-du26
+- id: mb-winnipeg-pavement-condition
+  name: Winnipeg street pavement surface condition
+  description: Pavement surface condition rating for every surfaced Winnipeg street segment (2023 rating season).
+  url: https://data.winnipeg.ca/d/enpg-8cug
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: irregular
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: enpg-8cug
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Transportation-Planning-Traffic-Management/Street-Pavement-Surface-Condition-Data/enpg-8cug
+- id: mb-winnipeg-speed-limits
+  name: Winnipeg posted speed limits (LRS)
+  description: Posted speed limits on Winnipeg streets under the Speed Limits By-law, as linear-referenced events.
+  url: https://data.winnipeg.ca/d/j5wn-5wz7
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: j5wn-5wz7
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/City-Planning/LRS-Speed-Limits/j5wn-5wz7
+- id: mb-winnipeg-school-speed-zones
+  name: Winnipeg school zone reduced speed limits (LRS)
+  description: Reduced-speed school zone areas in Winnipeg under By-law 76/2014, as linear-referenced events.
+  url: https://data.winnipeg.ca/d/k56t-9dvi
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: k56t-9dvi
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/City-Planning/LRS-School-Speed-Limits/k56t-9dvi
+- id: mb-winnipeg-midblock-traffic-counts
+  name: Winnipeg midblock traffic counts (road tubes)
+  description: Short-term midblock traffic counts from pneumatic road tubes under Winnipeg's Traffic Monitoring Program.
+  url: https://data.winnipeg.ca/d/buvf-b9wp
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: irregular
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: buvf-b9wp
+  metadata_modified: '2025-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Transportation-Planning-Traffic-Management/Midblock-Traffic-Counts/buvf-b9wp
+- id: mb-winnipeg-building-energy-disclosure
+  name: Winnipeg Building Energy Disclosure Project - information and metrics
+  description: Energy benchmarking information and metrics disclosed for public and private buildings in Winnipeg under the Building Energy Disclosure Project.
+  url: https://data.winnipeg.ca/d/q5ew-mccs
+  type: dataset
+  publisher: City of Winnipeg (Water and Waste)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: q5ew-mccs
+  metadata_modified: '2024-03-16'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Water-and-Waste/Building-Energy-Disclosure-Project-Information-and/q5ew-mccs
+- id: mb-brandon-tree-inventory
+  name: Brandon Tree Inventory
+  description: City of Brandon tree inventory with civic address, genus, species, DBH, height and planting location.
+  url: https://cityofbrandon-bdnmb.hub.arcgis.com/datasets/6e9235874f4c4937bb41c95595387438_0
+  type: dataset
+  publisher: City of Brandon
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Brandon
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://opengov.brandon.ca/terms.php
+  openness_note: No licence stated on the ArcGIS item; the City of Brandon Open Data Licence terms page is assumed to apply.
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mb-winnipeg-business-licences
+  name: Business Licenses (Winnipeg)
+  description: Businesses licensed by the City of Winnipeg under the Community Safety Business Licensing By-law (12 regulated activities).
+  url: https://data.winnipeg.ca/d/d5k3-sfzx
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: d5k3-sfzx
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Neighbourhood-Liveability-Property-Standards-Licen/Business-Licenses/d5k3-sfzx
+- id: mb-winnipeg-business-improvement-zones
+  name: Business Improvement Zone (BIZ) list (Winnipeg)
+  description: List of Winnipeg Business Improvement Zones with contact information.
+  url: https://data.winnipeg.ca/d/sbkq-35fn
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: sbkq-35fn
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Assessment-Taxation-Corporate/Business-Improvement-Zone-List-/sbkq-35fn
+- id: mb-winnipeg-downtown-street-level-vacancy
+  name: CentrePlan Downtown Street Level Vacancy (Winnipeg)
+  description: Yearly percentage of vacant ground-floor commercial and office spaces in downtown Winnipeg.
+  url: https://data.winnipeg.ca/d/48v2-pi55
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: 48v2-pi55
+  metadata_modified: '2026-06-16'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Education-and-Business/CentrePlan-Downtown-Street-Level-Vacancy/48v2-pi55
+- id: mb-winnipeg-downtown-office-vacancy
+  name: CentrePlan Downtown Office Vacancy (Winnipeg)
+  description: Yearly downtown Winnipeg office vacancy rate for tracking the commercial real estate market.
+  url: https://data.winnipeg.ca/d/gthj-6548
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: gthj-6548
+  metadata_modified: '2026-05-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Education-and-Business/CentrePlan-Downtown-Office-Vacancy/gthj-6548
+- id: mb-winnipeg-licensed-contractors
+  name: Licensed Contractors (Winnipeg)
+  description: Demolition, electrical, mechanical and plumbing contractors licensed by the City of Winnipeg.
+  url: https://data.winnipeg.ca/d/4h34-ntey
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: 4h34-ntey
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Development-Approvals-Building-Permits-Inspections/Licensed-Contractors/4h34-ntey

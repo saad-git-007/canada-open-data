@@ -921,3 +921,219 @@
     status: ok
     code: 200
     via: http
+- id: pe-confederation-bridge-crossings
+  name: Confederation Bridge two-way crossing estimates
+  description: Estimated annual two-way traffic on the Confederation Bridge since 2012, with annual change and summer and winter traffic.
+  url: https://data.princeedwardisland.ca/datasets/e0c49dec228c4656840550f4c5a588da_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - transport
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - ESRI REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-highway-traffic-volumes
+  name: PEI highway traffic volumes (2015 to 2018 series)
+  description: Annual average daily traffic volumes on Prince Edward Island highways; separate yearly layers for 2015, 2016, 2017 and 2018.
+  url: https://data.princeedwardisland.ca/datasets/13b082055708442d8b6767d65b870a74_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - transport
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - ESRI REST
+    - GEOJSON
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-drivers-by-class
+  name: PEI licensed drivers by class
+  description: Number of licensed drivers on Prince Edward Island by driver's licence class.
+  url: https://data.princeedwardisland.ca/datasets/0a3c574c49db40e298ffdc7f30f6865f_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - transport
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - ESRI REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-business-corporate-registry
+  name: PEI Business / Corporate Registry
+  description: Prince Edward Island registry search for corporations, business names, partnerships and co-operatives.
+  url: https://www.princeedwardisland.ca/en/feature/pei-business-corporate-registry
+  type: portal
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - economics_and_industry
+    - law
+  licence: terms-of-use
+  openness_note: Registry search service; searches or documents may carry fees; no bulk open data.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-irac-petroleum-prices
+  name: PEI regulated petroleum prices (IRAC), current and historical
+  name_fr: Prix réglementés des produits pétroliers de l'Î.-P.-É.
+  description: Prince Edward Island regulated petroleum product prices set by IRAC, with historic price tables back to 2002 in cents per litre.
+  url: https://irac.pe.ca/petrol/historical-pricing-data/
+  type: dataset
+  publisher: Island Regulatory and Appeals Commission
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - economics_and_industry
+    - transport
+  licence: terms-of-use
+  licence_url: https://irac.pe.ca/
+  openness_note: HTML and PDF price settings on the commission website; no open licence stated.
+  formats:
+    - HTML
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-consolidated-revenues
+  name: OD0032 PEI Consolidated Revenues (Prince Edward Island)
+  name_fr: Revenus consolidés de l'Î.-P.-É.
+  description: Selected summary information on Prince Edward Island government consolidated revenues, by year.
+  url: https://data.princeedwardisland.ca/datasets/c11feb471955455abf69c1f498325ecb_0/about
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GEOJSON
+    - ESRI REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-consolidated-expenses
+  name: OD0031 PEI Consolidated Expenses (Prince Edward Island)
+  name_fr: Dépenses consolidées de l'Î.-P.-É.
+  description: Selected summary information on Prince Edward Island government consolidated expenses, by year.
+  url: https://data.princeedwardisland.ca/datasets/b8ed82459f6d4289851176a66cfac1a4_0/about
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GEOJSON
+    - ESRI REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-gasoline-diesel-tax-rates
+  name: OD0045 Historical provincial gasoline and diesel tax rates (Prince Edward Island)
+  name_fr: Taux historiques de la taxe sur l'essence et le diesel de l'Î.-P.-É.
+  description: Historical Prince Edward Island gasoline and diesel tax rates and the dates they took effect.
+  url: https://data.princeedwardisland.ca/datasets/7e69a3743c7642d7b43b9934dac61a25_0/about
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GEOJSON
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-gasoline-sales
+  name: OD0008 Gasoline sales from 2009 (Prince Edward Island)
+  name_fr: Ventes d'essence depuis 2009 (Î.-P.-É.)
+  description: Total annual gasoline sales in Prince Edward Island since 2009, taxed and tax-exempt, in cubic metres.
+  url: https://data.princeedwardisland.ca/datasets/72775e4d70034a16acf3df5072a4796e_0/about
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - economics_and_industry
+    - transport
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GEOJSON
+    - ESRI REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

@@ -68,9 +68,10 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: broken
-    code: 504
+    status: ok
+    code: 200
     via: http
+    final_url: https://www.geomatics.gov.nt.ca/en
 - id: nt-discovery-portal
   name: NWT Discovery Portal
   description: GNWT catalogue of environmental monitoring data, reports and traditional knowledge for the NWT, incl. all NWT CIMP project results.
@@ -118,8 +119,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 504
     via: http
 - id: nt-mvlwb-registry
   name: Mackenzie Valley Land and Water Board public registry
@@ -352,8 +353,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 504
     via: http
 - id: nt-species-at-risk-data
   name: NWT Species at Risk Data
@@ -537,6 +538,181 @@
     endpoint: https://open.canada.ca/data/api/action
     id: 716b3feb-a49f-b9d7-17cf-059a99ccfbd1
   metadata_modified: '2026-11-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-drivenwt
+  name: DriveNWT road and ferry conditions map
+  description: Live NWT road conditions, closures and winter/ice road status on an interactive map with a table view.
+  url: https://drivenwt.ca/
+  type: dataset
+  publisher: Government of the Northwest Territories, Department of Infrastructure
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Interactive traveller information map; no documented public API or open licence found.
+  formats:
+    - HTML
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-important-wildlife-areas
+  name: Important Wildlife Areas in the NWT
+  description: Spatial data on important wildlife areas across the Northwest Territories (zip download from NWT Centre for Geomatics).
+  url: https://open.canada.ca/data/en/dataset/1fb79358-2717-94de-86be-1df5ee0e32d6
+  type: dataset
+  publisher: Government of Northwest Territories (Environment and Climate Change)
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: nwt-tno
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1fb79358-2717-94de-86be-1df5ee0e32d6
+  metadata_modified: '2026-11-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-species-habitat-viewer
+  name: NWT Species and Habitat Viewer
+  description: Web map of species ranges, habitat and wildlife data for the Northwest Territories, with user manual and legend.
+  url: https://open.canada.ca/data/en/dataset/945d430c-03e6-5869-27b5-b897a086938a
+  docs_url: https://www.maps.geomatics.gov.nt.ca/Html5Viewer/index.html?viewer=NWT_SHV
+  type: dataset
+  publisher: Government of Northwest Territories (Environment and Climate Change)
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: nwt-tno
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 945d430c-03e6-5869-27b5-b897a086938a
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-ecoregions
+  name: NWT Ecoregions (ecological landscape classification)
+  description: Ecologically based landscape classification (ecoregions) for the Northwest Territories.
+  url: https://open.canada.ca/data/en/dataset/11205c59-5cc1-4fea-29aa-905c7834a0eb
+  type: dataset
+  publisher: Government of Northwest Territories (Environment and Climate Change)
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: nwt-tno
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 11205c59-5cc1-4fea-29aa-905c7834a0eb
+  metadata_modified: '2026-11-18'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-boreal-caribou-range-planning
+  name: NWT Boreal Caribou Range Planning Data
+  description: 'Layers used for boreal caribou range planning in the NWT: fire history, human disturbance, planning regions and 2020 seasonal RSF models.'
+  url: https://open.canada.ca/data/en/dataset/15eea1c7-fd7a-1369-fed0-9aeda1ddfcab
+  type: dataset
+  publisher: Government of Northwest Territories (Environment and Climate Change)
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: nwt-tno
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 15eea1c7-fd7a-1369-fed0-9aeda1ddfcab
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-gnwt-contracts-report
+  name: GNWT Contracts Report (awarded contracts)
+  description: Quarterly report of contracts awarded by the Government of the Northwest Territories, with vendor, value and department.
+  url: https://opendata.gov.nt.ca/dataset/contracts-report
+  type: dataset
+  publisher: Government of the Northwest Territories
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: nwt-tno
+  formats:
+    - XLSX
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-negotiated-contracts
+  name: GNWT Negotiated Contracts database
+  description: Contracts negotiated outside competitive bidding to benefit NWT businesses, with vendor, value and rationale.
+  url: https://opendata.gov.nt.ca/dataset/negotiated-contracts
+  type: dataset
+  publisher: Government of the Northwest Territories
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: nwt-tno
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
   verified:
     date: '2026-12-03'
     status: ok

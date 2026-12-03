@@ -561,3 +561,212 @@
     status: ok
     code: 200
     via: http
+- id: nb-moncton-parking-meter-zones
+  name: Moncton parking meter rate zones
+  description: Parking meter rate zones in the City of Moncton (reference only).
+  url: https://open.moncton.ca/datasets/e194a43ac5a54899992323a96fd13791_0
+  type: dataset
+  publisher: City of Moncton
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Moncton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nb-moncton-sidewalks
+  name: Moncton sidewalks
+  description: Sidewalk centrelines in Moncton, used mainly for snow removal planning and operations.
+  url: https://open.moncton.ca/datasets/42863c0bd44a48718c622dd5dc410081_0
+  type: dataset
+  publisher: City of Moncton
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Moncton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nb-fredericton-bike-lanes
+  name: Fredericton bike lanes
+  description: Bike lanes in the City of Fredericton.
+  url: https://data-fredericton.opendata.arcgis.com/datasets/2f5958f7fb304d88a3092db99dc18f48_0
+  type: dataset
+  publisher: City of Fredericton
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Fredericton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nb-fredericton-parking-sensors
+  name: Fredericton IoT parking sensors
+  description: IoT parking sensor locations and sensor information for on-street parking in Fredericton.
+  url: https://data-fredericton.opendata.arcgis.com/datasets/0129b99fc87049799c0e01ec5b4f9ac8_0
+  type: dataset
+  publisher: City of Fredericton
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Fredericton
+  subjects:
+    - transport
+    - science_and_technology
+  licence: municipal-ogl
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nb-fredericton-tree-inventory
+  name: Fredericton Tree Inventory
+  description: City of Fredericton street right-of-way tree inventory with civic number, street, common name and genus/species.
+  url: https://data-fredericton.opendata.arcgis.com/datasets/1778707bb5a44f72b40aebcb297da092_37
+  type: dataset
+  publisher: City of Fredericton
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Fredericton
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data-fredericton.opendata.arcgis.com/pages/open-data-license
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nb-moncton-trees
+  name: Moncton Trees (Arbres)
+  description: City of Moncton owned trees with botanical name, diameter, height, maintenance needs, wire type, install date and planted year; supports the tree planting program.
+  url: https://open.moncton.ca/datasets/60d5b564e732444b81a650c7c4aa548a_0
+  type: dataset
+  publisher: City of Moncton
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Moncton
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://www.arcgis.com/sharing/rest/content/items/3ec310926cbd436cbaa609d8ee9fac15/data
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-urban-forestry-trees
+  name: Saint John Urban Forestry Trees
+  description: City of Saint John urban forestry tree points with zone, species, cultivar, DBH (inches) and condition.
+  url: https://catalogue-SaintJohn.opendata.arcgis.com/datasets/1096a3383ff74d919f43879d3f071989_0
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/1096a3383ff74d919f43879d3f071989_0
+- id: nb-saint-john-tree-canopy
+  name: Saint John Tree Canopy (LiDAR 2018)
+  description: Tree canopy polygons for the City of Saint John derived from 2018 LiDAR.
+  url: https://catalogue-SaintJohn.opendata.arcgis.com/datasets/a5c55a36da3447e8bf2607e6c9eb5936_0
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/a5c55a36da3447e8bf2607e6c9eb5936_0

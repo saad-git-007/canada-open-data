@@ -54,7 +54,7 @@
     platform: opendatasoft
     endpoint: https://opendata.vancouver.ca
     id: issued-building-permits
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -118,7 +118,7 @@
     platform: opendatasoft
     endpoint: https://opendata.vancouver.ca
     id: business-licences
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -1263,7 +1263,7 @@
     platform: opendatasoft
     endpoint: https://opendata.vancouver.ca
     id: rental-standards-current-issues
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -2560,7 +2560,7 @@
     platform: opendatasoft
     endpoint: https://opendata.vancouver.ca
     id: free-and-low-cost-food-programs
-  metadata_modified: '2026-11-24'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -2738,7 +2738,7 @@
     platform: opendatasoft
     endpoint: https://opendata.vancouver.ca
     id: 3-1-1-service-requests
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -3154,3 +3154,1222 @@
     code: 200
     via: http
     final_url: https://opendata.vancouver.ca/explore/assets/3-1-1-inquiry-volume/
+- id: bc-vancouver-traffic-signals
+  name: Vancouver traffic signals
+  description: Locations of City of Vancouver traffic signals.
+  url: https://opendata.vancouver.ca/explore/dataset/traffic-signals/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: P1W
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: traffic-signals
+  metadata_modified: '2026-08-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/traffic-signals/
+- id: bc-vancouver-intersection-traffic-counts
+  name: Vancouver intersection traffic movement counts
+  description: Intersections with traffic movement counts by lane and direction, with links to the count data.
+  url: https://opendata.vancouver.ca/explore/dataset/intersection-traffic-movement-counts/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: intersection-traffic-movement-counts
+  metadata_modified: '2020-11-19'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/intersection-traffic-movement-counts/
+- id: bc-vancouver-road-projects-under-construction
+  name: Vancouver Road Ahead projects under construction
+  description: Construction projects currently under way that may affect traffic flow in Vancouver (companion to road closures and upcoming projects).
+  url: https://opendata.vancouver.ca/explore/dataset/road-ahead-projects-under-construction/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: P1D
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: road-ahead-projects-under-construction
+  metadata_modified: '2026-09-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/road-ahead-projects-under-construction/
+- id: bc-vancouver-sidewalk-condition
+  name: Vancouver sidewalk condition rating
+  description: Sidewalk condition index by segment from Vancouver's 2021 field survey of surface distresses.
+  url: https://opendata.vancouver.ca/explore/dataset/sidewalk-condition-rating/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: sidewalk-condition-rating
+  metadata_modified: '2026-08-28'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/sidewalk-condition-rating/
+- id: bc-vancouver-public-streets
+  name: Vancouver public streets (centreline)
+  description: Street centrelines and names for Vancouver public streets, part of the city's street network datasets.
+  url: https://opendata.vancouver.ca/explore/dataset/public-streets/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: P1W
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: public-streets
+  metadata_modified: '2026-11-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/public-streets/
+- id: bc-vancouver-bike-racks
+  name: Vancouver bike racks
+  description: Installed and planned City bike racks on Vancouver public property.
+  url: https://opendata.vancouver.ca/explore/dataset/bike-racks/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: P2M
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: bike-racks
+  metadata_modified: '2021-04-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/bike-racks/
+- id: bc-lime-vancouver-gbfs
+  name: Lime Vancouver shared e-scooter/e-bike GBFS feed
+  description: Real-time GBFS feed of available Lime shared vehicles in Vancouver, with system information and vehicle status.
+  url: https://data.lime.bike/api/partners/v2/gbfs/vancouver_bc/gbfs.json
+  type: api
+  publisher: Lime
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - transport
+  licence: terms-of-use
+  licence_url: https://www.li.me/gbfs-terms
+  openness_note: Private operator feed under Lime's GBFS terms (license_url in system_information).
+  formats:
+    - GBFS
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-lime-kelowna-gbfs
+  name: Lime Kelowna shared e-scooter/e-bike GBFS feed
+  description: Real-time GBFS feed of available Lime shared vehicles in Kelowna, with system information and vehicle status.
+  url: https://data.lime.bike/api/partners/v2/gbfs/kelowna/gbfs.json
+  type: api
+  publisher: Lime
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Kelowna
+  subjects:
+    - transport
+  licence: terms-of-use
+  licence_url: https://www.li.me/gbfs-terms
+  openness_note: Private operator feed under Lime's GBFS terms (license_url in system_information).
+  formats:
+    - GBFS
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-traffic-volume
+  name: Victoria traffic volume counts
+  description: 24-hour traffic volume counts on City of Victoria streets, updated as needed (typically in summer); companion speed counts layer.
+  url: https://opendata.victoria.ca/datasets/060ef2302b0a43998ae4c096150b429b_28
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-bike-lanes
+  name: Victoria bike lanes
+  description: 'City of Victoria bike facilities by type: AAA protected, shared-use streets, painted lanes, shared bus-bike lanes and signed routes.'
+  url: https://opendata.victoria.ca/datasets/34632d5ee89d40ffa0462e717ae49d0b_23
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-parking-spaces
+  name: Victoria on-street parking spaces with rates and time limits
+  description: Metered and unmetered parking spaces in the City of Victoria, with rates and time limits.
+  url: https://opendata.victoria.ca/datasets/f3517d5a70c7433ca9fa509b66b83f77_6
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-sidewalks
+  name: Victoria sidewalks
+  description: Surveyed sidewalks in the City of Victoria.
+  url: https://opendata.victoria.ca/datasets/cb26c41c4178411793a71776beb1ec2a_8
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-marked-crosswalks
+  name: Victoria marked crosswalks
+  description: Point locations of marked crosswalks in the City of Victoria.
+  url: https://opendata.victoria.ca/datasets/051703c34f2548ebaab0db9ab2b2c81b_18
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-surrey-traffic-signals
+  name: Surrey traffic signals
+  description: Traffic signal locations by type in the City of Surrey.
+  url: https://opendata-surrey.hub.arcgis.com/datasets/de83544b43134bde90069e56cc4851c8_0
+  type: dataset
+  publisher: City of Surrey
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Surrey
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata-surrey.hub.arcgis.com/pages/55089a19491a4fe59a41e059fd8af708
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-surrey-traffic-cameras
+  name: Surrey traffic cameras
+  description: Locations of traffic cameras at major signalized intersections in Surrey.
+  url: https://opendata-surrey.hub.arcgis.com/datasets/94b17026e83d49d58b41fd75933166db_0
+  type: dataset
+  publisher: City of Surrey
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Surrey
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata-surrey.hub.arcgis.com/pages/55089a19491a4fe59a41e059fd8af708
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-surrey-traffic-loops
+  name: Surrey traffic loop detectors
+  description: Traffic loop detectors that feed data to Surrey's traffic signal control system.
+  url: https://opendata-surrey.hub.arcgis.com/datasets/e2e1f5ae83ba4baeb4c53c68bbeb1cc7_0
+  type: dataset
+  publisher: City of Surrey
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Surrey
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata-surrey.hub.arcgis.com/pages/55089a19491a4fe59a41e059fd8af708
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-surrey-bike-routes
+  name: Surrey bike routes
+  description: City of Surrey bike routes, including shoulders and shared facilities.
+  url: https://opendata-surrey.hub.arcgis.com/datasets/254d3851b1f74079bc1e5b01b1801381_0
+  type: dataset
+  publisher: City of Surrey
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Surrey
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata-surrey.hub.arcgis.com/pages/55089a19491a4fe59a41e059fd8af708
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-surrey-pay-parking-stations
+  name: Surrey pay parking stations
+  description: Locations of pay parking stations in the City of Surrey.
+  url: https://opendata-surrey.hub.arcgis.com/datasets/b55c1dc09b6d484fa4ce8cce7e4e5380_0
+  type: dataset
+  publisher: City of Surrey
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Surrey
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata-surrey.hub.arcgis.com/pages/55089a19491a4fe59a41e059fd8af708
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-surrey-road-centrelines
+  name: Surrey road centrelines
+  description: City of Surrey road network as road centrelines.
+  url: https://opendata-surrey.hub.arcgis.com/datasets/cb1701e13d244ef0bbb3405e672d8ed0_0
+  type: dataset
+  publisher: City of Surrey
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Surrey
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata-surrey.hub.arcgis.com/pages/55089a19491a4fe59a41e059fd8af708
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-surrey-sidewalks
+  name: Surrey sidewalks
+  description: Centrelines of sidewalks in the City of Surrey.
+  url: https://opendata-surrey.hub.arcgis.com/datasets/0acfdc5d6ab048bb8311173e82e0fa9d_0
+  type: dataset
+  publisher: City of Surrey
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Surrey
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata-surrey.hub.arcgis.com/pages/55089a19491a4fe59a41e059fd8af708
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-burnaby-traffic-signals
+  name: Burnaby traffic signals
+  description: Traffic control devices at all signalized intersections in the City of Burnaby.
+  url: https://data.burnaby.ca/datasets/384bc00ee1374088a4b1a998577dc51e_1
+  type: dataset
+  publisher: City of Burnaby
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Burnaby
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.burnaby.ca/pages/open-government-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-kelowna-active-transportation-network
+  name: Kelowna active transportation network
+  description: Pedestrian and bicycle networks within the City of Kelowna.
+  url: https://opendata.kelowna.ca/datasets/d96897fe9f6348cfb33a497c8684707a_0
+  type: dataset
+  publisher: City of Kelowna
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Kelowna
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.kelowna.ca/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-kelowna-residential-parking-zones
+  name: Kelowna residential parking zones
+  description: Residential parking zones in the City of Kelowna.
+  url: https://opendata.kelowna.ca/datasets/61f2190f6d614555ac46faec7254407a_5
+  type: dataset
+  publisher: City of Kelowna
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Kelowna
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.kelowna.ca/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-kamloops-parking-ticket-locations
+  name: Kamloops parking ticket locations
+  description: Locations of parking tickets issued in the City of Kamloops.
+  url: https://mydata-kamloops.opendata.arcgis.com/datasets/82105b1d38e24715bf58262eadc38930_15
+  type: dataset
+  publisher: City of Kamloops
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Kamloops
+  subjects:
+    - transport
+    - law
+  licence: municipal-ogl
+  licence_url: https://www.kamloops.ca/open-data-catalogue-disclaimer
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-kamloops-sidewalks
+  name: Kamloops sidewalks
+  description: Sidewalk network of the City of Kamloops.
+  url: https://mydata-kamloops.opendata.arcgis.com/datasets/edd854a5c4de45a384098d1273b1dad5_25
+  type: dataset
+  publisher: City of Kamloops
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Kamloops
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://www.kamloops.ca/open-data-catalogue-disclaimer
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-kamloops-snow-plow-zones
+  name: Kamloops snow plow zones
+  description: Snow plow zones used for winter road maintenance in the City of Kamloops.
+  url: https://mydata-kamloops.opendata.arcgis.com/datasets/361b29a142d74026aa7879aed2320b9c_36
+  type: dataset
+  publisher: City of Kamloops
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Kamloops
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://www.kamloops.ca/open-data-catalogue-disclaimer
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-translink-trip-diary-screenline
+  name: TransLink Metro Vancouver Regional Trip Diary and Screenline Surveys
+  description: Reports and interactive dashboards from Metro Vancouver's regional trip diary (2004-2023) and traffic screenline surveys (2008-2023).
+  url: https://www.translink.ca/plans-and-projects/data-and-information/research-and-insights
+  type: dataset
+  publisher: TransLink
+  jurisdiction:
+    level: regional
+    region: BC
+    place: Metro Vancouver
+  subjects:
+    - transport
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: Published as PDF reports and Tableau dashboards; no open licence or raw microdata download found on the page.
+  formats:
+    - PDF
+    - Tableau
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-translink-truck-routes
+  name: TransLink truck routes (Metro Vancouver)
+  description: Municipal truck routes, truck restrictions and advisories, provincial highways and federal roads in Metro Vancouver for goods movement planning.
+  url: https://catalogue.data.gov.bc.ca/dataset/translink-truck-routes
+  type: dataset
+  publisher: TransLink
+  jurisdiction:
+    level: regional
+    region: BC
+    place: Metro Vancouver
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://www.translink.ca/-/media/translink/documents/plans-and-projects/managing-the-transit-network/tspr/open-government-license-translink-tspr.pdf
+  formats:
+    - GEOJSON
+    - SHP
+    - KML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: translink-truck-routes
+  metadata_modified: '2021-11-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-vancouver-designated-floodplain
+  name: Vancouver designated floodplain (coastal and Still Creek)
+  description: Coastal and Still Creek designated floodplain areas in the City of Vancouver, reflecting sea level rise planning, as GIS layers and API.
+  url: https://opendata.vancouver.ca/explore/dataset/designated-floodplain/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: designated-floodplain
+  metadata_modified: '2026-08-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/designated-floodplain/
+- id: bc-vancouver-noise-control-areas
+  name: Vancouver noise control areas
+  description: Boundaries of Vancouver areas where noise levels are limited by City bylaws, for noise bylaw and land-use reference.
+  url: https://opendata.vancouver.ca/explore/dataset/noise-control-areas/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - nature_and_environment
+    - law
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: P1W
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: noise-control-areas
+  metadata_modified: '2020-11-19'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/noise-control-areas/
+- id: bc-victoria-parks-trees
+  name: Victoria Tree Species (Parks Trees Database)
+  description: City of Victoria parks and street tree inventory with species, botanical/common name, DBH, height, crown width and growing space.
+  url: https://opendata.victoria.ca/datasets/36e90771770542baaa89afddce69195a_15
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-surveyed-trees
+  name: Victoria Surveyed Trees
+  description: Trees surveyed by City of Victoria engineering surveyors over several decades; better positional accuracy than the parks tree layer but few attributes.
+  url: https://opendata.victoria.ca/datasets/46b88e1709dc408495aedfabf7beed31_7
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-tree-canopy-2023
+  name: Victoria Tree Canopy 2023 (LiDAR raster)
+  description: LiDAR-derived 1 m tree canopy raster (TIF) for the City of Victoria, 2023; earlier 2013 and 2019 canopy rasters are also on the portal.
+  url: https://opendata.victoria.ca/datasets/2f6665924f5747b69c07f103930ba77d
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - TIFF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-natural-areas
+  name: Victoria Natural Areas
+  description: Natural areas in Victoria parks by ecosystem type (older forest, second growth, woodland, wetland, coastal bluff, riparian, herbaceous) with disturbance and ground-truth fields.
+  url: https://opendata.victoria.ca/datasets/173ae4eddb4748bda20963469e3844f2_22
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-new-westminster-tree-inventory
+  name: New Westminster Tree Inventory (Active Trees)
+  description: City of New Westminster inventory of existing maintained trees with species, cultivar, DBH, height, spread, planting date, ownership and adoption status.
+  url: https://opendata.newwestcity.ca/datasets/ecf5ae0b5e4d42679b06cdded821b6d3_0
+  type: dataset
+  publisher: City of New Westminster
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: New Westminster
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://opendata.newwestcity.ca/pages/terms-of-use
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-kelowna-tree-inventory
+  name: Kelowna Tree Inventory
+  description: Inventory of trees maintained by the City of Kelowna with species, genus, common name, cultivar, DBH, status, watering and inventory dates.
+  url: https://opendata.kelowna.ca/datasets/39d13a47b8f94cce82a9b4c86efc8ee7_17
+  type: dataset
+  publisher: City of Kelowna
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Kelowna
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://opendata.kelowna.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-kamloops-trees
+  name: Kamloops Trees
+  description: City of Kamloops tree inventory with species, diameter, height, spread, condition, defects, risk rating, ownership and year planted.
+  url: https://mydata-kamloops.opendata.arcgis.com/datasets/e14c04be6c6c4692b70147edb937088c_12
+  type: dataset
+  publisher: City of Kamloops
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Kamloops
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://www.kamloops.ca/open-data-catalogue-disclaimer
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-prince-george-trees
+  name: Prince George Trees
+  description: GPS-collected City of Prince George tree assets with Latin and common names, tree space type, planting and removal dates and life-cycle status.
+  url: https://data-CityofPG.opendata.arcgis.com/datasets/382244b24c054f0ab92ca9d76facd44c_0
+  type: dataset
+  publisher: City of Prince George
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Prince George
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://pgmapinfo.princegeorge.ca/opendata/CityofPrinceGeorge_Open_Government_License_Open_Data.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data-cityofpg.opendata.arcgis.com/datasets/382244b24c054f0ab92ca9d76facd44c_0
+- id: bc-prince-george-intact-forest
+  name: Prince George Intact Forest
+  description: Forest stands with interior forest conditions (low human disturbance) in Prince George, derived from Terrestrial Ecosystem Mapping; for research and planning.
+  url: https://data-CityofPG.opendata.arcgis.com/datasets/31b2126c4eda441fa356c82ecdaa5584_2
+  type: dataset
+  publisher: City of Prince George
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Prince George
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://pgmapinfo.princegeorge.ca/opendata/CityofPrinceGeorge_Open_Government_License_Open_Data.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data-cityofpg.opendata.arcgis.com/datasets/31b2126c4eda441fa356c82ecdaa5584_2
+- id: bc-surrey-tree-canopy
+  name: Surrey Tree Canopy
+  description: LiDAR-derived tree canopy cover polygons for the City of Surrey to track urban forest change; 2018 and 2022 canopy layers are offered as DWG/GDB downloads.
+  url: https://opendata-surrey.hub.arcgis.com/datasets/94c029a6aad34960a73b84963b931048_0
+  type: dataset
+  publisher: City of Surrey
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Surrey
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://opendata-surrey.hub.arcgis.com/pages/55089a19491a4fe59a41e059fd8af708
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-surrey-park-specimen-trees
+  name: Surrey Park and Street Trees (Urban Forestry)
+  description: Street and park trees maintained by Surrey Parks Urban Forestry with genus, species, variety, tree well, watering, heritage/significant flags (partial inventory).
+  url: https://opendata-surrey.hub.arcgis.com/datasets/626b2212e0594eadb8a86ccf0b9640c2_0
+  type: dataset
+  publisher: City of Surrey
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Surrey
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://opendata-surrey.hub.arcgis.com/pages/55089a19491a4fe59a41e059fd8af708
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-surrey-important-trees
+  name: Surrey Important Trees
+  description: Significant and heritage trees under Surrey's Tree Preservation By-law or Heritage Register, on public and private property, with species and plaque numbers.
+  url: https://opendata-surrey.hub.arcgis.com/datasets/f0c0825d5839482fa0e4172774250e56_0
+  type: dataset
+  publisher: City of Surrey
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Surrey
+  subjects:
+    - nature_and_environment
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://opendata-surrey.hub.arcgis.com/pages/55089a19491a4fe59a41e059fd8af708
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-vancouver-storefronts-inventory
+  name: Storefronts inventory (Vancouver)
+  description: Annual inventory of storefront condition, use and vacancy across Vancouver, used to monitor retail health.
+  url: https://opendata.vancouver.ca/explore/dataset/storefronts-inventory/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: storefronts-inventory
+  metadata_modified: '2026-09-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/storefronts-inventory/
+- id: bc-vancouver-business-improvement-areas
+  name: Business improvement areas (Vancouver)
+  description: Boundary areas of Vancouver's Business Improvement Areas (BIAs).
+  url: https://opendata.vancouver.ca/explore/dataset/business-improvement-areas-bia/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: business-improvement-areas-bia
+  metadata_modified: '2026-05-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/business-improvement-areas-bia/

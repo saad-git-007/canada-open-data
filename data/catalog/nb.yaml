@@ -1714,3 +1714,329 @@
     code: 200
     via: http
     final_url: https://gnb.socrata.com/Population-and-Demographics/NB-Births-By-Month-Of-Birth-1980-2018-Naissances-a/swfx-w2jy
+- id: nb-dti-highway-network
+  name: New Brunswick DTI highway network (linear reference)
+  name_fr: Réseau des autoroutes du Ministère des Transports et de l'Infrastructure du Nouveau-Brunswick
+  description: Linear reference network of roads and highways managed by the NB Department of Transportation and Infrastructure, by route number and name.
+  url: https://gnb.socrata.com/d/73ih-yyca
+  type: dataset
+  publisher: New Brunswick Department of Transportation and Infrastructure
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - transport
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - GEOJSON
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Roads-Driving-and-Transport/New-Brunswick-Department-of-Transportation-and-Inf/73ih-yyca
+- id: nb-motor-vehicle-inspection-stations
+  name: New Brunswick motor vehicle inspection stations
+  name_fr: Stations d'inspection de véhicules du Nouveau-Brunswick
+  description: List and map of all licensed motor vehicle inspection stations in New Brunswick.
+  url: https://gnb.socrata.com/d/pubf-i2zd
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - transport
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - GEOJSON
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Roads-Driving-and-Transport/New-Brunswick-Motor-Vehicle-Inspection-Stations-St/pubf-i2zd
+- id: nb-road-test-wait-times
+  name: New Brunswick average wait for passenger vehicle road test (monthly)
+  name_fr: Délai d'attente moyen pour une épreuve de conduite pratique pour une voiture particulière - mensuel
+  description: Monthly average wait in days to obtain a passenger vehicle road test in New Brunswick.
+  url: https://gnb.socrata.com/d/gn96-gprr
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - transport
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Metrics/Average-Wait-for-Passenger-Vehicle-Road-Test-Month/gn96-gprr
+- id: nb-government-buildings-ghg
+  name: New Brunswick greenhouse gas emissions from government-owned buildings
+  name_fr: Émissions de gaz à effet de serre des bâtiments gouvernementaux
+  description: GHG emissions from energy consumed in Government of New Brunswick buildings (schools, hospitals, offices), with a companion table by energy type.
+  url: https://gnb.socrata.com/d/cyq6-4vdj
+  type: dataset
+  publisher: Service New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://gnb.socrata.com
+    id: cyq6-4vdj
+  metadata_modified: '2025-12-11'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Environment/Greenhouse-Gas-Emissions-from-Government-owned-bui/cyq6-4vdj
+- id: nb-local-climate-adaptation-plans
+  name: New Brunswick climate change adaptation plans of local governments
+  name_fr: Plans d'adaptation aux changements climatiques des gouvernements locaux
+  description: Status of climate change adaptation plan development for each New Brunswick local government, as a table and GeoNB map service.
+  url: https://gnb.socrata.com/d/9csu-v58x
+  type: dataset
+  publisher: New Brunswick Department of Environment and Local Government
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://gnb.socrata.com
+    id: 9csu-v58x
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Geographic-Data/Climate-Change-Adaptation-Plans-of-Local-Governmen/9csu-v58x
+- id: nb-wildlife-management-zones
+  name: New Brunswick Wildlife Management Zones
+  description: Administrative zones used to manage populations and harvest of deer, moose, bear and furbearers in New Brunswick.
+  url: https://gnb.socrata.com/d/5nbi-4ve3
+  type: dataset
+  publisher: Government of New Brunswick (Natural Resources and Energy Development)
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - nature_and_environment
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/fff12cc9-5069-300f-49c2-889f42477d04
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Geographic-Data/Wildlife-Management-Zones-Zones-d-am-nagement-de-l/5nbi-4ve3
+- id: nb-dead-game-mortality
+  name: New Brunswick Dead Game (non-hunt mortality) data
+  description: Records of big game deaths not caused by hunting or trapping (vehicle, predators, disease, etc.) with locations.
+  url: https://gnb.socrata.com/d/k3v8-y3a5
+  type: dataset
+  publisher: Government of New Brunswick (Natural Resources and Energy Development)
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - nature_and_environment
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/82cd7a8a-3ca9-c06d-940c-4a0201bb1f65
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Lands-Forests-and-Wildlife/Dead-Game-non-hunt-mortality-data-Donn-es-de-Gibie/k3v8-y3a5
+- id: nb-old-forest-communities-habitats
+  name: New Brunswick Forest Communities and Habitats (old forest)
+  description: Designated forest patches meeting criteria for Old Forest Communities and Old Forest Wildlife Habitats on NB Crown land.
+  url: https://gnb.socrata.com/d/kpf6-cin5
+  type: dataset
+  publisher: Government of New Brunswick (Natural Resources and Energy Development)
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - nature_and_environment
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/94ad3065-7df8-a3e8-a9a8-69e3244bf6f1
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Lands-Forests-and-Wildlife/Forest-Communities-and-Habitats-Communaut-s-et-hab/kpf6-cin5
+- id: nb-ecological-land-classification
+  name: New Brunswick Ecological Land Classification
+  description: NB's seven ecoregions with nested ecodistricts and ecosites, based on climate, elevation, geomorphology and vegetation.
+  url: https://gnb.socrata.com/d/mbs9-56mm
+  type: dataset
+  publisher: Government of New Brunswick (Natural Resources and Energy Development)
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - nature_and_environment
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - FGDB/GDB
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/2780b1e3-1aa9-e43a-aad2-bfe28a09d256
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/GeoNB/Ecological-Land-Classification-Classification-colo/mbs9-56mm
+- id: nb-business-improvement-areas
+  name: Business Improvement Areas (New Brunswick)
+  description: Polygons of New Brunswick Business Improvement Area boundaries as defined under the Business Improvement Areas Act.
+  url: https://gnb.socrata.com/d/bq2v-e99k
+  type: dataset
+  publisher: Service New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - economics_and_industry
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://gnb.socrata.com
+    id: bq2v-e99k
+  metadata_modified: '2024-04-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/GeoNB/Business-Improvement-Areas-BIA-Zone-d-am-lioration/bq2v-e99k
+- id: nb-motor-vehicle-dealerships
+  name: New Brunswick Motor Vehicle Dealerships
+  description: List and map of licensed new and used motor vehicle dealerships in New Brunswick.
+  url: https://gnb.socrata.com/d/3ze6-kve5
+  type: dataset
+  publisher: New Brunswick Department of Justice and Public Safety
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - economics_and_industry
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://gnb.socrata.com
+    id: 3ze6-kve5
+  metadata_modified: '2026-09-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Roads-Driving-and-Transport/New-Brunswick-Motor-Vehicle-Dealerships-Concession/3ze6-kve5
+- id: nb-eub-petroleum-prices
+  name: New Brunswick maximum petroleum prices (EUB)
+  name_fr: Prix maximaux des produits pétroliers au Nouveau-Brunswick (CESP)
+  description: Current maximum regulated prices for gasoline, diesel and heating oil in New Brunswick set by the Energy and Utilities Board.
+  url: https://nbeub.ca/current-petroleum-prices-2
+  type: dataset
+  publisher: New Brunswick Energy and Utilities Board
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - economics_and_industry
+    - transport
+  licence: terms-of-use
+  licence_url: https://nbeub.ca/
+  openness_note: HTML price page on the board website; no open licence or bulk history download seen.
+  formats:
+    - HTML
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

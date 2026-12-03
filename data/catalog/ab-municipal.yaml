@@ -1304,7 +1304,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: tq23-qn4m
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -1397,7 +1397,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: xb8m-zs67
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -2875,7 +2875,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: 2ccn-pwtu
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -3284,7 +3284,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: vr9r-mchr
-  metadata_modified: '2026-11-26'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -3315,7 +3315,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: q9hh-gfbx
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -3402,7 +3402,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: kami-qbfh
-  metadata_modified: '2026-11-26'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -3464,7 +3464,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: enr4-crti
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -3496,7 +3496,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: qndb-27qm
-  metadata_modified: '2026-11-26'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -3528,7 +3528,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: tfmd-grpe
-  metadata_modified: '2026-11-26'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -3560,7 +3560,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: jjkg-kv4n
-  metadata_modified: '2026-11-26'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -3591,7 +3591,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: ikeb-n5bc
-  metadata_modified: '2026-11-26'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -3622,7 +3622,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: 7v8c-cjjm
-  metadata_modified: '2026-11-26'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -5330,7 +5330,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: 23m4-i42g
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -5394,7 +5394,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: hh57-r3mr
-  metadata_modified: '2026-11-26'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -5651,3 +5651,1271 @@
     code: 200
     via: http
     final_url: https://data.edmonton.ca/Administrative/Edmonton-Public-School-Board-Ward-Boundaries_Curre/y5qu-dj6t
+- id: ab-calgary-traffic-signals
+  name: Calgary traffic signals
+  description: Locations of traffic signals maintained by the City of Calgary, updated daily.
+  url: https://data.calgary.ca/d/qr97-4jvx
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: qr97-4jvx
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Health-and-Safety/Traffic-Signals/qr97-4jvx
+- id: ab-calgary-crosswalks
+  name: Calgary crosswalks
+  description: Locations of marked crosswalks in Calgary, for pedestrian safety and walkability mapping.
+  url: https://data.calgary.ca/d/hxgg-rpad
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: hxgg-rpad
+  metadata_modified: '2026-11-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Health-and-Safety/Crosswalks/hxgg-rpad
+- id: ab-calgary-on-street-parking-zones
+  name: Calgary on-street parking zones and rates
+  description: Calgary Parking Authority on-street paid parking zones, linked to hourly prices by price zone in a companion rates table (45az-7kh9).
+  url: https://data.calgary.ca/d/rhkg-vwwp
+  type: dataset
+  publisher: Calgary Parking Authority
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: rhkg-vwwp
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Transportation-Transit/On-Street-Parking-Zones/rhkg-vwwp
+- id: ab-calgary-residential-parking-zones
+  name: Calgary on-street residential parking zones
+  description: Lines showing Calgary residential parking restriction zones, from Calgary Parking Authority field checks and sign data.
+  url: https://data.calgary.ca/d/2rmy-g65b
+  type: dataset
+  publisher: Calgary Parking Authority
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: 2rmy-g65b
+  metadata_modified: '2026-11-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Transportation-Transit/On-Street-Residential-Parking-Zones/2rmy-g65b
+- id: ab-calgary-speed-limits
+  name: Calgary speed limits
+  description: Posted maximum speed limits on Calgary roads (other than the default 40 km/h residential limit).
+  url: https://data.calgary.ca/d/2bwu-t32v
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: 2bwu-t32v
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Health-and-Safety/Speed-Limits/2bwu-t32v
+- id: ab-calgary-construction-detours
+  name: Calgary construction detours and scheduled road closures
+  description: Scheduled Calgary road closures for construction, maintenance and utility work, updated twice daily.
+  url: https://data.calgary.ca/d/w8zq-79bq
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: w8zq-79bq
+  metadata_modified: '2026-11-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Transportation-Transit/Construction-Detours/w8zq-79bq
+- id: ab-calgary-micromobility-locations
+  name: Calgary shared e-scooter and e-bike locations
+  description: 15-minute snapshots of available shared e-scooters and e-bikes in Calgary, extracted from Lime and Bird GBFS feeds.
+  url: https://data.calgary.ca/d/8mci-3bzr
+  type: api
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: realtime
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: 8mci-3bzr
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Transportation-Transit/Micromobility-Locations/8mci-3bzr
+- id: ab-calgary-street-centreline
+  name: Calgary street centreline
+  description: Centreline network of Calgary street rights-of-way, broken at intersections, for routing and geocoding.
+  url: https://data.calgary.ca/d/4dx8-rtm5
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P3M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: 4dx8-rtm5
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Transportation-Transit/Street-Centreline/4dx8-rtm5
+- id: ab-calgary-cbd-cordon-count
+  name: Calgary Central Business District cordon count
+  description: Annual May count at about 30 points of how people travel into and out of downtown Calgary by mode (yearly tables from 2012).
+  url: https://data.calgary.ca/d/ii28-85m5
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: ii28-85m5
+  metadata_modified: '2023-12-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Transportation-Transit/Central-Business-District-Cordon-Count-2023/ii28-85m5
+- id: ab-edmonton-bike-routes
+  name: Edmonton bike routes
+  description: On-road and off-road bike routes in the City of Edmonton, updated weekly.
+  url: https://data.edmonton.ca/d/vd4b-a4iv
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: vd4b-a4iv
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Transportation-Infrastructure/Bike-Routes/vd4b-a4iv
+- id: ab-edmonton-micromobility-trips
+  name: Edmonton shared e-scooter and e-bike trips
+  description: Trip records for shared e-scooters and e-bikes in Edmonton since June 2022, with very short trips removed and times rounded.
+  url: https://data.edmonton.ca/d/73zp-zcvj
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: 73zp-zcvj
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/dataset/Micromobility-Trips/73zp-zcvj
+- id: ab-edmonton-e-scooter-locations
+  name: Edmonton shared e-scooter locations
+  description: Near real-time available e-scooter locations in Edmonton extracted from Lime, Bird and Neuron GBFS feeds.
+  url: https://data.edmonton.ca/d/vq44-ni9f
+  type: api
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: realtime
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: vq44-ni9f
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Monitoring-and-Data-Collection/E-Scooter-Locations/vq44-ni9f
+- id: ab-edmonton-lrt-on-time-performance
+  name: Edmonton LRT on-time performance
+  description: Monthly share of Capital and Metro Line LRT trains departing timing points within -29 s/+5 min of schedule (excludes Valley Line).
+  url: https://data.edmonton.ca/d/77dh-qrp7
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: 77dh-qrp7
+  metadata_modified: '2026-11-28'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Transit/LRT-On-Time-Performance/77dh-qrp7
+- id: ab-edmonton-on-demand-transit-ridership
+  name: Edmonton On-Demand Transit ridership
+  description: Monthly total trips on Edmonton Transit Service's On-Demand Transit service.
+  url: https://data.edmonton.ca/d/cjdb-i8t4
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: cjdb-i8t4
+  metadata_modified: '2026-11-28'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Transit/On-Demand-Transit-Ridership/cjdb-i8t4
+- id: ab-edmonton-traffic-disruptions
+  name: Edmonton traffic disruptions
+  description: Major road closures and detours, construction, travel delays and special events affecting Edmonton roads, refreshed several times a day.
+  url: https://data.edmonton.ca/d/k4tx-5k8p
+  type: api
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: k4tx-5k8p
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Transportation/Traffic-Disruptions/k4tx-5k8p
+- id: ab-edmonton-oscam-permits
+  name: Edmonton on-street construction and maintenance (OSCAM) permits
+  description: Active permits for temporary use of Edmonton road space for construction and events, a daily snapshot of work-zone activity.
+  url: https://data.edmonton.ca/d/7wiq-4rgy
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: 7wiq-4rgy
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Transportation-Infrastructure/On-street-Construction-and-Maintenance/7wiq-4rgy
+- id: ab-edmonton-speed-check-signs
+  name: Edmonton speed check sign aggregated speed data
+  description: Vehicle speed counts by speed bin from all Edmonton driver-feedback speed check signs, combined into one table.
+  url: https://data.edmonton.ca/d/h2v4-zkmj
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: h2v4-zkmj
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Vehicle-Speed/Speed-Check-Sign-Aggregated-Data/h2v4-zkmj
+- id: ab-edmonton-vehicle-for-hire-licensing
+  name: Edmonton vehicle-for-hire licensing and inspections by month
+  description: Monthly counts of Edmonton taxi and ride-hailing dispatcher, driver and vehicle licences plus inspection outcomes.
+  url: https://data.edmonton.ca/d/mssj-gszw
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+    - law
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: mssj-gszw
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Community-Services/Vehicle-for-Hire-Licensing-and-Inspections-by-Mont/mssj-gszw
+- id: ab-edmonton-road-network
+  name: Edmonton road network
+  description: Road network centrelines for the City of Edmonton, for routing, geocoding and linking traffic data.
+  url: https://data.edmonton.ca/d/9j8t-zm52
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: irregular
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: 9j8t-zm52
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Transportation-Infrastructure/Road-Network/9j8t-zm52
+- id: ab-edmonton-epark-usage
+  name: Edmonton EPark parking usage history
+  description: Parking utilization history for Edmonton's EPark paid on-street parking zones.
+  url: https://data.edmonton.ca/d/xp33-efzk
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: irregular
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: xp33-efzk
+  metadata_modified: '2024-06-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/dataset/EPark-Parking-Usage-History/xp33-efzk
+- id: ab-bird-leduc-gbfs
+  name: Bird Leduc shared e-scooter GBFS feed
+  description: Real-time GBFS feed of available Bird shared e-scooters in Leduc.
+  url: https://mds.bird.co/gbfs/v2/public/leduc/gbfs.json
+  type: api
+  publisher: Bird
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Leduc
+  subjects:
+    - transport
+  licence: terms-of-use
+  openness_note: Private operator feed under Bird's GBFS Data License Agreement.
+  formats:
+    - GBFS
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-lethbridge-traffic-counts
+  name: Lethbridge traffic counts
+  description: Traffic counts for roadways in the City of Lethbridge.
+  url: https://opendata.lethbridge.ca/datasets/d37288dfd70d48ac9b4426ed68008ba2_0
+  type: dataset
+  publisher: City of Lethbridge
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Lethbridge
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.lethbridge.ca/pages/open-data-license
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-lethbridge-automated-enforcement-locations
+  name: Lethbridge automated traffic enforcement locations
+  description: Locations where automated traffic enforcement may occur in Lethbridge; intersection safety devices in a companion layer.
+  url: https://opendata.lethbridge.ca/datasets/b5dbfd1e8b7b4e449dc8b7bb8d569c6f_0
+  type: dataset
+  publisher: City of Lethbridge
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Lethbridge
+  subjects:
+    - transport
+    - law
+  licence: municipal-ogl
+  licence_url: https://opendata.lethbridge.ca/pages/open-data-license
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-st-albert-traffic-counts
+  name: St. Albert traffic counts (ADT)
+  description: Average daily traffic (ADT) count summaries for St. Albert roads, published as yearly layers (2017-2025).
+  url: https://data.stalbert.ca/datasets/b7fb3dbaf98c4f50baca7bae241a1138_0
+  type: dataset
+  publisher: City of St. Albert
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: St. Albert
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.stalbert.ca/pages/licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-st-albert-pathways-sidewalks
+  name: St. Albert pathways and sidewalks
+  description: Pathways and sidewalks within the City of St. Albert.
+  url: https://data.stalbert.ca/datasets/daa8e10833c94225b81b275be8974a57_0
+  type: dataset
+  publisher: City of St. Albert
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: St. Albert
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.stalbert.ca/pages/licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-alberta-oil-spills-1975-2013
+  name: Alberta oil and gas releases (spills) 1975-2013 (ERCB data, City of Edmonton portal)
+  description: All releases reported to Alberta's Energy Resources Conservation Board from 1975 to February 2013, republished as a table on Edmonton's open data portal.
+  url: https://data.edmonton.ca/d/ek45-xtjs
+  type: dataset
+  publisher: City of Edmonton (source data Energy Resources Conservation Board)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: ek45-xtjs
+  metadata_modified: '2021-06-15'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Environmental-Services/Alberta-Oil-Spills-1975-2013/ek45-xtjs
+- id: ab-calgary-air-quality-near-real-time
+  name: Calgary air quality data (near real-time, Calgary Region Airshed Zone)
+  description: Near-real-time pollutant readings at Calgary monitoring stations collected by the Calgary Region Airshed Zone and submitted to Alberta Environment.
+  url: https://data.calgary.ca/d/g9s5-qhu5
+  docs_url: https://data.calgary.ca/d/uqjm-jxgp
+  type: api
+  publisher: City of Calgary (data from Calgary Region Airshed Zone)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  openness_note: Near-real-time values have not completed quality assurance.
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: continual
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: g9s5-qhu5
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Environment/Air-Quality-Data-near-real-time-/g9s5-qhu5
+- id: ab-calgary-climate-environment-dashboard
+  name: Calgary Climate and Environment Dashboard data table
+  description: Annual values for all metrics on Calgary's Climate and Environment Dashboard (emissions, energy, waste, water and other indicators), with units.
+  url: https://data.calgary.ca/d/5ryq-rqy3
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: 5ryq-rqy3
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Environment/Climate-and-Environment-Dashboard-Data-Table/5ryq-rqy3
+- id: ab-calgary-new-buildings-performance
+  name: Calgary new buildings - energy performance metrics
+  description: Aggregated new-building energy code compliance submissions in Calgary by year, energy performance class and property type, with average floor area and energy metrics.
+  url: https://data.calgary.ca/d/3bzh-9758
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: 3bzh-9758
+  metadata_modified: '2026-09-16'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Environment/Calgary-New-Buildings-Performance-Metrics/3bzh-9758
+- id: ab-calgary-city-buildings-environmental-performance
+  name: City of Calgary-owned buildings - environmental performance metrics (BenchmarkYYC)
+  description: Energy use, greenhouse gas emissions and water use for City of Calgary-owned buildings 2019-2024, collected through the BenchmarkYYC program.
+  url: https://data.calgary.ca/d/r5x7-cju4
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: r5x7-cju4
+  metadata_modified: '2026-09-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Environment/City-of-Calgary-Owned-Buildings-Environmental-Perf/r5x7-cju4
+- id: ab-calgary-historical-rainfall
+  name: Calgary historical rainfall (city rain gauge network)
+  description: Five-minute rainfall from Calgary's tipping-bucket gauges each May-September season since 1988; a current-year companion dataset updates daily.
+  url: https://data.calgary.ca/d/d9kv-swk3
+  docs_url: https://data.calgary.ca/d/c7sr-67sr
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: d9kv-swk3
+  metadata_modified: '2026-07-07'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Environment/Historical-Rainfall/d9kv-swk3
+- id: ab-calgary-airport-noise-exposure-contours
+  name: Calgary airport Noise Exposure Forecast (NEF) contours
+  description: Noise Exposure Forecast contours around Calgary International Airport used as a development constraint under the Land Use Bylaw and airport zoning regulations.
+  url: https://data.calgary.ca/d/g5qu-w8fb
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - nature_and_environment
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: g5qu-w8fb
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Business-and-Economic-Activity/Noise-Exposure-Forecast-Contours/g5qu-w8fb
+- id: ab-edmonton-air-quality-hourly
+  name: Edmonton area air quality readings - hourly (Alberta Air Data Warehouse)
+  description: Hourly ambient air quality parameters at Edmonton-region stations from the Alberta Air Data Warehouse, republished with a SODA API; an AQHI companion exists.
+  url: https://data.edmonton.ca/d/q2nx-cz3n
+  docs_url: https://data.edmonton.ca/d/nybk-nesz
+  type: api
+  publisher: City of Edmonton (data from Alberta Environment and Protected Areas / Alberta Capital Airshed)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: q2nx-cz3n
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Externally-Sourced-Datasets/Edmonton-Area-Air-Quality-Readings-Hourly/q2nx-cz3n
+- id: ab-lethbridge-trees
+  name: Lethbridge Trees
+  description: City of Lethbridge tree inventory with species, diameter, height, spread, condition, planting year, fruit-bearing flag, hardiness zone and neighbourhood.
+  url: https://opendata.lethbridge.ca/datasets/82841132047d47659508f60c52f6346a_0
+  type: dataset
+  publisher: City of Lethbridge
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Lethbridge
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://opendata.lethbridge.ca/pages/open-data-license
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-st-albert-tree-inventory
+  name: St. Albert Tree Inventory
+  description: City of St. Albert owned and maintained trees with species, cultivar, Latin name, year planted, last inspection and pruning dates and fruit-tree flag.
+  url: https://data.stalbert.ca/datasets/4cd6fa57df0b44b895ca6dd69118f10a_0
+  type: dataset
+  publisher: City of St. Albert
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: St. Albert
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.stalbert.ca/pages/licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-strathcona-county-trees
+  name: Strathcona County Trees
+  description: Locations of Strathcona County-managed trees with species, diameter, height and coordinates.
+  url: https://opendata-strathconacounty.hub.arcgis.com/datasets/a8b33727b0e541579e123c6c9e28f3aa_0
+  type: dataset
+  publisher: Strathcona County
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Strathcona County
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://opendata-strathconacounty.hub.arcgis.com/pages/licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-strathcona-county-natural-community-areas
+  name: Strathcona County Natural Community Areas
+  description: Undisturbed or relatively undisturbed land and water with native plant and animal communities in Strathcona County, including urban forests and naturalized areas.
+  url: https://opendata-strathconacounty.hub.arcgis.com/datasets/9e2d3d44c143488c90f3d2cd1c991e89_0
+  type: dataset
+  publisher: Strathcona County
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Strathcona County
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://opendata-strathconacounty.hub.arcgis.com/pages/licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - Esri REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-edmonton-business-census
+  name: Edmonton Business Census
+  description: Annual census of Edmonton businesses with name, location, sector and industry classification for local economic analysis.
+  url: https://data.edmonton.ca/d/8c4b-u4a4
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: 8c4b-u4a4
+  metadata_modified: '2026-11-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Urban-Planning-Economy/Edmonton-Business-Census/8c4b-u4a4
+- id: ab-edmonton-business-improvement-areas
+  name: Business Improvement Areas (Edmonton)
+  description: Boundaries of Edmonton's Business Improvement Areas.
+  url: https://data.edmonton.ca/d/5yn6-xfv3
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: 5yn6-xfv3
+  metadata_modified: '2025-10-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/dataset/Business-Improvement-Areas/5yn6-xfv3
+- id: ab-calgary-business-improvement-areas
+  name: Business Improvement Areas (Calgary)
+  description: Polygons of Calgary's Business Improvement Areas (formerly Business Revitalization Zones).
+  url: https://data.calgary.ca/d/g4gb-t7bt
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: g4gb-t7bt
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Business-and-Economic-Activity/Business-Improvement-Areas/g4gb-t7bt
+- id: ab-calgary-monthly-economic-indicators
+  name: Monthly Economic Indicators (Calgary)
+  description: Monthly set of Calgary economic indicators tracked by City Corporate Economics for its forecasts.
+  url: https://data.calgary.ca/d/7cvb-8ame
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: 7cvb-8ame
+  metadata_modified: '2026-11-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Business-and-Economic-Activity/Monthly-Economic-Indicators/7cvb-8ame
+- id: ab-strathcona-business-directory
+  name: Business Directory (Strathcona County)
+  description: List of businesses operating in Strathcona County with location and type.
+  url: https://opendata-strathconacounty.hub.arcgis.com/datasets/1cccda52dbfc4e3080a17bc9b374746c_0
+  type: dataset
+  publisher: Strathcona County
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Strathcona County
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://opendata-strathconacounty.hub.arcgis.com/pages/licence
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

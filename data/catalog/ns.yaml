@@ -5244,3 +5244,766 @@
     code: 200
     via: http
     final_url: https://data.novascotia.ca/Health-and-Wellness/Ischemic-Heart-Disease-Crude-Prevalence/7yfs-uzwa
+- id: ns-highway-structures
+  name: Nova Scotia highway structures database
+  description: Province-owned or maintained bridges and culverts at least 3 m long plus overhead signs on Nova Scotia roads.
+  url: https://data.novascotia.ca/d/gs26-c3fm
+  type: dataset
+  publisher: Nova Scotia Department of Public Works
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - transport
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Roads-Driving-and-Transport/Structures-Database/gs26-c3fm
+- id: ns-spring-weight-restrictions
+  name: Nova Scotia spring weight restrictions (non-exempt roads)
+  description: Provincial roads subject to spring weight restrictions for heavy vehicles when imposed; a sibling dataset lists exempt roads.
+  url: https://data.novascotia.ca/d/8xvj-phvi
+  type: dataset
+  publisher: Nova Scotia Department of Public Works
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - transport
+  licence: ns-oglns
+  formats:
+    - CSV
+    - GEOJSON
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Roads-Driving-and-Transport/Spring-Weight-Restrictions-Non-Exempt-Roads/8xvj-phvi
+- id: ns-road-hazard-claims
+  name: Nova Scotia road hazard claims
+  description: Number of road hazard (pothole and road damage) claims presented against the Province of Nova Scotia.
+  url: https://data.novascotia.ca/d/2fpa-pjt2
+  type: dataset
+  publisher: Nova Scotia Department of Public Works
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - transport
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Roads-Driving-and-Transport/Road-Hazard-Claims/2fpa-pjt2
+- id: ns-off-highway-vehicle-registrations
+  name: Nova Scotia off-highway vehicle registrations by county
+  description: Number of registered off-highway vehicles (ATVs, snowmobiles and similar) in Nova Scotia by county.
+  url: https://data.novascotia.ca/d/3rmt-ggpk
+  type: dataset
+  publisher: Service Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - transport
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Roads-Driving-and-Transport/Off-Highway-Vehicle-Registration/3rmt-ggpk
+- id: ns-driver-training-schools
+  name: Nova Scotia driver training schools
+  description: Driver training schools licensed in Nova Scotia to provide theory and practical driving lessons.
+  url: https://data.novascotia.ca/d/hijj-kp39
+  type: dataset
+  publisher: Service Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - transport
+    - education_and_training
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Roads-Driving-and-Transport/Driver-Training-Schools/hijj-kp39
+- id: ns-sea-level-rise-projections-cmip6
+  name: Nova Scotia sea level rise projections (CMIP6)
+  description: Sea level rise projections for Nova Scotia locations based on CMIP6, published on the Nova Scotia open data portal (supersedes CMIP5/CMIP3 versions).
+  url: https://data.novascotia.ca/d/ncpw-qf9z
+  type: dataset
+  publisher: Government of Nova Scotia (Environment and Climate Change)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+  licence: ns-oglns
+  formats:
+    - CSV
+    - XLS
+    - XML
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Nature-and-Environment/NS-Sea-Level-Rise-Projections-CMIP6-/ncpw-qf9z
+- id: ns-ambient-air-quality-monitoring
+  name: Nova Scotia provincial ambient air quality monitoring stations and hourly data
+  description: Provincial air monitoring station list plus per-station hourly datasets for ozone, PM2.5, CO and other pollutants on the Nova Scotia open data portal.
+  url: https://data.novascotia.ca/d/3bbm-drnh
+  type: dataset
+  publisher: Nova Scotia Department of Environment and Climate Change
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 3bbm-drnh
+  metadata_modified: '2022-08-10'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Environment-and-Energy/Nova-Scotia-Provincial-Ambient-Air-Quality-Monitor/3bbm-drnh
+- id: ns-climate-change-projections-cmip6
+  name: Nova Scotia climate change projections (CMIP6)
+  description: 62 climate indices for Nova Scotia, its 18 counties and 42 subdivisions under SSP2-4.5 and SSP5-8.5, from the 2025 provincial climate risk assessment.
+  url: https://data.novascotia.ca/d/vmh8-8a3a
+  type: dataset
+  publisher: Nova Scotia Department of Environment and Climate Change
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: vmh8-8a3a
+  metadata_modified: '2026-07-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Nature-and-Environment/NS-Climate-Change-Projections-CMIP6-/vmh8-8a3a
+- id: ns-road-weather-station-data
+  name: Nova Scotia road weather information system (RWIS) station data
+  description: Weather observations from Nova Scotia Public Works road weather stations around the province, with a site ID table.
+  url: https://data.novascotia.ca/d/kafq-j9u4
+  type: dataset
+  publisher: Nova Scotia Department of Public Works
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+    - transport
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: kafq-j9u4
+  metadata_modified: '2025-09-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Environment-and-Energy/NS-Weather-Station-Data/kafq-j9u4
+- id: ns-deer-management-zones
+  name: Nova Scotia Deer Management Zones
+  description: The 12 deer management zones of Nova Scotia, where deer hunting regulations may vary.
+  url: https://data.novascotia.ca/d/m6qa-i3w9
+  type: dataset
+  publisher: Government of Nova Scotia (Natural Resources)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+  licence: ns-oglns
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Lands-Forests-and-Wildlife/Deer-Management-Zones/m6qa-i3w9
+- id: ns-bear-harvest-observations
+  name: Nova Scotia Bear Harvest and Observation Data
+  description: Extract of black bear hunting and snaring harvest records from NS Wildlife Resources System; companion bear observation (md32-dv7u) and effort tables.
+  url: https://data.novascotia.ca/d/i5e4-vyc8
+  type: dataset
+  publisher: Government of Nova Scotia (Natural Resources)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Lands-Forests-and-Wildlife/Bear-Harvest-Data/i5e4-vyc8
+- id: ns-freshwater-fish-species-distribution
+  name: Nova Scotia Freshwater Fish Species Distribution Records
+  description: Freshwater fish species recorded in survey data throughout Nova Scotia, 1941-2019.
+  url: https://data.novascotia.ca/d/jgyj-d4fh
+  type: dataset
+  publisher: Government of Nova Scotia (Fisheries and Aquaculture)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Fishing-and-Aquaculture/Nova-Scotia-Freshwater-Fish-Species-Distribution-R/jgyj-d4fh
+- id: ns-fish-hatchery-stocking
+  name: Nova Scotia Fish Hatchery Stocking Records
+  description: 'Trout and salmon stocking records from NS fish hatcheries 1976-2025: size, number, location, stock and life stage.'
+  url: https://data.novascotia.ca/d/8e4a-m6fw
+  type: dataset
+  publisher: Government of Nova Scotia (Fisheries and Aquaculture)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Fishing-and-Aquaculture/Nova-Scotia-Fish-Hatchery-Stocking-Records/8e4a-m6fw
+- id: ns-ecological-land-classification
+  name: Nova Scotia Ecological Land Classification (ELC) 2015
+  description: Hierarchical mapping of Nova Scotia's forest ecosystems into ecoregions, ecodistricts and ecosections.
+  url: https://data.novascotia.ca/d/q6zd-39t3
+  type: dataset
+  publisher: Government of Nova Scotia (Natural Resources and Renewables)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+  licence: ns-oglns
+  formats:
+    - SHP
+    - GeoJSON
+    - KML
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Lands-Forests-and-Wildlife/Ecological-Land-Classification-ELC-2015/q6zd-39t3
+- id: ns-cmar-coastal-water-quality
+  name: CMAR Coastal Monitoring Program water quality data (Nova Scotia)
+  description: Station locations plus county datasets of coastal temperature, dissolved oxygen and salinity sensor data from the CMAR Coastal Monitoring Program.
+  url: https://data.novascotia.ca/d/cjfb-f4d4
+  type: dataset
+  publisher: Government of Nova Scotia (Fisheries and Aquaculture)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Nature-and-Environment/Nova-Scotia-Water-Quality-Data-Station-Locations/cjfb-f4d4
+- id: ns-cmar-inland-water-quality
+  name: Nova Scotia Inland Water Quality Dataset (CMAR)
+  description: Water quality data from stationary sensors in Nova Scotia rivers and lakes from CMAR's Coastal Monitoring Program.
+  url: https://data.novascotia.ca/d/qaf8-y5x2
+  type: dataset
+  publisher: Government of Nova Scotia (Fisheries and Aquaculture)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Nature-and-Environment/Nova-Scotia-Inland-Water-Quality-Dataset/qaf8-y5x2
+- id: ns-environmental-assessment-projects
+  name: Nova Scotia Environmental Assessment projects
+  description: Projects registered for environmental assessment in Nova Scotia, with registration dates, documents, comment periods and ministerial decisions.
+  url: https://novascotia.ca/nse/ea/projects.asp
+  type: portal
+  publisher: Government of Nova Scotia (Environment and Climate Change)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+    - law
+  licence: terms-of-use
+  openness_note: Document listing on a government web page; no open data licence.
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-cooperatives
+  name: Nova Scotia Co-operatives
+  description: Co-operatives registered at the Nova Scotia Registry of Joint Stock Companies, with ID, name, incorporation year and address.
+  url: https://data.novascotia.ca/d/k29k-n2db
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P3M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: k29k-n2db
+  metadata_modified: '2026-06-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/Nova-Scotia-Co-operatives/k29k-n2db
+- id: ns-cooperatives-financial-summary
+  name: Co-operatives Financial and Operating Summary (Nova Scotia)
+  description: Ten-year aggregate financial and operating data reported by Nova Scotia co-operatives (counts, members, revenue, assets).
+  url: https://data.novascotia.ca/d/ff6i-nhbm
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: ff6i-nhbm
+  metadata_modified: '2025-10-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/Co-operatives-Financial-and-Operating-Summary/ff6i-nhbm
+- id: ns-licensed-payday-lenders
+  name: Licensed Payday Lenders in Nova Scotia
+  description: Businesses licensed to provide payday loans in Nova Scotia, updated quarterly by Service Nova Scotia.
+  url: https://data.novascotia.ca/d/kjbw-et7g
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P3M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: kjbw-et7g
+  metadata_modified: '2026-08-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Permits-and-Licensing/Licensed-Payday-Lenders-in-Nova-Scotia/kjbw-et7g
+- id: ns-licensed-collection-agencies
+  name: Licensed Collection Agencies in Nova Scotia
+  description: Businesses licensed to collect third-party debts in Nova Scotia.
+  url: https://data.novascotia.ca/d/et8e-is7k
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P3M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: et8e-is7k
+  metadata_modified: '2026-08-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Permits-and-Licensing/Licensed-Collection-Agencies-in-Nova-Scotia/et8e-is7k
+- id: ns-licensed-direct-sellers
+  name: Licensed Direct Selling Companies in Nova Scotia
+  description: Businesses and persons licensed as direct sellers (door-to-door and similar sales) in Nova Scotia.
+  url: https://data.novascotia.ca/d/iite-snyb
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P3M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: iite-snyb
+  metadata_modified: '2026-08-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Permits-and-Licensing/Licensed-Direct-Selling-Companies-in-Nova-Scotia/iite-snyb
+- id: ns-invest-ns-programs
+  name: Invest Nova Scotia Financial Programs, Incentives, and Activities
+  description: Invest Nova Scotia funding commitments by program, fiscal year and recipient for business development and innovation support.
+  url: https://data.novascotia.ca/d/6aac-8xtn
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 6aac-8xtn
+  metadata_modified: '2026-07-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/Invest-Nova-Scotia-Financial-Programs-Incentives-a/6aac-8xtn
+- id: ns-fuel-tobacco-permits
+  name: Nova Scotia Fuel and Tobacco Permits and Licenses
+  description: Counts of fuel and tobacco wholesaler and retailer permits and IFTA carrier licences issued at March 31, 2015 to 2026.
+  url: https://data.novascotia.ca/d/cubf-mpxk
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: cubf-mpxk
+  metadata_modified: '2026-05-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Permits-and-Licensing/Nova-Scotia-Fuel-and-Tobacco-Permits-and-Licenses/cubf-mpxk
+- id: ns-bingo-licences
+  name: Bingo Licenses (Nova Scotia)
+  description: Provincial listing of licensed bingo operators and their physical addresses (charitable gaming).
+  url: https://data.novascotia.ca/d/aegm-vxzv
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: aegm-vxzv
+  metadata_modified: '2026-11-19'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Permits-and-Licensing/Bingo-Licenses/aegm-vxzv
+- id: ns-on-highway-motor-vehicle-dealers
+  name: On Highway Motor Vehicle Dealers (Nova Scotia)
+  description: Licensed on-highway motor vehicle dealers in Nova Scotia.
+  url: https://data.novascotia.ca/d/pnst-7xy7
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P6M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: pnst-7xy7
+  metadata_modified: '2026-07-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Permits-and-Licensing/On-Highway-Motor-Vehicle-Dealers/pnst-7xy7
+- id: ns-industry-specialization-business-locations
+  name: Industry Specialization based on Business Locations by Functional Economic Regions (Nova Scotia)
+  description: Location quotients, industry structure and business-location counts for Nova Scotia's functional economic regions.
+  url: https://data.novascotia.ca/d/cyje-iisx
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: cyje-iisx
+  metadata_modified: '2022-04-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/Industry-Specialization-based-on-Business-Location/cyje-iisx
+- id: ns-cedif-amount-raised
+  name: Nova Scotia CEDIF historical amount raised by taxation year
+  name_fr: Fonds CEDIF de la Nouvelle-Écosse, montants recueillis
+  description: Capital raised by each Community Economic Development Investment Fund (CEDIF) under the Equity Tax Credit, by tax year.
+  url: https://data.novascotia.ca/d/vy9b-9ahz
+  type: dataset
+  publisher: Nova Scotia Department of Finance and Treasury Board
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: vy9b-9ahz
+  metadata_modified: '2026-08-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Financial-Services/CEDIF-Historical-Amount-Raised-By-Taxation-Year-fo/vy9b-9ahz
+- id: ns-gasoline-diesel-prices-historical
+  name: Nova Scotia regulated gasoline and diesel prices (historical)
+  name_fr: Prix réglementés de l’essence et du diesel en Nouvelle-Écosse
+  description: Archive of Nova Scotia regulated gasoline and diesel price notices by pricing zone (fixed wholesale prices and retail mark-up limits).
+  url: https://nserbt.ca/nseb/mandates/gasoline-diesel-pricing/historical-prices
+  type: dataset
+  publisher: Nova Scotia Energy and Regulatory Boards Tribunal
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+    - transport
+  licence: terms-of-use
+  licence_url: https://nserbt.ca/
+  openness_note: Price notices published as PDFs on the board website; no open licence stated.
+  formats:
+    - PDF
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
