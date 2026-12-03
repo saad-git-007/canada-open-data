@@ -339,3 +339,381 @@
     status: ok
     code: 200
     via: http
+- id: ns-halifax-arena-bookings
+  name: Parks and Recreation Arena Bookings - Halifax
+  description: Daily arena bookings (ice allocation) from HRM's Xplor booking system, one row per booking per day, for planning and scheduling analysis.
+  url: https://data-hrm.hub.arcgis.com/maps/057ac4a8514e4e12b6085d9d87d98f01_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-parks
+  name: Halifax HRM Parks
+  description: Polygons of parks owned and maintained by Halifax Regional Municipality, for active and passive recreation.
+  url: https://data-hrm.hub.arcgis.com/datasets/HRM::hrm-parks
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-outdoor-recreation-equipment
+  name: Halifax Outdoor Recreation Equipment
+  description: 'HRM-owned outdoor recreation equipment: playground equipment, outdoor gym equipment, basketball hoops and modular ramps.'
+  url: https://data-hrm.hub.arcgis.com/datasets/HRM::outdoor-recreation-equipment
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-public-washrooms
+  name: Halifax HRM Public Washrooms
+  description: Public washrooms maintained by HRM in parks, transit and ferry terminals and public libraries.
+  url: https://data-hrm.hub.arcgis.com/datasets/HRM::hrm-public-washrooms
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-beach-water-quality
+  name: Halifax Beach Water Quality
+  description: E. coli and enterococci results at HRM municipal beaches (tested July to August), against Health Canada recreational water guidelines.
+  url: https://data-hrm.hub.arcgis.com/datasets/HRM::beach-water-quality
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-active-travelways
+  name: Halifax Active Travelways
+  description: HRM asset inventory of trails, walkways, pathways and multi-use pathways (plus sidewalks), noted as a work in progress.
+  url: https://data-hrm.hub.arcgis.com/datasets/HRM::active-travelways
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: halifax-food-artisan-vendors
+  name: Halifax food and artisan vendor locations
+  description: Available and occupied municipal locations for food trucks, food stands and artisan stands licensed under Halifax By-law C-501.
+  url: https://data-hrm.hub.arcgis.com/datasets/a6b34c6d43bc4826863ed4397c093d00_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: halifax-beach-water-quality
+  name: Halifax beach water quality
+  description: Municipal beach bacteria testing results in Halifax from July, assessed against Health Canada recreational water quality guidelines.
+  url: https://data-hrm.hub.arcgis.com/datasets/68567ac8da7f49eea4af051d23ce18d7_1
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: halifax-lakewatchers-lab-results
+  name: Halifax LakeWatchers lab results
+  description: Lab results of lake water monitoring from Halifax's LakeWatchers volunteer program, to be joined with LakeWatchers monitoring sites.
+  url: https://data-hrm.hub.arcgis.com/datasets/d1f4b48c458745d88592a9173a73ea8a_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - ESRI REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: halifax-water-hydrants
+  name: Halifax Water hydrants
+  description: Locations of Halifax Water fire hydrants in the Halifax Regional Municipality.
+  url: https://data-hrm.hub.arcgis.com/datasets/c3b8245f5b6e426e83a746b7833ec30c_0
+  type: dataset
+  publisher: Halifax Water
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-service-requests
+  name: Cityworks Service Requests (Halifax)
+  description: 'Service requests from Cityworks, the Halifax work order management system: category, dates, status, community, district and location; about 490,000 rows.'
+  url: https://data-hrm.hub.arcgis.com/datasets/d2b7dd138adb468293183926a1a7a81c_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-solid-waste-collection-areas
+  name: Solid Waste Collection Areas (Halifax)
+  description: Halifax waste collection service areas by day of the week, as polygons; for collection-day lookups.
+  url: https://data-hrm.hub.arcgis.com/datasets/397c45cce0424bf2a630c4ab7e9b50ea_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-street-winter-maintenance-areas
+  name: Street Winter Maintenance Areas (Halifax)
+  description: Polygons defining Halifax winter maintenance service areas for streets; a sidewalk version (d1d5a8f9) and transit snow routes are also published.
+  url: https://data-hrm.hub.arcgis.com/datasets/91ff9b57ecc54e59997f3e12b08f6895_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-street-lights
+  name: Street Lights (Halifax)
+  description: HRM-owned street lights and walkway lights in the public right-of-way, as points.
+  url: https://data-hrm.hub.arcgis.com/datasets/1367dc2fd2974e538dbb073bb12c12b6_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - government_and_politics
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-ev-charging
+  name: EV Charging Stations (Halifax)
+  description: Publicly available electric vehicle charging stations in Halifax Regional Municipality, as points.
+  url: https://data-hrm.hub.arcgis.com/datasets/5447b08b3e254c99aedf9665c7e6d5a4_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

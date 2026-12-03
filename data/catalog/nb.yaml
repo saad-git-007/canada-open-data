@@ -850,3 +850,164 @@
     status: ok
     code: 200
     via: http
+- id: nb-provincial-parks
+  name: New Brunswick Provincial Parks boundaries
+  name_fr: Parcs provinciaux
+  description: Official boundaries of New Brunswick provincial parks, as CSV, GeoJSON and KML via the GNB Socrata portal.
+  url: https://gnb.socrata.com/datasets/ixbz-22zx
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - nature_and_environment
+    - society_and_culture
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - GeoJSON
+    - KML
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/31f1830a-b55b-4ef5-33b3-b2a490aa520b
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/GeoNB/Provincial-Parks-Parcs-provinciaux/ixbz-22zx
+- id: nb-protected-natural-areas
+  name: New Brunswick Protected Natural Areas
+  name_fr: Zones naturelles protégées
+  description: Boundaries of New Brunswick Protected Natural Areas, sanctuaries where nature exists with minimal human interference, as CSV, GeoJSON and KML.
+  url: https://gnb.socrata.com/datasets/bv9d-7nra
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - nature_and_environment
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - GeoJSON
+    - KML
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/4c8566db-bf93-2bc9-13af-56c0a564761b
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/GeoNB/Protected-Natural-Areas-Zones-naturelles-prot-g-es/bv9d-7nra
+- id: nb-nature-legacy-protected-areas
+  name: New Brunswick Nature Legacy protected areas
+  name_fr: Les Aires protégées de l’initiative Patrimoine naturel
+  description: Newly established Nature Legacy protected areas contributing to New Brunswick's protected-land target, as CSV, GeoJSON and KML.
+  url: https://gnb.socrata.com/datasets/d86v-fxcx
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - nature_and_environment
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - GeoJSON
+    - KML
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/a077edcd-d05a-ea8b-91a7-351f0ec5dc09
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Lands-Forests-and-Wildlife/Nature-Legacy-protected-areas-Les-Aires-prot-g-es-/d86v-fxcx
+- id: nb-wildlife-refuges
+  name: New Brunswick Wildlife Refuges and Wildlife Management Areas
+  name_fr: Réserves de la faune
+  description: Boundaries of New Brunswick wildlife refuges and wildlife management areas, most established in the mid-1900s for game management.
+  url: https://gnb.socrata.com/datasets/xppv-etnw
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - nature_and_environment
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - GeoJSON
+    - KML
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/c4af3638-40a2-f569-be58-414588fe1676
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/GeoNB/Wildlife-Refuges-R-serve-de-la-faune/xppv-etnw
+- id: nb-protected-wellfields
+  name: New Brunswick Protected Wellfields
+  name_fr: Champs de captage protégés
+  description: Polygons representing designated protected wellfield boundaries in New Brunswick, for groundwater drinking water source protection.
+  url: https://gnb.socrata.com/d/icbv-m2em
+  type: dataset
+  publisher: New Brunswick Department of Environment and Local Government
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/GeoNB/Protected-Wellfields-Champs-de-captage-prot-g-s/icbv-m2em
+- id: nb-protected-watersheds
+  name: New Brunswick Protected Watersheds
+  name_fr: Bassins versants protégés
+  description: Polygons representing designated protected watershed boundaries in New Brunswick, for surface drinking water source protection.
+  url: https://gnb.socrata.com/d/mjuu-n3q5
+  type: dataset
+  publisher: New Brunswick Department of Environment and Local Government
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/GeoNB/Protected-Watersheds-Bassins-versants-prot-g-s/mjuu-n3q5

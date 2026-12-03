@@ -1696,3 +1696,1196 @@
     code: 200
     via: http
     final_url: https://opendata.vancouver.ca/explore/assets/property-parcel-polygons/
+- id: bc-victoria-sport-fields-courts
+  name: Sport Fields and Sport Courts - Victoria
+  description: City of Victoria sport fields by type (all-weather, ball diamonds, turf) and sport courts (basketball, skate park, tennis, etc.), two layers.
+  url: https://opendata.victoria.ca/datasets/8636db59a0384864bd83c53a1ba8d387_28
+  docs_url: https://opendata.victoria.ca/datasets/43a9a4a5d71143a0beacb1c452d8f24b_24
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-surrey-park-sport-fields
+  name: Park Sport Fields - Surrey
+  description: Grass and synthetic sports fields maintained or operated by the City of Surrey athletic field operations.
+  url: https://opendata-surrey.hub.arcgis.com/datasets/23c235b660a8445183cd8370564d2497_0
+  type: dataset
+  publisher: City of Surrey
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Surrey
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata-surrey.hub.arcgis.com/pages/55089a19491a4fe59a41e059fd8af708
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-vancouver-parks
+  name: Vancouver Parks
+  description: Vancouver Board of Parks and Recreation parks with address, area and on-site features (washrooms, facilities, special features).
+  url: https://opendata.vancouver.ca/explore/dataset/parks/
+  type: dataset
+  publisher: City of Vancouver (Vancouver Board of Parks and Recreation)
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: P1W
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: parks
+  metadata_modified: '2025-09-22'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/parks/
+- id: bc-vancouver-parks-polygons
+  name: Vancouver Parks - polygon representation
+  description: Names and boundaries (polygon and point) of City of Vancouver parks for mapping and green-space analysis.
+  url: https://opendata.vancouver.ca/explore/dataset/parks-polygon-representation/
+  type: dataset
+  publisher: City of Vancouver (Vancouver Board of Parks and Recreation)
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: P1W
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: parks-polygon-representation
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/parks-polygon-representation/
+- id: bc-vancouver-parks-facilities
+  name: Vancouver Parks Facilities
+  description: Facilities available in Vancouver Board of Parks and Recreation parks, listed by park.
+  url: https://opendata.vancouver.ca/explore/dataset/parks-facilities/
+  type: dataset
+  publisher: City of Vancouver (Vancouver Board of Parks and Recreation)
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: P1W
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: parks-facilities
+  metadata_modified: '2026-07-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/parks-facilities/
+- id: bc-vancouver-dog-off-leash-parks
+  name: Vancouver Dog Off-Leash Parks
+  description: Vancouver parks with dog off-leash areas (one of the City public places datasets); extract updated weekly.
+  url: https://opendata.vancouver.ca/explore/dataset/dog-off-leash-parks/
+  type: dataset
+  publisher: City of Vancouver (Vancouver Board of Parks and Recreation)
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: P1W
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: dog-off-leash-parks
+  metadata_modified: '2026-08-10'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/dog-off-leash-parks/
+- id: bc-vancouver-community-gardens-food-trees
+  name: Vancouver Community Gardens and Food Trees
+  description: Locations and attributes of community gardens and food trees in Vancouver, on City, Park Board and other lands.
+  url: https://opendata.vancouver.ca/explore/dataset/community-gardens-and-food-trees/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - society_and_culture
+    - agriculture
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: irregular
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: community-gardens-and-food-trees
+  metadata_modified: '2026-06-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/community-gardens-and-food-trees/
+- id: bc-vancouver-drinking-fountains
+  name: Vancouver Drinking Fountains
+  description: Permanent and temporary public drinking fountains and bottle-filling stations managed by Parks and Engineering Water Design.
+  url: https://opendata.vancouver.ca/explore/dataset/drinking-fountains/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: irregular
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: drinking-fountains
+  metadata_modified: '2022-06-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/drinking-fountains/
+- id: bc-vancouver-public-washrooms
+  name: Vancouver Public Washrooms
+  description: Locations and attributes of all public washrooms on Vancouver city streets and in public parks; scheduled for daily updates.
+  url: https://opendata.vancouver.ca/explore/dataset/public-washrooms/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: P1D
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: public-washrooms
+  metadata_modified: '2026-11-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/public-washrooms/
+- id: bc-vancouver-greenways
+  name: Vancouver Greenways
+  description: City of Vancouver dedicated greenways (walking and cycling corridors linking parks and destinations), for urban trail mapping.
+  url: https://opendata.vancouver.ca/explore/dataset/greenways/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - society_and_culture
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: irregular
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: greenways
+  metadata_modified: '2026-08-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/greenways/
+- id: bc-kelowna-parks
+  name: Kelowna Parks
+  description: Developed, undeveloped and future parks in Kelowna with address and dog status; updated continuously.
+  url: https://opendata.kelowna.ca/datasets/b35d27c3a48040d59f5f745d9416ecd2_14
+  type: dataset
+  publisher: City of Kelowna
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Kelowna
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-kelowna-off-leash-dog-areas
+  name: Kelowna Off Leash Dog Areas
+  description: Areas within Kelowna parks set aside for dogs to run off leash.
+  url: https://opendata.kelowna.ca/datasets/ef227e290b4949db8a4f437f8c2fe60f_13
+  type: dataset
+  publisher: City of Kelowna
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Kelowna
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-kamloops-parks
+  name: Kamloops Parks
+  description: Parks within the City of Kamloops.
+  url: https://mydata-kamloops.opendata.arcgis.com/datasets/a7231fd96d3c40cb98e695a0fbe6087d_6
+  type: dataset
+  publisher: City of Kamloops
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Kamloops
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://www.kamloops.ca/open-data-catalogue-disclaimer
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-kamloops-trails-bikeways
+  name: Kamloops Trails and Bikeways
+  description: Trails, multi-use paths, bike lanes, curb lanes and pedestrian shoulders in the City of Kamloops.
+  url: https://mydata-kamloops.opendata.arcgis.com/datasets/3dff112559bc4fcda83a3a36e75b63ac_13
+  type: dataset
+  publisher: City of Kamloops
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Kamloops
+  subjects:
+    - society_and_culture
+    - transport
+  licence: municipal-ogl
+  licence_url: https://www.kamloops.ca/open-data-catalogue-disclaimer
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-parks-open-spaces
+  name: Victoria Parks and Open Spaces
+  description: 'Parks and open spaces maintained by the City of Victoria: parks, parkettes, beaches, greens, squares, paths, playlots and docks.'
+  url: https://opendata.victoria.ca/datasets/6aa80a4df66144cf839447040f519de4_50
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-playground-equipment
+  name: Victoria Playground Equipment
+  description: 'Playground equipment in Victoria by age group (toddler, all ages, older child): swings, slides, climbers, natural play areas.'
+  url: https://opendata.victoria.ca/datasets/4cad9ad870a5422fa0747d109ac6dba5_20
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-drinking-fountains
+  name: Victoria Drinking Fountains
+  description: Drinking fountains and bottle fillers in Victoria, updated by staff as needed and copied to the portal daily.
+  url: https://opendata.victoria.ca/datasets/65b9afc60bdf4125a38f282daf4f7f53_17
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-public-washrooms
+  name: Victoria Public Washrooms
+  description: Public washrooms in the City of Victoria, updated manually as needed.
+  url: https://opendata.victoria.ca/datasets/1bacce93bc2c401b9f43f615eb202dad_8
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-community-gardens
+  name: Victoria Community Gardens
+  description: Commons gardens, allotment gardens and community orchards in Victoria, cared for by community members with partner organizations.
+  url: https://opendata.victoria.ca/datasets/1d1bf3e2b60248fcb3288aa326d15cee_58
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - society_and_culture
+    - agriculture
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-park-paths
+  name: Victoria Park Paths
+  description: Paths within Victoria parks by surface (asphalt, wood fibre, concrete, aggregate) for pedestrians and cyclists.
+  url: https://opendata.victoria.ca/datasets/0899fa9572884bb6a2df3c1ab0ea6576_31
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - society_and_culture
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-surrey-park-locations
+  name: Surrey Park Locations
+  description: Parks in the City of Surrey.
+  url: https://opendata-surrey.hub.arcgis.com/datasets/10ab4676eab448fcbbc8acfb0b893d15_0
+  type: dataset
+  publisher: City of Surrey
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Surrey
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-surrey-dog-off-leash-areas
+  name: Surrey Park Dog Off Leash Areas
+  description: Dog off-leash areas in Surrey parks.
+  url: https://opendata-surrey.hub.arcgis.com/datasets/6f382ce77e64436b82f5d4e34752a53f_0
+  type: dataset
+  publisher: City of Surrey
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Surrey
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-surrey-park-playgrounds
+  name: Surrey Park Playgrounds
+  description: Playgrounds and water playgrounds maintained or operated by Surrey Parks.
+  url: https://opendata-surrey.hub.arcgis.com/datasets/b842e45ce90d4e3899c1a5218743c9ce_0
+  type: dataset
+  publisher: City of Surrey
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Surrey
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-surrey-park-washrooms
+  name: Surrey Park Washrooms
+  description: Washrooms maintained or operated by the City of Surrey Parks Division.
+  url: https://opendata-surrey.hub.arcgis.com/datasets/ffe7f409c96544119bf8b3e0fc77cab1_0
+  type: dataset
+  publisher: City of Surrey
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Surrey
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-surrey-park-community-gardens
+  name: Surrey Park Community Gardens
+  description: Community garden polygons maintained or operated by Surrey Parks.
+  url: https://opendata-surrey.hub.arcgis.com/datasets/c1ab5d6f7501415482ab54252520b5d6_0
+  type: dataset
+  publisher: City of Surrey
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Surrey
+  subjects:
+    - society_and_culture
+    - agriculture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-surrey-park-paths-trails
+  name: Surrey Park Paths and Trails
+  description: Paths and trails within parks maintained or operated by Surrey Parks.
+  url: https://opendata-surrey.hub.arcgis.com/datasets/d91285a6b8354ea6b59edaf13c147ef1_0
+  type: dataset
+  publisher: City of Surrey
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Surrey
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-burnaby-park-inventory
+  name: Burnaby Park Inventory
+  description: All known parks and golf courses in Burnaby, split by unique attributes; used for park names and classes.
+  url: https://data.burnaby.ca/datasets/a1a896a4209d4325bacacea417ffc400_6
+  type: dataset
+  publisher: City of Burnaby
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Burnaby
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.burnaby.ca/pages/open-government-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-burnaby-parks-trails
+  name: Burnaby Parks Trails
+  description: Walking trails within City of Burnaby parks, captured in 2019 for Parks asset management.
+  url: https://data.burnaby.ca/datasets/d05eeb2e9dce480784f5f69ed3bdd2c3_0
+  type: dataset
+  publisher: City of Burnaby
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Burnaby
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.burnaby.ca/pages/open-government-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-vch-restaurant-inspections
+  name: Vancouver Coastal Health restaurant inspection reports
+  description: Online inspection and closure reports for food premises in the Vancouver Coastal Health region (Vancouver, Richmond, North Shore, Sea-to-Sky, Sunshine Coast).
+  url: https://inspections.vch.ca/
+  docs_url: https://www.vch.ca/en/service/restaurant-inspections-reports
+  type: dataset
+  publisher: Vancouver Coastal Health
+  jurisdiction:
+    level: regional
+    region: BC
+    place: Vancouver Coastal Health region
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Web lookup portal; no bulk download or open licence found.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-fraser-health-food-inspections
+  name: Fraser Health food facility inspection reports and violation tickets
+  description: Fraser Health inspection reports for food facilities (hosted on HealthSpace) and a list of food-safety violation tickets with confirmed guilty status.
+  url: https://www.fraserhealth.ca/health-topics-a-to-z/food-safety/food-facilities-inspection-reports-and-violation-tickets
+  type: dataset
+  publisher: Fraser Health Authority
+  jurisdiction:
+    level: regional
+    region: BC
+    place: Fraser Health region
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Web lookup; no open licence stated.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: vancouver-free-low-cost-food-programs
+  name: Vancouver free and low cost food programs
+  description: Locations and details of free or low-cost meals, grocery hampers, food bank programs, low-cost groceries and grocery vouchers in Vancouver.
+  url: https://opendata.vancouver.ca/explore/dataset/free-and-low-cost-food-programs/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GeoJSON
+    - API
+  frequency: as_needed
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: free-and-low-cost-food-programs
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/free-and-low-cost-food-programs/
+- id: vancouver-community-food-markets
+  name: Vancouver community food markets and farmers markets
+  description: Locations and attributes of community food markets and farmers markets in Vancouver.
+  url: https://opendata.vancouver.ca/explore/dataset/community-food-markets-and-farmers-markets/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - agriculture
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GeoJSON
+    - API
+  frequency: irregular
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: community-food-markets-and-farmers-markets
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/community-food-markets-and-farmers-markets/
+- id: vancouver-food-vendors
+  name: Vancouver street food vendors
+  description: Locations and details of food vendors (trucks and carts) with fixed street vending permits in Vancouver; excludes roaming permits.
+  url: https://opendata.vancouver.ca/explore/dataset/food-vendors/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GeoJSON
+    - API
+  frequency: irregular
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: food-vendors
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/food-vendors/
+- id: vancouver-water-distribution-mains
+  name: Vancouver water distribution mains
+  description: City of Vancouver water distribution mains network (pipe locations and attributes); companion datasets cover transmission mains, valves and hydrants.
+  url: https://opendata.vancouver.ca/explore/dataset/water-distribution-mains/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - JSON
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/water-distribution-mains/
+- id: vancouver-sewer-mains
+  name: Vancouver sewer mains
+  description: City of Vancouver sewer mains (sanitary, storm, combined, sanitary force) with type attributes.
+  url: https://opendata.vancouver.ca/explore/dataset/sewer-mains/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - JSON
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/sewer-mains/
+- id: vancouver-building-water-systems-quality-reports
+  name: Vancouver operating permits for water systems - water quality reports
+  description: Operating permits since 2019 for cooling towers, decorative water features, building water treatment and rainwater/non-potable systems, with water quality reports.
+  url: https://opendata.vancouver.ca/explore/dataset/operating-permits-water-systems-water-quality-reports/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/operating-permits-water-systems-water-quality-reports/
+- id: bc-vancouver-311-service-requests
+  name: 3-1-1 service requests (Vancouver)
+  description: Customer-initiated service requests received by the Vancouver 3-1-1 Contact Centre since 2022, by type, department, status and area.
+  url: https://opendata.vancouver.ca/explore/dataset/3-1-1-service-requests/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: P1D
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: 3-1-1-service-requests
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/3-1-1-service-requests/
+- id: bc-vancouver-street-lighting-poles
+  name: Street lighting poles (Vancouver)
+  description: Locations of City of Vancouver street lighting poles (about 58,000 nodes); companion datasets cover conduits, junction boxes and service panels.
+  url: https://opendata.vancouver.ca/explore/dataset/street-lighting-poles/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - government_and_politics
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: P1W
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: street-lighting-poles
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/street-lighting-poles/
+- id: bc-vancouver-ev-charging-stations
+  name: Electric vehicle charging stations (Vancouver)
+  description: Locations of public electric vehicle charging stations listed by the City of Vancouver.
+  url: https://opendata.vancouver.ca/explore/dataset/electric-vehicle-charging-stations/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - transport
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: irregular
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: electric-vehicle-charging-stations
+  metadata_modified: '2026-09-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/electric-vehicle-charging-stations/
+- id: bc-vancouver-snow-removal-routes
+  name: Snow removal routes (Vancouver)
+  description: Priority routes on which Vancouver Streets Operations salts, brines and clears snow from streets and bike lanes in winter weather.
+  url: https://opendata.vancouver.ca/explore/dataset/snow-removal-routes/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - transport
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: irregular
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: snow-removal-routes
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/snow-removal-routes/
+- id: bc-victoria-garbage-collection-routes
+  name: Garbage Collection Routes (Victoria)
+  description: City of Victoria garbage collection routes by parcel; updated by city staff as needed.
+  url: https://opendata.victoria.ca/datasets/c8c41a95615744f3bb6cf515a3075ef3_8
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-ev-charging
+  name: Electric Vehicle Charging Stations (Victoria)
+  description: Public electric vehicle charging stations in the City of Victoria, updated as needed by the Transportation Department.
+  url: https://opendata.victoria.ca/datasets/4bd933131dbd4b7b9ca69b2ac89835c4_8
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - transport
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

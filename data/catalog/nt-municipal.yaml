@@ -23,3 +23,55 @@
     status: ok
     code: 200
     via: http
+- id: nt-yellowknife-parks
+  name: Yellowknife Parks
+  description: Parks maintained by the City of Yellowknife.
+  url: https://opendata.yellowknife.ca/datasets/3a6cf2002f8b455b80c1a588bd3ca7e7_0
+  type: dataset
+  publisher: City of Yellowknife
+  jurisdiction:
+    level: municipal
+    region: NT
+    place: Yellowknife
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nt-yellowknife-trail-network
+  name: Yellowknife Trail Network
+  description: Designated trails in the City of Yellowknife trail network.
+  url: https://opendata.yellowknife.ca/datasets/60376ce6b34749b6b419df0cb57599e6_0
+  type: dataset
+  publisher: City of Yellowknife
+  jurisdiction:
+    level: municipal
+    region: NT
+    place: Yellowknife
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

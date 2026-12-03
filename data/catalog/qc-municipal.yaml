@@ -645,11 +645,10 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-02'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: exo-gtfs
   name: exo GTFS feeds
   name_fr: Données ouvertes exo (GTFS)
@@ -1314,7 +1313,7 @@
     platform: ckan
     endpoint: https://donnees.montreal.ca/api/3/action
     id: stationnement-sur-rue-signalisation-courant
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-02'
     status: ok
@@ -2166,7 +2165,7 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: vmtl-avis-alertes
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-02'
     status: ok
@@ -2414,6 +2413,1861 @@
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: 2faa580d-d127-4a30-a79a-1ebf9d255f9b
   metadata_modified: '2025-02-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-rink-conditions
+  name: Conditions des patinoires (sites hivernaux) - Montréal
+  name_fr: Conditions des patinoires (sites hivernaux)
+  description: Current condition and opening status of Montréal outdoor rinks and arenas, from the city's winter-sites conditions service, updated through the season.
+  url: https://donnees.montreal.ca/dataset/patinoires
+  type: api
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: cc-by-4.0
+  formats:
+    - HTML (links to files)
+  frequency: realtime
+  auth: none
+  also_listed_at:
+    - https://www.donneesquebec.ca/recherche/dataset/vmtl-patinoires
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: 91380ff3-3076-4517-8cc0-cf041731aa7f
+  metadata_modified: '2026-05-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-rink-conditions-history
+  name: Patinoires - historique des conditions (Montréal)
+  name_fr: Patinoires – historique des conditions
+  description: Daily history of Montréal outdoor rink conditions since winter 2001-2002, recorded by borough foremen; useful for climate and skating-season analysis.
+  url: https://donnees.montreal.ca/dataset/patinoires-historique
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: cc-by-4.0
+  formats:
+    - XML
+    - CSV
+  frequency: P1D
+  auth: none
+  also_listed_at:
+    - https://www.donneesquebec.ca/recherche/dataset/vmtl-patinoires-historique
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: 225ac315-49fe-476f-95bd-a1ce1648a98c
+  metadata_modified: '2026-07-10'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-municipal-pools
+  name: Piscines municipales - Montréal
+  name_fr: Piscines municipales
+  description: Geolocated list of Montréal municipal aquatic facilities by type (pool, wading pool, splash pad).
+  url: https://donnees.montreal.ca/dataset/piscines-municipales
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - JSON
+    - SHP
+    - KML
+  frequency: irregular
+  auth: none
+  also_listed_at:
+    - https://www.donneesquebec.ca/recherche/dataset/vmtl-piscines-municipales
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: 4604afb7-a7c4-4626-a3ca-e136158133f2
+  metadata_modified: '2024-10-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-sledding-conditions
+  name: Conditions des glissades (sites hivernaux) - Montréal
+  name_fr: Conditions des glissades (sites hivernaux)
+  description: Current condition of Montréal sledding hills, snow parks and snowshoe/fatbike trails from the winter-sites conditions service.
+  url: https://donnees.montreal.ca/dataset/sites-hiver
+  type: api
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: cc-by-4.0
+  formats:
+    - HTML (links to files)
+  frequency: realtime
+  auth: none
+  also_listed_at:
+    - https://www.donneesquebec.ca/recherche/dataset/vmtl-sites-hiver
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: 5e6bcbab-ec2c-44da-9dfe-39a64ace193e
+  metadata_modified: '2026-05-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-loisirs-montreal-programming
+  name: Programmation de sports et loisirs disponible via Loisirs Montréal
+  name_fr: Programmation de sports et loisirs disponible via Loisirs Montréal
+  description: Daily feed of sport and leisure activities offered via Loisirs Montréal, with dates, times, bookable spaces, venues and organizers.
+  url: https://donnees.montreal.ca/dataset/programmation-sports-loisirs-montreal
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+  frequency: P1D
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/69282c2b-52da-4e63-97d8-7890cdf5c217
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: 69282c2b-52da-4e63-97d8-7890cdf5c217
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-panam-recognized-organizations
+  name: Organismes ayant reconnaissance PANAM - Montréal
+  name_fr: Organismes ayant reconnaissance PANAM
+  description: Montréal non-profit sport, leisure and cultural organizations recognized under PANAM for serving citizens with disabilities.
+  url: https://donnees.montreal.ca/dataset/reconnaissance-panam
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+  licence: cc-by-4.0
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/f0bec8bb-2694-4ff4-8a41-98c6d4480d7d
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: f0bec8bb-2694-4ff4-8a41-98c6d4480d7d
+  metadata_modified: '2025-06-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-shawinigan-sport-infrastructure
+  name: Infrastructures sportives - Ville de Shawinigan
+  name_fr: Infrastructures sportives - Ville de Shawinigan
+  description: Point layer of Shawinigan's indoor and outdoor municipal sport infrastructure.
+  url: https://www.donneesquebec.ca/recherche/dataset/5d3ef8082c78491d879dd558f93c4416
+  type: dataset
+  publisher: Ville de Shawinigan
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Shawinigan
+  subjects:
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 0ddd3fba-419f-45af-91e1-7edcacd5056b
+  metadata_modified: '2026-07-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sherbrooke-sport-recreation-facilities
+  name: Installations sportives et récréatives - Sherbrooke
+  name_fr: Installations sportives et récréatives
+  description: Sherbrooke arenas, rinks, pools, splash pads, skate parks, multi-use trails, beaches and other sport and recreation installations.
+  url: https://www.donneesquebec.ca/recherche/dataset/b6498f3436974ecbb8fa636a7d9c0b2f_0
+  type: dataset
+  publisher: Ville de Sherbrooke
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Sherbrooke
+  subjects:
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - ESRIREST
+    - GEOJSON
+    - CSV
+    - KML
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: cb966289-e060-4527-8f99-50ca36b66824
+  metadata_modified: '2024-10-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-longueuil-sport-recreation-equipment
+  name: Équipements sportifs et récréatifs - Longueuil
+  name_fr: Équipements sportifs et récréatifs
+  description: Inventory and location of sport and recreation equipment and facilities in the Ville de Longueuil.
+  url: https://www.donneesquebec.ca/recherche/dataset/equipements-sportifs-et-recreatifs
+  type: dataset
+  publisher: Ville de Longueuil
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Longueuil
+  subjects:
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+    - KMZ
+    - SHP
+    - XLSX
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 1a3d42ab-9a0e-4b21-82cf-66a644869494
+  metadata_modified: '2026-02-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-saguenay-arenas-sport-buildings
+  name: Aréna et bâtiment sportif - Saguenay
+  name_fr: Aréna et bâtiment sportif
+  description: Saguenay buildings housing sport facilities such as arenas and indoor soccer fields.
+  url: https://www.donneesquebec.ca/recherche/dataset/sag_arena-et-batiment-sportif
+  type: dataset
+  publisher: Ville de Saguenay
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Saguenay
+  subjects:
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: c78f9d21-d074-43e9-b406-6a0122836c73
+  metadata_modified: '2024-08-15'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-saguenay-outdoor-sport-infrastructure
+  name: Infrastructure sportive et récréative extérieure - Saguenay
+  name_fr: Infrastructure sportive et récréative extérieure
+  description: Saguenay outdoor sport and recreation infrastructure, including skate parks, aquatic facilities, fitness parks, climbing walls and sports fields.
+  url: https://www.donneesquebec.ca/recherche/dataset/sag_infrastructure-sportive-et-recreative-exterieure
+  type: dataset
+  publisher: Ville de Saguenay
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Saguenay
+  subjects:
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: eaab7229-d4b8-4110-96a5-f874d30630a3
+  metadata_modified: '2024-08-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-repentigny-sports-fields
+  name: Terrain sportif - Repentigny
+  name_fr: Terrain sportif
+  description: Locations of municipal sports fields in the Ville de Repentigny.
+  url: https://www.donneesquebec.ca/recherche/dataset/terrain-sportif
+  type: dataset
+  publisher: Ville de Repentigny
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Repentigny
+  subjects:
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - SHP
+    - KML
+    - JSON
+    - GEOJSON
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 970a2ad6-8b75-4fb2-8a77-e656196fd4af
+  metadata_modified: '2026-11-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-recreation-sites
+  name: Sites de loisirs - Laval
+  name_fr: Sites de loisirs
+  description: Laval recreation sites such as community centres, arenas and parks, with location and type.
+  url: https://www.donneesquebec.ca/recherche/dataset/sites-de-loisirs
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 21b6c3d1-ea2f-493d-b0f3-a201eb74c84c
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-parks-public-spaces
+  name: Montréal large parks, borough parks and public spaces
+  name_fr: Grands parcs, parcs d'arrondissements et espaces publics
+  description: Polygons of all Montréal parks and public spaces (1,495+ borough parks, over 6,400 ha per the description).
+  url: https://donnees.montreal.ca/dataset/grands-parcs-parcs-d-arrondissements-et-espaces-publics
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - JSON
+    - SHP
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: grands-parcs-parcs-d-arrondissements-et-espaces-publics
+  metadata_modified: '2026-08-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-large-park-furniture
+  name: Montréal street furniture in large parks
+  name_fr: Mobilier urbain dans les grands parcs
+  description: 'Inventory of furniture in Montréal large parks: benches, barbecues, drinking fountains, picnic tables, bins, bike racks and more.'
+  url: https://donnees.montreal.ca/dataset/mobilierurbaingp
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+  licence: cc-by-4.0
+  formats:
+    - SHP
+    - GEOJSON
+    - KMZ
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: mobilierurbaingp
+  metadata_modified: '2026-05-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-large-park-activities
+  name: Montréal seasonal activities in the 19 large parks
+  name_fr: Activités saisonnières dans les 19 grands parcs de Montréal
+  description: Seasonal activities offered in Montréal's 19 large parks (grands parcs), as XML.
+  url: https://donnees.montreal.ca/dataset/grands-parcs-activites
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+  licence: cc-by-4.0
+  formats:
+    - XML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: grands-parcs-activites
+  metadata_modified: '2026-05-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-community-gardens
+  name: Montréal community gardens
+  name_fr: Jardins communautaires
+  description: Locations of community gardens (allotment plots assigned to residents) across the City of Montréal.
+  url: https://donnees.montreal.ca/dataset/jardins-communautaires
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - agriculture
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - SHP
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: jardins-communautaires
+  metadata_modified: '2026-10-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-outdoor-drinking-fountains
+  name: Montréal outdoor drinking fountains
+  name_fr: Fontaines à boire extérieures
+  description: Inventory of outdoor drinking-water fountains accessible to the public across Montréal, compiled with the boroughs.
+  url: https://donnees.montreal.ca/dataset/fontaines-a-boire-eau-exterieures
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: cc-by-4.0
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: fontaines-a-boire-eau-exterieures
+  metadata_modified: '2026-08-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-parcours-riverain
+  name: Montréal Parcours riverain (riverside route)
+  name_fr: Parcours riverain
+  description: 180 km riverside route along Montréal shorelines and canals with 1,000+ heritage features, for trail and heritage-walk mapping.
+  url: https://donnees.montreal.ca/dataset/parcours-riverain
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - history_and_archaeology
+  licence: cc-by-4.0
+  formats:
+    - WEB
+    - CSV
+    - GEOJSON
+    - KML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: parcours-riverain
+  metadata_modified: '2026-04-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-3-30-300-green-access
+  name: Montréal 3-30-300 rule green-space access
+  name_fr: Règle 3-30-30 pour le suivi de l'accès aux espaces verts
+  description: Polygons tracking the 3-30-300 rule in Montréal (3 trees in view, 30% canopy, within 300 m of a green space).
+  url: https://donnees.montreal.ca/dataset/regle-3-30-30-pour-le-suivi-de-l-acces-aux-espaces-verts
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+    - society_and_culture
+  licence: cc-by-4.0
+  formats:
+    - SHP
+    - GEOJSON
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: regle-3-30-30-pour-le-suivi-de-l-acces-aux-espaces-verts
+  metadata_modified: '2026-06-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-public-events
+  name: Montréal public events
+  name_fr: Événements publics
+  description: Daily feed of Ville de Montréal public events as published on the City calendar, with date and event type.
+  url: https://donnees.montreal.ca/dataset/evenements-publics
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - SHP
+    - GEOJSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: evenements-publics
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-quebec-city-drinking-fountains
+  name: Québec City drinking fountains
+  name_fr: Fontaines à boire
+  description: Locations of public drinking fountains in Québec City.
+  url: https://www.donneesquebec.ca/recherche/dataset/fontaines-a-boire
+  type: dataset
+  publisher: Ville de Québec
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Québec
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - KML
+    - GEOJSON
+    - SHP
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: fontaines-a-boire
+  metadata_modified: '2026-11-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-quebec-city-public-places
+  name: Québec City public places
+  name_fr: Lieux publics
+  description: Places and facilities run by Ville de Québec, incl. municipal gardens, service pavilions, recreation and community centres; updated daily.
+  url: https://www.donneesquebec.ca/recherche/dataset/vque_14
+  type: dataset
+  publisher: Ville de Québec
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Québec
+  subjects:
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: vque_14
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-quebec-city-canopy-2020
+  name: Québec City tree canopy 2020
+  name_fr: Canopée 2020
+  description: Tree canopy cover of Ville de Québec from automated classification of satellite imagery (2020 edition; a 2015 edition is also published).
+  url: https://www.donneesquebec.ca/recherche/dataset/canopee-2020
+  type: dataset
+  publisher: Ville de Québec
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Québec
+  subjects:
+    - nature_and_environment
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - FGDB
+    - SHP
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: canopee-2020
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-activities-calendar
+  name: Laval activities calendar
+  name_fr: Calendrier des activités
+  description: Daily JSON of activities offered in Laval by the City and community organizations (title, dates, clienteles, categories, sites, registration links).
+  url: https://www.donneesquebec.ca/recherche/dataset/calendrier-des-activites
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - JSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: calendrier-des-activites
+  metadata_modified: '2025-12-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-activity-fees
+  name: Laval recreation activity and facility rental fees
+  name_fr: Tarification des activités
+  description: Fees applicable to bookings of recreation spaces (plateaux) and other leisure activities in Laval.
+  url: https://www.donneesquebec.ca/recherche/dataset/tarification-des-activites
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: tarification-des-activites
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-longueuil-parks
+  name: Longueuil parks
+  name_fr: Parcs
+  description: Boundaries of parks in Longueuil, both conservation areas and parks developed for recreation.
+  url: https://www.donneesquebec.ca/recherche/dataset/parcs
+  type: dataset
+  publisher: Ville de Longueuil
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Longueuil
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+    - GEOJSON
+    - KMZ
+    - SHP
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: parcs
+  metadata_modified: '2026-02-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sherbrooke-aires-amenagees
+  name: Sherbrooke developed recreation areas (parks and green spaces)
+  name_fr: Aires aménagées
+  description: Sherbrooke parks, green spaces and other developed areas for leisure with municipal equipment and plantings.
+  url: https://www.donneesquebec.ca/recherche/dataset/df49cf671a5e4a66a4fd4d182bdcd440_0
+  type: dataset
+  publisher: Ville de Sherbrooke
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Sherbrooke
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - ESRIREST
+    - GEOJSON
+    - CSV
+    - KML
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: df49cf671a5e4a66a4fd4d182bdcd440_0
+  metadata_modified: '2026-06-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sherbrooke-hiking-trails
+  name: Sherbrooke walking trails
+  name_fr: Sentiers pédestres
+  description: Trails developed for walking and hiking in Sherbrooke.
+  url: https://www.donneesquebec.ca/recherche/dataset/6e8cb127b3474a93b1184830919cf999_0ffd4716194_4
+  type: dataset
+  publisher: Ville de Sherbrooke
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Sherbrooke
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - ESRIREST
+    - GEOJSON
+    - CSV
+    - KML
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 6e8cb127b3474a93b1184830919cf999_0ffd4716194_4
+  metadata_modified: '2026-06-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sherbrooke-park-play-structures
+  name: Sherbrooke park recreational structures
+  name_fr: Structures récréatives des parcs
+  description: Main recreational structures (play modules and similar) available in Sherbrooke parks.
+  url: https://www.donneesquebec.ca/recherche/dataset/structures-recreatives-des-parcs
+  type: dataset
+  publisher: Ville de Sherbrooke
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Sherbrooke
+  subjects:
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - XLS
+    - CSV
+    - XML
+    - JSON
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: structures-recreatives-des-parcs
+  metadata_modified: '2024-06-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-trois-rivieres-hiking-trails
+  name: Trois-Rivières walking trails
+  name_fr: Sentiers pédestres
+  description: Walking trails of the City of Trois-Rivières, updated weekly.
+  url: https://www.donneesquebec.ca/recherche/dataset/sentier-pedestre
+  type: dataset
+  publisher: Ville de Trois-Rivières
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Trois-Rivières
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - CSV
+    - GEOJSON
+    - GPKG
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: sentier-pedestre
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-saguenay-parks-green-spaces
+  name: Saguenay parks and green spaces
+  name_fr: Parcs et espaces verts
+  description: Parks and green spaces in Saguenay by type (park, green space, community garden, isolated sports facility) and sub-type.
+  url: https://www.donneesquebec.ca/recherche/dataset/sag_parcs-et-espaces-verts
+  type: dataset
+  publisher: Ville de Saguenay
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Saguenay
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: sag_parcs-et-espaces-verts
+  metadata_modified: '2025-03-10'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-gatineau-walking-circuits
+  name: Gatineau walking circuits
+  name_fr: Circuits pédestres
+  description: Walking circuits in the City of Gatineau.
+  url: https://www.donneesquebec.ca/recherche/dataset/vgat_1044702346
+  type: dataset
+  publisher: Ville de Gatineau
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Gatineau
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: vgat_1044702346
+  metadata_modified: '2025-04-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-gatineau-public-places
+  name: Gatineau public places
+  name_fr: Lieux publics
+  description: Layer of public places (lieux publics) in the City of Gatineau.
+  url: https://www.donneesquebec.ca/recherche/dataset/vgat_1267315911
+  type: dataset
+  publisher: Ville de Gatineau
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Gatineau
+  subjects:
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+    - XLSX
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: vgat_1267315911
+  metadata_modified: '2025-04-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-rimouski-parks-green-spaces
+  name: Rimouski parks and green spaces
+  name_fr: Parcs et espaces verts
+  description: Locations of parks and green spaces in the City of Rimouski.
+  url: https://www.donneesquebec.ca/recherche/dataset/parcs-et-espaces-verts-rim
+  type: dataset
+  publisher: Ville de Rimouski
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Rimouski
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+    - SHP
+    - CSV
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: parcs-et-espaces-verts-rim
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-shawinigan-parks-services
+  name: Shawinigan municipal parks with services
+  name_fr: Parcs municipaux avec services - Ville de Shawinigan
+  description: Points for Shawinigan municipal parks with their services (sports infrastructure, children's play modules, other amenities).
+  url: https://www.donneesquebec.ca/recherche/dataset/shawi-parc-avec-service
+  type: dataset
+  publisher: Ville de Shawinigan
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Shawinigan
+  subjects:
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: shawi-parc-avec-service
+  metadata_modified: '2026-07-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-etablissements-alimentaires
+  name: Food establishments under Montréal food inspection (Établissements alimentaires)
+  name_fr: Établissements alimentaires
+  description: Locations of all food establishments under the City of Montréal food inspection division (MAPAQ delegate), updated weekly, as CSV, GeoJSON and SHP.
+  url: https://donnees.montreal.ca/dataset/etablissements-alimentaires
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - health_and_safety
+    - economics_and_industry
+  licence: cc-by-4.0
+  formats:
+    - WEB
+    - CSV
+    - GEOJSON
+    - SHP
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: c1d65779-d3cb-44e8-af0a-b9f2c5f7766d
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-inspection-aliments-contrevenants
+  name: Montréal food inspection convictions (Inspections des aliments et contrevenants)
+  name_fr: Inspections des aliments et contrevenants
+  description: Montréal food establishments convicted under Quebec's Food Products Act, with offence, date and fine; the city's restaurant enforcement list.
+  url: https://donnees.montreal.ca/dataset/inspection-aliments-contrevenants
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - health_and_safety
+    - law
+  licence: cc-by-4.0
+  formats:
+    - WEB
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: 05a9e718-6810-4e73-8bb9-5955efeb91a0
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-211-food-aid-requests
+  name: 211 Grand Montréal food aid requests (Suivis des demandes d'aide alimentaire au 211)
+  name_fr: Suivis des demandes d'aide alimentaire au 211
+  description: Food-related requests (phone, chat, email) made to 211 Grand Montréal in 2021-2022 under a city-funded food insecurity project.
+  url: https://donnees.montreal.ca/dataset/demandes-aide-alimentaire
+  type: dataset
+  publisher: 211 Grand Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: cc-by-4.0
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: bd715b49-1cb7-496a-9263-f953eb89a082
+  metadata_modified: '2025-02-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-water-main-break-repairs
+  name: Montréal drinking water network break repairs
+  name_fr: Réparations de bris sur le réseau d'eau potable
+  description: Repairs of breaks on Montréal's drinking water network, an indicator of pipe structural condition and problem segments.
+  url: https://donnees.montreal.ca/dataset/reparation-reseau-eau-potable
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: cc-by-4.0
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: 345db639-0b01-4a0d-8e58-f9be760104e1
+  metadata_modified: '2025-02-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-sewer-overflows
+  name: Montréal sewer overflows (débordements)
+  name_fr: Débordements
+  description: Sewer overflow events and durations at Montréal's municipal wastewater overflow structures, recorded under Québec's ROMAEU regulation.
+  url: https://donnees.montreal.ca/dataset/debordement
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - XLS
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: 17ec5343-6d39-45b8-9ce1-e76843daaaa4
+  metadata_modified: '2026-04-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-overflow-structures
+  name: Montréal overflow structures (ouvrages de surverse)
+  name_fr: Ouvrages de surverse
+  description: Locations of the 170 combined sewer overflow structures in Montréal's sewer network.
+  url: https://donnees.montreal.ca/dataset/ouvrage-surverse
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - GEOJSON
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: fb9955aa-7d12-4382-a908-2cc12413470f
+  metadata_modified: '2025-02-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-water-meters-network
+  name: Montréal water meters operated by the city
+  name_fr: Compteurs d'eau exploités par la Ville de Montréal
+  description: Water meters operated by Montréal's Service de l'eau to measure water distributed to agglomeration municipalities and for water balances.
+  url: https://donnees.montreal.ca/dataset/compteurs-eau
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: 6502942d-788a-43ff-b935-eb7b7d8b58cd
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-water-sewer-road-intervention-plan
+  name: Montréal intervention plan for drinking water, sewer and road assets (2023-2027)
+  name_fr: Résultats du Plan d'intervention des actifs des réseaux d'eau potable, d'égouts et de voirie (2023-2027)
+  description: Planned interventions and condition-based needs for Montréal water, sewer and road segments for 2023-2027 (asset management plan results).
+  url: https://donnees.montreal.ca/dataset/resultats-plan-intervention-actifs-eau-voirie-2023
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: cc-by-4.0
+  formats:
+    - XLSX
+    - GEOJSON
+    - SHP
+    - PDF
+    - CSV
+  frequency: P5Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: 5036e051-bd73-44ef-817e-b3893454d472
+  metadata_modified: '2025-02-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: montreal-rsma-courdo-stream-quality
+  name: Montréal RSMA COURDO annual watercourse quality data
+  name_fr: RSMA – Données COURDO annuelles
+  description: Bacteriological and physicochemical quality of watercourses around the Montréal agglomeration from the RSMA COURDO program.
+  url: https://donnees.montreal.ca/dataset/rsma-donnees-courdo-annuelle
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+  licence: cc-by-4.0
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: 887ef970-88df-4117-adc1-895e6fdb0a3a
+  metadata_modified: '2026-05-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: gatineau-drinking-water-plant-production
+  name: Gatineau drinking water plant production flows
+  name_fr: Débit d'eau produite aux usines d'eau potable
+  description: Monthly volumes of drinking water produced at Ville de Gatineau's drinking water treatment plants.
+  url: https://www.donneesquebec.ca/recherche/dataset/vgat_1128087717
+  type: dataset
+  publisher: Ville de Gatineau
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Gatineau
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - XLSX
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 065734cc-a4c4-4d93-b3b8-3e978d27fd77
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-info-collectes
+  name: Waste collection sectors (Info-collectes), Montréal
+  name_fr: Secteurs Info-collectes
+  description: Montréal residual-materials collection sectors with collection days and schedule messages for garbage, recycling, organics and other streams.
+  url: https://donnees.montreal.ca/dataset/info-collectes
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: cc-by-4.0
+  formats:
+    - GEOJSON
+    - SHP
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: info-collectes
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-snow-disposal-sites
+  name: Snow disposal sites (Montréal)
+  name_fr: Sites d'élimination de la neige
+  description: List and location of snow disposal sites used by the Ville de Montréal during snow loading operations, with site information.
+  url: https://donnees.montreal.ca/dataset/depot-neige
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+    - nature_and_environment
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - JSON
+    - ZIP
+    - GEOJSON
+    - SHP
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: depot-neige
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-snow-sectors
+  name: Snow removal sectors (Montréal)
+  name_fr: Secteurs de déneigement
+  description: Geospatial snow removal sectors of the Ville de Montréal and their associated boroughs; links with snow disposal sites and contract data.
+  url: https://donnees.montreal.ca/dataset/secteur-deneigement
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+    - government_and_politics
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - GEOJSON
+    - ZIP
+    - SHP
+    - DGN
+    - JSON
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: secteur-deneigement
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-snow-contracts-transactions
+  name: Snow removal contracts and transactions (Montréal)
+  name_fr: Contrats et transactions de déneigement
+  description: Montréal snow removal contracts plus detailed truck transactions hauling snow from blowers to disposal sites; for cost and operations analysis.
+  url: https://donnees.montreal.ca/dataset/contrats-transaction-deneigement
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - government_and_politics
+    - transport
+  licence: cc-by-4.0
+  formats:
+    - WEB
+    - CSV
+  frequency: P1W
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/5bfbd75f-7531-48c2-b6b6-072284f7b9e7
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: contrats-transaction-deneigement
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-obstructing-vehicle-towing
+  name: Towing of vehicles obstructing city operations (Montréal)
+  name_fr: Remorquages de véhicules entravant les opérations de la Ville de Montréal
+  description: List of tows of vehicles obstructing Ville de Montréal operations such as snow clearing and roadwork; for enforcement and operations analysis.
+  url: https://donnees.montreal.ca/dataset/remorquages-de-vehicules-genants
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+    - government_and_politics
+  licence: cc-by-4.0
+  formats:
+    - WEB
+    - CSV
+  frequency: P1D
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/1d785ef8-f883-47b5-bac5-dce1cdddb1b0
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: remorquages-de-vehicules-genants
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-public-ev-chargers
+  name: Public EV charging stations (Montréal)
+  name_fr: Bornes de recharge publiques pour voitures électriques
+  description: Locations of public electric vehicle charging stations in Montréal; also shown on the Circuit électrique map.
+  url: https://donnees.montreal.ca/dataset/bornes-recharge-publiques
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+    - economics_and_industry
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: bornes-recharge-publiques
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-ev-charger-usage
+  name: Public EV charging station usage (Montréal)
+  name_fr: Utilisation de bornes de recharge publique pour voitures électriques
+  description: Usage statistics for the Ville de Montréal's public electric vehicle charging stations; for charging demand analysis.
+  url: https://donnees.montreal.ca/dataset/utilisation-bornes-recharge-publique-voiture-electrique
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+    - economics_and_industry
+  licence: cc-by-4.0
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: utilisation-bornes-recharge-publique-voiture-electrique
+  metadata_modified: '2026-08-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sherbrooke-waste-collection-sectors
+  name: Waste collection sectors (Sherbrooke)
+  name_fr: Secteurs de collecte des matières résiduelles
+  description: Sherbrooke sectors and collection days for garbage, recyclables and compostables, as polygons.
+  url: https://www.donneesquebec.ca/recherche/dataset/1233578616d344b897b544b4463498ce_0
+  type: dataset
+  publisher: Ville de Sherbrooke
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Sherbrooke
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - ESRIREST
+    - GEOJSON
+    - CSV
+    - KML
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 1233578616d344b897b544b4463498ce_0
+  metadata_modified: '2026-06-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sherbrooke-snow-clearing-priorities
+  name: Street snow clearing priorities (Sherbrooke)
+  name_fr: Priorités de déneigement des rues
+  description: Snow clearing priority (service levels 1-3, or provincial MTQ jurisdiction) for each segment of the Sherbrooke road network.
+  url: https://www.donneesquebec.ca/recherche/dataset/e9c27b258daa46818b2c532bc668ed9f_0
+  type: dataset
+  publisher: Ville de Sherbrooke
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Sherbrooke
+  subjects:
+    - transport
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - ESRIREST
+    - GEOJSON
+    - CSV
+    - KML
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: e9c27b258daa46818b2c532bc668ed9f_0
+  metadata_modified: '2026-06-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-waste-tonnage
+  name: Residual materials - totals and tonnage (Laval)
+  name_fr: Matières résiduelles – Bilan et tonnage
+  description: Quantities of residual materials collected by Ville de Laval collection services.
+  url: https://www.donneesquebec.ca/recherche/dataset/matieres-residuelles-bilan-et-tonnage
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: matieres-residuelles-bilan-et-tonnage
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-vehicles-equipment
+  name: Municipal vehicles and equipment (Laval)
+  name_fr: Véhicules et équipements
+  description: List of vehicles and equipment owned by the Ville de Laval; for municipal fleet composition analysis.
+  url: https://www.donneesquebec.ca/recherche/dataset/vehicules-et-equipements
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - government_and_politics
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: vehicules-et-equipements
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-gatineau-waste-collection-calendar
+  name: Waste collection calendar (Gatineau)
+  name_fr: Calendrier de collecte des matières résiduelles
+  description: Ville de Gatineau residual-materials collection calendar, published as tabular and map files.
+  url: https://www.donneesquebec.ca/recherche/dataset/vgat_-1906339588
+  type: dataset
+  publisher: Ville de Gatineau
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Gatineau
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+    - XLSX
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: vgat_-1906339588
+  metadata_modified: '2025-04-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-trois-rivieres-streetlights
+  name: Streetlights (Trois-Rivières)
+  name_fr: Lampadaire
+  description: Locations of Ville de Trois-Rivières streetlights (lampadaires), as points.
+  url: https://www.donneesquebec.ca/recherche/dataset/lampadaire-v3r
+  type: dataset
+  publisher: Ville de Trois-Rivières
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Trois-Rivières
+  subjects:
+    - government_and_politics
+    - transport
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - CSV
+    - GEOJSON
+    - GPKG
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: lampadaire-v3r
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-saguenay-waste-collection
+  name: Waste collection zones (Saguenay)
+  name_fr: Collecte des matières résiduelles
+  description: Ville de Saguenay collection zones for garbage, recycling and compost.
+  url: https://www.donneesquebec.ca/recherche/dataset/sag_collectematieresresiduelles
+  type: dataset
+  publisher: Ville de Saguenay
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Saguenay
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: sag_collectematieresresiduelles
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok

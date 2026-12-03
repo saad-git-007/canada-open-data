@@ -83,7 +83,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: 35ra-9556
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-02'
     status: ok
@@ -391,7 +391,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: 7hsn-idqi
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-02'
     status: ok
@@ -1117,7 +1117,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: aeb8-fh2w
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-02'
     status: ok
@@ -2978,3 +2978,1864 @@
     code: 200
     via: http
     final_url: https://data.calgary.ca/Demographics/2016-Census-of-Canada-Immigrant-Admission-Category/frfp-tka5
+- id: ab-edmonton-facility-notifications
+  name: Facility/Service Notifications - Edmonton (rinks, ski trails, sports fields, pools)
+  description: Hourly feed of current closures and status notices for Edmonton arenas, outdoor rinks, ski trails, sports fields, pools, golf courses and other facilities.
+  url: https://data.edmonton.ca/d/gkc9-wx88
+  type: api
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: realtime
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: gkc9-wx88
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Facilities-and-Structures/Facility-Service-Notifications/gkc9-wx88
+- id: ab-edmonton-facility-notification-history
+  name: Facility/Service Notification History - Edmonton
+  description: Current and historic closure and status notifications for Edmonton recreation facilities and services since about 2019, for analyzing facility availability.
+  url: https://data.edmonton.ca/d/u7r4-acwa
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: continual
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: u7r4-acwa
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Facilities-and-Structures/Facility-Service-Notification-History/u7r4-acwa
+- id: ab-edmonton-sports-fields
+  name: Sports Fields (Points) - Edmonton
+  description: Outdoor sports fields in Edmonton with type, surface, owner, dimensions, field number, fixtures and irrigation.
+  url: https://data.edmonton.ca/d/us3k-6swx
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: us3k-6swx
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Outdoor-Recreation/Sports-Fields-Points-/us3k-6swx
+- id: ab-edmonton-drop-in-swimming
+  name: Recreation Facilities Drop-in Swimming schedule - Edmonton
+  description: Rolling 7-day schedule of drop-in lane and leisure swims at City of Edmonton recreation centres, in 15-minute slots.
+  url: https://data.edmonton.ca/d/7afh-aawr
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: 7afh-aawr
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Indoor-Recreation/Recreation-Facilities_Drop-in-Swimming/7afh-aawr
+- id: ab-edmonton-drop-in-fitness
+  name: Recreation Facilities Drop-in Fitness schedule - Edmonton
+  description: Rolling 7-day schedule of drop-in dryland fitness and sport (yoga, basketball, etc.) at City of Edmonton recreation centres.
+  url: https://data.edmonton.ca/d/mdkr-4c27
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: mdkr-4c27
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Indoor-Recreation/Recreation-Facilities_Drop-in-Fitness/mdkr-4c27
+- id: ab-edmonton-outdoor-pools
+  name: Outdoor Swimming Pools - Edmonton
+  description: List and locations of outdoor swimming pools in Edmonton.
+  url: https://data.edmonton.ca/d/my5s-s4eh
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: my5s-s4eh
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Outdoor-Recreation/Outdoor-Swimming-Pools/my5s-s4eh
+- id: ab-edmonton-golf-courses
+  name: City Golf Courses - Edmonton
+  description: List and locations of City of Edmonton golf courses.
+  url: https://data.edmonton.ca/d/y686-7z9k
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: y686-7z9k
+  metadata_modified: '2024-06-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Outdoor-Recreation/City-Golf-Courses/y686-7z9k
+- id: ab-edmonton-tennis-courts
+  name: Tennis Courts - Edmonton
+  description: Locations of public tennis courts in Edmonton.
+  url: https://data.edmonton.ca/d/h5ce-uubp
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: h5ce-uubp
+  metadata_modified: '2024-06-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Outdoor-Recreation/Tennis-Courts/h5ce-uubp
+- id: ab-edmonton-track-sports-fields
+  name: Track Sports Fields - Edmonton
+  description: Locations and surface of athletics track facilities in Edmonton.
+  url: https://data.edmonton.ca/d/ykrg-bwt7
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: ykrg-bwt7
+  metadata_modified: '2025-03-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Outdoor-Recreation/Track-Sports-Fields/ykrg-bwt7
+- id: ab-calgary-parks-sport-surfaces
+  name: Parks Sport Surfaces - Calgary
+  description: Ball diamond infields and outfields, turf playfields and courts maintained by Calgary Parks or school boards, with booking codes and materials.
+  url: https://data.calgary.ca/d/vr9r-mchr
+  type: dataset
+  publisher: City of Calgary (Parks and Open Spaces)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: vr9r-mchr
+  metadata_modified: '2026-11-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Recreation-and-Culture/Parks-Sport-Surfaces/vr9r-mchr
+- id: ab-calgary-recreation-program-listings
+  name: Recreation Program Listings - Calgary
+  description: City of Calgary registered recreation programs, one row per class session, with venue, ages, price, schedule and capacity.
+  url: https://data.calgary.ca/d/q9hh-gfbx
+  type: dataset
+  publisher: City of Calgary (Recreation and Social Programs)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: q9hh-gfbx
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Recreation-and-Culture/Recreation-Program-Listings/q9hh-gfbx
+- id: ab-lethbridge-sports-fields
+  name: Sports Fields - Lethbridge
+  description: Lethbridge baseball diamonds, football, soccer and rugby fields and outdoor volleyball courts, with location and details.
+  url: https://opendata.lethbridge.ca/datasets/db37db68b1a64a068beadc455b7104d8_0
+  type: dataset
+  publisher: City of Lethbridge
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Lethbridge
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata.lethbridge.ca/pages/open-data-license
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-lethbridge-ice-aquatic-centres
+  name: Ice Centres and Aquatic Centres - Lethbridge
+  description: Locations and information on Lethbridge ice centres (arenas) and aquatic centres (pools and spray parks), two layers.
+  url: https://opendata.lethbridge.ca/datasets/6437dd26259f4cc89971f8a7f07ca42c_0
+  docs_url: https://opendata.lethbridge.ca/datasets/c5fbf70ee31447a09f583d9dbfe0bf94_0
+  type: dataset
+  publisher: City of Lethbridge
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Lethbridge
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata.lethbridge.ca/pages/open-data-license
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-calgary-parks-sites
+  name: Calgary Parks Sites
+  description: Boundaries of Calgary parks and open-space sites where Parks maintenance takes place, for park inventories and green-space analysis.
+  url: https://data.calgary.ca/d/kami-qbfh
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: kami-qbfh
+  metadata_modified: '2026-11-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Recreation-and-Culture/Parks-Sites/kami-qbfh
+- id: ab-calgary-playground-equipment
+  name: Calgary Playground Equipment
+  description: Playground equipment maintained by Calgary Parks or on lands under Parks stewardship, with type and location.
+  url: https://data.calgary.ca/d/bdu9-amk8
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: bdu9-amk8
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Recreation-and-Culture/Playground-Equipment/bdu9-amk8
+- id: ab-calgary-off-leash-areas
+  name: Calgary Parks Off Leash Areas
+  description: Boundaries of Calgary public off-leash dog areas in multi-use parks (over 150 areas per the dataset description).
+  url: https://data.calgary.ca/d/enr4-crti
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: enr4-crti
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Recreation-and-Culture/Parks-Off-Leash-Areas/enr4-crti
+- id: ab-calgary-parks-pathways
+  name: Calgary Parks Pathways
+  description: Regional and local pathway network across Calgary (multi-use pathways), for pathway maps and active-transportation connectivity analysis.
+  url: https://data.calgary.ca/d/qndb-27qm
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - society_and_culture
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: qndb-27qm
+  metadata_modified: '2026-11-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Recreation-and-Culture/Parks-Pathways/qndb-27qm
+- id: ab-calgary-parks-trails
+  name: Calgary Parks Trails
+  description: Designated and undesignated trails in Calgary parks and natural areas (distinct from paved pathways).
+  url: https://data.calgary.ca/d/tfmd-grpe
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: tfmd-grpe
+  metadata_modified: '2026-11-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Recreation-and-Culture/Parks-Trails/tfmd-grpe
+- id: ab-calgary-parks-plumbing-fixtures
+  name: Calgary Parks Plumbing Fixtures
+  description: 'Water fixtures maintained by Calgary Parks: drinking fountains, bottle-fill stations, washroom fixtures and water features, with locations.'
+  url: https://data.calgary.ca/d/jjkg-kv4n
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: jjkg-kv4n
+  metadata_modified: '2026-11-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Recreation-and-Culture/Parks-Plumbing-Fixtures/jjkg-kv4n
+- id: ab-calgary-parks-seating
+  name: Calgary Parks Seating
+  description: Benches, memorial benches, picnic tables, bleachers and games tables maintained by Calgary Parks, with locations.
+  url: https://data.calgary.ca/d/ikeb-n5bc
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: ikeb-n5bc
+  metadata_modified: '2026-11-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Recreation-and-Culture/Parks-Seating/ikeb-n5bc
+- id: ab-calgary-parks-amenity-equipment
+  name: Calgary Parks Amenity Equipment
+  description: Park amenities maintained by Calgary Parks or on lands under Parks stewardship, with type and location.
+  url: https://data.calgary.ca/d/7v8c-cjjm
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: 7v8c-cjjm
+  metadata_modified: '2026-11-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Recreation-and-Culture/Parks-Amenity-Equipment/7v8c-cjjm
+- id: ab-calgary-alcohol-in-parks
+  name: Calgary Alcohol in the Park Boundaries
+  description: Boundaries of Calgary park sites where alcohol consumption is permitted under the Alcohol in Parks program.
+  url: https://data.calgary.ca/d/6zvc-wgqp
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - society_and_culture
+    - law
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: 6zvc-wgqp
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Services-and-Amenities/Alcohol-in-the-Park-Boundaries/6zvc-wgqp
+- id: ab-calgary-city-events
+  name: City of Calgary Events
+  description: Public meetings, engagement sessions, recreation and other City of Calgary events, refreshed twice daily from the City calendar.
+  url: https://data.calgary.ca/d/n625-9k5x
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: n625-9k5x
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/News-and-Events/City-of-Calgary-Events/n625-9k5x
+- id: ab-edmonton-parks
+  name: Edmonton Parks
+  description: List of all park spaces in Edmonton with locations, for park inventories and green-space access analysis.
+  url: https://data.edmonton.ca/d/gdd9-eqv9
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: gdd9-eqv9
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Outdoor-Recreation/Parks/gdd9-eqv9
+- id: ab-edmonton-playgrounds
+  name: Edmonton Playgrounds
+  description: Playgrounds in Edmonton (parks, school and other owners) with surface and accessibility attributes.
+  url: https://data.edmonton.ca/d/9nqb-w48x
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: 9nqb-w48x
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Outdoor-Recreation/Playgrounds/9nqb-w48x
+- id: ab-edmonton-spray-parks
+  name: Edmonton Spray Parks
+  description: List and locations of all spray parks in Edmonton.
+  url: https://data.edmonton.ca/d/jyra-si4k
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: jyra-si4k
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Outdoor-Recreation/Spray-Parks/jyra-si4k
+- id: ab-edmonton-river-valley-trail-closures
+  name: Edmonton River Valley Trail Cautions and Closures
+  description: Live list of closures, detours, construction and cautions affecting trails and amenities in Edmonton's River Valley park system, updated hourly.
+  url: https://data.edmonton.ca/d/k4mi-dkvi
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: realtime
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: k4mi-dkvi
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Community-Services/River-Valley-Trail-Cautions-and-Closures/k4mi-dkvi
+- id: ab-edmonton-public-washrooms
+  name: Edmonton Public Washrooms
+  description: Publicly accessible washrooms in Edmonton (City and other government assets) with location descriptions and hours.
+  url: https://data.edmonton.ca/d/fw8s-c5qn
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: fw8s-c5qn
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Facilities-and-Structures/Public-Washrooms/fw8s-c5qn
+- id: ab-edmonton-recreation-courses
+  name: Edmonton Recreation Facilities Courses
+  description: All City of Edmonton recreation courses for the current and next season, open or upcoming for registration, refreshed daily.
+  url: https://data.edmonton.ca/d/nr35-h9xv
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: nr35-h9xv
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Indoor-Recreation/Recreation-Facilities_Courses/nr35-h9xv
+- id: ab-edmonton-picnic-tables
+  name: Edmonton Public Picnic Table Locations
+  description: Locations of public picnic tables in Edmonton park maintenance sites.
+  url: https://data.edmonton.ca/d/vk3s-q842
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: vk3s-q842
+  metadata_modified: '2024-06-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Facilities-and-Structures/Public-Picnic-Table-Locations/vk3s-q842
+- id: ab-red-deer-recreation-courses
+  name: Red Deer Recreation, Parks and Culture Programs
+  description: Daily list of City of Red Deer recreation, parks and culture courses with dates, facility, ages, price and spaces left.
+  url: https://data.reddeer.ca/rpcprograms
+  type: dataset
+  publisher: City of Red Deer
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Red Deer
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - JSON
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-red-deer-trails
+  name: Red Deer Trails
+  description: Trail system within the City of Red Deer, updated daily.
+  url: https://data.reddeer.ca/trails
+  type: dataset
+  publisher: City of Red Deer
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Red Deer
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - KMZ
+    - SHP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-lethbridge-greenspace
+  name: Lethbridge Greenspace
+  description: Green space in the City of Lethbridge including athletic, regional and neighbourhood parks.
+  url: https://opendata.lethbridge.ca/datasets/4888a2a1f23b423eb17d7d90000e1f25_0
+  type: dataset
+  publisher: City of Lethbridge
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Lethbridge
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-lethbridge-park-washrooms
+  name: Lethbridge Park Washrooms
+  description: Locations and details of public washrooms in City of Lethbridge parks.
+  url: https://opendata.lethbridge.ca/datasets/b0e3c827d1b84374a829a116cb30e9e3_0
+  type: dataset
+  publisher: City of Lethbridge
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Lethbridge
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: calgary-eats-farm-stands
+  name: Calgary EATS! farm stand program locations
+  description: Points of sale for locally produced food in Calgary (farm stands), with vendor, products, hours and location, from the Calgary EATS! Food Action Plan.
+  url: https://data.calgary.ca/d/ipm6-y48y
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P6M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: ipm6-y48y
+  metadata_modified: '2026-08-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Services-and-Amenities/Calgary-Eats-Farm-Stand-Program/ipm6-y48y
+- id: calgary-water-main-breaks
+  name: Calgary Water Main Breaks
+  description: Water main break locations and dates in Calgary, updated weekly, for analysis of pipe failure by age, material and season.
+  url: https://data.calgary.ca/d/dpcu-jr23
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - GeoJSON
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Environment/Water-Main-Breaks/dpcu-jr23
+- id: calgary-public-water-main
+  name: Calgary Public Water Main
+  description: Water main assets owned and operated by the City of Calgary for drinking water distribution, with pipe attributes.
+  url: https://data.calgary.ca/d/w6h9-w33i
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - GeoJSON
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Services-and-Amenities/Public-Water-Main/w6h9-w33i
+- id: calgary-public-water-service-lines
+  name: Calgary Public Water Service Lines
+  description: Water service lines delivering drinking water to Calgary properties, the City-owned section from main to property line.
+  url: https://data.calgary.ca/d/ta76-7bfx
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - GeoJSON
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Health-and-Safety/Public-Water-Service-Lines/ta76-7bfx
+- id: calgary-watershed-surface-water-quality
+  name: Calgary Watershed Surface Water Quality Data
+  description: Lab results from the City of Calgary Watershed Monitoring Program on rivers, tributaries and reservoirs in the Calgary region.
+  url: https://data.calgary.ca/d/y8as-bmzj
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Environment/Watershed-Surface-Water-Quality-Data/y8as-bmzj
+- id: calgary-wastewater-effluent-quality
+  name: Calgary Wastewater Treatment Plants Effluent Water Quality
+  description: Monthly lab and flow results for treated effluent from Calgary's wastewater treatment plants as reported to Alberta, 2007 to present.
+  url: https://data.calgary.ca/d/cpiv-kk3e
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Environment/Wastewater-Treatment-Plants-Effluent-Water-Quality/cpiv-kk3e
+- id: calgary-annual-river-withdrawals
+  name: Calgary Water Annual River Withdrawals
+  description: Total annual volume of water withdrawn by the City of Calgary from the Bow and Elbow rivers, in megalitres.
+  url: https://data.calgary.ca/d/fn5e-dzq9
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Government/Water-Annual-River-Withdrawals/fn5e-dzq9
+- id: calgary-water-quality-sonde
+  name: Calgary Water Quality Monitoring Sonde Data
+  description: In situ continuous and discrete multi-parameter sonde measurements from the City of Calgary's surface water quality monitoring.
+  url: https://data.calgary.ca/d/kc8x-fu3f
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Environment/Water-Quality-Monitoring-Sonde-Data/kc8x-fu3f
+- id: calgary-water-hydrants
+  name: Calgary Water Hydrants
+  description: True locations of City-owned water hydrants in Calgary, updated weekly.
+  url: https://data.calgary.ca/d/5qgc-b482
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - GeoJSON
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Health-and-Safety/Water-Hydrants/5qgc-b482
+- id: edmonton-per-capita-water-consumption
+  name: Edmonton Per Capita Water Consumption
+  description: Residential and total per capita water use in Edmonton (litres per person per day) from 2008 onward.
+  url: https://data.edmonton.ca/d/ixuc-gf7k
+  type: dataset
+  publisher: City of Edmonton (EPCOR data)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - nature_and_environment
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Externally-Sourced-Datasets/Edmonton-Per-Capita-Water-Consumption/ixuc-gf7k
+- id: edmonton-residential-water-consumption-neighbourhood
+  name: Edmonton Average Monthly Residential Water Consumption by Neighbourhood (Multi-Year)
+  description: Average annual, winter and summer residential metered water consumption by Edmonton neighbourhood, m3 per month, multiple years.
+  url: https://data.edmonton.ca/d/gtwt-h5dq
+  type: dataset
+  publisher: City of Edmonton (EPCOR data)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - nature_and_environment
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Externally-Sourced-Datasets/Average-Monthly-Residential-Water-Consumption-by-N/gtwt-h5dq
+- id: edmonton-water-consumption-customer-class
+  name: Edmonton Historical Water Consumption by Customer Class
+  description: Yearly metered water consumption, active services and average use for Edmonton residential, multi-residential and commercial customers.
+  url: https://data.edmonton.ca/d/tzjh-fr29
+  type: dataset
+  publisher: City of Edmonton (EPCOR data)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Externally-Sourced-Datasets/Historical-Water-Consumption-by-Customer-Class/tzjh-fr29
+- id: ab-calgary-311-service-requests
+  name: 311 Service Requests (Calgary)
+  description: Every public service request submitted to Calgary 311 since 2012, with type, status, dates, community and location; for service demand and response-time analysis.
+  url: https://data.calgary.ca/d/iahh-g8bj
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: iahh-g8bj
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Services-and-Amenities/311-Service-Requests/iahh-g8bj
+- id: ab-calgary-waste-collection-schedule
+  name: Waste and Recycling Collection Schedule (Calgary)
+  description: Black, blue and green cart collection days and schedules for Calgary residential areas; supports pickup-day lookups and reminder apps.
+  url: https://data.calgary.ca/d/jq4t-b745
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: jq4t-b745
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Services-and-Amenities/Waste-and-Recycling-Collection-Schedule/jq4t-b745
+- id: ab-calgary-waste-performance-measures
+  name: Waste and Recycling Services Performance Measures (Calgary)
+  description: Annual performance measures for Calgary Waste and Recycling Services, the measures approved for the 2023-2026 service plans.
+  url: https://data.calgary.ca/d/nfvn-x8e2
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: nfvn-x8e2
+  metadata_modified: '2026-05-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Help-and-Information/Waste-and-Recycling-Services-Performance-Measures/nfvn-x8e2
+- id: ab-calgary-waste-composition-2025
+  name: Waste Composition 2025 - Garbage (Black Cart) (Calgary)
+  description: Results of the 2025 Calgary waste composition study of black-cart garbage by material category; used to assess diversion and education programs.
+  url: https://data.calgary.ca/d/srfq-uy2x
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: srfq-uy2x
+  metadata_modified: '2025-12-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Health-and-Safety/Waste-Composition-2025-Garbage-Black-Cart-/srfq-uy2x
+- id: ab-calgary-snow-priority-routes
+  name: Snow and Ice Clearing Priority Routes (Calgary)
+  description: Priority 1 and Priority 2 snow and ice clearing routes on Calgary roads (major roads, collectors, bus routes) as line features.
+  url: https://data.calgary.ca/d/4v8s-3kss
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - transport
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: 4v8s-3kss
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Health-and-Safety/Snow-and-Ice-Clearing-Priority-Routes/4v8s-3kss
+- id: ab-calgary-snow-route-parking-bans
+  name: Snow Route Parking Bans (Calgary)
+  description: Designated Calgary snow routes where parking is restricted for up to 72 hours during a snow route parking ban, as line features.
+  url: https://data.calgary.ca/d/a84c-t6j3
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - transport
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: a84c-t6j3
+  metadata_modified: '2024-01-19'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Help-and-Information/Snow-Route-Parking-Bans/a84c-t6j3
+- id: ab-calgary-streetlight-poles
+  name: Streetlight Poles (Calgary)
+  description: Locations of City of Calgary streetlight poles; useful for lighting inventory, asset management and night-time safety analysis.
+  url: https://data.calgary.ca/d/vt3t-jpfj
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - government_and_politics
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: vt3t-jpfj
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Services-and-Amenities/Streetlight-Poles/vt3t-jpfj
+- id: ab-calgary-luminaires
+  name: Luminaires (Calgary street lighting)
+  description: Locations and attributes of Calgary street light luminaires (the light fixtures on streetlight poles) for lighting inventory and LED analysis.
+  url: https://data.calgary.ca/d/vkhm-h954
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - government_and_politics
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: vkhm-h954
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Health-and-Safety/Luminaires/vkhm-h954
+- id: ab-edmonton-311-requests
+  name: 311 Requests (Edmonton)
+  description: All requests raised to Edmonton 311 with request details, status updates and location; anonymized for trend reporting. Yearly archive tables also published.
+  url: https://data.edmonton.ca/d/q7ua-agfg
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: q7ua-agfg
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/City-Administration/311-Requests/q7ua-agfg
+- id: ab-edmonton-waste-depots
+  name: Waste/Recycling Depot List (Edmonton)
+  description: City of Edmonton waste and recycling drop-off facilities (Community Recycling Depots, Eco Stations, Reuse Centre) with address, hours and coordinates.
+  url: https://data.edmonton.ca/d/27pm-x74q
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: 27pm-x74q
+  metadata_modified: '2025-03-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Environmental-Services/Waste-Recycling-Depot-List-27pm-x74q-/27pm-x74q
+- id: ab-edmonton-eco-station-wait-times
+  name: Edmonton Waste Management Centre and Eco Station Wait Times - Historical
+  description: Historical wait times at the Edmonton Waste Management Centre and Eco Stations since November 2021; useful for drop-off demand analysis.
+  url: https://data.edmonton.ca/d/nw96-tdgd
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: nw96-tdgd
+  metadata_modified: '2022-08-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/City-Administration/Edmonton-Waste-Management-Centre-and-Eco-Station-W/nw96-tdgd
+- id: ab-edmonton-snow-route-status
+  name: Snow and Ice Clearing Route Status (Edmonton)
+  description: Tabular status of Edmonton snow and ice clearing routes, refreshed during declared snow events; feeds the City snow clearing progress map.
+  url: https://data.edmonton.ca/d/8pdx-hfxi
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: continual
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: 8pdx-hfxi
+  metadata_modified: '2026-11-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Transportation/Snow-and-Ice-Clearing-Route-Status/8pdx-hfxi
+- id: ab-edmonton-sandboxes
+  name: Sandboxes (Edmonton winter sand)
+  description: Locations of City of Edmonton sandboxes that residents can use for sidewalk and driveway traction during winter.
+  url: https://data.edmonton.ca/d/w2gh-mefg
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: w2gh-mefg
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Transportation/Sandboxes/w2gh-mefg
+- id: ab-edmonton-led-streetlight-conversion
+  name: LED Streetlight Conversion (Edmonton)
+  description: Locations of Edmonton street lights with bulb type and wattage, tracking conversion to LED; useful for energy and lighting asset analysis.
+  url: https://data.edmonton.ca/d/rxke-mcvd
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - government_and_politics
+    - science_and_technology
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: rxke-mcvd
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Transportation/LED-Streetlight-Conversion/rxke-mcvd
+- id: ab-edmonton-epcor-voltage-zones
+  name: Voltage Zones (EPCOR, Edmonton)
+  description: Available electrical distribution voltage for customers by neighbourhood in Edmonton, supplied by EPCOR; useful for electrification and connection planning.
+  url: https://data.edmonton.ca/d/vt6f-7n2g
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: vt6f-7n2g
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/dataset/Voltage-Zones/vt6f-7n2g
+- id: ab-edmonton-epcor-circuit-layer
+  name: Circuit Layer (EPCOR electrical circuits, Edmonton)
+  description: Overhead and underground electrical distribution circuit information for Edmonton from EPCOR; not a substitute for utility locates.
+  url: https://data.edmonton.ca/d/fjxn-dkpg
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: fjxn-dkpg
+  metadata_modified: '2024-04-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/dataset/Circuit-Layer/fjxn-dkpg

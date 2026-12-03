@@ -46,3 +46,50 @@
     status: ok
     code: 200
     via: http
+- id: yt-whitehorse-trails-mmu-2015
+  name: Whitehorse Trails (MMU 2015)
+  description: City of Whitehorse trail network GIS file (2015 "MMU" trails), in SHP, DWG and KML.
+  url: https://data.whitehorse.ca/Transportation/Trails_MMU_2015.zip
+  type: bulk
+  publisher: City of Whitehorse
+  jurisdiction:
+    level: municipal
+    region: YT
+    place: Whitehorse
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - SHP
+    - DWG
+    - KML
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: yt-whitehorse-playgrounds
+  name: Whitehorse Playgrounds
+  description: City of Whitehorse Parks and Recreation playground locations GIS file.
+  url: https://data.whitehorse.ca/Parks_and_Rec/PR_Playgrounds.zip
+  type: bulk
+  publisher: City of Whitehorse
+  jurisdiction:
+    level: municipal
+    region: YT
+    place: Whitehorse
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - SHP
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

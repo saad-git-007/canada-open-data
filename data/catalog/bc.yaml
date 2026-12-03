@@ -198,7 +198,7 @@
     platform: ckan
     endpoint: https://catalogue.data.gov.bc.ca/api/3/action
     id: bc-wildfire-fire-perimeters-current
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-02'
     status: ok
@@ -586,7 +586,7 @@
     platform: ckan
     endpoint: https://catalogue.data.gov.bc.ca/api/3/action
     id: bc-wildfire-fire-locations-current
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-02'
     status: ok
@@ -5181,6 +5181,625 @@
     - HTML
   frequency: irregular
   auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-tantalis-conservancy-areas
+  name: TANTALIS - Conservancy Areas (BC)
+  description: Boundaries of BC conservancies designated under the Park Act or Protected Areas of British Columbia Act, managed with First Nations for cultural and ecological values.
+  url: https://catalogue.data.gov.bc.ca/dataset/tantalis-conservancy-areas
+  type: dataset
+  publisher: BC Parks
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: tantalis-conservancy-areas
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-tantalis-wildlife-management-areas
+  name: TANTALIS - Wildlife Management Areas (BC)
+  description: Boundaries of BC Wildlife Management Areas administered by the Conservation Lands Program, for habitat conservation and land-use planning.
+  url: https://catalogue.data.gov.bc.ca/dataset/tantalis-wildlife-management-areas
+  type: dataset
+  publisher: Government of British Columbia (Lands Branch)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: tantalis-wildlife-management-areas
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-protected-lands-access-restrictions
+  name: BC Parks Protected Lands Access Restrictions
+  description: Current full and partial closures and use restrictions in BC parks, ecological reserves, protected areas, recreation areas and conservancies, as WMS, KML and ArcGIS.
+  url: https://catalogue.data.gov.bc.ca/dataset/protected-lands-access-restrictions
+  type: api
+  publisher: BC Parks
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://catalogue.data.gov.bc.ca/dataset/protected-lands-access-restrictions
+  openness_note: BC catalogue licence is "Access Only" (not OGL-BC).
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+    - ARCGIS_REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: protected-lands-access-restrictions
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-rstbc-status
+  name: Recreation Sites and Trails BC (RSTBC) - Status and closures
+  description: Status and closures for BC Crown-land recreation sites, trails, reserves and interpretive forests managed by Recreation Sites and Trails BC.
+  url: https://catalogue.data.gov.bc.ca/dataset/recreation-sites-and-trails-rstbc-status
+  type: dataset
+  publisher: Recreation Sites and Trails BC
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://catalogue.data.gov.bc.ca/dataset/recreation-sites-and-trails-rstbc-status
+  openness_note: BC catalogue licence is "Access Only" (not OGL-BC).
+  formats:
+    - MULTIPLE
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: recreation-sites-and-trails-rstbc-status
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-rstbc-recreational-areas
+  name: Recreation Sites and Trails BC (RSTBC) - Recreational Areas
+  description: Polygons of recreation areas managed by Recreation Sites and Trails BC on Crown land outside national, provincial and municipal parks.
+  url: https://catalogue.data.gov.bc.ca/dataset/recreation-sites-and-trails-rstbc-recreational-areas
+  type: dataset
+  publisher: Recreation Sites and Trails BC
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://catalogue.data.gov.bc.ca/dataset/recreation-sites-and-trails-rstbc-recreational-areas
+  openness_note: BC catalogue licence is "Access Only" (not OGL-BC).
+  formats:
+    - MULTIPLE
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: recreation-sites-and-trails-rstbc-recreational-areas
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-wildfire-bans-prohibitions
+  name: BC Wildfire Bans and Prohibitions
+  description: Current open-fire and campfire prohibitions and restrictions under the BC Wildfire Act, as polygons via WMS, KML and ArcGIS Online, for fire-ban lookups.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-wildfire-bans-and-prohibitions
+  docs_url: https://www2.gov.bc.ca/gov/content/safety/wildfire-status/prevention/fire-bans-and-restrictions
+  type: api
+  publisher: BC Wildfire Service
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://catalogue.data.gov.bc.ca/dataset/bc-wildfire-bans-and-prohibitions
+  openness_note: BC catalogue licence is "Access Only" (not OGL-BC).
+  formats:
+    - ARCGIS_REST
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-wildfire-bans-and-prohibitions
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-wildfire-area-restrictions
+  name: BC Wildfire Area Restrictions
+  description: Areas closed to public access under section 11(2) of the BC Wildfire Act to protect public safety during wildfire suppression, via WMS, KML and ArcGIS Online.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-wildfire-area-restrictions
+  type: api
+  publisher: BC Wildfire Service
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://catalogue.data.gov.bc.ca/dataset/bc-wildfire-area-restrictions
+  openness_note: BC catalogue licence is "Access Only" (not OGL-BC).
+  formats:
+    - ARCGIS_REST
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-wildfire-area-restrictions
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-ngo-conservation-areas
+  name: NGO Conservation Areas - Fee Simple (BC)
+  description: Private conservation lands owned by land trusts and other non-governmental organizations in BC, with an annual BC Conservation Areas summary report.
+  url: https://catalogue.data.gov.bc.ca/dataset/ngo-conservation-areas-fee-simple
+  type: dataset
+  publisher: Government of British Columbia (GeoBC)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: pddl-1.0
+  licence_url: https://opendatacommons.org/licenses/pddl/1-0/
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: ngo-conservation-areas-fee-simple
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-food-banks
+  name: BC food banks
+  description: Point locations of food banks in British Columbia, available as KML and WMS map services.
+  url: https://catalogue.data.gov.bc.ca/dataset/food-banks
+  type: dataset
+  publisher: Government of British Columbia (GeoBC)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: bc-oglbc
+  formats:
+    - WMS
+    - KML
+    - MULTIPLE
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: ca0433b2-8e20-468b-9093-3bbdc1721e08
+  metadata_modified: '2025-03-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-licensed-seafood-meat-operators
+  name: BC licensed seafood and meat operators
+  description: Locations of fish, seafood and meat operators licensed by the BC Ministry of Agriculture and Food under the Fish and Seafood Act and meat inspection rules.
+  url: https://catalogue.data.gov.bc.ca/dataset/licensed-seafood-and-meat-operators-point-features
+  type: dataset
+  publisher: BC Ministry of Agriculture and Food (Food Safety and Inspection)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - health_and_safety
+    - agriculture
+  licence: terms-of-use
+  openness_note: BC catalogue licence "Access Only" (id 22), not the OGL-BC.
+  formats:
+    - ARCGIS_REST
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 4505e2a8-bb87-41eb-85ce-cb7267c28110
+  metadata_modified: '2022-04-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-water-rights-licences-public
+  name: BC Water Rights Licences - Public
+  description: Province-wide layer of surface and groundwater licences under the Water Sustainability Act, with points of diversion, purpose and licensed quantity.
+  url: https://catalogue.data.gov.bc.ca/dataset/water-rights-licences-public
+  type: dataset
+  publisher: BC Ministry of Water, Land and Resource Stewardship
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - law
+  licence: terms-of-use
+  licence_url: https://www2.gov.bc.ca/gov/content/home/copyright
+  openness_note: BC Data Catalogue lists the licence as "Access Only" (not OGL-BC); downloadable through the BC Geographic Warehouse.
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 5549cae0-c2b1-4b96-9777-529d9720803c
+  metadata_modified: '2026-09-10'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-water-licensed-works-points
+  name: BC Water Licensed Works - Points
+  description: Point works (dams, intakes, wells, pumps and other structures) associated with water licences across British Columbia.
+  url: https://catalogue.data.gov.bc.ca/dataset/water-licensed-works-points
+  type: dataset
+  publisher: BC Ministry of Water, Land and Resource Stewardship
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - TXT
+    - WMS
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 1b218b17-9732-4906-9805-14695e68dc25
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-drinking-water-sources-intakes-wellheads
+  name: BC Drinking Water Sources - Intakes/Wellheads
+  description: Locations of intakes and wellheads for drinking water systems under BC's Drinking Water Protection Act, for source water protection.
+  url: https://catalogue.data.gov.bc.ca/dataset/drinking-water-sources-intakes-wellheads
+  type: dataset
+  publisher: BC Ministry of Water, Land and Resource Stewardship
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+    - ARCGIS_REST
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 8e2c4740-b654-42a1-a428-f9f64909eba5
+  metadata_modified: '2026-08-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-drinking-water-sources-protection-zones
+  name: BC Drinking Water Sources - Protection Zones
+  description: Polygons of protection zones delineated around BC drinking water system intakes and wellheads (capture zones, intake protection zones).
+  url: https://catalogue.data.gov.bc.ca/dataset/drinking-water-sources-protection-zones
+  type: dataset
+  publisher: BC Ministry of Water, Land and Resource Stewardship
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+    - ARCGIS_REST
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 3a94e6fb-f594-4a0e-abed-9b0d78f761d5
+  metadata_modified: '2026-08-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-ground-water-aquifers
+  name: BC Ground Water Aquifers
+  description: Mapped and classified developed aquifers in British Columbia with aquifer attributes (productivity, vulnerability, demand) and spreadsheet summary.
+  url: https://catalogue.data.gov.bc.ca/dataset/ground-water-aquifers
+  type: dataset
+  publisher: BC Ministry of Water, Land and Resource Stewardship
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - XLSX
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 099d69c5-1401-484d-9e19-c121ccb7977c
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-groundwater-pumping-tests
+  name: BC Groundwater Wells Pumping Tests and Aquifer Parameters
+  description: Locations of BC groundwater wells with pumping test records and aquifer parameters (transmissivity, storativity), linked to GWELLS.
+  url: https://catalogue.data.gov.bc.ca/dataset/groundwater-wells-pumping-tests-and-aquifer-parameters
+  type: dataset
+  publisher: BC Ministry of Water, Land and Resource Stewardship
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+    - ARCGIS_REST
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: f88bf3aa-de63-4a81-8c6b-7db0c73dc65b
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-ems-environmental-monitoring-results-historical
+  name: BC Environmental Monitoring System (EMS) Results (historical, to Feb 2026)
+  description: Historical BC EMS lab results for water, air and discharge monitoring samples; no new data after Feb 2026; superseded by EnMoDS (already catalogued).
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-environmental-monitoring-system-results
+  type: bulk
+  publisher: BC Ministry of Environment and Parks
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 949f2233-9612-4b06-92a9-903e817da659
+  metadata_modified: '2026-04-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-dams
+  name: BC Dams
+  description: Locations of dams in British Columbia from the provincial dam safety program, with a public subset of attributes.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-dams
+  type: dataset
+  publisher: BC Ministry of Water, Land and Resource Stewardship
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bd632217-35f9-4d01-8e57-a6dbc454f236
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-community-watersheds
+  name: BC Community Watersheds - Current
+  description: Boundaries of designated community watersheds upslope of licensed waterworks intakes for human consumption in British Columbia.
+  url: https://catalogue.data.gov.bc.ca/dataset/community-watersheds-current
+  type: dataset
+  publisher: BC Ministry of Forests
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc57faf7-23e4-43fe-918a-e999936dbafa
+  metadata_modified: '2026-11-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-water-quality-guidelines
+  name: Water Quality Guidelines of B.C.
+  description: All approved, interim and working BC water quality guidelines (aquatic life, wildlife, agriculture, drinking water, recreation) in one table.
+  url: https://catalogue.data.gov.bc.ca/dataset/water-quality-guidelines-of-b-c-
+  type: dataset
+  publisher: BC Ministry of Water, Land and Resource Stewardship
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 85d3990a-ec0a-4436-8ebd-150de3ba0747
+  metadata_modified: '2026-11-25'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: bc-transmission-lines
+  name: BC Transmission Lines
+  description: High-voltage electrical transmission lines in British Columbia from BC Hydro, private, IPP and TRIM sources; for utility corridor mapping.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-transmission-lines
+  type: dataset
+  publisher: GeoBC
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: bc-oglbc
+  formats:
+    - WMS
+    - KML
+    - MULTIPLE
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 384d551b-dee1-4df8-8148-b3fcf865096a
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok

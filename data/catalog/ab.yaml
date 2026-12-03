@@ -2316,10 +2316,10 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
-    status: ok
+    date: '2026-12-02'
+    status: timeout
     code: null
-    via: browser
+    via: http
 - id: ab-visitor-profiles
   name: Alberta visitor profiles
   description: Visitor origin, trip purpose, accommodation, length of stay, seasonality and spending for Alberta and its tourism regions.
@@ -2857,6 +2857,399 @@
     - HTML
   frequency: irregular
   auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-podium-alberta-recipients
+  name: Podium Alberta recipients
+  description: Annual lists of Alberta high-performance athletes receiving Podium Alberta grants (provincial athlete assistance), 2000s to 2026.
+  url: https://open.alberta.ca/opendata/podium-alberta-recipients
+  type: dataset
+  publisher: Government of Alberta (Tourism and Sport)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 373d38f2-d3a3-498c-b55f-b2b7377ab500
+  metadata_modified: '2026-11-17'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-canada-summer-games-team-alberta-results
+  name: 'Canada Summer Games: Team Alberta results'
+  description: Results of athletes competing for Team Alberta at the Canada Summer Games (2005, 2009, 2013, 2017).
+  url: https://open.alberta.ca/opendata/canada-summer-games-team-alberta-results
+  type: dataset
+  publisher: Alberta Sport Connection
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: f2927791-393d-4b50-a9b8-154882540e52
+  metadata_modified: '2026-06-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-canada-winter-games-team-alberta-results
+  name: 'Canada Winter Games: Team Alberta results'
+  description: Results of athletes competing for Team Alberta at the Canada Winter Games (2007 to 2019 editions).
+  url: https://open.alberta.ca/opendata/canada-winter-games-team-alberta-results
+  type: dataset
+  publisher: Alberta Sport Connection
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 013844f1-6956-4d19-8dea-d33430b480ac
+  metadata_modified: '2026-06-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-arctic-winter-games-team-alberta-north-results
+  name: 'Arctic Winter Games: Team Alberta North results'
+  description: Results of athletes competing for Team Alberta North at the Arctic Winter Games, editions up to 2018.
+  url: https://open.alberta.ca/opendata/arctic-winter-games-team-alberta-north-results
+  type: dataset
+  publisher: Alberta Sport Connection
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 7a028ca0-4ebe-4ab5-b62a-c5a460b2c2ca
+  metadata_modified: '2026-06-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-western-canada-summer-games-team-alberta-results
+  name: 'Western Canada Summer Games: Team Alberta results'
+  description: Results of athletes competing for Team Alberta at the Western Canada Summer Games (2003 to 2015 editions).
+  url: https://open.alberta.ca/opendata/western-canada-summer-games-team-alberta-results
+  type: dataset
+  publisher: Alberta Sport Connection
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: b6f0a39b-49f6-4b8b-b631-11881d7c5e31
+  metadata_modified: '2026-06-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-team-alberta-alumni-olympians-paralympians
+  name: Team Alberta alumni - Olympians and Paralympians
+  description: Athletes who competed for Team Alberta at the Canada Games and went on to compete for Canada at the Olympics or Paralympics, 2006 to 2018.
+  url: https://open.alberta.ca/opendata/team-alberta-alumni-olympians-and-paralympians
+  type: dataset
+  publisher: Alberta Sport Connection
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 55f3a601-6916-4743-919e-bb28ce5159a0
+  metadata_modified: '2020-02-13'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-fire-ban-system
+  name: Alberta Fire Ban System (fire bans, restrictions, advisories and forest area closures)
+  description: Live ArcGIS feature service of Alberta Fire Control Orders - forest area closures, fire bans, fire restrictions and advisories - plus a provincial parks fire ban markers layer.
+  url: https://www.albertafirebans.ca/
+  docs_url: https://services.arcgis.com/Eb8P5h4CJk8utIBz/arcgis/rest/services/alberta_fire_ban_system/FeatureServer
+  type: api
+  publisher: Government of Alberta (Forestry and Parks, Alberta Wildfire)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://www.albertafirebans.ca/
+  openness_note: ArcGIS item licence field is a liability disclaimer only; no open licence stated.
+  formats:
+    - ESRI REST
+    - GeoJSON
+    - CSV
+    - KML
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-public-lands-camping-pass-boundary
+  name: Public Lands Camping Pass Boundary (Alberta)
+  description: Boundary of Alberta public (Crown) land where the Public Lands Camping Pass applies, excluding parks and the Kananaskis Conservation Pass area.
+  url: https://open.alberta.ca/opendata/gda-7ae66814-718b-4b35-89a6-5d0707f8448a
+  type: dataset
+  publisher: Government of Alberta (Forestry and Parks)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - XML
+  frequency: irregular
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/ca056e36-150b-4836-970a-6b71106dff16
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: gda-7ae66814-718b-4b35-89a6-5d0707f8448a
+  metadata_modified: '2026-09-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-designated-provincial-trails
+  name: Alberta Designated and Provincial Trails
+  description: Trails on Alberta public land designated as Provincial Trails under the Public Lands Act by Ministerial Order, as FeatureServer, FGDB and SHP.
+  url: https://open.alberta.ca/opendata/gda-dedaeeaf-32e0-4652-9bd2-848693aba1b3
+  type: dataset
+  publisher: Government of Alberta (Forestry and Parks)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - transport
+  licence: ab-ogla
+  formats:
+    - XML
+    - FGDB/GDB
+    - SHP
+    - ESRI REST
+  frequency: irregular
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/d357a59a-20cc-4f2a-a586-2324219afe66
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: gda-dedaeeaf-32e0-4652-9bd2-848693aba1b3
+  metadata_modified: '2026-09-06'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-average-retail-food-prices
+  name: Alberta average retail prices for selected products
+  description: Monthly reports of Alberta average grocery retail prices for a range of food products, published by Alberta Agriculture and Irrigation.
+  url: https://open.alberta.ca/publications/alberta-average-retail-prices-for-selected-products
+  type: dataset
+  publisher: Alberta Agriculture and Irrigation
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+    - agriculture
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-farmers-markets-statistics
+  name: Alberta approved farmers' markets - market statistics
+  description: Industry snapshot compiled from Alberta's approved farmers' markets (vendors, sales, visitors) to help market organizers and planners.
+  url: https://open.alberta.ca/publications/alberta-approved-farmers-markets-market-statistics
+  type: dataset
+  publisher: Alberta Agriculture and Irrigation
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-ahs-food-inspection-reports
+  name: Alberta Health Services environmental public health inspection reports
+  description: Searchable AHS reports of public health inspections of restaurants and other food facilities across Alberta, used by Calgary and Edmonton portals as the source.
+  url: https://ephisahs.albertahealthservices.ca/inspections/all/
+  type: dataset
+  publisher: Alberta Health Services
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Web lookup only; AHS directs bulk data requests to Environmental Public Health. No open licence stated.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-water-licence-data
+  name: Alberta Water Act licence data
+  description: Active and inactive Water Act licences for surface and groundwater diversions in Alberta, with allocation, purpose and location details.
+  url: https://open.alberta.ca/opendata/water-licence-data
+  type: dataset
+  publisher: Alberta Environment and Protected Areas
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+    - law
+  licence: ab-ogla
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 47dbabf8-38e1-4692-aa7d-064acc85d450
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ab-domestic-well-water-trace-elements
+  name: Domestic Well Water Quality in Alberta - Trace Elements
+  description: Trace element results from Alberta Health's domestic well water testing, a companion to the routine chemistry dataset.
+  url: https://open.alberta.ca/opendata/85b4b47f-98de-40b1-bef4-09929c226019
+  type: dataset
+  publisher: Alberta Health
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 85b4b47f-98de-40b1-bef4-09929c226019
+  metadata_modified: '2026-10-08'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://open.alberta.ca/opendata/domestic-well-water-quality-in-alberta
+- id: ab-historical-municipal-landfills
+  name: Historical Municipal Landfills (Alberta)
+  description: Spatial locations of historic municipal landfills in Alberta, originally captured in a 1982 survey; for land-use and contamination screening.
+  url: https://open.alberta.ca/opendata/gda-37b0fbc2-f334-4d0f-9092-ef61f91c023f
+  type: dataset
+  publisher: Government of Alberta (Environment and Parks)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: gda-37b0fbc2-f334-4d0f-9092-ef61f91c023f
+  metadata_modified: '2026-10-04'
   verified:
     date: '2026-12-02'
     status: ok

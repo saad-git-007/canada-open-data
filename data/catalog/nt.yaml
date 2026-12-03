@@ -45,9 +45,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 200
-    via: http
-    final_url: https://www.statsnwt.ca/en
+    code: 504
+    via: manual
 - id: nt-geomatics
   name: NWT Centre for Geomatics
   description: 'Territorial spatial data and imagery: base maps, permafrost, fire history and land administration.'
@@ -67,10 +66,10 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
-    status: ok
-    code: 504
-    via: browser
+    date: '2026-12-02'
+    status: timeout
+    code: null
+    via: http
 - id: nt-discovery-portal
   name: NWT Discovery Portal
   description: GNWT catalogue of environmental monitoring data, reports and traditional knowledge for the NWT, incl. all NWT CIMP project results.
@@ -400,6 +399,88 @@
     - PDF
   frequency: P1Y
   auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nt-established-protected-conservation-areas
+  name: NWT Established Protected and Conservation Areas
+  description: Boundaries of established protected and conservation areas in the Northwest Territories, as a zipped download from the NWT Centre for Geomatics.
+  url: https://open.canada.ca/data/en/dataset/369e9cb8-27f9-70c4-a3ef-0684692a5cb7
+  docs_url: https://www.geomatics.gov.nt.ca/en/nwt-established-protected-and-conservation-areas
+  type: dataset
+  publisher: Government of Northwest Territories
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - nature_and_environment
+  licence: nwt-tno
+  formats:
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 369e9cb8-27f9-70c4-a3ef-0684692a5cb7
+  metadata_modified: '2026-10-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nt-proposed-protected-conservation-areas
+  name: NWT Proposed Protected and Conservation Areas
+  description: Boundaries of proposed protected and conservation areas in the Northwest Territories, for land-use and conservation planning.
+  url: https://open.canada.ca/data/en/dataset/e9e34afd-7bb6-c999-b248-90771f74681a
+  docs_url: https://www.geomatics.gov.nt.ca/en/nwt-proposed-protected-and-conservation-areas
+  type: dataset
+  publisher: Government of Northwest Territories
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - nature_and_environment
+  licence: nwt-tno
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e9e34afd-7bb6-c999-b248-90771f74681a
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nt-territorial-parks
+  name: NWT Territorial Parks
+  description: Locations of Northwest Territories territorial parks from the NWT Centre for Geomatics tourism map.
+  url: https://open.canada.ca/data/en/dataset/91e8231f-b849-15d0-31f5-65d8fd11fc55
+  docs_url: https://www.geomatics.gov.nt.ca/en/territorial-parks
+  type: dataset
+  publisher: Government of Northwest Territories
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: nwt-tno
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 91e8231f-b849-15d0-31f5-65d8fd11fc55
+  metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-02'
     status: ok

@@ -18,11 +18,10 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-02'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: yt-511
   name: 511 Yukon developer API
   description: Live road conditions, events and cameras on Yukon highways.
@@ -64,10 +63,10 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-03'
-    status: ok
+    date: '2026-12-02'
+    status: blocked
     code: 403
-    via: browser
+    via: http
 - id: yt-geoyukon
   name: GeoYukon
   description: 'Yukon spatial data viewer with downloadable layers: land, mining claims, environment and infrastructure.'
@@ -112,11 +111,10 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-02'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: yt-yesab-registry
   name: YESAB Online Registry
   description: Public registry of Yukon environmental and socio-economic assessments - project proposals, documents, comments and recommendations.
@@ -714,10 +712,10 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
-    status: ok
+    date: '2026-12-02'
+    status: blocked
     code: 403
-    via: browser
+    via: http
 - id: yt-indigenous-boundaries
   name: Yukon Indigenous Boundaries (1:250,000)
   description: Boundaries associated with Indigenous governments and groups with rights in Yukon (elected governments and designated rights-holder entities), 1:250k.
@@ -738,10 +736,10 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
-    status: ok
+    date: '2026-12-02'
+    status: blocked
     code: 403
-    via: browser
+    via: http
 - id: yt-first-nations-traditional-territories-maps
   name: Yukon First Nations Traditional Territories maps
   description: Map sheets of the Traditional Territory of each Yukon First Nation, where land claim rights apply on and off Settlement Land.
@@ -761,10 +759,10 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
-    status: ok
+    date: '2026-12-02'
+    status: blocked
     code: 403
-    via: browser
+    via: http
 - id: yt-first-nation-heritage-sites
   name: Yukon First Nation Heritage Sites
   description: Locations of Yukon First Nation heritage sites as published by the Government of Yukon on GeoYukon, for land-use planning and heritage work.
@@ -785,8 +783,65 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-02'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
+- id: yt-parks-protected-areas
+  name: Yukon Park and Protected Areas (1:1M)
+  description: Yukon parks and protected areas boundaries at 1:1,000,000 (generalized from NRCan legal survey data), as shapefiles and ArcGIS REST (GeoYukon).
+  url: https://open.canada.ca/data/en/dataset/09ac9300-2bdc-45bf-9904-ffc7de82996d
+  docs_url: https://mapservices.gov.yk.ca/arcgis/rest/services/GeoYukon/GY_ParksProtectedAreas/MapServer/4
+  type: dataset
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - nature_and_environment
+    - form_descriptors
+    - science_and_technology
+  licence: yk-oglyk
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 09ac9300-2bdc-45bf-9904-ffc7de82996d
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: yt-canadian-heritage-rivers
+  name: Yukon Canadian Heritage Rivers
+  description: Yukon rivers in the Canadian Heritage Rivers System, Canada's national river conservation program, as shapefiles and ArcGIS REST.
+  url: https://open.canada.ca/data/en/dataset/d6b159ad-56ee-43f2-98d5-f370ee201786
+  docs_url: https://map-data.service.yukon.ca/GeoYukon/Culture_and_Heritage/Yukon_Canadian_Heritage_Rivers/
+  type: dataset
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - nature_and_environment
+    - history_and_archaeology
+    - economics_and_industry
+  licence: yk-oglyk
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d6b159ad-56ee-43f2-98d5-f370ee201786
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

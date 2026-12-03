@@ -573,8 +573,242 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
-    status: error
-    code: 502
-    via: browser
-    note: page rendered without content
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: sk-parks-boundaries
+  name: Saskatchewan Parks Boundaries (provincial parks, recreation sites, historic sites)
+  description: Legislated boundaries of Saskatchewan provincial parks, recreation sites and historic sites under The Parks Act, as CSV, GeoJSON, KML, SHP and ArcGIS REST.
+  url: https://geohub.saskatchewan.ca/datasets/2dcf3ee92e2c4d25a109eeac74f085af_4
+  docs_url: https://gis.saskatchewan.ca/arcgis/rest/services/ParksAsLegislated/FeatureServer/4
+  type: dataset
+  publisher: Government of Saskatchewan
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - nature_and_environment
+    - society_and_culture
+  licence: sk-suudl
+  formats:
+    - CSV
+    - GeoJSON
+    - KML
+    - SHP
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/65f14e41-c6c7-512e-e231-aa1079978b12
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: sk-regional-parks
+  name: Saskatchewan Regional Parks boundaries
+  description: Approved boundaries of Saskatchewan regional parks under The Regional Parks Act, 2013, maintained by the province on behalf of regional park authorities.
+  url: https://open.canada.ca/data/en/dataset/422daef8-fd1a-c4d5-4103-24f1824fd250
+  docs_url: https://gis.saskatchewan.ca/arcgis/rest/services/ParksAsTitled/MapServer/6
+  type: dataset
+  publisher: Government of Saskatchewan
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+    - form_descriptors
+    - science_and_technology
+  licence: sk-suudl
+  formats:
+    - CSV
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 422daef8-fd1a-c4d5-4103-24f1824fd250
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: sk-ramsar-wetlands
+  name: Ramsar Wetlands (Saskatchewan)
+  description: Boundaries of Ramsar Wetlands of International Importance in Saskatchewan, part of the provincial protected areas coverage, as CSV, GeoJSON, KML, GPKG and REST.
+  url: https://geohub.saskatchewan.ca/datasets/saskatchewan::ramsar-wetland
+  type: dataset
+  publisher: Government of Saskatchewan
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - nature_and_environment
+  licence: sk-suudl
+  formats:
+    - CSV
+    - GeoJSON
+    - KML
+    - GPKG
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/a2163142-bc55-fddc-b9a8-ffc96e754522
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: sk-ecological-reserves
+  name: Ecological Reserves (Saskatchewan)
+  description: Boundaries of Saskatchewan ecological reserves in the provincial Designated Areas network, as CSV, GeoJSON, KML, GPKG and ArcGIS REST.
+  url: https://geohub.saskatchewan.ca/datasets/saskatchewan::ecological-reserve
+  type: dataset
+  publisher: Government of Saskatchewan
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - nature_and_environment
+  licence: sk-suudl
+  formats:
+    - CSV
+    - GeoJSON
+    - KML
+    - GPKG
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/1d2c3087-2c2d-f785-1708-04bda989e74b
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: sk-wildlife-refuges
+  name: Wildlife Refuges (Saskatchewan)
+  description: Saskatchewan wildlife refuges described in the Wildlife Management Zones and Special Areas Boundaries Regulation, as CSV, GeoJSON, KML, GPKG and REST.
+  url: https://geohub.saskatchewan.ca/datasets/saskatchewan::wildlife-refuge
+  type: dataset
+  publisher: Government of Saskatchewan
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - nature_and_environment
+  licence: sk-suudl
+  formats:
+    - CSV
+    - GeoJSON
+    - KML
+    - GPKG
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/7c5faae6-63c5-fed2-f5bc-000671bdcab6
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: sk-drinking-water-advisories
+  name: Saskatchewan drinking water advisories and emergency boil water orders
+  description: Saskatchewan page with current lists (PDF) of precautionary drinking water advisories and emergency boil water orders for public water systems.
+  url: https://www.saskatchewan.ca/residents/environment-public-health-and-safety/environmental-health/water-and-wastewater-management/advisories-and-warnings
+  type: dataset
+  publisher: Government of Saskatchewan (Water Security Agency and Saskatchewan Health Authority)
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://www.saskatchewan.ca/terms-of-use
+  openness_note: Lists published as PDFs on waterquality.saskatchewan.ca; no open data licence stated.
+  formats:
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: sk-primary-station-water-quality
+  name: Saskatchewan Primary Station Surface Water Quality search
+  description: Searchable quarterly surface water quality results (nutrients, ions, metals, bacteria, pesticides) at Saskatchewan primary monitoring stations.
+  url: https://waterquality.saskatchewan.ca/PrimaryStation
+  docs_url: https://wsask.ca/recreation-environment/lakes-and-rivers-overview/surface-water-quality-data/
+  type: dataset
+  publisher: Water Security Agency (Saskatchewan)
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://www.saskatchewan.ca/terms-of-use
+  openness_note: Web search application; no open licence stated.
+  formats:
+    - HTML
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: sk-wsa-observation-well-network
+  name: Water Security Agency Groundwater Observation Well Network
+  description: Saskatchewan observation wells with location map, well records and hydrographs of groundwater levels, updated after spring and fall measurements.
+  url: https://wsask.ca/drinking-water-wastewater/groundwater/observation-well-network/
+  type: dataset
+  publisher: Water Security Agency (Saskatchewan)
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://www.saskatchewan.ca/terms-of-use
+  openness_note: Hydrographs and well records via web pages; no open licence stated on wsask.ca.
+  formats:
+    - HTML
+    - PDF
+  frequency: P6M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: sk-wsa-water-well-information-database
+  name: Saskatchewan Water Well Information Database (WSA map viewer)
+  description: Water Security Agency interactive map of water well records in Saskatchewan (location, construction, lithology) for groundwater studies.
+  url: https://gis.wsask.ca/Html5Viewer/index.html?viewer=WaterWells.WellsViewer/
+  type: dataset
+  publisher: Water Security Agency (Saskatchewan)
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://www.saskatchewan.ca/terms-of-use
+  openness_note: Geocortex map viewer; bulk download and licence not stated.
+  formats:
+    - HTML
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

@@ -177,3 +177,338 @@
     status: ok
     code: 200
     via: http
+- id: nb-saint-john-parks
+  name: Saint John Parks
+  description: Park boundary polygons in the City of Saint John.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/a9b97d2543ed4d7584c51c2d740b64da_0
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-playgrounds
+  name: Saint John Playgrounds
+  description: Playground locations in Saint John with counts of each equipment type.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/47a1f8d0c825437ca97118ec3eb3afc5_1
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-trails
+  name: Saint John Trails
+  description: Trail centrelines in the City of Saint John.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/e2386eb04d1c4b00bdfcd2f2037af3d8_0
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-splash-pads
+  name: Saint John Splash Pads
+  description: Locations of splash pads in the City of Saint John.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/e3e0e10052aa43569d4c8bc16f6e8aa2_0
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-dog-parks
+  name: Saint John Dog Parks
+  description: Locations of dog parks in Saint John.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/407b2cf9b2a34b029b3d311b4c3465a4_0
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-community-gardens
+  name: Saint John Community Gardens
+  description: Locations of community gardens in Saint John.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/c254a6959d85486da3008cde4d99d762_0
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - society_and_culture
+    - agriculture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nb-fredericton-parks
+  name: Fredericton Parks
+  description: Boundaries and names of public green areas (parks) in the City of Fredericton.
+  url: https://data-fredericton.opendata.arcgis.com/datasets/6ba6ed80b7a6401b90bdbaacd161a202_0
+  type: dataset
+  publisher: City of Fredericton
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Fredericton
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nb-fredericton-trails
+  name: Fredericton Trails
+  description: Trails maintained by the City of Fredericton, incl. former railway-bed trails and Odell and Killarney parkland trails.
+  url: https://data-fredericton.opendata.arcgis.com/datasets/city-of-fredericton-trails
+  type: dataset
+  publisher: City of Fredericton
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Fredericton
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nb-fredericton-recreation-amenities
+  name: Fredericton Recreation Amenities
+  description: Recreation amenities in Fredericton (public view feeding the City recreation dashboard), maintained by Recreation.
+  url: https://data-fredericton.opendata.arcgis.com/datasets/0dcaf00b5ef14eb780903ce767204f0e_0
+  type: dataset
+  publisher: City of Fredericton
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Fredericton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nb-moncton-parks
+  name: Moncton Parks
+  description: Polygons of parks and playgrounds owned by the City of Moncton.
+  url: https://open.moncton.ca/datasets/4a0e7e16c5f74a6a95e5e220eb2213be_0
+  type: dataset
+  publisher: City of Moncton
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Moncton
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nb-moncton-trails
+  name: Moncton Trails
+  description: Recreational trails and pathways owned and maintained by the City of Moncton, with name and surface.
+  url: https://open.moncton.ca/datasets/a46d5a4641394cf6b75803746ba2c0c5_0
+  type: dataset
+  publisher: City of Moncton
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Moncton
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nb-moncton-park-pathways
+  name: Moncton Park Pathways
+  description: Pathways inside Moncton parks with park name, surface type and winter use.
+  url: https://open.moncton.ca/datasets/edfd46d2747c4ce5881270b9ad6b7d71_0
+  type: dataset
+  publisher: City of Moncton
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Moncton
+  subjects:
+    - society_and_culture
+    - transport
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: nb-moncton-splash-pads
+  name: Moncton Splash Pads
+  description: Locations of splash pads in the City of Moncton.
+  url: https://open.moncton.ca/datasets/56f3d9cf13cc48b5b3d68c2e0d0db398_0
+  type: dataset
+  publisher: City of Moncton
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Moncton
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

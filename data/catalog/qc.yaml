@@ -47,8 +47,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: qc-hydro-quebec
   name: Hydro-Québec open data
@@ -96,10 +96,10 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-03'
-    status: ok
+    date: '2026-12-02'
+    status: blocked
     code: 403
-    via: browser
+    via: http
 - id: qc-land-occupation
   name: Cartographie de l’occupation des terres du Québec
   name_fr: Cartographie de l’occupation des terres du Québec
@@ -1259,10 +1259,10 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
-    status: ok
+    date: '2026-12-02'
+    status: blocked
     code: 403
-    via: browser
+    via: http
 - id: qc-erudit
   name: Érudit
   description: French- and English-language Canadian scholarly journals, books and theses with metadata harvestable via OAI-PMH.
@@ -2390,11 +2390,10 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-02'
     status: blocked
     code: 403
-    via: browser
-    note: human verification required
+    via: http
 - id: qc-stq-ferries-gtfs
   name: Société des traversiers du Québec ferry GTFS
   name_fr: GTFS pour les traverses de la Société des traversiers du Québec
@@ -2514,7 +2513,7 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: condition-routiere-hivernale-du-reseau-routier-mtq
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-02'
     status: ok
@@ -2547,7 +2546,7 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: avertissement-routier
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-02'
     status: ok
@@ -2700,7 +2699,7 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: rscq-donnees-meteorologiques-horaires-recentes
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-02'
     status: ok
@@ -3803,7 +3802,7 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do;jsessionid=5C321ADA562986FFCEEFB3C2FFEACA11?methode=afficher
+    final_url: https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do;jsessionid=93A0700A5933BD5470D56AD79BF6E222?methode=afficher
 - id: qc-mcc-classified-heritage-buildings
   name: Heritage buildings classified by the Québec Minister of Culture
   name_fr: Immeubles patrimoniaux classés par le ministre de la Culture et des Communications
@@ -5407,3 +5406,583 @@
     status: ok
     code: 200
     via: http
+- id: qc-golf-course-pesticides
+  name: Pesticides utilisés sur les terrains de golf du Québec
+  name_fr: Pesticides utilisés sur les terrains de golf du Québec
+  description: Pesticide use reported by Québec golf courses in their three-yearly pesticide reduction plans, by course and product, for health and environment analysis.
+  url: https://www.donneesquebec.ca/recherche/dataset/pesticides-terrains-golf
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+    - PDF
+  frequency: P3Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 4d6686fb-ab52-43b0-ba80-84e45b5dfdb2
+  metadata_modified: '2026-10-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-territoires-fauniques-structures
+  name: Territoires fauniques structurés (structured wildlife territories) - Québec
+  name_fr: Territoires fauniques structurés (TFS)
+  description: Polygons of the six types of Québec structured wildlife territories (territoires fauniques structurés) designated for wildlife conservation and use, as SHP, GDB, GeoJSON, GPKG.
+  url: https://www.donneesquebec.ca/recherche/dataset/territoires-fauniques-structures
+  docs_url: https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/faune/territoires-fauniques
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Protection de la biodiversité, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - society_and_culture
+  licence: cc-by-nc-nd-4.0
+  licence_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  openness_note: 'Published on Données Québec under CC BY-NC-ND 4.0: free to reuse with attribution, but not for commercial purposes or adapted works.'
+  formats:
+    - SHP
+    - FGDB
+    - GEOJSON
+    - GPKG
+    - SQLITE
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: territoires-fauniques-structures
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-territoires-recreatifs
+  name: Couche des territoires récréatifs du Québec (TRQ)
+  name_fr: Couche des territoires récréatifs du Québec
+  description: Single layer of Québec recreational territories - national, regional and marine parks, wildlife reserves, zecs, outfitters, refuges, ecological reserves - as FGDB, WMS, REST.
+  url: https://www.donneesquebec.ca/recherche/dataset/couche-des-territoires-recreatifs-du-quebec
+  docs_url: https://servicescarto.mrnf.gouv.qc.ca/pes/rest/services/Territoire/TRQ_WMS/MapServer/
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - FGDB
+    - PDF
+    - WMS
+    - ESRIREST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: couche-des-territoires-recreatifs-du-quebec
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sepaq-winter-trails
+  name: Sépaq winter trails
+  name_fr: Sentiers hivernaux (Sépaq)
+  description: All winter trails offered in establishments managed by Sépaq (Québec national parks, wildlife reserves and other sites), as JSON and SHP.
+  url: https://www.donneesquebec.ca/recherche/dataset/sentiers-hivernaux
+  type: dataset
+  publisher: Société des établissements de plein air du Québec (Sépaq)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - JSON
+    - SHP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: sentiers-hivernaux
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-refuges-biologiques
+  name: Refuges biologiques désignés et en projet (Québec)
+  name_fr: Refuge biologique (désigné et en projet)
+  description: Small public forest areas permanently withdrawn from forest management to conserve old-growth biodiversity, designated and proposed, as GDB, GPKG, SHP, CSV and WMS.
+  url: https://www.donneesquebec.ca/recherche/dataset/refuge-biologique-designe-et-en-projet
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - FGDB
+    - GPKG
+    - SHP
+    - WMS
+    - PDF
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: refuge-biologique-designe-et-en-projet
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-habitats-fauniques
+  name: Habitats fauniques légalement protégés (Québec)
+  name_fr: Habitats fauniques
+  description: Eleven categories of legally protected wildlife habitats in Québec (e.g. waterfowl concentration areas, caribou calving areas), as GDB, GeoJSON, GPKG, SHP and WFS.
+  url: https://www.donneesquebec.ca/recherche/dataset/habitats-fauniques
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Protection de la biodiversité, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - FGDB
+    - GEOJSON
+    - GPKG
+    - SHP
+    - SQLITE
+    - PDF
+    - WFS
+    - WMS
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: habitats-fauniques
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mapaq-condamnations-etablissements
+  name: MAPAQ convictions of food establishments and animal welfare convictions (Québec)
+  name_fr: Condamnations des établissements alimentaires et condamnations concernant le bien-être des animaux
+  description: Daily-updated list of Quebec establishments convicted of breaching food product, animal health or seafood processing regulations, from MAPAQ.
+  url: https://www.donneesquebec.ca/recherche/dataset/condamnations-des-etablissements-alimentaires-et-condamnations-concernant-le-bien-etre-des-anim
+  type: dataset
+  publisher: Ministère de l'Agriculture, des Pêcheries et de l'Alimentation du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - law
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 515374ee-ce34-464f-9875-7d1af3fa9b2a
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-prelevements-eau
+  name: Québec authorized water withdrawals
+  name_fr: Prélèvements d'eau
+  description: Locations and authorized volumes (L/day) of water withdrawals in Québec under the Environment Quality Act, plus related withdrawal layers.
+  url: https://www.donneesquebec.ca/recherche/dataset/prelevements-eau
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs (MELCCFP)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - WEB
+    - GEOJSON
+    - GPKG
+    - FGDB
+    - SHP
+    - CSV
+    - PDF
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: d9564fe0-6d50-4f89-b12e-47a461e1f68e
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-aires-protection-prelevements-eau-potable
+  name: Québec protection areas for municipal drinking water withdrawals
+  name_fr: Aires de protection des prélèvements municipaux d'eau potable
+  description: Protection areas and vulnerability levels around category 1 municipal drinking water withdrawals, under Québec's water withdrawal regulation (RPEP).
+  url: https://www.donneesquebec.ca/recherche/dataset/aires-protections-prelevements-municipaux-eau-potable
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs (MELCCFP)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - FGDB
+    - PDF
+    - WMS
+    - ESRIREST
+    - LYR
+    - WEB
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 3b9ee7ff-1c08-4282-9d2a-c8654729aed5
+  metadata_modified: '2026-01-07'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-strategie-economie-eau-potable
+  name: Québec Drinking Water Savings Strategy 2019-2025 municipal indicators
+  name_fr: Stratégie québécoise d'économie d'eau potable 2019-2025
+  description: Municipal indicators of drinking water use, losses and cost of water services for Québec municipalities under the SQEEP 2019-2025.
+  url: https://www.donneesquebec.ca/recherche/dataset/sqeep-2019-2025
+  type: dataset
+  publisher: Ministère des Affaires municipales et de l'Habitation (MAMH)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 2474b4f2-c4aa-436e-b1fd-830f4a70cede
+  metadata_modified: '2026-09-11'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-rejets-eaux-usees-municipales
+  name: Québec municipal wastewater discharges (treatment plants and overflows)
+  name_fr: Pressions municipales - Rejets d'eaux usées
+  description: Locations, indicators and data on wastewater discharges from Québec municipal treatment plants and sewer overflow structures.
+  url: https://www.donneesquebec.ca/recherche/dataset/pressions-municipales-rejets-d-eaux-usees
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs (MELCCFP)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - WEB
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 64372248-d60b-4a2b-a326-bf34c721e568
+  metadata_modified: '2026-08-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-suivi-bacteriologique-fleuve-baignade
+  name: Bacteriological monitoring of the St. Lawrence at potential swimming sites
+  name_fr: Suivi bactériologique du fleuve - Sites potentiels de baignade
+  description: Water sanitation index at potential swimming sites along the St. Lawrence shoreline, from MELCCFP exploratory monitoring.
+  url: https://www.donneesquebec.ca/recherche/dataset/suivi-bacteriologique-fleuve-sites-potentiels-baignade
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs (MELCCFP)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - WEB
+    - FGDB
+    - GPKG
+    - GEOJSON
+    - CSV
+    - ESRIREST
+    - WMS
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 8b23b631-8261-4076-81b2-3cd3f27f5ba0
+  metadata_modified: '2026-01-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-pesticides-eaux-souterraines
+  name: Québec pesticide monitoring in groundwater
+  name_fr: Suivi des pesticides en eaux souterraines
+  description: Wells sampled for pesticides near targeted crops in Québec, 1999-2024, from the provincial water quality database (BQMA).
+  url: https://www.donneesquebec.ca/recherche/dataset/suivi-des-pesticides-en-eaux-souterraines
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs (MELCCFP)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - agriculture
+  licence: qc-cc-by
+  formats:
+    - FGDB
+    - PDF
+    - ESRIREST
+    - GPKG
+    - GEOJSON
+    - WEB
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: acc203e6-4769-4881-baa3-c30dc4df5ead
+  metadata_modified: '2026-01-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-recyc-quebec-ecocentres
+  name: Ecocentres and municipal drop-off points (RECYC-QUÉBEC)
+  name_fr: Écocentres et points de dépôt municipaux
+  description: Province-wide list and coordinates of ecocentres and municipal drop-off points compiled by RECYC-QUÉBEC; for finding where to bring bulky and special waste.
+  url: https://www.donneesquebec.ca/recherche/dataset/ecocentres-et-points-de-depot-municipaux
+  type: dataset
+  publisher: RECYC-QUÉBEC
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: ecocentres-et-points-de-depot-municipaux
+  metadata_modified: '2026-02-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: qc-hq-consumption-by-municipality
+  name: Electricity consumption by industry sector and municipality (Hydro-Québec)
+  name_fr: Historique des données de consommation d’électricité au Québec par secteur d’activité (municipalité, mois)
+  description: Monthly electricity consumption by sector (residential, commercial, institutional, industrial, agricultural) for each Québec municipality since 2016.
+  url: https://donnees.hydroquebec.com/explore/dataset/historique-consommation-secteur-activite-mun-mois/
+  type: dataset
+  publisher: Hydro-Québec
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: cc-by-nc-4.0
+  licence_url: https://creativecommons.org/licenses/by-nc/4.0/
+  openness_note: 'Hydro-Québec publishes its open data under CC BY-NC 4.0: free to reuse with attribution, but not for commercial purposes.'
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://donnees.hydroquebec.com
+    id: historique-consommation-secteur-activite-mun-mois
+  metadata_modified: '2024-11-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://donnees.hydroquebec.com/explore/assets/historique-consommation-secteur-activite-mun-mois/
+- id: qc-hq-peak-demand-events
+  name: Peak demand events - Winter (Hydro-Québec)
+  name_fr: Événements de pointe – Hiver
+  description: Winter peak demand event periods (1 December to 31 March) when Hydro-Québec asks customers to cut use; for demand response analysis.
+  url: https://donnees.hydroquebec.com/explore/dataset/evenements-pointe/
+  type: dataset
+  publisher: Hydro-Québec
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: cc-by-nc-4.0
+  licence_url: https://creativecommons.org/licenses/by-nc/4.0/
+  openness_note: 'Hydro-Québec publishes its open data under CC BY-NC 4.0: free to reuse with attribution, but not for commercial purposes.'
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: irregular
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://donnees.hydroquebec.com
+    id: evenements-pointe
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://donnees.hydroquebec.com/explore/assets/evenements-pointe/
+- id: qc-hq-distribution-vegetation-control
+  name: Vegetation control planning, distribution system (Hydro-Québec)
+  name_fr: Calendrier des travaux de dégagement de la végétation (réseau de distribution)
+  description: Planned vegetation control work to keep Hydro-Québec medium-voltage distribution line rights-of-way clear; a transmission-line version also exists.
+  url: https://donnees.hydroquebec.com/explore/dataset/calendrier-travaux-degagement-distribution-json/
+  type: dataset
+  publisher: Hydro-Québec
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: cc-by-nc-4.0
+  licence_url: https://creativecommons.org/licenses/by-nc/4.0/
+  openness_note: 'Hydro-Québec publishes its open data under CC BY-NC 4.0: free to reuse with attribution, but not for commercial purposes.'
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: irregular
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://donnees.hydroquebec.com
+    id: calendrier-travaux-degagement-distribution-json
+  metadata_modified: '2026-09-04'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://donnees.hydroquebec.com/explore/assets/calendrier-travaux-degagement-distribution-json/
+- id: qc-hq-demand-response-consumption
+  name: Consumption of customers in a local demand response program (Hydro-Québec)
+  name_fr: Consommation d’électricité des clients participant à un programme local de gestion de la demande
+  description: Anonymized hourly electricity consumption of customers in a local demand response program, showing variation with weather and time of day.
+  url: https://donnees.hydroquebec.com/explore/dataset/consommation-clients-evenements-pointe/
+  type: dataset
+  publisher: Hydro-Québec
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: cc-by-nc-4.0
+  licence_url: https://creativecommons.org/licenses/by-nc/4.0/
+  openness_note: 'Hydro-Québec publishes its open data under CC BY-NC 4.0: free to reuse with attribution, but not for commercial purposes.'
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://donnees.hydroquebec.com
+    id: consommation-clients-evenements-pointe
+  metadata_modified: '2024-11-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://donnees.hydroquebec.com/explore/assets/consommation-clients-evenements-pointe/

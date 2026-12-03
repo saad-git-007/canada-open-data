@@ -96,3 +96,98 @@
     status: ok
     code: 200
     via: http
+- id: sk-regina-parks-amenities
+  name: Regina Parks and Amenities
+  description: Parks and open spaces and park amenities in Regina, as shapefiles, KML, an amenities summary CSV and a REST map service.
+  url: https://openregina.ca/dataset/parks-and-amenities
+  docs_url: https://opengis.regina.ca/arcgis/rest/services/OpenData/ParksAndAmenities/MapServer
+  type: dataset
+  publisher: City of Regina
+  jurisdiction:
+    level: municipal
+    region: SK
+    place: Regina
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://www.regina.ca/city-government/open-data/open-government-licence/
+  formats:
+    - SHP
+    - KML
+    - CSV
+    - JSON
+    - REST
+    - XML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://openregina.ca/api/3/action
+    id: parks-and-amenities
+  metadata_modified: '2025-09-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: sk-regina-pathways
+  name: Regina Multi-use Pathways
+  description: City of Regina's multi-use pathways network.
+  url: https://openregina.ca/dataset/pathways
+  type: dataset
+  publisher: City of Regina
+  jurisdiction:
+    level: municipal
+    region: SK
+    place: Regina
+  subjects:
+    - society_and_culture
+    - transport
+  licence: municipal-ogl
+  licence_url: https://www.regina.ca/city-government/open-data/open-government-licence/
+  formats:
+    - SHP
+    - KML
+    - JSON
+    - REST
+    - XML
+    - GPX
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://openregina.ca/api/3/action
+    id: pathways
+  metadata_modified: '2018-10-12'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: sk-saskatoon-parks
+  name: Saskatoon Parks
+  description: City of Saskatoon parks layer on the Saskatoon open data hub.
+  url: https://opendata.saskatoon.ca/datasets/parks
+  type: dataset
+  publisher: City of Saskatoon
+  jurisdiction:
+    level: municipal
+    region: SK
+    place: Saskatoon
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http

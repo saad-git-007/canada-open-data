@@ -114,7 +114,7 @@
     platform: socrata
     endpoint: https://data.winnipeg.ca
     id: yg42-q284
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-02'
     status: ok
@@ -207,7 +207,7 @@
     platform: socrata
     endpoint: https://data.winnipeg.ca
     id: vrzk-mj7v
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-02'
     status: ok
@@ -1148,3 +1148,573 @@
     code: 200
     via: http
     final_url: https://data.winnipeg.ca/Housing/CentrePlan-Downtown-Residential-Vacancy-Rate/swum-ertc
+- id: mb-winnipeg-indoor-pools
+  name: Swimming Pool Indoor - Winnipeg
+  description: Winnipeg indoor pools with open status, water and air temperature, lap swim, lessons, slides, diving boards and other amenities.
+  url: https://data.winnipeg.ca/d/rnpn-3qku
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: rnpn-3qku
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Recreation/Swimming-Pool-Indoor/rnpn-3qku
+- id: mb-winnipeg-outdoor-pools
+  name: Swimming Pool Outdoor - Winnipeg
+  description: Winnipeg outdoor pools with open status, water temperature, slides, diving boards, lap swim and group booking info.
+  url: https://data.winnipeg.ca/d/dqfv-rh5e
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: dqfv-rh5e
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Recreation/Swimming-Pool-Outdoor/dqfv-rh5e
+- id: mb-winnipeg-wading-pools
+  name: Swimming Pool Wading - Winnipeg
+  description: Winnipeg wading pools with open status, supervision, spray features, fees and accessibility.
+  url: https://data.winnipeg.ca/d/npmi-43db
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: npmi-43db
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Recreation/Swimming-Pool-Wading/npmi-43db
+- id: mb-winnipeg-spray-pads
+  name: Swimming Pool Spray Pad - Winnipeg
+  description: Winnipeg spray pads with open status, water play equipment, accessibility and parking.
+  url: https://data.winnipeg.ca/d/uwfj-6mt2
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: uwfj-6mt2
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Recreation/Swimming-Pool-Spray-Pad/uwfj-6mt2
+- id: mb-winnipeg-leisureonline-activities
+  name: LeisureONLINE Activities - Winnipeg
+  description: All City of Winnipeg LeisureONLINE recreation activities (current and historical) with category, ages, season and dates; fees in companion dataset 92vb-ibgb.
+  url: https://data.winnipeg.ca/d/a2fq-ufu6
+  type: dataset
+  publisher: City of Winnipeg (Community Services)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: a2fq-ufu6
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Recreation/LeisureONLINE-Activities/a2fq-ufu6
+- id: mb-winnipeg-park-asset-inventory
+  name: Winnipeg Park Asset Inventory
+  description: Assets managed by Winnipeg Parks and Open Space, from parks down to benches and play structures, with class, type, GPS location and size.
+  url: https://data.winnipeg.ca/d/dk7c-zxyd
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: dk7c-zxyd
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Parks/Park-Asset-Inventory/dk7c-zxyd
+- id: mb-winnipeg-parks-open-space
+  name: Winnipeg Parks and Open Space
+  description: All parks and open space in Winnipeg with boundaries, names, area and addresses.
+  url: https://data.winnipeg.ca/d/tx3d-pfxq
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: tx3d-pfxq
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Parks/Parks-and-Open-Space/tx3d-pfxq
+- id: winnipeg-drinking-water-quality-test-results
+  name: Winnipeg drinking water quality test results
+  description: City of Winnipeg drinking water test results used to show compliance with its operating licence and Guidelines for Canadian Drinking Water Quality.
+  url: https://data.winnipeg.ca/d/a5ix-gnny
+  type: dataset
+  publisher: City of Winnipeg (Water and Waste Department)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Water-and-Waste/Water-Quality-Test-Results/a5ix-gnny
+- id: winnipeg-cso-annual-results
+  name: Winnipeg Combined Sewer Overflow Annual Results
+  description: Annual combined sewer overflow volumes (m3) and days of effluent deposit for Winnipeg's combined sewer system, as reported to federal and provincial regulators.
+  url: https://data.winnipeg.ca/d/ng8w-yxut
+  type: dataset
+  publisher: City of Winnipeg (Water and Waste Department)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Water-and-Waste/Combined-Sewer-Overflow-Annual-Results/ng8w-yxut
+- id: winnipeg-cso-discharge-monitoring
+  name: Winnipeg CSO Discharge Monitoring for CSO Program
+  description: Sampling results (incl. E. coli) from selected Winnipeg combined sewer overflow outfalls during overflow events, under Environment Act Licence 3042.
+  url: https://data.winnipeg.ca/d/9pyh-i7a4
+  type: dataset
+  publisher: City of Winnipeg (Water and Waste Department)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Water-and-Waste/CSO-Discharge-Monitoring-for-CSO-Program/9pyh-i7a4
+- id: winnipeg-river-stream-water-quality
+  name: Winnipeg Rivers, Creeks and Streams Water Quality Monitoring
+  description: Open-water-season nutrient, dissolved oxygen and bacteria monitoring at 11 locations on the Red and Assiniboine rivers and Winnipeg streams.
+  url: https://data.winnipeg.ca/d/8vpu-fybf
+  type: dataset
+  publisher: City of Winnipeg (Water and Waste Department)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Water-and-Waste/WWD-Rivers-Creeks-and-Streams-Water-Quality-Monito/8vpu-fybf
+- id: winnipeg-river-water-levels
+  name: Winnipeg River Water Levels
+  description: River levels on the Red and Assiniboine at locations around Winnipeg, in James Avenue datum and geodetic feet/metres.
+  url: https://data.winnipeg.ca/d/tgrf-v2zc
+  type: dataset
+  publisher: City of Winnipeg (Water and Waste Department)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Water-and-Waste/River-Water-Levels/tgrf-v2zc
+- id: mb-winnipeg-311-requests
+  name: 311 Requests (Winnipeg)
+  description: All requests to Winnipeg 311 (information and service requests) with type and location; privacy-sensitive locations randomized within the neighbourhood.
+  url: https://data.winnipeg.ca/d/u7f6-5326
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: u7f6-5326
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Contact-Centre-311/311-Requests/u7f6-5326
+- id: mb-winnipeg-plow-zones
+  name: Plow Zones (Winnipeg)
+  description: City of Winnipeg residential snow plow zones; join with the Plow Zone Schedule dataset (tix9-r5tc) for scheduled residential parking bans.
+  url: https://data.winnipeg.ca/d/39ur-higg
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: 39ur-higg
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/dataset/Plow-Zones/39ur-higg
+- id: mb-winnipeg-snow-clearing-status
+  name: Snow Clearing Status and Winter Parking Bans (Address-Level, Winnipeg)
+  description: Address-level snow clearing status and applicable winter parking bans for Winnipeg residential streets, back lanes and walkways.
+  url: https://data.winnipeg.ca/d/g3p4-h83y
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: g3p4-h83y
+  metadata_modified: '2026-05-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Streets/Snow-Clearing-Status-and-Winter-Parking-Bans-Addre/g3p4-h83y
+- id: mb-winnipeg-snow-parking-bans
+  name: Snow Parking Bans (Winnipeg)
+  description: List of Winnipeg snow parking bans currently in effect; used with the Plow Zone Schedule dataset to find ban dates by zone.
+  url: https://data.winnipeg.ca/d/mfzv-893p
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: mfzv-893p
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/City-Planning/Snow-Parking-Bans/mfzv-893p
+- id: mb-winnipeg-waste-tonnage
+  name: Residential Garbage, Recycling and Yard Waste Tonnage Reports (Winnipeg)
+  description: Quarterly and yearly tonnages of residential garbage, recycling and yard waste collected by the City of Winnipeg; supports diversion-rate tracking.
+  url: https://data.winnipeg.ca/d/fgza-8s5e
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P3M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: fgza-8s5e
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Organizational-Support-Services/Residential-Garbage-Recycling-and-Yard-Waste-Tonna/fgza-8s5e
+- id: mb-winnipeg-municipal-utility-data
+  name: City of Winnipeg Electricity and Natural Gas Utility Data
+  description: 'Manitoba Hydro billing data for City of Winnipeg facilities: electricity and natural gas consumption, demand and cost across municipal buildings and operations.'
+  url: https://data.winnipeg.ca/d/49ge-5j9g
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: unknown
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: 49ge-5j9g
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/dataset/City-of-Winnipeg-Electricity-and-Natural-Gas-Utili/49ge-5j9g
+- id: mb-winnipeg-corporate-energy-ghg
+  name: City of Winnipeg Energy Use and Greenhouse Gas Emissions
+  description: Results of City of Winnipeg energy use and GHG emissions inventories from 2015 on, supporting the Winnipeg Climate Action Plan.
+  url: https://data.winnipeg.ca/d/cu5u-b3vu
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: cu5u-b3vu
+  metadata_modified: '2025-06-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Organizational-Support-Services/City-of-Winnipeg-energy-use-and-greenhouse-gas-emi/cu5u-b3vu

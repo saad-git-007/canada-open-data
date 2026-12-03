@@ -3315,3 +3315,383 @@
     code: 200
     via: http
     final_url: https://data.novascotia.ca/Immigration-and-Migration/Assessment-Times-of-Immigration-Expressions-of-Int/kcat-h75j
+- id: ns-lifeguard-beach-counts
+  name: Nova Scotia Lifeguard Beach Counts (provincial park beaches)
+  description: Annual peak daily beachgoer counts by lifeguards at Nova Scotia provincial park beaches, by year and beach, 2000-2023, via Socrata API.
+  url: https://data.novascotia.ca/d/ak4w-ymqm
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - SODA API
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Lands-Forests-and-Wildlife/Lifeguard-Beach-Counts/ak4w-ymqm
+- id: ns-licensed-food-establishments
+  name: Nova Scotia licensed food establishments
+  description: List of permitted food establishments in Nova Scotia with permit type, status and civic address, updated monthly.
+  url: https://data.novascotia.ca/d/2shh-dv8p
+  type: dataset
+  publisher: Nova Scotia Department of Environment and Climate Change
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 2shh-dv8p
+  metadata_modified: '2025-09-08'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Permits-and-Licensing/List-of-Licensed-Food-Establishments/2shh-dv8p
+- id: ns-feeding-communities-fund
+  name: Nova Scotia Feeding Communities Fund recipients
+  description: Organizations funded by Nova Scotia's Feeding Communities Fund for food security work, with amount, region and year.
+  url: https://data.novascotia.ca/d/v47v-22q4
+  type: dataset
+  publisher: Nova Scotia Department of Communities, Culture, Tourism and Heritage
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: v47v-22q4
+  metadata_modified: '2026-09-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Communities-and-Social-Services/Feeding-Communities-Fund/v47v-22q4
+- id: ns-well-water-nitrate-kings-county
+  name: Nova Scotia Kings County well water nitrate monitoring 1989-2012
+  description: Long-term nitrate concentrations in domestic well water in Kings County, Nova Scotia, 1989-2012 (archival).
+  url: https://data.novascotia.ca/d/bk8r-si2g
+  type: dataset
+  publisher: Nova Scotia Department of Environment and Climate Change
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Environment-and-Energy/Nova-Scotia-King-s-County-Well-Water-Nitrate-Monit/bk8r-si2g
+- id: ns-msw-disposal-totals
+  name: Municipal Solid Waste Disposal Totals (Nova Scotia)
+  description: Tonnes of municipal solid waste landfilled in Nova Scotia (residential, ICI, C&D) in totals and per capita, by year and region.
+  url: https://data.novascotia.ca/d/mp68-kdz7
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: mp68-kdz7
+  metadata_modified: '2026-06-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Environment-and-Energy/Municipal-Solid-Waste-Disposal-Totals/mp68-kdz7
+- id: ns-msw-curbside-tonnage
+  name: Municipal Solid Waste Curbside Collection Tonnage (Nova Scotia)
+  description: Per-service-unit tonnages of waste, recycling and organics from municipal curbside collection in Nova Scotia; compare diversion by municipality.
+  url: https://data.novascotia.ca/d/r7ci-8szi
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: r7ci-8szi
+  metadata_modified: '2026-06-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Environment-and-Energy/Municipal-Solid-Waste-Curbside-Collection-Tonnage/r7ci-8szi
+- id: ns-msw-curbside-cost
+  name: Municipal Solid Waste Curbside Collection Cost (Nova Scotia)
+  description: Per capita and per service unit costs of municipal curbside waste collection in Nova Scotia municipalities.
+  url: https://data.novascotia.ca/d/kyd5-g7t9
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: kyd5-g7t9
+  metadata_modified: '2026-06-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Environment-and-Energy/Municipal-Solid-Waste-Curbside-Collection-Cost/kyd5-g7t9
+- id: ns-msw-curbside-service
+  name: Municipal Solid Waste Curbside Collection Service (Nova Scotia)
+  description: Collection frequency by waste stream and number of residences and businesses served by municipal curbside collection in Nova Scotia.
+  url: https://data.novascotia.ca/d/qrg8-rnev
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: qrg8-rnev
+  metadata_modified: '2026-06-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Environment-and-Energy/Municipal-Solid-Waste-Curbside-Collection-Service/qrg8-rnev
+- id: ns-compost-tonnage-cost
+  name: Compost Management Tonnage and Cost (Nova Scotia)
+  description: Municipal compost facility tonnages and costs in Nova Scotia, including operating cost, amortized capital cost and tip fee.
+  url: https://data.novascotia.ca/d/4egx-2bpq
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 4egx-2bpq
+  metadata_modified: '2026-06-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Environment-and-Energy/Compost-Management-Tonnage-and-Cost/4egx-2bpq
+- id: ns-transfer-station-tonnage-cost
+  name: Transfer Station Tonnage and Cost (Nova Scotia)
+  description: Municipal waste transfer station tonnages by waste type and costs (operating and amortized capital) in Nova Scotia.
+  url: https://data.novascotia.ca/d/h8ct-qy2f
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: h8ct-qy2f
+  metadata_modified: '2026-07-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Environment-and-Energy/Transfer-Station-Tonnage-and-Cost/h8ct-qy2f
+- id: ns-winter-levels-of-service
+  name: Winter Levels of Service (Nova Scotia highways)
+  description: GIS layer of winter maintenance levels of service on all provincially owned roads maintained by Nova Scotia's Department of Public Works.
+  url: https://data.novascotia.ca/d/9hjx-tghn
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - transport
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 9hjx-tghn
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Roads-Driving-and-Transport/Winter-Levels-of-Service-LOS-/9hjx-tghn
+- id: ns-heating-assistance-rebate
+  name: Heating Assistance Rebate Program (Nova Scotia)
+  description: Annual counts of applications received, approved and denied under the Nova Scotia Heating Assistance Rebate Program for low-income households.
+  url: https://data.novascotia.ca/d/8s6t-aehm
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 8s6t-aehm
+  metadata_modified: '2026-08-20'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Government-Administration/Heating-Assistance-Rebate-Program/8s6t-aehm
+- id: ns-comfit-program
+  name: Community Feed-in Tariff Program (COMFIT) (Nova Scotia)
+  description: Successful applicants to the 2011-2016 COMFIT program, under which community groups owned locally distributed renewable electricity projects.
+  url: https://data.novascotia.ca/d/chvv-syvv
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: chvv-syvv
+  metadata_modified: '2023-04-18'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Environment-and-Energy/Community-Feed-in-Tariff-Program/chvv-syvv

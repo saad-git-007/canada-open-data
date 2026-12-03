@@ -694,8 +694,8 @@
     endpoint: https://data.trca.ca/api/3/action
   verified:
     date: '2026-12-02'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: on-grand-river-grin
   name: Grand River Information Network (GRIN)
@@ -747,11 +747,10 @@
     platform: ckan
     endpoint: https://niagaraopendata.ca/api/3/action
   verified:
-    date: '2026-12-03'
-    status: blocked
-    code: 403
-    via: browser
-    note: human verification required
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
 - id: markham-open-data
   name: City of Markham Open Data
   description: City of Markham ArcGIS Hub with about 321 items covering planning, property, transportation and municipal services.
@@ -1313,8 +1312,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: on-bike-share-toronto-gbfs
   name: Bike Share Toronto GBFS
@@ -1771,7 +1770,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: fe104145-55ca-4c50-87fd-1436d55074f7
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-02'
     status: ok
@@ -5528,6 +5527,3783 @@
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: afa9b3d1-c082-4876-bc91-787e8821bd0a
   metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-outdoor-artificial-ice-rinks
+  name: Outdoor Artificial Ice Rinks - Toronto
+  description: City of Toronto outdoor artificial ice rinks and skate trails (about 50 locations, 70 pads) with location and pad details.
+  url: https://open.toronto.ca/dataset/outdoor-artificial-ice-rinks/
+  type: dataset
+  publisher: City of Toronto (Parks and Recreation)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+    - CSV
+    - SHP
+    - GPKG
+    - GEOJSON
+    - JSON
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: outdoor-artificial-ice-rinks
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-indoor-ice-rinks
+  name: Indoor Ice Rinks - Toronto
+  description: City-owned arenas and recreation centres with indoor ice pads, with pad size per Hockey Canada markings and location.
+  url: https://open.toronto.ca/dataset/indoor-ice-rinks/
+  type: dataset
+  publisher: City of Toronto (Parks, Forestry and Recreation)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+    - GEOJSON
+    - GPKG
+    - SHP
+    - CSV
+    - ZIP
+    - JSON
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: indoor-ice-rinks
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-tennis-courts
+  name: Tennis Courts Facilities - Toronto
+  description: City of Toronto tennis court locations, distinguishing public courts from community tennis club sites.
+  url: https://open.toronto.ca/dataset/tennis-courts-facilities/
+  type: dataset
+  publisher: City of Toronto (Parks and Recreation)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+    - XLSX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: tennis-courts-facilities
+  metadata_modified: '2026-11-26'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-outdoor-rinks
+  name: Outdoor Rinks - Ottawa
+  description: Point locations of outdoor rinks in City of Ottawa parks, updated before each skating season.
+  url: https://open.ottawa.ca/datasets/271bfbed419d43c9a636de47efb19743_13
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-sports-fields
+  name: Sports Fields - Ottawa
+  description: Centre-point locations of sports fields on City of Ottawa property (owned or leased).
+  url: https://open.ottawa.ca/datasets/4a93cd91adb64e38b20aa3edfe2d6148_19
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-ball-diamonds
+  name: Ball Diamonds - Ottawa
+  description: Home-plate locations of City of Ottawa baseball, softball and t-ball diamonds on city property.
+  url: https://open.ottawa.ca/datasets/5ce3f5d66e6e4aae9b520ea6d7212dcd_1
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-pickleball-courts
+  name: Pickleball Courts - Ottawa
+  description: Point locations of pickleball courts in City of Ottawa parks and facilities.
+  url: https://open.ottawa.ca/datasets/92393c316c154dda8d05bcf5bf036cba_27
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-tennis-courts
+  name: Tennis Courts - Ottawa
+  description: Point locations of tennis courts in City of Ottawa parks.
+  url: https://open.ottawa.ca/datasets/dba3be479b2d44e2a90b28b522a6e39d_21
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-basketball-courts
+  name: Basketball Courts - Ottawa
+  description: Point locations of basketball courts in City of Ottawa parks.
+  url: https://open.ottawa.ca/datasets/7f0befc4f3514cb4b34b82625c232c4d_3
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-outdoor-pools
+  name: Outdoor Pools - Ottawa
+  description: Point locations of outdoor full-size pools in City of Ottawa parks, updated before each season.
+  url: https://open.ottawa.ca/datasets/909df725a735445cbed1ac82f0f9001f_10
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-wading-pools
+  name: Outdoor Wading Pools - Ottawa
+  description: Point locations of outdoor wading pools in City of Ottawa parks, with seasonal schedule information.
+  url: https://open.ottawa.ca/datasets/7a66e4301c60460c97f0d7c2830fb855_11
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-splash-pads
+  name: Splash Pads - Ottawa
+  description: Point locations of splash (spray) pads in City of Ottawa parks.
+  url: https://open.ottawa.ca/datasets/1bb9d909a84540cf99e2ed2106c7cad5_18
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-skateboard-parks
+  name: Skateboard Parks - Ottawa
+  description: Point locations of skateboard parks and facilities in City of Ottawa parks.
+  url: https://open.ottawa.ca/datasets/5aa044ea0b3644afa51a9816265199b5_16
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-recreation-activity-facilities
+  name: City Facilities for Recreation Activities - Ottawa
+  description: City of Ottawa facilities offering recreation and cultural programs, as listed in the printed Recreation Guide.
+  url: https://open.ottawa.ca/datasets/9369bec93c304f6c971fbf56c5e31e97_5
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-recreational-water-inspections
+  name: Public Health Inspection Data - Recreational Water (Ottawa)
+  description: Ottawa Public Health inspection results for public pools, spas, splash pads and other recreational water facilities.
+  url: https://open.ottawa.ca/documents/bdfb0591d5c4486292c54dd17911fef9
+  type: dataset
+  publisher: City of Ottawa (Ottawa Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - health_and_safety
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-arenas-outdoor-rinks
+  name: Arenas and Outdoor Ice Rinks - Kitchener
+  description: Inventory of City of Kitchener arenas and outdoor ice rinks, updated daily from the city GIS.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/62df6dc1bb2b45a9b98e79fadda529ab_0
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-sports-fields
+  name: Soccer Fields and Baseball Diamonds - Kitchener
+  description: City of Kitchener inventories of soccer fields and baseball diamonds (two layers), updated daily.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/57cac5dbb2e943eabbca22a3dcc86d47_0
+  docs_url: https://open-kitchenergis.opendata.arcgis.com/datasets/664f8abcf380444fb95f1c6bcbcfc0ac_0
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-pools-splash-pads
+  name: Pools and Splash Pads - Kitchener
+  description: Inventory of City of Kitchener splash pads and indoor and outdoor pool locations.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/4132f7df2c234868a676a23329166388_0
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-tennis-courts
+  name: Tennis Courts - Kitchener
+  description: Inventory of City of Kitchener tennis courts.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/0422aed12f924f25bd23cc4291b9761d_0
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-waterloo-seasonal-outdoor-rinks
+  name: Seasonal Outdoor Rinks - City of Waterloo
+  description: Public outdoor ice rinks in the City of Waterloo with links to skating schedules.
+  url: https://data.waterloo.ca/datasets/e34de6b70f4346e7bd3fa930428a429d_0
+  type: dataset
+  publisher: City of Waterloo
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Waterloo
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-cambridge-sports-fields
+  name: Sports Fields - Cambridge
+  description: Locations of City of Cambridge sports fields.
+  url: https://geohub.cambridge.ca/datasets/7f7cbca9e4f94d7f9f11fdc3434ae49f_8
+  type: dataset
+  publisher: City of Cambridge
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Cambridge
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-conservation-ontario-open-data-hub
+  name: Conservation Ontario open data hub (conservation authorities)
+  description: Shared ArcGIS Hub where Ontario conservation authorities publish open data - conservation areas, trails, watersheds, wetlands, source protection and monitoring layers.
+  url: https://co-opendata-camaps.hub.arcgis.com/
+  type: portal
+  publisher: Conservation Ontario
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Ontario conservation authority watersheds
+  subjects:
+    - nature_and_environment
+  licence: mixed
+  openness_note: Each dataset carries its contributing conservation authority's own licence (e.g. TRCA, CVC, CLOCA, Halton, HCA, Quinte open data licences); some layers are restricted.
+  formats:
+    - ESRI REST
+    - CSV
+    - SHP
+    - GeoJSON
+    - KML
+  frequency: continual
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://co-opendata-camaps.hub.arcgis.com/api/feed/dcat-us/1.1.json
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-conservation-halton-parks
+  name: Conservation Halton Parks boundaries
+  description: Boundaries of the eight main parks managed by Conservation Halton (e.g. Kelso, Crawford Lake, Rattlesnake Point, Mount Nemo), as CSV, SHP and ArcGIS REST.
+  url: https://co-opendata-camaps.hub.arcgis.com/datasets/f5ef7d87ccef45f4a0de9c0e4548c39f_0
+  type: dataset
+  publisher: Conservation Halton
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Halton
+  subjects:
+    - nature_and_environment
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://gis.conservationhalton.net/doc/opendatahub/Conservation_Halton_Open_Government_Licence.pdf
+  formats:
+    - CSV
+    - SHP
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-parks-drinking-fountains
+  name: Toronto Parks Drinking Water Sources
+  description: Citywide coverage of Toronto parks showing the number of operational drinking fountains, refreshed daily; useful for heat-relief and amenity maps.
+  url: https://open.toronto.ca/dataset/parks-drinking-fountains/
+  type: dataset
+  publisher: City of Toronto (Parks and Recreation)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - SHP
+    - GPKG
+    - GEOJSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: parks-drinking-fountains
+  metadata_modified: '2026-11-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-park-washrooms
+  name: Toronto Park Washroom Facilities
+  description: Washroom facilities operated by Toronto Parks, Forestry and Recreation, with locations; refreshed daily.
+  url: https://open.toronto.ca/dataset/washroom-facilities/
+  type: dataset
+  publisher: City of Toronto (Parks and Recreation)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - SHP
+    - GPKG
+    - GEOJSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: washroom-facilities
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-off-leash-areas
+  name: Toronto Off Leash Areas
+  description: Dog off-leash areas administered by the Toronto Parks and Recreation Division, with locations.
+  url: https://open.toronto.ca/dataset/off-leash-areas/
+  type: dataset
+  publisher: City of Toronto (Parks and Recreation)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: off-leash-areas
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-park-recreation-facility-projects
+  name: Toronto Park and Recreation Facility Projects
+  description: Locations and summaries of current and recently completed Toronto park and recreation facility capital projects, refreshed weekly.
+  url: https://open.toronto.ca/dataset/park-and-recreation-facility-projects/
+  type: dataset
+  publisher: City of Toronto (Parks and Recreation)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: park-and-recreation-facility-projects
+  metadata_modified: '2026-11-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-park-recreation-study-areas
+  name: Toronto Park and Recreation Facility Study Areas
+  description: Study areas, plans and strategies currently guiding Toronto park and recreation facility improvements, with locations; refreshed quarterly.
+  url: https://open.toronto.ca/dataset/park-and-recreation-facility-study-areas/
+  type: dataset
+  publisher: City of Toronto (Parks and Recreation)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: park-and-recreation-facility-study-areas
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-beaches-observations
+  name: Toronto Beaches Observations
+  description: Observations made daily by City staff on Toronto beaches during the season, complementing the beach E. coli water quality results.
+  url: https://open.toronto.ca/dataset/toronto-beaches-observations/
+  type: dataset
+  publisher: City of Toronto (Toronto Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: toronto-beaches-observations
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-ravine-protection-area
+  name: Toronto Ravine and Natural Feature Protection Area
+  description: Regulated limits of the Ravine and Natural Feature Protection area under Toronto Municipal Code Chapter 658 (ravine bylaw).
+  url: https://open.toronto.ca/dataset/ravine-natural-feature-protection-area/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - nature_and_environment
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - SHP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: ravine-natural-feature-protection-area
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-multi-use-trail-entrances
+  name: Toronto Multi-Use Trail Entrances
+  description: Point locations of access points to Toronto multi-use trails, for trail wayfinding and accessibility mapping.
+  url: https://open.toronto.ca/dataset/multi-use-trail-entrances/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - SHP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: multi-use-trail-entrances
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-pollinateto-gardens
+  name: Toronto PollinateTO Project Garden Locations
+  description: Locations and details of PollinateTO grant-funded pollinator gardens across Toronto, updated annually.
+  url: https://open.toronto.ca/dataset/pollinateto-primary-project-garden-locations/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - nature_and_environment
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: pollinateto-primary-project-garden-locations
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-recreational-courses-historical
+  name: Toronto Recreational Courses Historical Data
+  description: Historical records of City of Toronto recreation courses offered by Parks, Forestry and Recreation, for trend analysis of program supply.
+  url: https://open.toronto.ca/dataset/recreational-courses-historical-data/
+  type: dataset
+  publisher: City of Toronto (Parks and Recreation)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: recreational-courses-historical-data
+  metadata_modified: '2022-03-10'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-parks-greenspace
+  name: Ottawa Parks and Greenspace
+  description: Polygons of City of Ottawa parks and greenspace from the Parks Inventory map service (which also has benches, sledding hills and dog designations).
+  url: https://open.ottawa.ca/datasets/ottawa::parks-and-greenspace
+  docs_url: https://maps.ottawa.ca/arcgis/rest/services/Parks_Inventory/MapServer
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://open.ottawa.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-play-structures
+  name: Ottawa Play Area Structures
+  description: Point locations of play structures and play areas in City of Ottawa parks.
+  url: https://open.ottawa.ca/datasets/ottawa::play-area-structures
+  docs_url: https://maps.ottawa.ca/arcgis/rest/services/Parks_Inventory/MapServer
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.ottawa.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-outdoor-wading-pools
+  name: Ottawa Outdoor Wading Pools
+  description: Point locations and seasonal schedules of outdoor wading pools in City of Ottawa parks.
+  url: https://open.ottawa.ca/datasets/ottawa::outdoor-wading-pools
+  docs_url: https://maps.ottawa.ca/arcgis/rest/services/Parks_Inventory/MapServer
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.ottawa.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-beaches
+  name: Ottawa Beaches
+  description: Point locations of supervised and other beaches in City of Ottawa parks.
+  url: https://open.ottawa.ca/datasets/ottawa::beaches
+  docs_url: https://maps.ottawa.ca/arcgis/rest/services/Parks_Inventory/MapServer
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://open.ottawa.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-beach-water-sampling
+  name: Ottawa Beach Water Sampling
+  description: E. coli sampling results for the five City of Ottawa supervised beaches each swim season since 2014, with geometric means behind swim advisories.
+  url: https://open.ottawa.ca/datasets/ottawa::beach-water-sampling
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://open.ottawa.ca/pages/open-data-licence
+  formats:
+    - XLSX
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-drinking-water-fountains
+  name: Ottawa Public Drinking Water Fountains
+  description: City of Ottawa facilities and parks with publicly accessible indoor and seasonal drinking fountains, with hours of operation.
+  url: https://open.ottawa.ca/datasets/ottawa::public-drinking-water-fountains
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.ottawa.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-pathway-links
+  name: Ottawa Pathway Links
+  description: Polygons of City of Ottawa pathway links (walkways through blocks) from the Parks Inventory, with accessibility and open-season attributes.
+  url: https://open.ottawa.ca/datasets/ottawa::pathway-links
+  docs_url: https://maps.ottawa.ca/arcgis/rest/services/Parks_Inventory/MapServer
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.ottawa.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-recreation-course-information
+  name: Ottawa recreation and culture course information (Winter 2027)
+  description: Recreation and culture courses open for online registration in Ottawa (activity number, location, dates, fees); published each season.
+  url: https://open.ottawa.ca/datasets/ottawa::2027-winter-course-information
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.ottawa.ca/pages/open-data-licence
+  formats:
+    - CSV
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-parks
+  name: Hamilton Parks
+  description: Locations of City of Hamilton parks.
+  url: https://open.hamilton.ca/datasets/parks
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-trails
+  name: Hamilton Trails
+  description: 'Recreational trails owned or maintained by Hamilton: multi-use paths, paved and stone recreational trails, stairs and trail networks.'
+  url: https://open.hamilton.ca/datasets/trails
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-recreational-pathways
+  name: Hamilton Recreational Pathways
+  description: Recreational pathways in the City of Hamilton.
+  url: https://open.hamilton.ca/datasets/recreational-pathways
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+    - transport
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-park-washrooms
+  name: Hamilton Park Washrooms
+  description: Locations of washrooms in City of Hamilton parks.
+  url: https://open.hamilton.ca/datasets/park-washrooms
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-drinking-fountains
+  name: Hamilton Drinking Fountains
+  description: Locations of bottle-filler and traditional drinking fountains in Hamilton, open seasonally May to October.
+  url: https://open.hamilton.ca/datasets/drinking-fountains
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-spray-pads
+  name: Hamilton Spray Pads
+  description: Locations of City of Hamilton spray pads.
+  url: https://open.hamilton.ca/datasets/spray-pads
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-beaches
+  name: Hamilton Beaches
+  description: Locations of public beaches in the City of Hamilton.
+  url: https://open.hamilton.ca/datasets/beaches
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-beach-water-quality
+  name: Hamilton Beach Water Quality Results
+  description: Geometric mean of E. coli at Hamilton public beaches as an indicator of recreational water quality.
+  url: https://open.hamilton.ca/datasets/beach-water-quality-results
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-recreation-usage
+  name: Hamilton Recreation Drop In Visits, Program Registrants and Rental Permit Hours
+  description: Drop-in visits (swim, gym, skate, seniors, fitness), registered program registrants and rental permit hours for Hamilton recreation spaces.
+  url: https://open.hamilton.ca/datasets/recreation-drop-in-visits-program-registrants-and-rental-permit-hours
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - Esri REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-recreation-programs
+  name: Kitchener Recreational Programs (ActiveNet)
+  description: All City of Kitchener recreation programs (aquatics, fitness, sport, music, dance, camps, preschool) from ActiveNet, updated daily.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/KitchenerGIS::recreational-programs-city-active-net
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-parks
+  name: Kitchener Parks
+  description: City of Kitchener park polygons.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/KitchenerGIS::parks
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-playgrounds
+  name: Kitchener Playgrounds
+  description: Playground locations in the City of Kitchener, updated daily.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/KitchenerGIS::playgrounds
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-dog-parks
+  name: Kitchener Dog Parks
+  description: Leash-free dog park locations in the City of Kitchener.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/KitchenerGIS::dog-parks
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-community-gardens
+  name: Kitchener Community Gardens
+  description: Community garden locations in the City of Kitchener.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/KitchenerGIS::community-gardens
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - society_and_culture
+    - agriculture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-trails
+  name: Kitchener Trails
+  description: Trail inventory with locations and attributes of trails in the City of Kitchener.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/KitchenerGIS::trails
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-trails-winter-maintained
+  name: Kitchener Winter Maintained Trails
+  description: Trails in Kitchener that are maintained (cleared) in winter, for winter walking and cycling route planning.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/KitchenerGIS::trails-winter-maintained
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - society_and_culture
+    - transport
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-public-washrooms
+  name: Kitchener Public Washrooms
+  description: Public washroom locations in the City of Kitchener.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/KitchenerGIS::public-washrooms
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-waterloo-parks
+  name: City of Waterloo Parks
+  description: City-maintained parkland and other open spaces in Waterloo, with some information on facilities provided.
+  url: https://data.waterloo.ca/datasets/f23fd60e88de4624b77cc328f16378bd_0
+  type: dataset
+  publisher: City of Waterloo
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Waterloo
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-waterloo-trails
+  name: City of Waterloo Trails and Pathways
+  description: Lines representing City of Waterloo maintained trails and pathways.
+  url: https://data.waterloo.ca/datasets/7f0846dd2c014d7681c77b86f4609443_0
+  type: dataset
+  publisher: City of Waterloo
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Waterloo
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-waterloo-region-trails
+  name: Region of Waterloo Trails
+  description: Region of Waterloo trails, including regional multi-use trails.
+  url: https://rowopendata-rmw.opendata.arcgis.com/datasets/32365c5c24d240fb9a5aed926a5d7a9f_8
+  type: dataset
+  publisher: Region of Waterloo
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Region of Waterloo
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-london-parks
+  name: London Parks
+  description: Boundaries of all City of London parks with an inventory of each park's facilities and amenities.
+  url: https://opendata.london.ca/datasets/83b7006bcc8e43ee88c434a85e5a857e_3
+  type: dataset
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-london-park-amenities
+  name: London Park Amenities
+  description: Point locations of City of London park amenities such as swing sets, spray pads, sports fields and diamonds.
+  url: https://opendata.london.ca/datasets/716311972be047f39a5937247ed80a2c_1
+  type: dataset
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-london-trails
+  name: London Trails
+  description: Paved and dirt pedestrian and cycling trails within the City of London identified from aerial imagery.
+  url: https://opendata.london.ca/datasets/b5928e87da664758b72cdd3571c6e722_43
+  type: dataset
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-guelph-parks
+  name: Guelph Parks
+  description: City of Guelph park polygons.
+  url: https://explore.guelph.ca/datasets/31c79f60e5e44745b343dc7767418944_5
+  type: dataset
+  publisher: City of Guelph
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Guelph
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-guelph-trails
+  name: Guelph Trails
+  description: City of Guelph trail network.
+  url: https://explore.guelph.ca/datasets/4e1d3347e6e045a4bf3528cc65161c9b_21
+  type: dataset
+  publisher: City of Guelph
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Guelph
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-guelph-community-gardens
+  name: Guelph Community Gardens
+  description: Community garden locations in the City of Guelph.
+  url: https://explore.guelph.ca/datasets/9ddd04a366aa4b6db91f0aff72f83a8c_18
+  type: dataset
+  publisher: City of Guelph
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Guelph
+  subjects:
+    - society_and_culture
+    - agriculture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-burlington-parks
+  name: Burlington Parks
+  description: City of Burlington park polygons.
+  url: https://navburl-burlington.opendata.arcgis.com/datasets/1abf89ef37be4eb4b981244c9376934d_0
+  type: dataset
+  publisher: City of Burlington
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Burlington
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-burlington-capital-parks-open-space
+  name: Burlington Capital Budget - Parks and Open Space
+  description: Locations of Burlington capital budget and forecast projects for parks, open space and facility improvements and construction.
+  url: https://navburl-burlington.opendata.arcgis.com/datasets/8ef7596acb5e483189d3f8d97d7ed6ea_5
+  type: dataset
+  publisher: City of Burlington
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Burlington
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-oakville-parks
+  name: Oakville Parks
+  description: All Town of Oakville park polygons.
+  url: https://portal-exploreoakville.opendata.arcgis.com/datasets/f08ea60d61ef4be8adf846c28e704071_25
+  type: dataset
+  publisher: Town of Oakville
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Oakville
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://www.oakville.ca/town-hall/town-studies-plans-projects/town-initiatives/open-data/open-data-licence/
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-oakville-trails
+  name: Oakville Trails
+  description: Trails within the Town of Oakville, published from the enterprise geodatabase with a live data connection.
+  url: https://portal-exploreoakville.opendata.arcgis.com/datasets/05c6437c8a45437aad3f9b92c3280122_6
+  type: dataset
+  publisher: Town of Oakville
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Oakville
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://www.oakville.ca/town-hall/town-studies-plans-projects/town-initiatives/open-data/open-data-licence/
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-oakville-drop-in-programs
+  name: Oakville Recreation and Culture Drop-in Programs
+  description: List of recreation and culture drop-in programs offered by the Town of Oakville.
+  url: https://portal-exploreoakville.opendata.arcgis.com/datasets/e2fa873b4c784544a50d1b48bdb880e4_0
+  type: dataset
+  publisher: Town of Oakville
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Oakville
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.oakville.ca/town-hall/town-studies-plans-projects/town-initiatives/open-data/open-data-licence/
+  formats:
+    - CSV
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-barrie-park-boundaries
+  name: Barrie Park Boundaries
+  description: Boundary limits of municipal parks in the City of Barrie.
+  url: https://opendata.barrie.ca/datasets/9efc8c0748e843e7851bf9648932ce57_32
+  type: dataset
+  publisher: City of Barrie
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Barrie
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-barrie-park-amenities
+  name: Barrie Park Amenities
+  description: Park amenities in Barrie (benches, picnic tables, bins, gates, goal posts, toilets, etc.) within park boundaries.
+  url: https://opendata.barrie.ca/datasets/e7f2f5048fe7445b93beb0a44f4ff626_23
+  type: dataset
+  publisher: City of Barrie
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Barrie
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-barrie-trails
+  name: Barrie Trails
+  description: Trails in the City of Barrie and surrounding localities with trail type and class.
+  url: https://opendata.barrie.ca/datasets/c350bf11964b4d38b3d11fadd4a6431d_0
+  type: dataset
+  publisher: City of Barrie
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Barrie
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-barrie-play-equipment
+  name: Barrie Play Equipment
+  description: Play equipment in City of Barrie parks with type and park ID.
+  url: https://opendata.barrie.ca/datasets/9509073c78334c8c886c261fdad501d6_27
+  type: dataset
+  publisher: City of Barrie
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Barrie
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-park-boundaries
+  name: Kingston Park Boundaries
+  description: Park boundaries in Kingston and surrounding counties with names, ownership, status and site features.
+  url: https://opendatakingston.cityofkingston.ca/datasets/95119e96d7b642d8b4025707acbbbdf1_0
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-off-leash-dog-parks
+  name: Kingston Off-Leash Dog Parks
+  description: Locations of off-leash dog parks in the City of Kingston.
+  url: https://opendatakingston.cityofkingston.ca/datasets/off-leash-dog-parks
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-playgrounds
+  name: Kingston Playgrounds
+  description: Playgrounds in Kingston municipal parks and school properties with name, address and ownership type.
+  url: https://opendatakingston.cityofkingston.ca/datasets/playgrounds
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-beaches
+  name: Kingston Beaches
+  description: Sand, pebble and rock beaches in Kingston with beach type and maintenance details.
+  url: https://opendatakingston.cityofkingston.ca/datasets/beaches
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-public-washrooms
+  name: Kingston Public Washrooms
+  description: Locations of public washrooms in the City of Kingston.
+  url: https://opendatakingston.cityofkingston.ca/datasets/public-washrooms
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-splash-pads
+  name: Kingston Splash Pads
+  description: Locations of splash pads in the City of Kingston.
+  url: https://opendatakingston.cityofkingston.ca/datasets/eaa50377b0744a2abf2f0f31e436e4dd_0
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-trails
+  name: Kingston Trails
+  description: Recreational trails in Kingston with classification, permitted activities (biking, hiking, snowshoeing, skiing) and accessibility details.
+  url: https://opendatakingston.cityofkingston.ca/datasets/e9344a95ef6e4a7e981361e16e02af57_0
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-windsor-parks
+  name: Windsor Parks
+  description: Park information for the City of Windsor.
+  url: https://open-data-portal-citywindsor.hub.arcgis.com/datasets/12ac7f9bfa4f4c95a5677c6b97139bd9_7
+  type: dataset
+  publisher: City of Windsor
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Windsor
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://opendata.citywindsor.ca/Documents/OpenDataTermsofUse.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-windsor-dog-parks
+  name: Windsor Dog Parks
+  description: Dog park assets in the City of Windsor.
+  url: https://open-data-portal-citywindsor.hub.arcgis.com/datasets/c4ef48878423479fbaebf537e080d8e2_16
+  type: dataset
+  publisher: City of Windsor
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Windsor
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata.citywindsor.ca/Documents/OpenDataTermsofUse.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-windsor-playgrounds
+  name: Windsor Playgrounds
+  description: Park playground assets in the City of Windsor.
+  url: https://open-data-portal-citywindsor.hub.arcgis.com/datasets/c3b0dfb6b09b450a952b5198d5de3989_35
+  type: dataset
+  publisher: City of Windsor
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Windsor
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata.citywindsor.ca/Documents/OpenDataTermsofUse.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-windsor-paths-trails
+  name: Windsor Paths and Trails
+  description: Path and trail information for the City of Windsor.
+  url: https://open-data-portal-citywindsor.hub.arcgis.com/datasets/f757b9c4e4a94d369ab2d949e5421d87_2
+  type: dataset
+  publisher: City of Windsor
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Windsor
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://opendata.citywindsor.ca/Documents/OpenDataTermsofUse.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-windsor-splash-pads
+  name: Windsor Splash Pads
+  description: Splash pad information for the City of Windsor.
+  url: https://open-data-portal-citywindsor.hub.arcgis.com/datasets/8b646af9534447389f35b77bc6968ce7_43
+  type: dataset
+  publisher: City of Windsor
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Windsor
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://opendata.citywindsor.ca/Documents/OpenDataTermsofUse.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-windsor-park-washrooms
+  name: Windsor Park Washrooms
+  description: Park washroom information for the City of Windsor.
+  url: https://open-data-portal-citywindsor.hub.arcgis.com/datasets/f14aea18896d44edbfc160362afd57a3_30
+  type: dataset
+  publisher: City of Windsor
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Windsor
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://opendata.citywindsor.ca/Documents/OpenDataTermsofUse.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-windsor-drinking-fountains
+  name: Windsor Park Drinking Fountains
+  description: Park drinking fountain assets in the City of Windsor.
+  url: https://open-data-portal-citywindsor.hub.arcgis.com/datasets/28c1754910ec4adcaaca8bdd21ed141e_17
+  type: dataset
+  publisher: City of Windsor
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Windsor
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://opendata.citywindsor.ca/Documents/OpenDataTermsofUse.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-windsor-community-gardens
+  name: Windsor Community Gardens
+  description: Park community garden assets in the City of Windsor.
+  url: https://open-data-portal-citywindsor.hub.arcgis.com/datasets/89217e702dd944218cf845273345bce1_12
+  type: dataset
+  publisher: City of Windsor
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Windsor
+  subjects:
+    - society_and_culture
+    - agriculture
+  licence: municipal-ogl
+  licence_url: https://opendata.citywindsor.ca/Documents/OpenDataTermsofUse.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-windsor-picnic-shelters
+  name: Windsor Picnic Shelters
+  description: Park picnic shelter assets in the City of Windsor.
+  url: https://open-data-portal-citywindsor.hub.arcgis.com/datasets/ce880f55cf3f4890afb42b8a1785dac2_33
+  type: dataset
+  publisher: City of Windsor
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Windsor
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata.citywindsor.ca/Documents/OpenDataTermsofUse.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-windsor-park-projects
+  name: Windsor Park Projects
+  description: Information on park projects within the City of Windsor.
+  url: https://open-data-portal-citywindsor.hub.arcgis.com/datasets/19fb139fc7f24fb4aee7e3b8dd5a553e_4
+  type: dataset
+  publisher: City of Windsor
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Windsor
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://opendata.citywindsor.ca/Documents/OpenDataTermsofUse.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-mississauga-park-boundary
+  name: Mississauga Park Boundary
+  description: Park boundaries for all public parks within the City of Mississauga.
+  url: https://data.mississauga.ca/datasets/park-boundary
+  type: dataset
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-food-safety-inspections
+  name: Ottawa Public Health food safety inspection data
+  description: Daily-updated Ottawa Public Health inspection results for food premises (inspections and violations) as a zipped LIVES/Yelp-format file.
+  url: https://open.ottawa.ca/datasets/7e5a6428ed674d66a500f87c3ab0b2a1
+  docs_url: https://inspections.ottawapublichealth.ca/
+  type: bulk
+  publisher: City of Ottawa (Ottawa Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - ZIP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-food-affordability
+  name: Food Affordability in Ottawa (Nutritious Food Basket)
+  description: Ottawa Public Health annual food affordability monitoring relating Nutritious Food Basket cost and housing to incomes for model households.
+  url: https://open.ottawa.ca/datasets/80a0a1a477fb49418ba8ac3a2a85b15a
+  type: dataset
+  publisher: City of Ottawa (Ottawa Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+    - health_and_safety
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-food-insecurity
+  name: Food insecurity in Ottawa (Well-being in Ottawa)
+  description: Household food insecurity indicators for Ottawa with 95% confidence limits, by year and region, bilingual.
+  url: https://open.ottawa.ca/datasets/b102585e2a0b4f6b948f23fac77436fc_0
+  type: dataset
+  publisher: City of Ottawa (Ottawa Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - Esri REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-street-food-vendors
+  name: Ottawa street food vendors
+  description: Locations of licensed street food vendor spots (food trucks and carts) in Ottawa's street vending program.
+  url: https://open.ottawa.ca/datasets/331876c8e15b4e608cbbfabdef2abce9_0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-cost-of-living-low-income
+  name: Cost of Living in Toronto for Low-Income Households (Nutritious Food Basket)
+  description: Annual City of Toronto food affordability monitoring using the Ontario Nutritious Food Basket, comparing food and other essential costs with low incomes.
+  url: https://open.toronto.ca/dataset/cost-of-living-in-toronto-for-low-income-households/
+  type: dataset
+  publisher: City of Toronto (Toronto Public Health)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 52182614-1f0b-42be-aca4-3f86dc8e004c
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: waterloo-food-inspection-facilities
+  name: Region of Waterloo food inspection facilities
+  description: Geographically fixed food premises inspected by Region of Waterloo Public Health, with category and address, as a map layer.
+  url: https://rowopendata-rmw.opendata.arcgis.com/datasets/61a7a8d8775e4da381d9718658c0d842_17
+  type: dataset
+  publisher: Region of Waterloo (Public Health)
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Region of Waterloo
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://rowopendata-rmw.opendata.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - Esri REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mississauga-licensed-eateries
+  name: Mississauga licensed eateries
+  description: Restaurants, take-outs and lunch counters holding a City of Mississauga business licence, as a point layer (about 2,200 locations).
+  url: https://data.mississauga.ca/datasets/c10a649309534871aa79596c187ba1dd_0
+  type: dataset
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: http://www5.mississauga.ca/research_catalogue/CityofMississauga_TermsofUse.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-halton-dinewise
+  name: Halton Region DineWise food inspection results
+  description: Halton Region Public Health real-time disclosure of food premises inspection results, posted after each inspection or complaint investigation.
+  url: https://www.halton.ca/for-residents/food-safety/dinewise
+  type: dataset
+  publisher: Halton Region Public Health
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Halton Region
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Web disclosure lookup; no bulk download or open licence found.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-yorksafe-inspections
+  name: YorkSafe inspection reports (York Region)
+  description: York Region Public Health disclosure of routine, complaint and re-inspection results for restaurants and other food premises.
+  url: https://www.york.ca/health/inspections-investigations-and-monitoring/yorksafe-inspection-program/yorksafe-inspection
+  type: dataset
+  publisher: York Region Public Health
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Web disclosure lookup; no open licence found.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-durham-check-and-go
+  name: Check and Go Durham health inspection disclosure
+  description: Durham Region Health Department portal disclosing food premises and other health inspection results for two years from the inspection date.
+  url: https://healthinspections.durham.ca/Portal/
+  type: dataset
+  publisher: Durham Region Health Department
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Durham Region
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Web disclosure portal; no bulk download or open licence found.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-health-inspection-results
+  name: City of Hamilton public health inspection results
+  description: Hamilton Public Health Services searchable inspection results for food premises (including infractions) and other regulated settings.
+  url: https://www.hamilton.ca/people-programs/public-health/health-inspection-results
+  type: dataset
+  publisher: City of Hamilton (Public Health Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Web lookup; not found on Open Hamilton (hub search API returned 403 to the catalogue UA).
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-residential-lead-testing
+  name: Toronto Non-Regulated Lead Sample (Residential Lead Testing Program)
+  description: Results of tap water lead samples submitted by Toronto residents through the free Residential Lead Testing Program.
+  url: https://open.toronto.ca/dataset/non-regulated-lead-sample/
+  type: dataset
+  publisher: City of Toronto (Toronto Water)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 8171f7ab-364e-46a7-8a62-08f073ca6d96
+  metadata_modified: '2026-11-28'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-watermains
+  name: Toronto Watermains
+  description: Location, function type and pipe characteristics (diameter, material) of City of Toronto watermains, updated continually.
+  url: https://open.toronto.ca/dataset/watermains/
+  type: dataset
+  publisher: City of Toronto (Toronto Water)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 4e0989b8-57b9-4629-a5bd-cc672f537593
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-sewer-gravity-mains
+  name: Toronto Sewer Gravity Mains
+  description: Gravity sewer pipes (main and trunk) in Toronto with diameter, shape, material and flow medium (sanitary, storm, combined).
+  url: https://open.toronto.ca/dataset/sewer-gravity-mains/
+  type: dataset
+  publisher: City of Toronto (Toronto Water)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 71a2da32-2a26-4343-bcaf-8ca63a696060
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-water-hydrants
+  name: Toronto Water Hydrants
+  description: General locations of Toronto water system hydrants with ownership and management group.
+  url: https://open.toronto.ca/dataset/water-hydrants/
+  type: dataset
+  publisher: City of Toronto (Toronto Water)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 27541197-21d8-4577-94ea-a391c44f68a6
+  metadata_modified: '2026-11-27'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-sewer-outfalls
+  name: Toronto Sewer Outfalls
+  description: Locations of Toronto sewer system outfalls classified by flow medium (storm, combined, sanitary), useful for CSO and receiving-water analysis.
+  url: https://open.toronto.ca/dataset/sewer-outfalls/
+  type: dataset
+  publisher: City of Toronto (Toronto Water)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 0f3bb832-e4f1-44dc-b01e-da14b4afc1cd
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-water-billing-by-ward
+  name: Toronto Water Billing by Ward
+  description: Annual water volume billed and number of residential and commercial water accounts in each Toronto ward.
+  url: https://open.toronto.ca/dataset/water-billing-by-ward/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLS
+    - ZIP
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: c11764a3-47a1-414e-8846-68792f857f5c
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: toronto-basement-flooding-by-ward
+  name: Toronto Basement Flooding by Ward
+  description: Service requests for basement flooding (sewer backup, blocked drains, storm flooding) and Basement Flooding Protection Subsidy approvals by ward.
+  url: https://open.toronto.ca/dataset/basement-flooding-by-ward/
+  type: dataset
+  publisher: City of Toronto (Toronto Water)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 2241becb-39a5-48fb-9d7a-b65b7a557dce
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-drinking-water-summary
+  name: Ottawa Drinking Water Summary (Britannia, Lemieux Island, Central Distribution)
+  description: Annual summary of raw Ottawa River water and treated water quality at Britannia and Lemieux Island plants and the central distribution system.
+  url: https://open.ottawa.ca/datasets/1d1e5398d33a42febdf689625bc71a9f_0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: ottawa-hydrants
+  name: Ottawa Hydrants
+  description: Locations of fire hydrants in the City of Ottawa, updated as required.
+  url: https://open.ottawa.ca/datasets/9019a23719a542a2834fd309ff8ac026_4
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: york-region-drinking-water-systems-report
+  name: York Region Annual Drinking Water Systems Data Report
+  description: Water withdrawn, system capacity and water quality tests for each York Region drinking water system, as reported under O. Reg. 170/03; yearly editions.
+  url: https://insights-york.opendata.arcgis.com/datasets/dba26136418646f8971e872faab712dc
+  type: dataset
+  publisher: Regional Municipality of York
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - ESRI REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: york-region-beach-water-testing
+  name: York Region Beach Water Testing
+  description: Water sample results and beach status (open, advisory, closed) for 14 public beaches in York Region.
+  url: https://insights-york.opendata.arcgis.com/datasets/d2d65979911b4a50b83e14a74775d4f2_0
+  type: dataset
+  publisher: Regional Municipality of York (Public Health)
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - ESRI REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: york-region-wellhead-protection-areas
+  name: York Region Clean Water Act Wellhead Protection Areas
+  description: Wellhead protection areas around York Region municipal wells (time-of-travel zones) under the Clean Water Act source protection program.
+  url: https://insights-york.opendata.arcgis.com/datasets/e848f2a3bd3f489dafd6373c5a7b90ac_1
+  type: dataset
+  publisher: Regional Municipality of York
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - GeoJSON
+    - SHP
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: mississauga-storm-sewer-pipes
+  name: Mississauga Storm Sewer Network - Storm Pipes
+  description: Storm sewer trunks, mains and service laterals in the City of Mississauga stormwater network, for planning and visualization.
+  url: https://data.mississauga.ca/datasets/8aff41843ec44a74a309148d28e1b989_0
+  type: dataset
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://mississauga.maps.arcgis.com/sharing/rest/content/items/961c790805c14d8da258ec91bf4117e3/data
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-solid-waste-collection-schedule
+  name: Solid Waste Collection Schedule (Toronto)
+  description: Curbside residential weekly pickup schedules for green bin, garbage, recycling, yard waste and Christmas trees in Toronto.
+  url: https://open.toronto.ca/dataset/solid-waste-pickup-schedule/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: solid-waste-pickup-schedule
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-waste-wizard
+  name: Waste Wizard lookup table (Toronto)
+  description: Over 1,500 waste items with sorting instructions (blue bin, green bin, garbage, depot); the data behind the Toronto Waste Wizard tool.
+  url: https://open.toronto.ca/dataset/waste-wizard-lookup-table/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - JSON
+    - XLS
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: waste-wizard-lookup-table
+  metadata_modified: '2026-11-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-litter-bin-collection
+  name: Litter Bin Collection Frequency (Toronto)
+  description: Locations of more than 10,000 street litter and recycling bins in Toronto with their collection frequency.
+  url: https://open.toronto.ca/dataset/litter-bin-collection-frequency/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - SHP
+    - GPKG
+    - GEOJSON
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: litter-bin-collection-frequency
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-waste-transfer-stations
+  name: Solid Waste Management Services - Transfer Station Locations (Toronto)
+  description: Point locations of the City of Toronto's seven waste transfer stations, which also serve as public drop-off depots.
+  url: https://open.toronto.ca/dataset/solid-waste-management-services-transfer-station-locations/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - SHP
+    - XLS
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: solid-waste-management-services-transfer-station-locations
+  metadata_modified: '2026-11-05'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-city-ev-charging
+  name: City Operated Electric Vehicle Charging Stations (Toronto)
+  description: Publicly accessible electric vehicle charging stations operated by the City of Toronto, with locations.
+  url: https://open.toronto.ca/dataset/city-operated-electric-vehicle-charging-station-map/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: city-operated-electric-vehicle-charging-station-map
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-fleet-utilization
+  name: Light Duty City Vehicle Utilization Data (Toronto)
+  description: Utilization data for light duty (Class 1 and 2) City of Toronto vehicles maintained by Fleet Services; for fleet right-sizing analysis.
+  url: https://open.toronto.ca/dataset/light-duty-city-vehicle-utilization-data/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - government_and_politics
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: light-duty-city-vehicle-utilization-data
+  metadata_modified: '2026-11-09'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-fleet-availability
+  name: City Vehicle Availability (Toronto)
+  description: Year-to-date availability metrics for current and past fleet assets owned and managed by Toronto Fleet Services.
+  url: https://open.toronto.ca/dataset/city-vehicle-availability/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - government_and_politics
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: city-vehicle-availability
+  metadata_modified: '2026-11-14'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-311-contact-centre-metrics
+  name: 311 Contact Centre Performance Metrics (Toronto)
+  description: Toronto 311 contact centre metrics such as call volumes and service levels; complements the 311 service request dataset.
+  url: https://open.toronto.ca/dataset/311-contact-centre-performance-metrics/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 311-contact-centre-performance-metrics
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-311-service-requests
+  name: Current Year Service Requests (Ottawa 311)
+  description: Ottawa 311 service requests for the current year with type, description, status, dates, ward, channel and coordinates; previous years also published.
+  url: https://open.ottawa.ca/datasets/ottawa::current-year-service-requests
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/open-transparent-and-accountable-government/open-data
+  formats:
+    - CSV
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-waste-collection-calendar
+  name: Solid Waste Collection Calendar - Collection Days (Ottawa)
+  description: Areas and collection days for Ottawa curbside garbage, recycling (blue and black box) and green bin; supports collection-day lookups.
+  url: https://open.ottawa.ca/datasets/ottawa::solid-waste-collection-calendar-collection-days
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/open-transparent-and-accountable-government/open-data
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-street-lights
+  name: Street Lights (Ottawa)
+  description: City of Ottawa maintained street lights, wall-mounted, pedestrian and lawn lights, as points; maintained by Transportation Services.
+  url: https://open.ottawa.ca/datasets/ottawa::street-lights
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - government_and_politics
+    - transport
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/open-transparent-and-accountable-government/open-data
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-curbside-waste-tonnages
+  name: Curbside Recycling and Waste Tonnages 2005-2016 (Ottawa)
+  description: Monthly citywide Ottawa curbside waste stream tonnages (garbage, recycling, organics) from 2005 to 2016.
+  url: https://open.ottawa.ca/datasets/fdb702a44b534226b890f5fb97393436
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/open-transparent-and-accountable-government/open-data
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-green-fleet
+  name: Green Fleet Initiatives Tracking (Ottawa)
+  description: List of City of Ottawa fleet vehicles that use green technology; for tracking municipal fleet electrification.
+  url: https://open.ottawa.ca/datasets/ottawa::green-fleet-initiatives-tracking
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - government_and_politics
+    - transport
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/open-transparent-and-accountable-government/open-data
+  formats:
+    - XLSX
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-former-landfills
+  name: Former Landfills (Ottawa)
+  description: 123 former landfills identified through the City of Ottawa's Old Landfill Management Strategy (2004), as a feature layer.
+  url: https://open.ottawa.ca/datasets/ottawa::former-landfills
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/open-transparent-and-accountable-government/open-data
+  formats:
+    - ESRI REST
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-london-waste-collection-zones
+  name: Garbage and Recycling Collection Zone Boundaries (London)
+  description: Zones used to schedule curbside garbage and recycling collection in London, Ontario.
+  url: https://opendata.london.ca/datasets/8a697b324156438f952c47d495c129af_13
+  type: dataset
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://opendata.london.ca/pages/terms-of-use
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-london-street-light-poles
+  name: Street Lighting - Poles (London)
+  description: Installed street light pole locations managed by the City of London, Ontario; related layers cover street light features and hydro features.
+  url: https://opendata.london.ca/datasets/6aec170337de4d1b8b0dc55794c8aa68_22
+  type: dataset
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - government_and_politics
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.london.ca/pages/terms-of-use
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-waterloo-region-waste-collection-areas
+  name: Waste Collection Areas (Region of Waterloo)
+  description: Region of Waterloo curbside waste collection areas, as polygons; for collection-day lookups.
+  url: https://rowopendata-rmw.opendata.arcgis.com/datasets/9a58bf50af82457db81c892f2f9e7ccd_69
+  type: dataset
+  publisher: Region of Waterloo
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Region of Waterloo
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://rowopendata-rmw.opendata.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-waterloo-region-waste-depots
+  name: Waste Depots (Region of Waterloo)
+  description: Locations of Region of Waterloo waste management depots and drop-off sites.
+  url: https://rowopendata-rmw.opendata.arcgis.com/datasets/d0151d757d644e5d86e871f50016cea7_12
+  type: dataset
+  publisher: Region of Waterloo
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Region of Waterloo
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://rowopendata-rmw.opendata.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-york-region-waste-diversion-statistics
+  name: Waste Diversion Statistics - Annual Waste Tonnages Collected (York Region)
+  description: Annual tonnages of waste collected by stream in York Region since 2010, used to track and report waste diversion.
+  url: https://insights-york.opendata.arcgis.com/datasets/35e9cced48254f02a1ebd634c1720044_0
+  type: dataset
+  publisher: Regional Municipality of York
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://insights-york.opendata.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-york-region-solid-waste-sites
+  name: Solid Waste Sites (York Region)
+  description: Locations of solid waste sites within York Region, as points.
+  url: https://insights-york.opendata.arcgis.com/datasets/0990cb57bd3645b78aad639dff7dddec_0
+  type: dataset
+  publisher: Regional Municipality of York
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://insights-york.opendata.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-peel-waste-collection-areas
+  name: Waste Collection Areas (Region of Peel)
+  description: Collection zones used for solid waste pickup in the Region of Peel, as polygons.
+  url: https://data.peelregion.ca/datasets/7475226f2c8345f4b9a6e0e81e093d14_0
+  type: dataset
+  publisher: Regional Municipality of Peel
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Region of Peel
+  subjects:
+    - nature_and_environment
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.peelregion.ca/pages/licence
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-brampton-street-light-poles
+  name: Street Light Poles (Brampton)
+  description: Street light and park light poles in Brampton as points; related layers cover fixtures and conductors.
+  url: https://geohub.brampton.ca/datasets/289f5f2d19c949419c39f2a34792578d_1
+  type: dataset
+  publisher: City of Brampton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Brampton
+  subjects:
+    - government_and_politics
+    - transport
+  licence: municipal-ogl
+  licence_url: https://geohub.brampton.ca/pages/terms-of-use
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: on-brampton-ev-charging
+  name: EV Charging Stations (Brampton)
+  description: Electric vehicle charging stations at City of Brampton sites, as points.
+  url: https://geohub.brampton.ca/datasets/f45310269ff4422fac0d9ca2cf4b5fc8_0
+  type: dataset
+  publisher: City of Brampton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Brampton
+  subjects:
+    - transport
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://geohub.brampton.ca/pages/terms-of-use
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
   verified:
     date: '2026-12-02'
     status: ok

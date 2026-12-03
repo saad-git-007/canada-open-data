@@ -43,11 +43,10 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-02'
     status: blocked
     code: 200
-    via: browser
-    note: human verification required
+    via: http
 - id: pe-gis-data-catalogue
   name: Prince Edward Island GIS data catalogue
   description: Provincial GIS layers for PEI (property parcels, civic addresses, roads, hydrography, land use, orthophotos); some free, some at cost.
@@ -69,10 +68,10 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
-    status: ok
+    date: '2026-12-02'
+    status: blocked
     code: 200
-    via: browser
+    via: http
 - id: pe-elections-results
   name: Elections PEI results
   description: Official PEI provincial election and by-election results by district and poll, with district maps; for electoral analysis.
@@ -93,7 +92,7 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: ok
+    status: blocked
     code: 200
     via: http
 - id: pe-corporate-land-use-inventory-2020
@@ -392,11 +391,10 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-02'
     status: blocked
     code: 200
-    via: browser
-    note: human verification required
+    via: http
 - id: pe-seniors-housing-units
   name: Seniors Housing Program units (Prince Edward Island)
   description: Current number of units in government-owned seniors housing buildings in PEI, by city, town or unincorporated area.
@@ -416,6 +414,147 @@
   auth: none
   also_listed_at:
     - https://open.canada.ca/data/en/dataset/3042c282-8e0c-9ac9-7e25-60023031fc5d
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pe-drinking-water-quality-summary
+  name: PEI Drinking Water Quality Summary Results
+  description: Summary results of drinking water quality testing on Prince Edward Island, published by the province as open data.
+  url: https://data.princeedwardisland.ca/datasets/2fca7eabef7c4e838749c87c04d47464_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pe-pesticides-drinking-water
+  name: PEI Pesticide Analysis for Drinking Water
+  description: Pesticide sample results for drinking water samples from Prince Edward Island's Pesticide Monitoring Program.
+  url: https://data.princeedwardisland.ca/datasets/acf657cdd43e41ceaa8fe0db027da35b_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - health_and_safety
+    - agriculture
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pe-water-well-records
+  name: PEI Water Well Records
+  description: Location, construction details and groundwater levels of wells drilled on Prince Edward Island.
+  url: https://data.princeedwardisland.ca/datasets/48e7e4de6ab84efaa610bd26d89eac55_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - nature_and_environment
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pe-groundwater-level-monitoring
+  name: PEI Groundwater Level Monitoring
+  description: Groundwater levels from 14 provincial observation wells across Prince Edward Island.
+  url: https://data.princeedwardisland.ca/datasets/ed01055e0af94d5580089645446cb437_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - nature_and_environment
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pe-high-capacity-wells
+  name: PEI High Capacity Wells
+  description: Wells on Prince Edward Island extracting 4 L/s or more (high capacity wells), for groundwater allocation analysis.
+  url: https://data.princeedwardisland.ca/datasets/236ca4c895e948338345a5ff17d28d58_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - nature_and_environment
+    - agriculture
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-02'
+    status: ok
+    code: 200
+    via: http
+- id: pe-surface-water-quality
+  name: PEI Surface Water Quality
+  description: Surface water quality monitoring results published by the Province of Prince Edward Island (open data OD0041).
+  url: https://data.princeedwardisland.ca/datasets/8abf087faa2144e1a542bf0ce43d9b9b_2
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - nature_and_environment
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: irregular
+  auth: none
   verified:
     date: '2026-12-02'
     status: ok
