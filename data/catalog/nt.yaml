@@ -45,9 +45,8 @@
   verified:
     date: '2026-12-03'
     status: ok
-    code: 200
-    via: http
-    final_url: https://www.statsnwt.ca/en
+    code: null
+    via: manual
 - id: nt-geomatics
   name: NWT Centre for Geomatics
   description: 'Territorial spatial data and imagery: base maps, permafrost, fire history and land administration.'
@@ -119,8 +118,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: broken
-    code: 504
+    status: ok
+    code: 200
     via: http
 - id: nt-mvlwb-registry
   name: Mackenzie Valley Land and Water Board public registry
@@ -353,8 +352,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: broken
-    code: 504
+    status: ok
+    code: 200
     via: http
 - id: nt-species-at-risk-data
   name: NWT Species at Risk Data
@@ -713,6 +712,111 @@
     - XLSX
   frequency: P1Y
   auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-agricultural-potential-index
+  name: NWT Agricultural Potential Index
+  description: Spatial layers combining soil, climate and other criteria into an Agricultural Potential Index model for the Northwest Territories.
+  url: https://open.canada.ca/data/en/dataset/f0b1b07a-a8f1-945f-b808-a699a6990520
+  type: dataset
+  publisher: Government of the Northwest Territories
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: nwt-tno
+  formats:
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f0b1b07a-a8f1-945f-b808-a699a6990520
+  metadata_modified: '2026-07-08'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-utilities-communications-energy-layers
+  name: NWT Utilities and Communications map service (hydro sites, power facilities, wind and solar)
+  description: GNWT map layers of NTPC facilities, existing and potential hydro sites, community loads, transmission, and wind and solar energy sources.
+  url: https://open.canada.ca/data/en/dataset/6680f821-9a28-5fdd-025e-cb4582552478
+  docs_url: https://www.apps.geomatics.gov.nt.ca/arcgis/rest/services/GNWT/UtilitiesCommunication_LCC/MapServer
+  type: api
+  publisher: Government of the Northwest Territories
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - economics_and_industry
+    - information_and_communications
+  licence: nwt-tno
+  formats:
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 6680f821-9a28-5fdd-025e-cb4582552478
+  metadata_modified: '2026-07-08'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-ntpc-residential-rates
+  name: NTPC residential electrical rates by community zone
+  description: Northwest Territories Power Corporation residential rates, riders and subsidized versus actual cost per kWh for each community rate zone.
+  url: https://www.ntpc.com/customer-service/residential-service/residential-electrical-rates
+  type: dataset
+  publisher: Northwest Territories Power Corporation
+  jurisdiction:
+    level: public-institution
+    region: NT
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.ntpc.com/legal
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-aster-dem
+  name: NWT ASTER DEM mosaic
+  description: Elevation mosaic of the Northwest Territories built from ASTER stereo satellite imagery, served as an ArcGIS map service.
+  url: https://open.canada.ca/data/en/dataset/00a5697f-e8b9-6928-d36e-2eace38fb912
+  type: api
+  publisher: Government of the Northwest Territories (NWT Centre for Geomatics)
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - science_and_technology
+    - form_descriptors
+    - nature_and_environment
+  licence: nwt-tno
+  formats:
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 00a5697f-e8b9-6928-d36e-2eace38fb912
+  metadata_modified: '2026-07-08'
   verified:
     date: '2026-12-03'
     status: ok

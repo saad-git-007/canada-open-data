@@ -9,7 +9,7 @@
    "platform": "socrata",
    "api": "https://data.calgary.ca",
    "filter": "",
-   "featured": 103,
+   "featured": 104,
    "datasets": 416,
    "publishers": null
   },
@@ -21,7 +21,7 @@
    "platform": "socrata",
    "api": "https://data.edmonton.ca",
    "filter": "",
-   "featured": 96,
+   "featured": 98,
    "datasets": 1426,
    "publishers": null
   },
@@ -81,7 +81,7 @@
    "platform": "ckan",
    "api": "https://open.alberta.ca/api/3/action",
    "filter": "type:opendata",
-   "featured": 153,
+   "featured": 175,
    "datasets": 3021,
    "publishers": 51
   },
@@ -129,7 +129,7 @@
    "platform": "arcgis-hub",
    "api": "https://data.burnaby.ca",
    "filter": "",
-   "featured": 4,
+   "featured": 5,
    "datasets": 66,
    "publishers": 3
   },
@@ -273,9 +273,21 @@
    "platform": "ckan",
    "api": "https://catalogue.data.gov.bc.ca/api/3/action",
    "filter": "",
-   "featured": 291,
+   "featured": 308,
    "datasets": 3373,
    "publishers": 165
+  },
+  {
+   "id": "bc-bcer-gis-open-data-portal",
+   "name": "BC Energy Regulator GIS Open Data Portal",
+   "region": "BC",
+   "level": "provincial",
+   "platform": "arcgis-hub",
+   "api": "https://data-bc-er.opendata.arcgis.com/api/search/v1",
+   "filter": "",
+   "featured": 4,
+   "datasets": null,
+   "publishers": null
   },
   {
    "id": "open-government-portal",
@@ -285,7 +297,7 @@
    "platform": "ckan",
    "api": "https://open.canada.ca/data/api/action",
    "filter": "",
-   "featured": 1303,
+   "featured": 1524,
    "datasets": 48500,
    "publishers": 133
   },
@@ -309,7 +321,7 @@
    "platform": "socrata",
    "api": "https://data.winnipeg.ca",
    "filter": "",
-   "featured": 77,
+   "featured": 78,
    "datasets": 237,
    "publishers": null
   },
@@ -321,9 +333,9 @@
    "platform": "arcgis-hub",
    "api": "https://geoportal.gov.mb.ca",
    "filter": "",
-   "featured": 21,
+   "featured": 25,
    "datasets": 122,
-   "publishers": 27
+   "publishers": 25
   },
   {
    "id": "moncton-open-data",
@@ -405,7 +417,7 @@
    "platform": "arcgis-hub",
    "api": "https://data-hrm.hub.arcgis.com",
    "filter": "",
-   "featured": 41,
+   "featured": 42,
    "datasets": 250,
    "publishers": 2
   },
@@ -429,7 +441,7 @@
    "platform": "socrata",
    "api": "https://data.novascotia.ca",
    "filter": "",
-   "featured": 196,
+   "featured": 210,
    "datasets": 711,
    "publishers": null
   },
@@ -477,7 +489,7 @@
    "platform": "arcgis-hub",
    "api": "https://open.ottawa.ca",
    "filter": "",
-   "featured": 70,
+   "featured": 71,
    "datasets": 302,
    "publishers": 1
   },
@@ -657,7 +669,7 @@
    "platform": "ckan",
    "api": "https://data.ontario.ca/api/3/action",
    "filter": "access_level:open",
-   "featured": 302,
+   "featured": 349,
    "datasets": 1150,
    "publishers": 28
   },
@@ -669,9 +681,9 @@
    "platform": "arcgis-hub",
    "api": "https://geohub.lio.gov.on.ca",
    "filter": "",
-   "featured": 1,
+   "featured": 4,
    "datasets": 246,
-   "publishers": 19
+   "publishers": 18
   },
   {
    "id": "pe-open-data",
@@ -681,7 +693,7 @@
    "platform": "arcgis-hub",
    "api": "https://data.princeedwardisland.ca",
    "filter": "",
-   "featured": 35,
+   "featured": 39,
    "datasets": 90,
    "publishers": 4
   },
@@ -693,7 +705,7 @@
    "platform": "ckan",
    "api": "https://donnees.montreal.ca/api/3/action",
    "filter": "",
-   "featured": 100,
+   "featured": 102,
    "datasets": 405,
    "publishers": null
   },
@@ -705,7 +717,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "organization:ville-de-longueuil",
-   "featured": 397,
+   "featured": 418,
    "datasets": 31,
    "publishers": 1
   },
@@ -717,7 +729,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "organization:ville-de-levis",
-   "featured": 397,
+   "featured": 418,
    "datasets": 15,
    "publishers": 1
   },
@@ -729,7 +741,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "organization:ville-de-trois-rivieres",
-   "featured": 397,
+   "featured": 418,
    "datasets": 42,
    "publishers": 1
   },
@@ -741,7 +753,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "organization:ville-de-saguenay",
-   "featured": 397,
+   "featured": 418,
    "datasets": 27,
    "publishers": 1
   },
@@ -753,7 +765,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "organization:ville-de-repentigny",
-   "featured": 397,
+   "featured": 418,
    "datasets": 39,
    "publishers": 1
   },
@@ -765,7 +777,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "organization:ville-de-sherbrooke",
-   "featured": 397,
+   "featured": 418,
    "datasets": 7,
    "publishers": 1
   },
@@ -777,7 +789,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "organization:ville-de-saint-hyacinthe",
-   "featured": 397,
+   "featured": 418,
    "datasets": 27,
    "publishers": 1
   },
@@ -789,7 +801,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "organization:ville-de-rimouski",
-   "featured": 397,
+   "featured": 418,
    "datasets": 26,
    "publishers": 1
   },
@@ -801,7 +813,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "organization:ville-de-shawinigan",
-   "featured": 397,
+   "featured": 418,
    "datasets": 23,
    "publishers": 1
   },
@@ -813,7 +825,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "organization:ville-de-rouyn-noranda",
-   "featured": 397,
+   "featured": 418,
    "datasets": 20,
    "publishers": 1
   },
@@ -825,7 +837,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "organization:cm-quebec",
-   "featured": 397,
+   "featured": 418,
    "datasets": 11,
    "publishers": 1
   },
@@ -837,7 +849,7 @@
    "platform": "ckan",
    "api": "https://www.donneesquebec.ca/recherche/api/3/action",
    "filter": "",
-   "featured": 397,
+   "featured": 418,
    "datasets": 1621,
    "publishers": 121
   },
@@ -849,7 +861,7 @@
    "platform": "opendatasoft",
    "api": "https://donnees.hydroquebec.com",
    "filter": "",
-   "featured": 6,
+   "featured": 9,
    "datasets": 26,
    "publishers": 1
   },
@@ -861,7 +873,7 @@
    "platform": "arcgis-hub",
    "api": "https://geohub.saskatchewan.ca",
    "filter": "",
-   "featured": 20,
+   "featured": 23,
    "datasets": 128,
    "publishers": 6
   }
@@ -878,27 +890,27 @@
   {
    "org": "Statistics Canada",
    "records": 10273,
-   "catalog_entries": 658
+   "catalog_entries": 757
   },
   {
    "org": "Natural Resources Canada",
    "records": 10257,
-   "catalog_entries": 144
+   "catalog_entries": 165
   },
   {
    "org": "Health Canada",
    "records": 2987,
-   "catalog_entries": 59
+   "catalog_entries": 61
   },
   {
    "org": "Government of Yukon",
    "records": 2965,
-   "catalog_entries": 47
+   "catalog_entries": 55
   },
   {
    "org": "Government of Alberta",
    "records": 2904,
-   "catalog_entries": 82
+   "catalog_entries": 92
   },
   {
    "org": "Global Affairs Canada",
@@ -908,7 +920,7 @@
   {
    "org": "Government of British Columbia",
    "records": 1690,
-   "catalog_entries": 103
+   "catalog_entries": 106
   },
   {
    "org": "Government and Municipalities of Québec",
@@ -918,17 +930,17 @@
   {
    "org": "Environment and Climate Change Canada",
    "records": 1224,
-   "catalog_entries": 134
+   "catalog_entries": 152
   },
   {
    "org": "Government of Ontario",
    "records": 1003,
-   "catalog_entries": 47
+   "catalog_entries": 51
   },
   {
    "org": "Fisheries and Oceans Canada",
    "records": 938,
-   "catalog_entries": 65
+   "catalog_entries": 76
   },
   {
    "org": "Public Health Agency of Canada",
@@ -958,12 +970,12 @@
   {
    "org": "Government of Saskatchewan",
    "records": 451,
-   "catalog_entries": 28
+   "catalog_entries": 33
   },
   {
    "org": "Agriculture and Agri-Food Canada",
    "records": 401,
-   "catalog_entries": 49
+   "catalog_entries": 99
   },
   {
    "org": "Office of the Auditor General of Canada",
@@ -993,7 +1005,7 @@
   {
    "org": "Canadian Food Inspection Agency",
    "records": 292,
-   "catalog_entries": 18
+   "catalog_entries": 36
   },
   {
    "org": "Correctional Service of Canada",
@@ -1013,12 +1025,12 @@
   {
    "org": "Government of New Brunswick",
    "records": 234,
-   "catalog_entries": 35
+   "catalog_entries": 38
   },
   {
    "org": "Canadian Nuclear Safety Commission",
    "records": 204,
-   "catalog_entries": 12
+   "catalog_entries": 13
   },
   {
    "org": "National Defence",
@@ -1043,7 +1055,7 @@
   {
    "org": "Canadian Space Agency",
    "records": 134,
-   "catalog_entries": 17
+   "catalog_entries": 24
   },
   {
    "org": "Impact Assessment Agency of Canada",
@@ -1058,7 +1070,7 @@
   {
    "org": "Shared Services Canada",
    "records": 117,
-   "catalog_entries": 9
+   "catalog_entries": 10
   },
   {
    "org": "Department of Finance Canada",
@@ -2383,8 +2395,8 @@
     "title": "Extreme Weather Indices: Heat",
     "popularity": 80195,
     "publisher": "Government of Canada",
-    "entry": null,
-    "excluded": "Sibling index of ogp-extreme-weather-indices"
+    "entry": "aafc-extreme-weather-indices-heat",
+    "excluded": null
    },
    {
     "rank": 55,
@@ -2662,8 +2674,8 @@
     "title": "Digital Elevation Model of Canada - Canada3D, 2001",
     "popularity": 50363,
     "publisher": "Government of Canada",
-    "entry": null,
-    "excluded": "2001 elevation model superseded by the Medium Resolution DEM (ogp-mrdem)"
+    "entry": "nrcan-canada3d-dem",
+    "excluded": null
    },
    {
     "rank": 86,
@@ -2698,8 +2710,8 @@
     "title": "Land Cover for Agricultural Regions of Canada, circa 2000",
     "popularity": 50234,
     "publisher": "Government of Canada",
-    "entry": null,
-    "excluded": "circa-2000 land cover, superseded by ogp-annual-crop-inventory and ogp-land-cover-2020"
+    "entry": "aafc-land-cover-agricultural-regions-2000",
+    "excluded": null
    },
    {
     "rank": 90,
@@ -2770,8 +2782,8 @@
     "title": "Crop Stress Index",
     "popularity": 50127,
     "publisher": "Government of Canada",
-    "entry": null,
-    "excluded": "Sibling agroclimate index of ogp-extreme-weather-indices"
+    "entry": "aafc-crop-stress-index",
+    "excluded": null
    },
    {
     "rank": 98,
@@ -2801,8 +2813,8 @@
     "excluded": null
    }
   ],
-  "covered": 63,
-  "excluded": 37,
+  "covered": 67,
+  "excluded": 33,
   "missing": 0
  }
 }

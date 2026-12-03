@@ -1393,3 +1393,249 @@
     status: ok
     code: 200
     via: http
+- id: yt-agriculture-land-applications
+  name: Yukon agriculture land applications
+  description: Active applications for Yukon agricultural land (agreements for sale, leases) administered by the Agriculture Branch.
+  url: https://open.canada.ca/data/en/dataset/eb2c6277-80ee-4381-8ea6-cbd863a3a861
+  type: dataset
+  publisher: Government of Yukon (Energy, Mines and Resources)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - agriculture
+    - government_and_politics
+    - society_and_culture
+  licence: yk-oglyk
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: eb2c6277-80ee-4381-8ea6-cbd863a3a861
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: yt-agriculture-land-dispositions
+  name: Yukon agriculture land dispositions
+  description: All dispositions of Yukon agricultural land (agreements for sale, titles, leases) administered by the Agriculture Branch.
+  url: https://open.canada.ca/data/en/dataset/6bf87012-0c85-45f6-82e1-1cab7ccc708e
+  type: dataset
+  publisher: Government of Yukon (Energy, Mines and Resources)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - agriculture
+    - government_and_politics
+    - society_and_culture
+  licence: yk-oglyk
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 6bf87012-0c85-45f6-82e1-1cab7ccc708e
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: yt-agricultural-land-parcels-surveyed
+  name: Yukon agricultural land parcels - surveyed
+  description: Surveyed parcels under Yukon's Agricultural Development Area Regulations or in agricultural zones of development area regulations.
+  url: https://open.canada.ca/data/en/dataset/e4ab336e-5929-4d20-b5d1-8c7a1e2faf81
+  type: dataset
+  publisher: Government of Yukon (Energy, Mines and Resources)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - agriculture
+    - government_and_politics
+    - economics_and_industry
+  licence: yk-oglyk
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e4ab336e-5929-4d20-b5d1-8c7a1e2faf81
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: yt-agriculture-land-capability-field
+  name: Yukon agriculture land capability class - field analysis
+  description: Agriculture land capability classes from Yukon field investigations at project sites; most current local land condition data.
+  url: https://open.canada.ca/data/en/dataset/1ebc692c-00bb-4619-a240-87c02f057ddf
+  type: dataset
+  publisher: Government of Yukon (Energy, Mines and Resources)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - agriculture
+    - nature_and_environment
+    - economics_and_industry
+  licence: yk-oglyk
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1ebc692c-00bb-4619-a240-87c02f057ddf
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: yt-agriculture-branch-research
+  name: Yukon Agriculture Branch research reports
+  description: Research reports and trial results from the Yukon Agriculture Branch on northern agriculture and agronomy topics.
+  url: https://open.canada.ca/data/en/dataset/d11e3b76-2809-4397-9b72-41bd60726be9
+  type: dataset
+  publisher: Government of Yukon (Energy, Mines and Resources)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - agriculture
+    - science_and_technology
+  licence: yk-oglyk
+  formats:
+    - PDF
+    - DOCX
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d11e3b76-2809-4397-9b72-41bd60726be9
+  metadata_modified: '2026-08-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: yt-yukon-energy-generation-live
+  name: Yukon Energy current electricity generation
+  description: Near real-time Yukon grid total load and generation by source (hydro, wind, solar, thermal) including independent power producers.
+  url: https://yukonenergy.ca/energy-in-yukon/electricity-101/electricity-generation/
+  type: dataset
+  publisher: Yukon Energy Corporation
+  jurisdiction:
+    level: public-institution
+    region: YT
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  openness_note: Live dashboard on the utility website; no download or licence stated.
+  formats:
+    - HTML
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: yt-wind-energy-sites
+  name: Yukon Wind Energy measurement sites
+  description: Average wind speeds measured at sites across Yukon over periods from 1944 to 2004, for wind energy resource assessment.
+  url: https://open.canada.ca/data/en/dataset/962a2eb6-0dfe-45da-90c2-446ee4568cd2
+  type: dataset
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+    - form_descriptors
+  licence: yk-oglyk
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 962a2eb6-0dfe-45da-90c2-446ee4568cd2
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: yt-permafrost-database
+  name: Yukon Permafrost Database
+  description: Database of geotechnical boreholes, ground temperatures and permafrost reports in Yukon, with downloads and GeoYukon layers.
+  url: https://open.canada.ca/data/en/dataset/42bc4eff-c34d-49bc-9970-b1e2218e212f
+  type: dataset
+  publisher: Government of Yukon (Yukon Geological Survey)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: yk-oglyk
+  formats:
+    - XLSX
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 42bc4eff-c34d-49bc-9970-b1e2218e212f
+  metadata_modified: '2026-09-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: yt-earthquake-epicentres
+  name: Yukon earthquake epicentres (1:250k)
+  description: Earthquake epicentres in and around Yukon from the GSC monitoring network, as a GeoYukon map service layer.
+  url: https://open.canada.ca/data/en/dataset/54654484-a0a5-4390-ac38-95502c29724b
+  type: api
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - science_and_technology
+    - health_and_safety
+    - form_descriptors
+    - nature_and_environment
+  licence: yk-oglyk
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 54654484-a0a5-4390-ac38-95502c29724b
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

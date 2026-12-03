@@ -6007,3 +6007,411 @@
     status: ok
     code: 200
     via: http
+- id: ns-farm-registration-by-county
+  name: Nova Scotia farm registration by county
+  description: Number of registered Nova Scotia farm businesses by county, fiscal years 2015-16 onward.
+  url: https://data.novascotia.ca/d/ay9f-ihu5
+  type: dataset
+  publisher: Nova Scotia Department of Agriculture
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - agriculture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: ay9f-ihu5
+  metadata_modified: '2026-10-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Agriculture-and-Agri-business/Farm-Registration-by-County/ay9f-ihu5
+- id: ns-honey-bee-imports
+  name: Nova Scotia honey bee imports
+  description: Quantities of honey bee queens and package bees permitted for import into Nova Scotia by source, under the Bee Industry Act.
+  url: https://data.novascotia.ca/d/6tpd-8ine
+  type: dataset
+  publisher: Nova Scotia Department of Agriculture
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - agriculture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 6tpd-8ine
+  metadata_modified: '2026-03-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Agriculture-and-Agri-business/Nova-Scotia-Honey-Bee-Imports/6tpd-8ine
+- id: ns-honey-bee-winter-losses
+  name: Nova Scotia honey bee winter colony losses
+  description: Estimated average winter colony losses among Nova Scotia commercial beekeepers, collected for the national CAPA wintering-loss statement.
+  url: https://data.novascotia.ca/d/7u4g-q7dg
+  type: dataset
+  publisher: Nova Scotia Department of Agriculture
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - agriculture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 7u4g-q7dg
+  metadata_modified: '2026-03-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Agriculture-and-Agri-business/Honey-Bee-Winter-Colony-Losses/7u4g-q7dg
+- id: ns-farm-loans-by-commodity
+  name: Nova Scotia farm loans by commodity
+  description: Nova Scotia Farm Loan Board principal outstanding by commodity group.
+  url: https://data.novascotia.ca/d/dwg3-pb3p
+  type: dataset
+  publisher: Nova Scotia Department of Agriculture
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: dwg3-pb3p
+  metadata_modified: '2025-09-08'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Agriculture-and-Agri-business/NS-Farm-Loans-by-Commodity/dwg3-pb3p
+- id: ns-farm-loans-by-county
+  name: Nova Scotia farm loans by county
+  description: Nova Scotia Farm Loan Board principal outstanding by county.
+  url: https://data.novascotia.ca/d/upkt-mvrc
+  type: dataset
+  publisher: Nova Scotia Department of Agriculture
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: upkt-mvrc
+  metadata_modified: '2025-09-08'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Agriculture-and-Agri-business/NS-Farm-Loans-by-County/upkt-mvrc
+- id: ns-commodity-insurance-plans
+  name: Nova Scotia commodity insurance plans by year
+  description: Annual participation, insured acres/animals, coverage, premiums and claims for each Nova Scotia crop and livestock insurance plan.
+  url: https://data.novascotia.ca/d/s37s-4gfp
+  type: dataset
+  publisher: Nova Scotia Department of Agriculture
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - agriculture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: s37s-4gfp
+  metadata_modified: '2026-06-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Agriculture-and-Agri-business/Commodity-Insurance-Plans-by-Year/s37s-4gfp
+- id: ns-dairy-livestock-insurance
+  name: Nova Scotia dairy livestock insurance plans by year
+  description: Dairy animals insured, premiums collected, claims paid and loss ratio for Nova Scotia's dairy livestock insurance by fiscal year.
+  url: https://data.novascotia.ca/d/2waz-mhg2
+  type: dataset
+  publisher: Nova Scotia Department of Agriculture
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - agriculture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 2waz-mhg2
+  metadata_modified: '2026-06-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Agriculture-and-Agri-business/Dairy-Livestock-Insurance-Plans-by-Year/2waz-mhg2
+- id: ns-poultry-livestock-insurance
+  name: Nova Scotia poultry livestock insurance plans by year
+  description: Flocks and birds insured, premiums, claims and coverage for Nova Scotia's poultry insurance plans by fiscal year.
+  url: https://data.novascotia.ca/d/4sba-uqtf
+  type: dataset
+  publisher: Nova Scotia Department of Agriculture
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - agriculture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 4sba-uqtf
+  metadata_modified: '2026-06-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Agriculture-and-Agri-business/Poultry-Livestock-Insurance-Plans-by-Year/4sba-uqtf
+- id: ns-wildlife-compensation-claims
+  name: Nova Scotia wildlife compensation claims by commodity
+  description: Claims under Nova Scotia's Wildlife Compensation Program for crop and livestock damage by specified wildlife, by commodity and year.
+  url: https://data.novascotia.ca/d/n8b8-twhv
+  type: dataset
+  publisher: Nova Scotia Department of Agriculture
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - agriculture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: n8b8-twhv
+  metadata_modified: '2026-06-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Agriculture-and-Agri-business/Wildlife-Compensation-Claims-by-Commodity/n8b8-twhv
+- id: ns-agricultural-land-protection
+  name: Nova Scotia agricultural land protection in municipal plans
+  description: Level of agricultural land protection (exclusive zoning, policy etc.) in each Nova Scotia municipality's land use plans.
+  url: https://data.novascotia.ca/d/y8ky-5igs
+  type: dataset
+  publisher: Nova Scotia Department of Municipal Affairs
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - agriculture
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: y8ky-5igs
+  metadata_modified: '2016-06-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Agriculture-and-Agri-business/Agricultural-Land-Protection/y8ky-5igs
+- id: ns-animal-plant-lab-samples
+  name: Nova Scotia Animal and Plant Laboratory sample data
+  description: Annual number of sample tests processed by Nova Scotia's provincial Animal and Plant Laboratory.
+  url: https://data.novascotia.ca/d/yu94-ib8i
+  type: dataset
+  publisher: Nova Scotia Department of Agriculture
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - agriculture
+    - health_and_safety
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: yu94-ib8i
+  metadata_modified: '2025-07-07'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Agriculture-and-Agri-business/Nova-Scotia-Animal-and-Plant-Laboratory-Sample-Dat/yu94-ib8i
+- id: ns-abattoirs
+  name: Nova Scotia permitted abattoirs
+  description: List of permitted abattoirs in Nova Scotia with meat types and town.
+  url: https://data.novascotia.ca/d/4esx-6ggm
+  type: dataset
+  publisher: Nova Scotia Department of Agriculture
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - agriculture
+    - health_and_safety
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P6M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 4esx-6ggm
+  metadata_modified: '2026-05-07'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Permits-and-Licensing/List-of-Abattoirs/4esx-6ggm
+- id: ns-farm-land-grant
+  name: Nova Scotia farm land grant to municipalities
+  description: Provincial grants to municipalities for tax-exempt farm property, with farm acreage per municipality from PVSC.
+  url: https://data.novascotia.ca/d/wjfn-w2pv
+  type: dataset
+  publisher: Nova Scotia Department of Municipal Affairs
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - agriculture
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: wjfn-w2pv
+  metadata_modified: '2026-03-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Municipalities/Farm-Land-Grant/wjfn-w2pv
+- id: ns-solar-community-buildings
+  name: Solar Electricity for Community Buildings Program (Nova Scotia)
+  description: Successful applicants of Nova Scotia's 2017-2019 program letting community groups generate solar PV electricity on their buildings.
+  url: https://data.novascotia.ca/d/fkyr-wmdy
+  type: dataset
+  publisher: Nova Scotia Department of Energy
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ns-oglns
+  openness_note: Program closed in 2019; data current as of January 9, 2020.
+  formats:
+    - CSV
+    - JSON
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Environment-and-Energy/Solar-Electricity-for-Community-Buildings-Program/fkyr-wmdy

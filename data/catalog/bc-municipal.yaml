@@ -4373,3 +4373,29 @@
     code: 200
     via: http
     final_url: https://opendata.vancouver.ca/explore/assets/business-improvement-areas-bia/
+- id: bc-burnaby-agriculture-areas
+  name: Burnaby agriculture areas
+  description: Agriculture land use designation in Burnaby from the Metro Vancouver Regional Growth Strategy layer.
+  url: https://data.burnaby.ca/datasets/b01e4b1cd2544ea49cdf0f9832b215e1_13
+  type: dataset
+  publisher: City of Burnaby
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Burnaby
+  subjects:
+    - agriculture
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.burnaby.ca/pages/open-government-licence
+  formats:
+    - ESRI REST
+    - SHP
+    - GeoJSON
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

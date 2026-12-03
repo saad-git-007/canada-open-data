@@ -1389,3 +1389,307 @@
     status: ok
     code: 200
     via: http
+- id: sk-agriculture-market-trends
+  name: Saskatchewan Market Trends (agricultural commodity prices)
+  description: Searchable database of current and archived Saskatchewan agricultural commodity prices back to 1975, updated weekly.
+  url: https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/market-and-trade-statistics/livestock-statistics/market-trends
+  type: dataset
+  publisher: Saskatchewan Ministry of Agriculture
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/market-and-trade-statistics/livestock-statistics/market-trends
+  openness_note: Government web publication; no open licence stated.
+  formats:
+    - WEB
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-cattle-marketing-reports
+  name: Cattle marketed through Saskatchewan auction markets
+  description: Monthly and annual reports on cattle and calves marketed through Saskatchewan auction markets and shipped to packers.
+  url: https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/market-and-trade-statistics/livestock-statistics/cattle-marketing-reports
+  type: dataset
+  publisher: Saskatchewan Ministry of Agriculture
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - agriculture
+  licence: terms-of-use
+  licence_url: https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/market-and-trade-statistics/livestock-statistics/cattle-marketing-reports
+  openness_note: Government web publication; no open licence stated.
+  formats:
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-crops-profile
+  name: Saskatchewan Crops Profile (formerly Specialty Crop Report)
+  description: Annual Saskatchewan Crops Profile (formerly the Specialty Crop Report) on the province's crops, with archive of past editions.
+  url: https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/market-and-trade-statistics/crops-statistics/saskatchewan-crops-profile
+  type: dataset
+  publisher: Saskatchewan Ministry of Agriculture
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - agriculture
+  licence: terms-of-use
+  licence_url: https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/market-and-trade-statistics/crops-statistics/saskatchewan-crops-profile
+  openness_note: Government web publication; no open licence stated.
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-crop-district-production
+  name: Saskatchewan crop district production
+  description: Area, yield and production of major Saskatchewan crops by crop district, with summerfallow and 10-year averages.
+  url: https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/market-and-trade-statistics/crops-statistics/crop-district-production
+  type: dataset
+  publisher: Saskatchewan Ministry of Agriculture
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - agriculture
+  licence: terms-of-use
+  licence_url: https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/market-and-trade-statistics/crops-statistics/crop-district-production
+  openness_note: Government web publication; no open licence stated.
+  formats:
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-scic-program-statistics
+  name: SCIC insured acres and weather-based program statistics
+  description: 'SCIC statistics: annual insured acres by crop, corn rainfall, mixed forage and intercrop rainfall insurance and satellite forage data.'
+  url: https://www.scic.ca/resources/statistics
+  type: dataset
+  publisher: Saskatchewan Crop Insurance Corporation (SCIC)
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - agriculture
+  licence: terms-of-use
+  licence_url: https://www.scic.ca/resources/statistics
+  openness_note: Crown corporation publication; no open licence stated.
+  formats:
+    - WEB
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-scic-corn-heat-units
+  name: SCIC Corn Heat Unit Program statistics
+  description: Corn heat units recorded, liability and claims paid at eligible Saskatchewan weather stations under SCIC's Corn Heat Unit Program.
+  url: https://www.scic.ca/resources/statistics/corn-heat-unit-statistics
+  type: dataset
+  publisher: Saskatchewan Crop Insurance Corporation (SCIC)
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - agriculture
+  licence: terms-of-use
+  licence_url: https://www.scic.ca/resources/statistics/corn-heat-unit-statistics
+  openness_note: Crown corporation publication; no open licence stated.
+  formats:
+    - WEB
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-scic-grain-risk-zones
+  name: Saskatchewan grain risk zones (SCIC)
+  description: Map of SCIC grain risk zones used to set crop insurance coverage and premiums across Saskatchewan.
+  url: https://www.scic.ca/resources/maps/saskatchewan-grain-risk-zones
+  type: dataset
+  publisher: Saskatchewan Crop Insurance Corporation (SCIC)
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - agriculture
+  licence: terms-of-use
+  licence_url: https://www.scic.ca/resources/maps/saskatchewan-grain-risk-zones
+  openness_note: Crown corporation publication; no open licence stated.
+  formats:
+    - PDF
+    - WEB
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-saskpower-where-power-comes-from
+  name: SaskPower daily supply snapshot (where your power comes from)
+  description: Daily 24-hour average Saskatchewan system demand, power generated and imports/exports in MW, published by SaskPower.
+  url: https://saskpower.com/our-power-future/our-electricity/electrical-system/where-your-power-comes-from
+  type: dataset
+  publisher: SaskPower
+  jurisdiction:
+    level: public-institution
+    region: SK
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.saskpower.com/-/media/SaskPower/Accounts-and-Services/Policy-Digital-TermsConditions.ashx
+  openness_note: Snapshot shown on a web page subject to SaskPower Digital Terms and Conditions; no bulk download.
+  formats:
+    - HTML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-petroleum-map-service
+  name: Saskatchewan Petroleum feature service (wells, facilities, orphan wells, incidents)
+  description: 'Saskatchewan Ministry of Energy and Resources GIS layers: oil and gas wells, facilities, pools, units, dispositions, orphan wells and facilities, and incidents.'
+  url: https://geohub.saskatchewan.ca/datasets/b3b1a19982ad4969adb358a982d814d2
+  docs_url: https://gis.saskatchewan.ca/egis/rest/services/Economy/Petroleum/FeatureServer
+  type: api
+  publisher: Government of Saskatchewan (Ministry of Energy and Resources)
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: GeoHub item names no licence.
+  formats:
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-pipelines-and-flowlines
+  name: Saskatchewan pipelines and flowlines
+  description: Saskatchewan Government GIS layers of licensed oil and gas pipelines and flowlines, published as an ArcGIS feature service on the GeoHub.
+  url: https://geohub.saskatchewan.ca/datasets/5399754a18e542009bd91c4ba2f7c1da
+  docs_url: https://gis.saskatchewan.ca/egis/rest/services/Economy/Pipelines_and_Flowlines/FeatureServer
+  type: api
+  publisher: Government of Saskatchewan
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  openness_note: GeoHub item names no licence and has no description.
+  formats:
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-oil-gas-pools
+  name: Saskatchewan oil and gas pools
+  description: Designated oil and gas pool boundaries in Saskatchewan from the Resource Map service behind the GeoAtlas, downloadable as CSV, GeoJSON, KML or shapefile.
+  url: https://geohub.saskatchewan.ca/datasets/ae2640f3ecf64e69a317d25cece224d2_4
+  type: dataset
+  publisher: Government of Saskatchewan
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - economics_and_industry
+  licence: sk-suudl
+  formats:
+    - CSV
+    - GeoJSON
+    - KML
+    - SHP
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/68d7d69d-2d94-fa01-d2a5-ad66f4e56dc0
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-oil-gas-statistical-reports
+  name: Saskatchewan oil and gas statistical reports (production, fuel/flare/vent, gas plants)
+  description: Saskatchewan reports on crude oil and natural gas volume and value, monthly production by pool, gas plants, drilling, and fuel, flare and vent volumes by facility.
+  url: https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/oil-and-gas/oil-and-gas-news-and-bulletins/oil-and-gas-statistical-reports
+  type: dataset
+  publisher: Government of Saskatchewan (Ministry of Energy and Resources)
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: Page carries an as-is disclaimer; no open licence named.
+  formats: []
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-oil-gas-reserve-summaries
+  name: Saskatchewan oil and gas reserve summaries
+  description: 'Annual Saskatchewan oil and gas pool reserve summaries: original in place, remaining recoverable reserves, production and reservoir properties.'
+  url: https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/oil-and-gas/oil-and-gas-news-and-bulletins/oil-and-gas-reserve-summaries
+  type: dataset
+  publisher: Government of Saskatchewan (Ministry of Energy and Resources)
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  openness_note: No open licence named on the page.
+  formats: []
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

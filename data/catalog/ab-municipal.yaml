@@ -207,7 +207,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: hpnd-riq4
-  metadata_modified: '2026-09-30'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -4354,7 +4354,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: iahh-g8bj
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -4997,7 +4997,7 @@
     status: ok
     code: 200
     via: http
-    final_url: https://data.edmonton.ca/City-Administration/Bylaws/d8jb-9ncc
+    final_url: https://data.edmonton.ca/City-Administration/Bylaws-current-/d8jb-9ncc
 - id: ab-edmonton-community-standards-peace-officers
   name: 'Edmonton infill compliance: Community Standards Peace Officer enforcement'
   description: Infill construction enforcement records by Edmonton Community Standards Peace Officers, updated weekly.
@@ -6494,7 +6494,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: 5ryq-rqy3
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -6919,3 +6919,88 @@
     status: ok
     code: 200
     via: http
+- id: ab-edmonton-hens-and-bees
+  name: Edmonton urban hens and bees permits
+  description: City of Edmonton permits to keep backyard hens and/or bees, by neighbourhood, with status, dates and number of hens.
+  url: https://data.edmonton.ca/d/trz2-qkzs
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - agriculture
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: trz2-qkzs
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Community-Services/Hens-and-Bees/trz2-qkzs
+- id: ab-calgary-residential-solar-pv-potential
+  name: Residential Solar Photovoltaic (PV) System Potential (Calgary)
+  description: LiDAR-based estimate of optimal rooftop solar PV system size and potential output for residential buildings in Calgary.
+  url: https://data.calgary.ca/d/k85e-i265
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Environment/Residential-Solar-Photovoltaic-PV-System-Potential/k85e-i265
+- id: ab-edmonton-nait-solar-reference
+  name: City of Edmonton/NAIT Solar Panel Reference System (historical)
+  description: Output of six PV modules at fixed tilt angles on a NAIT rooftop in Edmonton, useful for northern solar performance research (ended 2014).
+  url: https://data.edmonton.ca/d/uwuq-3zq3
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28/
+  openness_note: Pilot ended; data collection stopped August 26, 2014.
+  formats:
+    - CSV
+    - JSON
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Environmental-Services/Historical-City-of-Edmonton-NAIT-Solar-Panel-Refer/uwuq-3zq3

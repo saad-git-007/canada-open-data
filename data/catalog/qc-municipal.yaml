@@ -1281,7 +1281,7 @@
     platform: ckan
     endpoint: https://donnees.montreal.ca/api/3/action
     id: geobase
-  metadata_modified: '2026-11-26'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -2078,7 +2078,7 @@
     platform: ckan
     endpoint: https://donnees.montreal.ca/api/3/action
     id: b9871478-b6e9-44a7-8d4e-0a5eb9e5c36f
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -7977,6 +7977,238 @@
   formats:
     - CSV
   frequency: P2Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-quebec-city-agricultural-zones
+  name: Québec City permanent agricultural zones
+  name_fr: Zones agricoles permanentes
+  description: Areas of Québec City protected for agriculture by the provincial government (permanent agricultural zone).
+  url: https://www.donneesquebec.ca/recherche/dataset/vque_58
+  type: dataset
+  publisher: Ville de Québec
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Québec
+  subjects:
+    - agriculture
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - KML
+    - GEOJSON
+    - SHP
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: vque_58
+  metadata_modified: '2026-11-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-agricultural-production-zoning
+  name: Laval agricultural production zoning (CDU)
+  name_fr: Zonage de production agricole du CDU
+  description: Agricultural production zoning in Laval's urban planning code (Code de l'urbanisme).
+  url: https://www.donneesquebec.ca/recherche/dataset/cdu-zonage-de-production-agricole
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - agriculture
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: cdu-zonage-de-production-agricole
+  metadata_modified: '2024-07-10'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-permanent-agricultural-zone
+  name: Laval permanent agricultural zone and agricultural inclusions
+  name_fr: Délimitation de la zone agricole permanente et des inclusions agricoles
+  description: Permanent agricultural zone and agricultural inclusions as shown on map 2-26 of Laval's revised land-use and development plan.
+  url: https://www.donneesquebec.ca/recherche/dataset/delimitation-de-la-zone-agricole-permanente-et-des-inclusions-agricoles
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - agriculture
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: delimitation-de-la-zone-agricole-permanente-et-des-inclusions-agricoles
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-geomont-agricultural-riparian-strips
+  name: GéoMont characterization of agricultural riparian strips (Montérégie, 2020)
+  name_fr: FRR - Caractérisation des bandes riveraines agricoles – Résultats agrégées - GéoMont 2020
+  description: Photo-interpreted condition of riparian buffer strips along 400 km of agricultural streams in five Montérégie MRCs.
+  url: https://www.donneesquebec.ca/recherche/dataset/frr-caracterisation-des-bandes-riveraines-agricoles-resultats-agregees
+  type: dataset
+  publisher: GéoMont
+  jurisdiction:
+    level: regional
+    region: QC
+    place: Montérégie
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - GPKG
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: frr-caracterisation-des-bandes-riveraines-agricoles-resultats-agregees
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-urban-agriculture-survey
+  name: Montréal urban agriculture survey
+  name_fr: 'Agriculture urbaine : sondage auprès de la population de l''île de Montréal'
+  description: Results of a City of Montréal survey of Island of Montréal residents on urban agriculture practices and interest.
+  url: https://donnees.montreal.ca/dataset/agriculture-urbaine-sondage
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - agriculture
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - WEB
+    - CSV
+    - DOCX
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: agriculture-urbaine-sondage
+  metadata_modified: '2025-05-12'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-electric-transmission-lines
+  name: Lignes de transport électrique (Montréal)
+  description: Geometry of the main electric transmission lines on the island of Montréal, for planning and mapping.
+  url: https://donnees.montreal.ca/dataset/lignes-transport-electrique
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - economics_and_industry
+    - transport
+  licence: cc-by-4.0
+  formats:
+    - GPKG
+    - SHP
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-transmission-lines
+  name: Localisation des lignes de transport du réseau électrique (Laval)
+  description: Major electric transmission lines in Laval from the revised land-use plan constraints layer, as CSV, GeoJSON, KML and SHP.
+  url: https://www.donneesquebec.ca/recherche/dataset/localisation-des-lignes-de-transport-du-reseau-electrique
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-energy-substations
+  name: Localisation des postes de transport d'énergie (Laval)
+  description: Locations of electrical transmission substations in Laval from the land-use plan constraints layer.
+  url: https://www.donneesquebec.ca/recherche/dataset/localisation-des-postes-de-transport-d-energie
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+  frequency: as_needed
   auth: none
   verified:
     date: '2026-12-03'

@@ -3425,7 +3425,7 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.albertalobbyistregistry.ca/apex/f?p=171:CMS:3534739263195::::CMS_SITE%2CCMS_PAGE:ABLBY%2CHOME
+    final_url: https://www.albertalobbyistregistry.ca/apex/f?p=171:CMS:15918921602968::::CMS_SITE%2CCMS_PAGE:ABLBY%2CHOME
 - id: ab-purchasing-connection
   name: Alberta Purchasing Connection
   description: Alberta's public tendering portal for government, MASH-sector and agency opportunities, with addenda and award information.
@@ -5151,6 +5151,1290 @@
     endpoint: https://open.alberta.ca/api/3/action
     id: net-corporate-income-tax-revenue
   metadata_modified: '2026-11-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-agricultural-real-estate-transfers
+  name: Alberta agricultural real estate transfers
+  description: Average value, acreage and number of agricultural land transfers by Alberta municipality and Canada Land Inventory class, 2006-2025.
+  url: https://open.alberta.ca/publications/agricultural-real-estate-transfers-2006-2025
+  type: dataset
+  publisher: Alberta Agriculture and Irrigation
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: agricultural-real-estate-transfers-2006-2025
+  metadata_modified: '2026-05-07'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-agricultural-moisture-update
+  name: Alberta agricultural moisture situation update
+  description: Drought-modelling team's updates on soil moisture, precipitation and drought conditions for Alberta agriculture, frequent in the growing season.
+  url: https://open.alberta.ca/publications/moisture-situation-update
+  type: dataset
+  publisher: Alberta Agriculture and Irrigation
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - PDF
+    - URI
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: moisture-situation-update
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-irrigation-information
+  name: Alberta irrigation information
+  description: Annual statistical overview of irrigation in Alberta, mainly the irrigation districts (data supplied by the districts) plus province-wide irrigation.
+  url: https://open.alberta.ca/publications/3295832
+  type: dataset
+  publisher: Alberta Agriculture and Irrigation
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: '3295832'
+  metadata_modified: '2026-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-irrigation-rehabilitation-program-status
+  name: Irrigation Rehabilitation Program status report (Alberta)
+  description: Annual expenditures and status of cost-shared Irrigation Rehabilitation Program projects in Alberta's irrigation districts.
+  url: https://open.alberta.ca/publications/2329266
+  type: dataset
+  publisher: Alberta Agriculture and Irrigation
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: '2329266'
+  metadata_modified: '2026-04-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-provincial-apiculturist-report
+  name: Alberta provincial apiculturist annual report
+  description: 'Annual Alberta beekeeping industry statistics: beekeepers, colonies, honey production, diseases and pests.'
+  url: https://open.alberta.ca/publications/alberta-provincial-apiculturist-annual-report
+  type: dataset
+  publisher: Alberta Agriculture and Forestry
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - agriculture
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: alberta-provincial-apiculturist-annual-report
+  metadata_modified: '2020-02-07'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-agriprofit-crop-benchmarks-black-soil
+  name: AgriProfit$ cost and return benchmarks for crops and forages - black soil zone
+  description: AgriProfit$ benchmark costs, returns and yields for crops and forages in Alberta's black soil zone (series also covers other soil zones).
+  url: https://open.alberta.ca/publications/agriprofit-cost-and-return-benchmarks-for-crops-and-forages-black-soil-zone
+  type: dataset
+  publisher: Alberta Agriculture and Irrigation
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: agriprofit-cost-and-return-benchmarks-for-crops-and-forages-black-soil-zone
+  metadata_modified: '2026-11-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-high-quality-agricultural-lands-electric
+  name: High-quality agricultural lands for electric energy development (Alberta)
+  description: High-quality agricultural lands, buffers and visual impact zones designated under Alberta's electric energy land use and visual assessment rules.
+  url: https://open.alberta.ca/opendata/gda-562223de-cbe7-4207-abf5-4877365d2024
+  type: dataset
+  publisher: Alberta Affordability and Utilities
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - agriculture
+    - government_and_politics
+  licence: ab-ogla
+  formats:
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: gda-562223de-cbe7-4207-abf5-4877365d2024
+  metadata_modified: '2026-03-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-manure-production-index
+  name: Manure Production Index 2001 (Alberta)
+  description: Relative manure production across Alberta's agricultural area (0-1 classes), indicating nutrient loading, pathogen and odour risk.
+  url: https://open.alberta.ca/opendata/gda-26fc8121-3eef-422f-a237-57e12919177b
+  type: dataset
+  publisher: Alberta Agriculture and Forestry
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - XML
+    - ESRI REST
+    - WMS
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: gda-26fc8121-3eef-422f-a237-57e12919177b
+  metadata_modified: '2026-10-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-soil-erosion-risk
+  name: Soil Erosion Risk (Alberta agricultural area)
+  description: Assessment of soil erosion risk across Alberta's agricultural area from soil vulnerability and cultivation intensity.
+  url: https://open.alberta.ca/opendata/gda-538877eb-fc07-45ef-9341-7228928b77bb
+  type: dataset
+  publisher: Alberta Agriculture and Forestry
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - XML
+    - ESRI REST
+    - WMS
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: gda-538877eb-fc07-45ef-9341-7228928b77bb
+  metadata_modified: '2026-10-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-cropland-by-municipality
+  name: Cropland by municipality (Alberta)
+  description: Area of land in crops by type of crop, municipal district and census year (Alberta Regional Dashboard).
+  url: https://open.alberta.ca/opendata/crop-acres-by-municipality
+  type: dataset
+  publisher: Alberta Jobs, Economy and Trade
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - agriculture
+  licence: ab-ogla
+  formats:
+    - CSV
+    - XLSX
+    - JSON
+    - XML
+    - URI
+  frequency: P5Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: crop-acres-by-municipality
+  metadata_modified: '2026-04-13'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-cattle-by-municipality
+  name: Cattle and calves by municipality (Alberta)
+  description: Number of bulls, milk and beef cows, heifers, steers and calves on farms by Alberta municipal district and census year.
+  url: https://open.alberta.ca/opendata/cattle-and-calves-by-municipality
+  type: dataset
+  publisher: Alberta Jobs, Economy and Trade
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - agriculture
+  licence: ab-ogla
+  formats:
+    - CSV
+    - XLSX
+    - JSON
+    - XML
+    - URI
+  frequency: P5Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: cattle-and-calves-by-municipality
+  metadata_modified: '2023-06-08'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-farm-receipts-by-municipality
+  name: Farms by receipts class by municipality (Alberta)
+  description: Number of farms by gross farm receipts class, municipal district and census year (Alberta Regional Dashboard).
+  url: https://open.alberta.ca/opendata/farm-receipts-by-municipality
+  type: dataset
+  publisher: Alberta Jobs, Economy and Trade
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - CSV
+    - XLSX
+    - JSON
+    - XML
+  frequency: P5Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: farm-receipts-by-municipality
+  metadata_modified: '2023-06-12'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-afsc-yield-alberta
+  name: Yield Alberta (AFSC crop insurance yields by variety and risk area)
+  description: Annual AFSC guide to farmer-reported crop insurance yields by crop variety and risk area across Alberta.
+  url: https://afsc.ca/resources/yield-alberta/
+  type: dataset
+  publisher: Agriculture Financial Services Corporation (AFSC)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - agriculture
+  licence: terms-of-use
+  licence_url: https://afsc.ca/website-data-use/
+  openness_note: Crown corporation publication; no open licence stated.
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aeso-hourly-metered-volumes-pool-price-2001
+  name: AESO hourly generation metered volumes, pool price and AIL, 2001-2025
+  description: Hourly metered volumes for Alberta generators over 5 MW with pool price and Alberta Internal Load, 2001 to July 2025, as CSV files.
+  url: https://www.aeso.ca/market/market-and-system-reporting/data-requests/hourly-generation-metered-volumes-and-pool-price-and-ail-data-2001-to-july-2025/
+  type: bulk
+  publisher: Alberta Electric System Operator
+  jurisdiction:
+    level: public-institution
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aeso.ca/legal/
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aeso-hourly-load-by-area
+  name: AESO hourly load by area and region
+  description: Hourly Alberta electricity load by AESO planning area and region from 2011 to 2024, for regional demand and transmission analysis.
+  url: https://www.aeso.ca/market/market-and-system-reporting/data-requests/hourly-load-by-area-and-region/
+  type: bulk
+  publisher: Alberta Electric System Operator
+  jurisdiction:
+    level: public-institution
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aeso.ca/legal/
+  formats:
+    - XLSX
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aeso-distributed-generation-reporting
+  name: AESO micro- and small distributed generation reporting
+  description: Monthly counts and installed capacity of micro-generation and small distributed generation sites in Alberta by energy source.
+  url: https://www.aeso.ca/market/market-and-system-reporting/micro-and-small-distributed-generation-reporting/
+  docs_url: https://www.aeso.ca/market/market-and-system-reporting/data-requests/wind-and-solar-microgen-capacity-by-wire-owner/
+  type: dataset
+  publisher: Alberta Electric System Operator
+  jurisdiction:
+    level: public-institution
+    region: AB
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: terms-of-use
+  licence_url: https://www.aeso.ca/legal/
+  formats:
+    - XLSX
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aeso-long-term-outlook-2024
+  name: AESO 2024 Long-Term Outlook data file
+  description: Alberta 20-year load and generation forecast scenarios from the AESO 2024 Long-Term Outlook, with data file and earlier outlook editions.
+  url: https://www.aeso.ca/grid/grid-planning/forecasting/2024-long-term-outlook/
+  docs_url: https://www.aeso.ca/grid/grid-planning/forecasting/
+  type: dataset
+  publisher: Alberta Electric System Operator
+  jurisdiction:
+    level: public-institution
+    region: AB
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: terms-of-use
+  licence_url: https://www.aeso.ca/legal/
+  formats:
+    - XLSX
+  frequency: P2Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aeso-historical-transmission-outages
+  name: AESO historical transmission outages data
+  description: Historical record of Alberta transmission facility outages released by the AESO in response to a data request.
+  url: https://www.aeso.ca/market/market-and-system-reporting/data-requests/historical-transmission-outages-data/
+  type: dataset
+  publisher: Alberta Electric System Operator
+  jurisdiction:
+    level: public-institution
+    region: AB
+  subjects:
+    - economics_and_industry
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://www.aeso.ca/legal/
+  formats:
+    - XLSX
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-powerlines
+  name: Alberta Base Features Access Powerlines
+  description: Authoritative provincial spatial layer of powerlines in Alberta, part of the Base Features Access collection, served as an ESRI map service.
+  url: https://open.alberta.ca/opendata/gda-2f7ef4c4-ecdd-423e-a8e0-0ed3940140c2
+  type: dataset
+  publisher: Government of Alberta (Environment and Protected Areas)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+    - transport
+  licence: ab-ogla
+  formats:
+    - ESRI REST
+    - XML
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-renewable-energy-wildlife-sensitivity
+  name: Renewable Energy Wildlife Habitat Sensitivity Risk (Alberta)
+  description: Ranked wildlife risk zones from Alberta's wind and solar wildlife directives, to steer renewable energy siting to lower-risk areas.
+  url: https://open.alberta.ca/opendata/gda-700d8149-81f2-41bb-90a8-3bd947c9b563
+  type: dataset
+  publisher: Government of Alberta (Environment and Protected Areas)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - ZIP
+    - XML
+    - HTML
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aer-st1
+  name: 'AER ST1: Well Licences Issued (daily list)'
+  description: Daily list of well licences issued by the Alberta Energy Regulator, with a rolling week of daily text files and monthly archives, for tracking new drilling permits.
+  url: https://www.aer.ca/data-and-performance-reports/statistical-reports/st1
+  type: dataset
+  publisher: Alberta Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aer.ca/copyright-and-disclaimer
+  openness_note: AER data products are published under AER terms of use rather than the Open Government Licence - Alberta.
+  formats:
+    - TXT
+    - ZIP
+    - CSV
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aer-st3
+  name: 'AER ST3: Alberta Energy Resource Industries Monthly Statistics'
+  description: Monthly supply and disposition volumes for Alberta energy resource commodities (e.g. gas, butane) as reported to Petrinex, one month in arrears.
+  url: https://www.aer.ca/data-and-performance-reports/statistical-reports/st3
+  type: dataset
+  publisher: Alberta Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aer.ca/copyright-and-disclaimer
+  openness_note: AER data products are published under AER terms of use rather than the Open Government Licence - Alberta.
+  formats:
+    - XLSX
+    - PDF
+    - ZIP
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aer-st13
+  name: 'AER ST13: Alberta Gas Plant/Gas Gathering System Statistics'
+  description: 'Monthly and annual volumetric data for Alberta gas plants and gas gathering systems: receipts, dispositions and processing, by facility.'
+  url: https://www.aer.ca/data-and-performance-reports/statistical-reports/st13
+  type: dataset
+  publisher: Alberta Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aer.ca/copyright-and-disclaimer
+  openness_note: AER data products are published under AER terms of use rather than the Open Government Licence - Alberta.
+  formats:
+    - CSV
+    - ZIP
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aer-st39
+  name: 'AER ST39: Alberta Mineable Oil Sands Plant Statistics'
+  description: 'Monthly oil sands mining and upgrading statistics: production, supplies, dispositions and inventories of oil sands and processed products by operator.'
+  url: https://www.aer.ca/data-and-performance-reports/statistical-reports/st39
+  type: dataset
+  publisher: Alberta Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aer.ca/copyright-and-disclaimer
+  openness_note: AER data products are published under AER terms of use rather than the Open Government Licence - Alberta.
+  formats:
+    - XLS
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aer-st44
+  name: 'AER ST44: Active Oil Sands Schemes (quarterly)'
+  description: Quarterly list of approved mining and in situ oil sands schemes in Alberta, including terminated, expired or superseded approvals since 2008.
+  url: https://www.aer.ca/data-and-performance-reports/statistical-reports/st44
+  type: dataset
+  publisher: Alberta Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aer.ca/copyright-and-disclaimer
+  openness_note: AER data products are published under AER terms of use rather than the Open Government Licence - Alberta.
+  formats:
+    - XLSX
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aer-st49
+  name: 'AER ST49: Daily Well Spud (Drilling Activity) Data'
+  description: Daily list of wells spudded in Alberta with licence number, unique well identifier and drilling contractor, plus monthly archives, for tracking rig activity.
+  url: https://www.aer.ca/data-and-performance-reports/statistical-reports/st49
+  type: dataset
+  publisher: Alberta Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aer.ca/copyright-and-disclaimer
+  openness_note: AER data products are published under AER terms of use rather than the Open Government Licence - Alberta.
+  formats:
+    - TXT
+    - ZIP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aer-st50
+  name: 'AER ST50: Gas Processing Plants in Alberta'
+  description: Monthly list of Alberta gas processing plants by facility ID and licence, with sulphur balance reports, for mapping gas processing capacity.
+  url: https://www.aer.ca/data-and-performance-reports/statistical-reports/st50
+  type: dataset
+  publisher: Alberta Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aer.ca/copyright-and-disclaimer
+  openness_note: AER data products are published under AER terms of use rather than the Open Government Licence - Alberta.
+  formats:
+    - CSV
+    - XLS
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aer-st53
+  name: 'AER ST53: Alberta In Situ Oil Sands Production Summary'
+  description: 'Monthly in situ oil sands production by scheme in the Peace River, Athabasca and Cold Lake areas: bitumen, water production and steam injection rates.'
+  url: https://www.aer.ca/data-and-performance-reports/statistical-reports/st53
+  type: dataset
+  publisher: Alberta Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aer.ca/copyright-and-disclaimer
+  openness_note: AER data products are published under AER terms of use rather than the Open Government Licence - Alberta.
+  formats:
+    - XLS
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aer-st56
+  name: 'AER ST56: Gas Production Summary'
+  description: 'Historical Alberta gas production trends: number and age of producing gas wells and cumulative monthly production grouped by year on production.'
+  url: https://www.aer.ca/data-and-performance-reports/statistical-reports/st56
+  type: dataset
+  publisher: Alberta Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aer.ca/copyright-and-disclaimer
+  openness_note: AER data products are published under AER terms of use rather than the Open Government Licence - Alberta.
+  formats:
+    - XLSX
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aer-st59
+  name: 'AER ST59: Alberta Drilling Activity Monthly Statistics'
+  description: Monthly Alberta drilling activity and well counts (wells drilled include legs and re-completions), with annual archives.
+  url: https://www.aer.ca/data-and-performance-reports/statistical-reports/st59
+  type: dataset
+  publisher: Alberta Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aer.ca/copyright-and-disclaimer
+  openness_note: AER data products are published under AER terms of use rather than the Open Government Licence - Alberta.
+  formats:
+    - XLS
+    - XLSX
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aer-st60
+  name: 'AER ST60: Crude Oil and Bitumen Batteries Monthly Flaring, Venting and Production'
+  description: Monthly battery-level crude oil and bitumen production with flared and vented gas volumes, location, type and operator, for methane and flaring analysis.
+  url: https://www.aer.ca/data-and-performance-reports/statistical-reports/st60
+  type: dataset
+  publisher: Alberta Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://www.aer.ca/copyright-and-disclaimer
+  openness_note: AER data products are published under AER terms of use rather than the Open Government Licence - Alberta.
+  formats:
+    - CSV
+    - XLSX
+    - ZIP
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aer-st60b
+  name: 'AER ST60B: Upstream Petroleum Industry Emissions Report'
+  description: Annual report on flared and vented gas volumes by oil and gas sector, solution gas conservation and operator rankings, with data tables.
+  url: https://www.aer.ca/data-and-performance-reports/statistical-reports/st60b
+  type: dataset
+  publisher: Alberta Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aer.ca/copyright-and-disclaimer
+  openness_note: AER data products are published under AER terms of use rather than the Open Government Licence - Alberta.
+  formats:
+    - ZIP
+    - XLSX
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aer-st96
+  name: 'AER ST96: Pipeline Approval and Disposition Daily List'
+  description: Daily list of pipeline permits and licences issued by the AER, with a rolling week of text files and monthly archives.
+  url: https://www.aer.ca/data-and-performance-reports/statistical-reports/st96
+  type: dataset
+  publisher: Alberta Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aer.ca/copyright-and-disclaimer
+  openness_note: AER data products are published under AER terms of use rather than the Open Government Licence - Alberta.
+  formats:
+    - TXT
+    - ZIP
+    - CSV
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aer-st97
+  name: 'AER ST97: Facility Approvals Daily List'
+  description: Daily summary of surface facility licences (new and amended) issued under Directive 056, with monthly ZIP archives.
+  url: https://www.aer.ca/data-and-performance-reports/statistical-reports/st97
+  type: dataset
+  publisher: Alberta Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aer.ca/copyright-and-disclaimer
+  openness_note: AER data products are published under AER terms of use rather than the Open Government Licence - Alberta.
+  formats:
+    - ZIP
+    - CSV
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aer-st102
+  name: 'AER ST102: Facility List'
+  description: Monthly list of Alberta batteries, gas plants, meter stations and other energy facilities with codes, plus shapefile of facility locations.
+  url: https://www.aer.ca/data-and-performance-reports/statistical-reports/st102
+  type: dataset
+  publisher: Alberta Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aer.ca/copyright-and-disclaimer
+  openness_note: AER data products are published under AER terms of use rather than the Open Government Licence - Alberta.
+  formats:
+    - TXT
+    - SHP
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aer-spatial-data
+  name: AER spatial data downloads (pipelines, abandoned wells, facilities)
+  description: 'Monthly shapefiles from the AER: licensed pipelines and installations, abandoned wells, facilities, scheme approvals, AER orders and operational areas.'
+  url: https://www.aer.ca/data-and-performance-reports/activity-and-data/spatial-data
+  type: bulk
+  publisher: Alberta Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aer.ca/copyright-and-disclaimer
+  openness_note: AER data products are published under AER terms of use rather than the Open Government Licence - Alberta.
+  formats:
+    - SHP
+    - ZIP
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aer-fis-incidents
+  name: AER Field Surveillance Incident and Complaint Data (1975-present)
+  description: Monthly list of incidents (releases) and complaints reported to the AER since 1975 for wells, facilities and pipelines, as CSV, XLS and shapefile.
+  url: https://www.aer.ca/data-and-performance-reports/activity-and-data/lists-and-activities/field-surveillance-incident-inspection-list
+  type: dataset
+  publisher: Alberta Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aer.ca/copyright-and-disclaimer
+  openness_note: AER data products are published under AER terms of use rather than the Open Government Licence - Alberta.
+  formats:
+    - CSV
+    - XLS
+    - SHP
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aer-hydraulic-fracture-fluid
+  name: AER Hydraulic Fracture Fluid Data
+  description: Hydraulic fracturing fluid chemical composition, ingredients and water use by well in Alberta, plus water source data, as CSV downloads.
+  url: https://www.aer.ca/data-and-performance-reports/activity-and-data/lists-and-activities/hydraulic-fracture-fluid-data
+  type: dataset
+  publisher: Alberta Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aer.ca/copyright-and-disclaimer
+  openness_note: AER data products are published under AER terms of use rather than the Open Government Licence - Alberta.
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aer-general-well-data
+  name: AER General Well Data Report
+  description: Daily-updated basic drilling data for every oil, gas, oil sands and water well in Alberta, plus well pad ID and vent flow/gas migration reports.
+  url: https://www.aer.ca/data-and-performance-reports/activity-and-data/lists-and-activities/general-well-data
+  type: dataset
+  publisher: Alberta Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aer.ca/copyright-and-disclaimer
+  openness_note: AER data products are published under AER terms of use rather than the Open Government Licence - Alberta.
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-aer-methane-emissions-data
+  name: 'AER methane performance: upstream oil and gas emissions data'
+  description: Interactive AER data on methane emissions from Alberta upstream oil and gas by source type, from Petrinex reporting, for tracking methane reduction.
+  url: https://www.aer.ca/data-and-performance-reports/industry-performance/methane-performance/emissions-data
+  type: dataset
+  publisher: Alberta Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.aer.ca/copyright-and-disclaimer
+  openness_note: AER data products are published under AER terms of use rather than the Open Government Licence - Alberta.
+  formats:
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-oil-sands-operating-capacity
+  name: Alberta oil sands operating capacity data report
+  description: Data used by Alberta to determine oil sands 'operating capacity' under the Oil Sands Environmental Monitoring Program Regulation (2023-24 XLSX).
+  url: https://open.alberta.ca/opendata/oil-sands-operating-capacity-data-report
+  type: dataset
+  publisher: Government of Alberta (Environment and Protected Areas)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: oil-sands-operating-capacity-data-report
+  metadata_modified: '2024-05-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-site-rehabilitation-program-sites
+  name: Oil and gas sites with closure work funded through Alberta's Site Rehabilitation Program
+  description: Summary of inactive and orphan oil and gas wells, pipelines and sites whose closure work was funded by Alberta's Site Rehabilitation Program.
+  url: https://open.alberta.ca/opendata/summary-of-oil-and-gas-sites-with-closure-work-funded-through-the-site-rehabilitation-program
+  type: dataset
+  publisher: Government of Alberta (Energy and Minerals)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: summary-of-oil-and-gas-sites-with-closure-work-funded-through-the-site-rehabilitation-program
+  metadata_modified: '2024-12-13'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-oil-production-by-municipality
+  name: Alberta oil production by municipality
+  description: Annual conventional and non-conventional oil (incl. bitumen and synthetic crude) production by Alberta municipal district, from the Regional Dashboard.
+  url: https://open.alberta.ca/opendata/oil-production-by-municipality
+  type: dataset
+  publisher: Government of Alberta (Jobs, Economy and Northern Development)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - URI
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: oil-production-by-municipality
+  metadata_modified: '2023-06-08'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-natural-gas-production-by-municipality
+  name: Alberta natural gas production by municipality
+  description: Annual natural gas production by Alberta municipal district from the Regional Dashboard, in CSV, XLSX, JSON and XML.
+  url: https://open.alberta.ca/opendata/natural-gas-production-by-municipality
+  type: dataset
+  publisher: Government of Alberta (Jobs, Economy and Northern Development)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - CSV
+    - XLSX
+    - JSON
+    - XML
+    - URI
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: natural-gas-production-by-municipality
+  metadata_modified: '2023-06-08'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-well-count-by-municipality
+  name: Alberta oil and gas well count by municipality
+  description: Annual count of wells drilled (gas, coalbed methane, crude oil, bitumen and other) by Alberta municipal district, from the Regional Dashboard.
+  url: https://open.alberta.ca/opendata/well-count-by-municipality
+  type: dataset
+  publisher: Government of Alberta (Jobs, Economy and Northern Development)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - CSV
+    - URI
+    - JSON
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: well-count-by-municipality
+  metadata_modified: '2023-06-08'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-sponsored-research-revenue
+  name: 'Sponsored research revenue: research funding at Alberta''s comprehensive academic research universities'
+  description: Annual report of sponsored research revenue (grants and contracts) at the University of Alberta, University of Calgary, Lethbridge and Athabasca.
+  url: https://open.alberta.ca/publications/2368-0350
+  type: dataset
+  publisher: Government of Alberta (Technology and Innovation)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - science_and_technology
+    - education_and_training
+  licence: ab-ogla
+  formats:
+    - PDF
+    - DOCX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: b55e49e0-2119-4cc0-8df4-549358737277
+  metadata_modified: '2026-07-31'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-scientific-activities-expenditure
+  name: Total Scientific Activities Expenditure / Research Investments of the Government of Alberta
+  description: Alberta government spending on scientific activities (R&D plus related scientific activities), 2006-07 to 2013-14, CSV and report.
+  url: https://open.alberta.ca/opendata/total-scientific-activities-expenditure-research-investments-of-the-government-of-alberta
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - science_and_technology
+    - government_and_politics
+  licence: ab-ogla
+  formats:
+    - CSV
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: a0accd2b-1754-4f3a-971a-95e413eca180
+  metadata_modified: '2026-04-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ualberta-era
+  name: 'ERA: Education and Research Archive (University of Alberta)'
+  description: University of Alberta open repository of theses, articles and research outputs, with DSpace REST and OAI-PMH interfaces.
+  url: https://ualberta.scholaris.ca/
+  type: portal
+  publisher: University of Alberta Library
+  jurisdiction:
+    level: public-institution
+    region: AB
+  subjects:
+    - science_and_technology
+    - education_and_training
+  licence: mixed
+  openness_note: Open access works; rights and licences set per item.
+  formats:
+    - PDF
+    - JSON
+    - XML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ualberta-borealis-dataverse
+  name: University of Alberta Borealis-Dataverse
+  description: University of Alberta Library collection within Borealis, the Canadian Dataverse Repository; research datasets searchable through the Dataverse API.
+  url: https://borealisdata.ca/dataverse/ualberta
+  docs_url: https://guides.dataverse.org/en/latest/api/
+  type: portal
+  publisher: University of Alberta Library
+  jurisdiction:
+    level: public-institution
+    region: AB
+  subjects:
+    - science_and_technology
+    - education_and_training
+  licence: mixed
+  openness_note: Licence set per dataset (often CC0 or CC BY); some files restricted.
+  formats:
+    - CSV
+    - TSV
+    - XLSX
+    - ZIP
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-provincial-dem
+  name: Alberta Provincial Digital Elevation Model
+  description: Province-wide terrain plus 25 m and 100 m elevation rasters and hillshades for Alberta, with map services.
+  url: https://open.alberta.ca/opendata/gda-c16469a2-5541-455c-bba0-63a24c0ff08a
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - science_and_technology
+    - form_descriptors
+  licence: ab-ogla
+  formats:
+    - ESRI REST
+    - HTML
+    - XML
+  frequency: continual
+  auth: none
+  metadata_modified: '2026-08-19'
   verified:
     date: '2026-12-03'
     status: ok

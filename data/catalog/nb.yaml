@@ -2040,3 +2040,150 @@
     status: ok
     code: 200
     via: http
+- id: nb-agricultural-resource-management-farms
+  name: New Brunswick Agricultural Resource Management System (ARMS) farm locations
+  name_fr: Système de gestion des ressources agricoles (SGRA) - emplacements des exploitations agricoles
+  description: Locations of known farms in New Brunswick from the Agricultural Resource Management System.
+  url: https://gnb.socrata.com/d/e9t6-cmnd
+  type: dataset
+  publisher: New Brunswick Department of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - agriculture
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: irregular
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://gnb.socrata.com
+    id: e9t6-cmnd
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Lands-Forests-and-Wildlife/Agricultural-Resource-Management-ARMS-Syst-me-de-g/e9t6-cmnd
+- id: nb-power-billed-usage-by-municipality
+  name: NB Power total billed electricity usage by municipality and month
+  name_fr: Total de la consommation d'électricité facturée par municipalité et par mois de l'Énergie NB
+  description: Monthly billed kWh of active NB Power customers aggregated by municipality, for local electricity demand analysis.
+  url: https://gnb.socrata.com/d/ez6d-rych
+  docs_url: https://gnb.socrata.com/d/df67-3ird
+  type: dataset
+  publisher: NB Power (via Government of New Brunswick open data)
+  jurisdiction:
+    level: public-institution
+    region: NB
+  subjects:
+    - economics_and_industry
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Utilities/NB-Power-Total-Billed-Electricity-Usage-by-Municip/ez6d-rych
+- id: nb-power-billed-usage-by-fsa
+  name: NB Power total billed electricity usage by postal code prefix and month
+  name_fr: Total de la consommation d'électricité facturée par code postal et par mois de l'Énergie NB
+  description: Monthly billed kWh of active NB Power customers aggregated by forward sortation area (postal code prefix), with a companion map.
+  url: https://gnb.socrata.com/d/df67-3ird
+  type: dataset
+  publisher: NB Power (via Government of New Brunswick open data)
+  jurisdiction:
+    level: public-institution
+    region: NB
+  subjects:
+    - economics_and_industry
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Utilities/NB-Power-Total-Billed-Electricity-Usage-by-Postal-/df67-3ird
+- id: nb-utilities-pipelines-power-lines
+  name: New Brunswick Utilities (major pipelines and power lines)
+  name_fr: Services publics (Nouveau-Brunswick)
+  description: Locations of major pipelines and electric power lines in New Brunswick, derived mostly from aerial photography and owner information.
+  url: https://gnb.socrata.com/d/y3vu-vr3p
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - economics_and_industry
+    - transport
+    - form_descriptors
+    - society_and_culture
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - KMZ
+    - RSS
+    - SHP
+    - XML
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 39ebd79f-ed4a-5631-c835-b2c5b400f14f
+  metadata_modified: '2026-11-18'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Geographic-Data/Utilities-Services-publics/y3vu-vr3p
+- id: nb-energy-transmission-pipelines
+  name: New Brunswick major energy transmission pipelines
+  description: Approximate centreline locations and names of major energy transmission pipelines in New Brunswick (GeoNB).
+  url: https://gnb.socrata.com/d/ab8j-dc35
+  type: dataset
+  publisher: Service New Brunswick (GeoNB)
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - economics_and_industry
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: unknown
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/4188dacc-07c5-f72c-cfb1-cd505fcd4eb4
+  source:
+    platform: socrata
+    endpoint: https://gnb.socrata.com
+    id: ab8j-dc35
+  metadata_modified: '2018-04-11'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/GeoNB/Pipelines/ab8j-dc35

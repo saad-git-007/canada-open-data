@@ -1583,3 +1583,282 @@
     status: ok
     code: 200
     via: http
+- id: mb-markets-grain-oilseed-prices
+  name: Manitoba Markets grain and oilseed prices
+  description: Weekly Manitoba Markets reports of grain and oilseed prices, with archive of past reports.
+  url: https://www.gov.mb.ca/agriculture/markets-and-statistics/crop-statistics/grains-oilseeds-market-prices-current-year.html
+  type: dataset
+  publisher: Manitoba Agriculture
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.gov.mb.ca/legal/copyright.html
+  formats:
+    - PDF
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mb-markets-livestock-prices
+  name: Manitoba Markets livestock prices
+  description: Weekly hog and cattle/sheep/goat price reports plus a historic monthly livestock prices workbook from 2005.
+  url: https://www.gov.mb.ca/agriculture/markets-and-statistics/livestock-statistics/livestock-market-prices-current.html
+  type: dataset
+  publisher: Manitoba Agriculture
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.gov.mb.ca/legal/copyright.html
+  formats:
+    - PDF
+    - XLSX
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mb-crop-acreage-yield-production
+  name: Manitoba crop acreage, yield and production
+  description: Workbook of Manitoba crop seeded/harvested acreage, yield and production by crop and year.
+  url: https://www.gov.mb.ca/agriculture/markets-and-statistics/crop-statistics/pubs/manitoba-crop-acreage-yield-and-production.xlsx
+  docs_url: https://www.gov.mb.ca/agriculture/markets-and-statistics/crop-statistics/index.html
+  type: dataset
+  publisher: Manitoba Agriculture
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - agriculture
+  licence: terms-of-use
+  licence_url: https://www.gov.mb.ca/legal/copyright.html
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mb-crop-pest-update
+  name: Manitoba Crop Pest Update
+  description: Weekly in-season reports (May-August) of insect, disease and weed pressure in Manitoba field crops, with archive.
+  url: https://www.gov.mb.ca/agriculture/crops/seasonal-reports/crop-pest-update/index.html
+  type: dataset
+  publisher: Manitoba Agriculture
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - agriculture
+  licence: terms-of-use
+  licence_url: https://www.gov.mb.ca/legal/copyright.html
+  formats:
+    - PDF
+    - HTML
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mb-masc-risk-areas
+  name: MASC risk areas (Manitoba)
+  description: Boundaries of the 15 Manitoba Agricultural Services Corporation risk areas used to set crop insurance premiums and coverage.
+  url: https://geoportal.gov.mb.ca/datasets/9a4f0ad592ef47f3b83a1e4c79cb7e1c_0
+  type: dataset
+  publisher: Manitoba Agricultural Services Corporation (MASC)
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - agriculture
+  licence: mb-omb
+  formats:
+    - ESRI REST
+    - SHP
+    - GeoJSON
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mb-crop-reporting-regions
+  name: Manitoba Agriculture crop reporting regions
+  description: Boundaries of the five regions used in Manitoba Agriculture's weekly Crop Report.
+  url: https://geoportal.gov.mb.ca/datasets/3f12e241ef5340ae88c13668a484a759_0
+  type: dataset
+  publisher: Manitoba Agriculture
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - agriculture
+  licence: mb-omb
+  formats:
+    - ESRI REST
+    - SHP
+    - GeoJSON
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mb-animal-disease-investigations
+  name: Manitoba animal disease investigations
+  description: 'Animal disease investigations by Manitoba''s Chief Veterinary Office since 2012: sites, species, disease types and results; updated weekly.'
+  url: https://geoportal.gov.mb.ca/datasets/c1fa160fcde74a2595af2f4dafe7df3c_0
+  type: dataset
+  publisher: Manitoba Agriculture
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - agriculture
+    - health_and_safety
+  licence: mb-omb
+  formats:
+    - ESRI REST
+    - CSV
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mb-animal-welfare-non-compliances
+  name: Manitoba Animal Welfare Program non-compliances
+  description: Annual and quarterly counts since 2016 of non-compliances with sections of The Animal Care Act found by Manitoba's animal welfare program.
+  url: https://geoportal.gov.mb.ca/datasets/2aebd2f3f8644a51b1186f65eafc5a4e_0
+  type: dataset
+  publisher: Manitoba Agriculture
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - agriculture
+    - law
+  licence: mb-omb
+  formats:
+    - ESRI REST
+    - CSV
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mb-lmmmr-manure-management
+  name: Livestock Manure and Mortalities Management Regulation (LMMMR) map
+  description: Manitoba map of issued permits for manure storage and confined livestock areas, manure management plans and related watershed data.
+  url: https://experience.arcgis.com/experience/9b9edd123e7d40edbf8a56a687d68dd9
+  type: portal
+  publisher: Manitoba Environment and Climate Change
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: mb-omb
+  formats:
+    - WEB
+    - ESRI REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mb-masc-thematic-crop-maps
+  name: MASC thematic crop maps
+  description: MASC maps by crop and year of average yields, harvested acres and seeding dates (annual and 10-year average) across Manitoba.
+  url: https://www.masc.mb.ca/thematic-crop-maps/
+  type: dataset
+  publisher: Manitoba Agricultural Services Corporation (MASC)
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - agriculture
+  licence: terms-of-use
+  licence_url: https://www.masc.mb.ca/thematic-crop-maps/
+  openness_note: MASC site has no open licence stated.
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mb-masc-yield-manitoba
+  name: Yield Manitoba (MASC)
+  description: MASC's annual Yield Manitoba issues on crop yields reported by insured producers, with climate maps/statistics and Management Plus yield data.
+  url: https://www.masc.mb.ca/yield-manitoba/
+  type: dataset
+  publisher: Manitoba Agricultural Services Corporation (MASC)
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - agriculture
+  licence: terms-of-use
+  licence_url: https://www.masc.mb.ca/yield-manitoba/
+  openness_note: MASC site has no open licence stated.
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mb-hydro-hydrological-data
+  name: Manitoba Hydro hydrological data and water levels
+  description: Near real-time water levels, flows and weather from Manitoba Hydro and partner gauging stations, with charts and Excel downloads.
+  url: https://www.hydro.mb.ca/corporate/operations/water-levels/hydrological-data/
+  docs_url: https://www.hydro.mb.ca/hydrologicalData/static/
+  type: dataset
+  publisher: Manitoba Hydro
+  jurisdiction:
+    level: public-institution
+    region: MB
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.hydro.mb.ca/terms-of-use/
+  formats:
+    - HTML
+    - XLSX
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

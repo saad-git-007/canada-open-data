@@ -898,3 +898,25 @@
     code: 200
     via: http
     final_url: https://www.gov.nl.ca/eccc/env-assessment/projects-list/
+- id: nl-hydro-island-supply-demand
+  name: Newfoundland and Labrador Hydro current Island system demand
+  description: Current Island Interconnected System electricity demand in MW, refreshed through the day by NL Hydro.
+  url: https://nlhydro.com/about-us/our-electricity-system/supply-and-demand/
+  type: dataset
+  publisher: Newfoundland and Labrador Hydro
+  jurisdiction:
+    level: public-institution
+    region: NL
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  openness_note: Single live figure on a web page; no download or licence stated.
+  formats:
+    - HTML
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

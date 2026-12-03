@@ -1137,3 +1137,123 @@
     status: ok
     code: 200
     via: http
+- id: pe-alus-client-performance
+  name: PEI ALUS client performance summary (from 2011)
+  description: Yearly summary of PEI's voluntary Alternative Land Use Services (ALUS) program for reducing erosion, improving water quality and habitat.
+  url: https://data.princeedwardisland.ca/datasets/e7112876dbbc4b1983b94d8923cb1827_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: pei-oglpei
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-pesticides-stream-water
+  name: PEI pesticide analysis for stream water
+  description: Pesticide residue results for stream water from 9 PEI rivers sampled under the provincial Pesticide Monitoring Program.
+  url: https://data.princeedwardisland.ca/datasets/e1ac56e8f1e740f19cebb08c39c6071e_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - nature_and_environment
+    - agriculture
+  licence: pei-oglpei
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-pesticides-stream-sediment
+  name: PEI pesticide analysis for stream sediment
+  description: Pesticide residue results for stream sediment samples under PEI's Pesticide Monitoring Program.
+  url: https://data.princeedwardisland.ca/datasets/5c19ed8ae24b4a86bc97b8639841675b_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - nature_and_environment
+    - agriculture
+  licence: pei-oglpei
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-corporate-land-use-inventory-2010
+  name: PEI Corporate Land Use Inventory 2010
+  description: Island-wide 2010 land use inventory (agriculture, forest, wetland, urban etc.) interpreted from aerial photography; update of 2000 CLUI.
+  url: https://data.princeedwardisland.ca/datasets/0e4238558ec141039d118009fa3bbb5f_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - nature_and_environment
+    - agriculture
+  licence: pei-oglpei
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-wind-energy-load-gauges
+  name: PEI Wind Energy (on-Island load and wind generation)
+  description: Province of PEI gauges of total on-Island electrical load, on-Island wind and fossil generation, and wind used locally versus exported.
+  url: https://www.princeedwardisland.ca/en/feature/pei-wind-energy
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - economics_and_industry
+    - science_and_technology
+  licence: terms-of-use
+  openness_note: Web gauges backed by a JSON workflow service; no published licence or API documentation.
+  formats:
+    - HTML
+    - JSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: blocked
+    code: 200
+    via: http

@@ -2668,7 +2668,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: toronto-centreline-tcl
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -3101,7 +3101,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: 059d37c6-d88b-42fb-b230-ec6a5ec74c24
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -6223,7 +6223,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: washroom-facilities
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -8428,7 +8428,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: 71a2da32-2a26-4343-bcaf-8ca63a696060
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -8490,7 +8490,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: 0f3bb832-e4f1-44dc-b01e-da14b4afc1cd
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -9985,7 +9985,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: members-of-toronto-city-council-voting-record
-  metadata_modified: '2026-11-30'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -10016,7 +10016,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: members-of-toronto-city-council-meeting-attendance
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -10110,7 +10110,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: registry-of-declared-interest
-  metadata_modified: '2026-11-25'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -10266,7 +10266,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: city-council-and-committees-meeting-schedule-reports
-  metadata_modified: '2026-11-28'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -15011,6 +15011,85 @@
     - GEOJSON
     - SHP
   frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-community-gardens
+  name: Ottawa community gardens
+  description: Locations of community gardens in the City of Ottawa, updated as required.
+  url: https://open.ottawa.ca/datasets/a10c38f436964573b547d84a1267bd92_0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - agriculture
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-durham-prime-agricultural-areas
+  name: Durham Region prime agricultural areas (Official Plan Map 1)
+  description: Prime Agricultural Areas designation from the Durham Regional Official Plan land use map (2024 consolidation).
+  url: https://opendata.durham.ca/datasets/8b5c9640494e4ee090843e59e4eebdbd_35
+  type: dataset
+  publisher: Regional Municipality of Durham
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Durham Region
+  subjects:
+    - agriculture
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://durham.ca/en/regional-government/open-data.aspx
+  formats:
+    - ESRI REST
+    - SHP
+    - GeoJSON
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-peel-prime-agricultural-area
+  name: Peel Region prime agricultural area
+  description: Prime Agricultural Area designation from the former Peel Regional Official Plan; kept for historical reference after 2024.
+  url: https://data.peelregion.ca/datasets/bb7025a8c105474596c5b59f00f7f8b2_0
+  type: dataset
+  publisher: Regional Municipality of Peel
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Peel Region
+  subjects:
+    - agriculture
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.peelregion.ca/pages/licence
+  openness_note: 'Historical only: Peel''s planning role moved to the province and local municipalities on 1 July 2024.'
+  formats:
+    - ESRI REST
+    - SHP
+    - GeoJSON
+  frequency: not_planned
   auth: none
   verified:
     date: '2026-12-03'

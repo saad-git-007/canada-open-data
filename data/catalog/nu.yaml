@@ -218,3 +218,26 @@
     status: ok
     code: 200
     via: http
+- id: nu-qec-customer-rates
+  name: Qulliq Energy Corporation customer rates (Nunavut)
+  description: Electricity rates by customer class for Qulliq Energy's 25 Nunavut communities, including residential subsidy details.
+  url: https://www.qec.nu.ca/customer-care/accounts-and-billing/customer-rates
+  type: dataset
+  publisher: Qulliq Energy Corporation
+  jurisdiction:
+    level: public-institution
+    region: NU
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.qec.nu.ca/legal
+  formats:
+    - HTML
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

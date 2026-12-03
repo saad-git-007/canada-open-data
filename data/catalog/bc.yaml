@@ -1598,8 +1598,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: bc-alc-alr-polygons
   name: ALC Agricultural Land Reserve polygons
@@ -5291,6 +5291,8 @@
   openness_note: BC catalogue licence is "Access Only" (not OGL-BC).
   formats:
     - MULTIPLE
+    - WMS
+    - KML
   frequency: as_needed
   auth: none
   source:
@@ -5320,6 +5322,8 @@
   openness_note: BC catalogue licence is "Access Only" (not OGL-BC).
   formats:
     - MULTIPLE
+    - WMS
+    - KML
   frequency: as_needed
   auth: none
   source:
@@ -9499,6 +9503,814 @@
     endpoint: https://catalogue.data.gov.bc.ca/api/3/action
     id: 2025-bc-financial-and-economic-review
   metadata_modified: '2025-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-alr-applications
+  name: ALR applications (spatial view)
+  description: Spatial extents of all applications for land within BC's Agricultural Land Reserve, regardless of status or application type.
+  url: https://catalogue.data.gov.bc.ca/dataset/alr-applications-spatial-view
+  type: dataset
+  publisher: Agricultural Land Commission
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - agriculture
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: BC Data Catalogue licence is 'Access Only' (viewable/downloadable, not openly licensed).
+  formats:
+    - ORACLE_SDE
+    - WMS
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: alr-applications-spatial-view
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-alr-notices-of-intent
+  name: ALR notices of intent (spatial view)
+  description: Spatial extents of all notices of intent filed for land within BC's Agricultural Land Reserve (ALR).
+  url: https://catalogue.data.gov.bc.ca/dataset/alr-notices-of-intent-spatial-view-
+  type: dataset
+  publisher: Agricultural Land Commission
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - agriculture
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: BC Data Catalogue licence is 'Access Only' (viewable/downloadable, not openly licensed).
+  formats:
+    - ORACLE_SDE
+    - WMS
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: alr-notices-of-intent-spatial-view-
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-alc-planning-reviews
+  name: ALC planning reviews
+  description: Areas covered by local government plans and bylaws reviewed by BC's Agricultural Land Commission.
+  url: https://catalogue.data.gov.bc.ca/dataset/alc-planning-reviews
+  type: dataset
+  publisher: Agricultural Land Commission
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - agriculture
+    - government_and_politics
+  licence: terms-of-use
+  openness_note: BC Data Catalogue licence is 'Access Only' (viewable/downloadable, not openly licensed).
+  formats:
+    - ORACLE_SDE
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: alc-planning-reviews
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-farm-counts-size-type-revenue
+  name: BC farm counts by size, type and revenue
+  description: Number of BC farms by NAICS farm type, farm size (hectares) and revenue class.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-farm-counts-by-size-type-and-revenue
+  type: dataset
+  publisher: BC Ministry of Agriculture and Food
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-farm-counts-by-size-type-and-revenue
+  metadata_modified: '2023-09-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-livestock-districts
+  name: Livestock at large regulation areas (BC)
+  description: BC Livestock Districts, Bull Control Areas and Pound Districts established under the Livestock Act.
+  url: https://catalogue.data.gov.bc.ca/dataset/livestock-at-large-regulations-in-british-columbia
+  type: dataset
+  publisher: BC Ministry of Agriculture and Food
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - agriculture
+    - law
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - ARCGIS_REST
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: livestock-at-large-regulations-in-british-columbia
+  metadata_modified: '2025-08-07'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-range-tenures
+  name: Range tenure polygons (BC)
+  description: Crown rangeland grazing and hay-cutting licences and permits administered under BC's Range Act.
+  url: https://catalogue.data.gov.bc.ca/dataset/range-tenure-polygons
+  type: dataset
+  publisher: BC Ministry of Forests (Range Branch)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: range-tenure-polygons
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-vulnerable-aquifer-phosphorus-areas
+  name: Vulnerable aquifer recharge and phosphorus-affected areas (BC)
+  description: Geographic vulnerable aquifer recharge areas and phosphorus-affected areas of BC, used in agricultural nutrient management rules.
+  url: https://catalogue.data.gov.bc.ca/dataset/vulnerable-aquifer-recharge-and-phosphorus-affected-areas-in-b-c-
+  type: dataset
+  publisher: BC Ministry of Environment and Parks
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: BC Data Catalogue licence is 'Access Only' (viewable/downloadable, not openly licensed).
+  formats:
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: vulnerable-aquifer-recharge-and-phosphorus-affected-areas-in-b-c-
+  metadata_modified: '2026-04-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-aemc-high-precipitation-areas
+  name: High precipitation areas (BC)
+  description: Geographic high precipitation areas of BC, used in agricultural environmental management (nutrient application) rules.
+  url: https://catalogue.data.gov.bc.ca/dataset/high-precipitation-areas-in-b-c-
+  type: dataset
+  publisher: BC Ministry of Environment and Parks
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: BC Data Catalogue licence is 'Access Only' (viewable/downloadable, not openly licensed).
+  formats:
+    - ZIP
+    - ARCGIS_REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: high-precipitation-areas-in-b-c-
+  metadata_modified: '2026-06-11'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-census-agricultural-regions
+  name: Census agricultural regions (BC)
+  description: Boundaries of BC's census agricultural regions (groups of census divisions) used to report Census of Agriculture results.
+  url: https://catalogue.data.gov.bc.ca/dataset/current-census-agricultural-regions
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - agriculture
+    - government_and_politics
+  licence: statcan-ol
+  formats:
+    - ORACLE_SDE
+    - WMS
+    - KML
+  frequency: P5Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: current-census-agricultural-regions
+  metadata_modified: '2023-06-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-soil-information-finder-sift
+  name: Soil Information Finder Tool (SIFT)
+  description: Interactive BC map of soil survey maps, soil attributes and agriculture capability ratings.
+  url: https://catalogue.data.gov.bc.ca/dataset/soils-information-finder-tool-sift-map-application
+  type: portal
+  publisher: BC Ministry of Water, Land and Resource Stewardship
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: BC Data Catalogue licence is 'Access Only' (viewable/downloadable, not openly licensed).
+  formats:
+    - WEB
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: soils-information-finder-tool-sift-map-application
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-agricultural-land-use-inventories
+  name: BC Agricultural Land Use Inventories (ALUI)
+  description: Field-surveyed land use and land cover inventories of BC agricultural areas, with reports, dashboards and downloadable data.
+  url: https://www2.gov.bc.ca/gov/content/industry/agriculture-seafood/agricultural-land-and-environment/agricultural-land-use-inventories
+  type: dataset
+  publisher: BC Ministry of Agriculture and Food
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://www2.gov.bc.ca/gov/content/home/copyright
+  openness_note: Reports and data are published on the ministry site and MapHub; no single open licence stated on the page.
+  formats:
+    - PDF
+    - WEB
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-hydro-intertie-actual-flow
+  name: BC Hydro actual intertie flow data
+  description: Net actual power flow on the BC-US and BC-Alberta interties, sampled every five minutes, with Excel download.
+  url: https://www.bchydro.com/energy-in-bc/operations/transmission/transmission-system/actual-flow-data.html
+  type: dataset
+  publisher: BC Hydro
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.bchydro.com/siteinfo/legal.html
+  openness_note: Crown corporation; BC Hydro website terms apply.
+  formats:
+    - HTML
+    - XLS
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-hydro-hydrometeorologic-data
+  name: BC Hydro hydrometeorologic data (reservoir and watershed stations)
+  description: Recent readings from 200+ BC Hydro automated climate, snow and surface-water stations used in reservoir management, as per-station text files.
+  url: https://www.bchydro.com/energy-in-bc/operations/transmission-reservoir-data/hydrometeorologic-data.html
+  type: dataset
+  publisher: BC Hydro
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.bchydro.com/siteinfo/legal.html
+  formats:
+    - TXT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-er-renewable-facility-applications
+  name: BC Energy Regulator renewable facility installation and area applications
+  description: Locations and footprints of renewable energy (e.g. wind) facility installations and land areas in applications to the BC Energy Regulator.
+  url: https://catalogue.data.gov.bc.ca/dataset/renewable-facility-installation-application
+  docs_url: https://catalogue.data.gov.bc.ca/dataset/renewable-facility-area-application
+  type: dataset
+  publisher: British Columbia Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: BC Data Catalogue licence 51 "BC Energy Regulator Open Data License" (not OGL-BC).
+  formats:
+    - WMS
+    - KML
+    - ESRI REST
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-hydro-resource-options-mapping-2013
+  name: BC Hydro Resource Options Mapping - 2013
+  description: GIS layer of BC Hydro's Resource Options Database (RODAT) describing potential new electricity generation resources across BC.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-hydro-resource-options-mapping-2013
+  type: dataset
+  publisher: BC Hydro
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: terms-of-use
+  openness_note: BC Data Catalogue licence "Access Only"; BCGW export not enabled, view via WMS/KML.
+  formats:
+    - WMS
+    - KML
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-hydro-electrical-utility-data-ici
+  name: BC Hydro Electrical Utility Data (ICI Society)
+  description: BC Hydro transmission and distribution assets (lines, poles, circuits, ducts) updated weekly, shared with members of the ICI Society.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-hydro-electrical-utility-data
+  type: dataset
+  publisher: Integrated Cadastral Information Society (data from BC Hydro)
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - economics_and_industry
+    - health_and_safety
+  licence: restricted
+  openness_note: ICI Society Data Sharing Licence; access only to ICI Society members.
+  formats:
+    - MULTIPLE
+  frequency: P1W
+  auth: application
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-ghg-electricity-import-summary
+  name: BC Greenhouse Gas Emissions Electricity Import Summary
+  description: Summaries of GHG emission reports for electricity import operations into BC, 2010-2013, under the Reporting Regulation.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-greenhouse-gas-emissions-electricity-import-summary
+  type: dataset
+  publisher: Government of British Columbia (Climate Action Secretariat)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-bcer-gis-open-data-portal
+  name: BC Energy Regulator GIS Open Data Portal
+  description: 'ArcGIS Hub of BC Energy Regulator spatial layers: well surface holes, facilities, pipelines, orphan and dormant sites, incidents, air permits and land areas.'
+  url: https://data-bc-er.opendata.arcgis.com/
+  type: portal
+  publisher: BC Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://www.bc-er.ca/files/gis/BCER-Open-Data-Licence.pdf
+  openness_note: Published under the BC Energy Regulator Open Data Licence with an as-is, representation-only disclaimer; not the OGL-BC.
+  formats:
+    - ESRI REST
+    - SHP
+    - CSV
+    - GeoJSON
+    - KML
+  frequency: P1D
+  auth: none
+  harvest:
+    platform: arcgis-hub
+    endpoint: https://data-bc-er.opendata.arcgis.com/api/search/v1
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-bcer-orphan-wells
+  name: BC Energy Regulator orphan wells
+  description: Wells on orphan sites in BC whose plugging is managed by the Orphan Fund, with current abandonment status; point layer from the BCER GIS portal.
+  url: https://data-bc-er.opendata.arcgis.com/datasets/8057b1f28e9d4fa4b68e94f946189179_0
+  type: dataset
+  publisher: BC Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://www.bc-er.ca/files/gis/BCER-Open-Data-Licence.pdf
+  openness_note: Published under the BC Energy Regulator Open Data Licence with an as-is, representation-only disclaimer; not the OGL-BC.
+  formats:
+    - ESRI REST
+    - SHP
+    - CSV
+    - GeoJSON
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-bcer-orphan-sites
+  name: BC Energy Regulator orphan sites
+  description: Designated orphan well and facility sites in BC with decommissioning and restoration progress status, as a point feature layer.
+  url: https://data-bc-er.opendata.arcgis.com/datasets/d832434f835a4310a844d2397d846b7a_0
+  type: dataset
+  publisher: BC Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://www.bc-er.ca/files/gis/BCER-Open-Data-Licence.pdf
+  openness_note: Published under the BC Energy Regulator Open Data Licence with an as-is, representation-only disclaimer; not the OGL-BC.
+  formats:
+    - ESRI REST
+    - SHP
+    - CSV
+    - GeoJSON
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-bcer-dormant-wells
+  name: BC Energy Regulator dormant well locations
+  description: Locations of dormant oil and gas wells under BC's Dormancy and Shutdown Regulation, for tracking inactive-site liability and closure progress.
+  url: https://data-bc-er.opendata.arcgis.com/datasets/37788a35068d4c80990e99b2402a7c59_0
+  type: dataset
+  publisher: BC Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://www.bc-er.ca/files/gis/BCER-Open-Data-Licence.pdf
+  openness_note: Published under the BC Energy Regulator Open Data Licence with an as-is, representation-only disclaimer; not the OGL-BC.
+  formats:
+    - ESRI REST
+    - SHP
+    - CSV
+    - GeoJSON
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-bcer-pipeline-incidents
+  name: BC Energy Regulator pipeline incidents (Incidents in BC)
+  description: Locations of pipeline incidents reported to the BC Energy Regulator on active, deactivated or abandoned pipelines, as a point feature layer.
+  url: https://data-bc-er.opendata.arcgis.com/datasets/d3663d0c1f61408eb2f51f4db69846da_0
+  type: dataset
+  publisher: BC Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://www.bc-er.ca/files/gis/BCER-Open-Data-Licence.pdf
+  openness_note: Published under the BC Energy Regulator Open Data Licence with an as-is, representation-only disclaimer; not the OGL-BC.
+  formats:
+    - ESRI REST
+    - SHP
+    - CSV
+    - GeoJSON
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-oil-gas-pipeline-segment-permits
+  name: BC oil and gas pipeline segment permits
+  description: Approved pipeline centre-lines for BC oil and gas pipelines permitted since July 2016, from the BC Energy Regulator, via BC Geographic Warehouse.
+  url: https://catalogue.data.gov.bc.ca/dataset/oil-and-gas-commission-pipeline-segment-permits
+  type: dataset
+  publisher: BC Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: oil-and-gas-commission-pipeline-segment-permits
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-oil-gas-well-facility-area-permits
+  name: BC oil and gas well/facility area permits
+  description: Approved and post-construction land areas for oil and gas well and facility activities in BC since October 2006, from the BC Energy Regulator.
+  url: https://catalogue.data.gov.bc.ca/dataset/oil-and-gas-commission-well-facility-area-permits
+  type: dataset
+  publisher: BC Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: oil-and-gas-commission-well-facility-area-permits
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-bcer-oil-gas-reserves
+  name: BC Energy Regulator oil and gas reserves tables
+  description: Annual BC oil, gas and by-product reserves estimate tables from the BC Energy Regulator, with historical editions.
+  url: https://www.bc-er.ca/data-reports/reservoir-management/reserves/
+  type: dataset
+  publisher: BC Energy Regulator
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  openness_note: No open licence stated on the page; BCER website terms apply.
+  formats:
+    - CSV
+    - XLSX
+    - XLS
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-knowledge-development-fund
+  name: BC Knowledge Development Fund (BCKDF) funded projects
+  description: All BC Knowledge Development Fund research infrastructure awards since 1998, with institution, project, maximum amount and award date.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-knowledge-development-fund-bckdf-
+  type: dataset
+  publisher: Government of British Columbia (Innovation and Industry Development Division)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - science_and_technology
+    - education_and_training
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bf1cd755-f2ce-4b86-af07-73dc22b36a8b
+  metadata_modified: '2025-06-18'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-research-centres
+  name: BC Research Centres
+  description: Names, addresses, locations, affiliated institutions and specializations of research centres at BC public post-secondary institutions and research hospitals.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-research-centres
+  type: dataset
+  publisher: Government of British Columbia (Innovation and Industry Development Division)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - science_and_technology
+    - education_and_training
+  licence: terms-of-use
+  openness_note: BC Data Catalogue licence "Access Only"; dataset is described as a set of examples, not exhaustive.
+  formats:
+    - CSV
+    - WMS
+    - KML
+    - MULTIPLE
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 7859ae46-2aa1-47ee-a05b-7d0daa472678
+  metadata_modified: '2024-10-15'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sfu-summit
+  name: Summit Research Repository (Simon Fraser University)
+  description: Simon Fraser University institutional research repository of student, faculty and staff scholarship.
+  url: https://summit.sfu.ca/
+  type: portal
+  publisher: Simon Fraser University Library
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - science_and_technology
+    - education_and_training
+  licence: mixed
+  openness_note: Open access works; rights and licences set per item.
+  formats:
+    - PDF
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ubc-borealis-dataverse
+  name: UBC Borealis
+  description: University of British Columbia Library collection within Borealis, the Canadian Dataverse Repository; research datasets searchable through the Dataverse API.
+  url: https://borealisdata.ca/dataverse/ubc
+  docs_url: https://guides.dataverse.org/en/latest/api/
+  type: portal
+  publisher: University of British Columbia Library
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - science_and_technology
+    - education_and_training
+  licence: mixed
+  openness_note: Licence set per dataset (often CC0 or CC BY); some files restricted.
+  formats:
+    - CSV
+    - TSV
+    - XLSX
+    - ZIP
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-health-research-bc-funded-research
+  name: Michael Smith Health Research BC funded research
+  description: Searchable list of health research awards funded by Michael Smith Health Research BC, filterable by award type and program.
+  url: https://www.healthresearchbc.ca/our-work/building-talent/funded-research/
+  type: dataset
+  publisher: Michael Smith Health Research BC
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - science_and_technology
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Web listing only.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
   verified:
     date: '2026-12-03'
     status: ok

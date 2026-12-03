@@ -1361,3 +1361,28 @@
     status: ok
     code: 200
     via: http
+- id: ns-halifax-solar-city-generation
+  name: Halifax Solar City Program - solar generation with micro-inverters
+  description: Measured solar PV generation from Solar City installations collected by Enphase micro-inverters, to compare with theoretical output in Halifax.
+  url: https://data-hrm.hub.arcgis.com/documents/275d5058f9974517bd3bb2acb8afaee3
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://www.halifax.ca/home/open-data/open-data-licence
+  openness_note: Hub item is a document link to the Open Data Downloads page (solar_city section); file format not confirmed because that page renders by script.
+  formats:
+    - HTML
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

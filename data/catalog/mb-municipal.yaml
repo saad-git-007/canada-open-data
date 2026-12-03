@@ -1615,7 +1615,7 @@
     platform: socrata
     endpoint: https://data.winnipeg.ca
     id: mfzv-893p
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -2485,3 +2485,35 @@
     code: 200
     via: http
     final_url: https://data.winnipeg.ca/Development-Approvals-Building-Permits-Inspections/Licensed-Contractors/4h34-ntey
+- id: mb-winnipeg-rural-agricultural-lands
+  name: Winnipeg rural and agricultural lands (OurWinnipeg)
+  description: Rural and Agricultural policy area polygons from Winnipeg's OurWinnipeg development plan.
+  url: https://data.winnipeg.ca/d/2h9x-q656
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - agriculture
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: 2h9x-q656
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/City-Planning/OurWPG-Rural-Agricultural/2h9x-q656

@@ -3802,7 +3802,7 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do;jsessionid=02B03060DD2008A67786F64E87049AE8?methode=afficher
+    final_url: https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do;jsessionid=5A328CF6D356A7EC459A4A98CFE0186A?methode=afficher
 - id: qc-mcc-classified-heritage-buildings
   name: Heritage buildings classified by the Québec Minister of Culture
   name_fr: Immeubles patrimoniaux classés par le ministre de la Culture et des Communications
@@ -8688,6 +8688,742 @@
   formats:
     - HTML
   frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-cptaq-inclusions-exclusions
+  name: CPTAQ inclusions and exclusions of the agricultural zone
+  name_fr: Inclusions et exclusions de la CPTAQ
+  description: Lots included in or excluded from Quebec's protected agricultural zone through CPTAQ decisions under the LPTAA, as spatial files.
+  url: https://www.donneesquebec.ca/recherche/dataset/inclusions-et-exclusion-de-la-cptaq
+  type: dataset
+  publisher: Commission de protection du territoire agricole du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - agriculture
+    - law
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - PDF
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: inclusions-et-exclusion-de-la-cptaq
+  metadata_modified: '2025-09-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-fadq-financing-by-region
+  name: FADQ agricultural and forestry financing by administrative region
+  name_fr: Répartition du financement agricole et forestier selon la région administrative
+  description: Number and value (millions of dollars) of La Financière agricole farm and forestry loans by Quebec region, 2008-09 to 2012-13.
+  url: https://www.donneesquebec.ca/recherche/dataset/repartition-du-financement-agricole-et-forestier-selon-la-region-administrative
+  type: dataset
+  publisher: La Financière agricole du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: repartition-du-financement-agricole-et-forestier-selon-la-region-administrative
+  metadata_modified: '2025-06-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-fadq-releve-agricole-by-region
+  name: FADQ young farmer (relève) support recipients by region
+  name_fr: Personnes bénéficiant du Programme d'appui financier à la relève agricole selon la région administrative
+  description: People receiving FADQ start-up or establishment grants for young farmers, by Quebec administrative region, 2008-09 to 2012-13.
+  url: https://www.donneesquebec.ca/recherche/dataset/personnes-beneficiant-du-programme-dappui-financier-a-la-releve-agricole-selon-la-region-admini
+  type: dataset
+  publisher: La Financière agricole du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: personnes-beneficiant-du-programme-dappui-financier-a-la-releve-agricole-selon-la-region-admini
+  metadata_modified: '2025-05-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-fadq-grain-corn-insurance-zones
+  name: FADQ collective crop insurance zones - grain corn
+  name_fr: Zonage système collectif maïs-grain
+  description: Zones used by La Financière agricole's collective grain-corn crop insurance to assess yield and quality losses across insured units.
+  url: https://www.donneesquebec.ca/recherche/dataset/zonage-systeme-collectif-mais-grain
+  type: dataset
+  publisher: La Financière agricole du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - agriculture
+  licence: qc-cc-by
+  formats:
+    - SHP
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: zonage-systeme-collectif-mais-grain
+  metadata_modified: '2024-08-13'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-fadq-cereal-insurance-zones
+  name: FADQ collective crop insurance zones - cereals and silage corn
+  name_fr: Zonage système collectif céréales et maïs fourrager
+  description: Zones used by La Financière agricole's collective crop insurance for cereals and silage corn to assess losses per geographic zone.
+  url: https://www.donneesquebec.ca/recherche/dataset/zonage-systeme-collectif-cereales-et-mais-fourrager
+  type: dataset
+  publisher: La Financière agricole du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - agriculture
+  licence: qc-cc-by
+  formats:
+    - SHP
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: zonage-systeme-collectif-cereales-et-mais-fourrager
+  metadata_modified: '2024-08-13'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-fadq-hay-weather-station-territories
+  name: FADQ weather station territories for hay crop insurance
+  name_fr: Territoires des stations météo
+  description: Territories assigned to weather stations used by La Financière agricole's collective hay insurance to evaluate yield and quality losses.
+  url: https://www.donneesquebec.ca/recherche/dataset/territoires-des-stations-meteo
+  type: dataset
+  publisher: La Financière agricole du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - agriculture
+  licence: qc-cc-by
+  formats:
+    - SHP
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: territoires-des-stations-meteo
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-net-anthropogenic-nitrogen-phosphorus
+  name: Net anthropogenic nitrogen and phosphorus inputs (NANI/NAPI), Quebec
+  name_fr: Apports anthropiques nets d'azote et de phosphore sur le territoire québécois
+  description: Modelled net anthropogenic nitrogen and phosphorus inputs (NANI/NAPI) across Quebec, from a Université de Montréal-MELCCFP partnership.
+  url: https://www.donneesquebec.ca/recherche/dataset/nani-napi
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - agriculture
+  licence: qc-cc-by
+  formats:
+    - FGDB
+    - GPKG
+    - GEOJSON
+    - CSV
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: nani-napi
+  metadata_modified: '2026-01-19'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mapaq-radeau-agricultural-water
+  name: RADEAU - agricultural water needs under climate change (MAPAQ)
+  name_fr: Recherche participative d'alternatives durables pour la gestion de l'eau en milieu agricole dans un contexte de changement climatique (RADEAU)
+  description: MAPAQ study data on current and future agricultural water needs and supply in Quebec under climate change.
+  url: https://www.donneesquebec.ca/recherche/dataset/radeau1-2
+  type: dataset
+  publisher: Ministère de l'Agriculture, des Pêcheries et de l'Alimentation du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - GPKG
+    - PDF
+    - SHP
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: radeau1-2
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-pesticides-agronomic-prescription
+  name: Pesticides requiring an agronomic prescription (Quebec)
+  name_fr: Noms commerciaux des pesticides visés par une prescription agronomique
+  description: Commercial pesticide products (atrazine, neonicotinoids and others) that need an agronomist's prescription for agricultural use in Quebec.
+  url: https://www.donneesquebec.ca/recherche/dataset/noms-commerciaux-pesticides-justification-agronomique
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - agriculture
+    - law
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - XLSX
+    - CSV
+    - PDF
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: noms-commerciaux-pesticides-justification-agronomique
+  metadata_modified: '2026-10-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sit-agrotourism
+  name: Agrotourism and regional flavours (SIT Québec)
+  name_fr: Agrotourisme et saveurs régionales - Système d'information touristique Québec (SIT Québec)
+  description: Agrotourism businesses and local producers selling on site (farms, wineries, cideries etc.) from Quebec's tourism information system.
+  url: https://www.donneesquebec.ca/recherche/dataset/sit-quebec-agrotourisme-et-saveurs-regionales
+  type: dataset
+  publisher: Ministère du Tourisme du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - JSON
+    - XML
+    - CSV
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: sit-quebec-agrotourisme-et-saveurs-regionales
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-fadq-crop-insurance-actual-yields
+  name: FADQ crop insurance actual yields
+  name_fr: Assurance récolte - Rendements réels
+  description: Actual yields recorded under La Financière agricole's crop insurance program (ASREC), as yearly PDF tables from 1995.
+  url: https://www.fadq.qc.ca/statistiques/assurance-recolte/rendements-reels
+  type: dataset
+  publisher: La Financière agricole du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.fadq.qc.ca/statistiques/assurance-recolte/rendements-reels
+  openness_note: Crown corporation statistics published as PDFs; no open licence stated.
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-fadq-crop-insurance-annual-statistics
+  name: FADQ crop insurance annual statistics
+  name_fr: Assurance récolte - Statistiques annuelles
+  description: Annual statistics of La Financière agricole's crop insurance program (ASREC), published as yearly PDFs since 1993.
+  url: https://www.fadq.qc.ca/statistiques/assurance-recolte/statistiques-annuelles
+  type: dataset
+  publisher: La Financière agricole du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.fadq.qc.ca/statistiques/assurance-recolte/statistiques-annuelles
+  openness_note: Crown corporation statistics published as PDFs; no open licence stated.
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-fadq-asra-cost-of-production
+  name: FADQ farm income stabilization (ASRA) cost of production
+  name_fr: Assurance stabilisation - Coût de production, revenu stabilisé et caractéristiques techniques
+  description: Cost-of-production models, stabilized income and technical parameters per ASRA-insured product (lambs, grains, hogs, cattle etc.).
+  url: https://www.fadq.qc.ca/statistiques/assurance-stabilisation/cout-de-production
+  type: dataset
+  publisher: La Financière agricole du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.fadq.qc.ca/statistiques/assurance-stabilisation/cout-de-production
+  openness_note: Crown corporation statistics published as PDFs; no open licence stated.
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-isq-maple-production-estimate
+  name: Estimated volume and value of maple production, Quebec (ISQ)
+  name_fr: Estimation du volume et de la valeur de la production acéricole, Québec
+  description: Institut de la statistique du Québec table estimating the volume and value of Quebec maple syrup production by year.
+  url: https://statistique.quebec.ca/fr/produit/tableau/estimation-du-volume-et-de-la-valeur-de-la-production-acericole-quebec
+  type: dataset
+  publisher: Institut de la statistique du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - agriculture
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://statistique.quebec.ca/fr/institut/nous-joindre/droits-auteur-permission-reproduction
+  openness_note: ISQ website content; licence for reuse not confirmed on the page.
+  formats:
+    - XLSX
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-hq-imports-exports-by-market
+  name: Hydro-Québec electricity imports and exports per market (including wheel-through)
+  name_fr: Importations et exportations d'électricité par marché (incluant les transits)
+  description: Hourly net electricity imports and exports between Québec and each neighbouring market, including wheel-through energy.
+  url: https://donnees.hydroquebec.com/explore/dataset/importations-exportations-avec-transits/
+  type: api
+  publisher: Hydro-Québec
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - economics_and_industry
+  licence: cc-by-nc-4.0
+  openness_note: 'Hydro-Québec publishes its open data under CC BY-NC 4.0: free to reuse with attribution, but not for commercial purposes.'
+  formats:
+    - CSV
+    - JSON
+    - XLSX
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://donnees.hydroquebec.com/explore/assets/importations-exportations-avec-transits/
+- id: qc-hq-ghg-emissions-electricity-use
+  name: Hydro-Québec estimate of direct GHG emissions associated with electricity use
+  name_fr: Estimation des émissions directes de GES associées à l'utilisation de l'électricité au Québec
+  description: Hourly sources of electricity supplied by Hydro-Québec with estimated direct GHG emission intensity of electricity used in Québec.
+  url: https://donnees.hydroquebec.com/explore/dataset/estimation-emissions-directes-ges/
+  type: api
+  publisher: Hydro-Québec
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: cc-by-nc-4.0
+  openness_note: 'Hydro-Québec publishes its open data under CC BY-NC 4.0: free to reuse with attribution, but not for commercial purposes.'
+  formats:
+    - CSV
+    - JSON
+    - XLSX
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://donnees.hydroquebec.com/explore/assets/estimation-emissions-directes-ges/
+- id: qc-hq-transmission-vegetation-control
+  name: Hydro-Québec vegetation control planning in transmission rights-of-way
+  name_fr: Planification des travaux de maîtrise de la végétation dans les emprises du réseau de transport
+  description: Annual plan of vegetation clearing along Hydro-Québec high-voltage transmission line rights-of-way, as JSON and shapefile.
+  url: https://donnees.hydroquebec.com/explore/dataset/calendrier-travaux-degagement-transport-json/
+  type: dataset
+  publisher: Hydro-Québec
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: cc-by-nc-4.0
+  openness_note: 'Hydro-Québec publishes its open data under CC BY-NC 4.0: free to reuse with attribution, but not for commercial purposes.'
+  formats:
+    - JSON
+    - SHP
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://donnees.hydroquebec.com/explore/assets/calendrier-travaux-degagement-transport-json/
+- id: qc-frqnt-funding
+  name: 'Fonds de recherche du Québec – Nature et technologies: funding awarded'
+  name_fr: Liste du financement accordé par le Fonds de recherche du Québec - Nature et technologies
+  description: Grants and awards made by FRQNT (natural sciences and engineering) before the 2024 merger of the three Quebec research funds; CSV.
+  url: https://www.donneesquebec.ca/recherche/dataset/liste-du-financement-accorde-par-le-fonds-de-recherche-du-quebec-nature-et-technologies
+  type: dataset
+  publisher: Fonds de recherche du Québec – Nature et technologies
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - science_and_technology
+  licence: cc-by-nc-4.0
+  openness_note: CC BY-NC 4.0 (non-commercial).
+  formats:
+    - PDF
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: afd242d3-cc46-4ef4-a194-40835293360c
+  metadata_modified: '2026-01-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-frqsc-funding
+  name: 'Fonds de recherche du Québec – Société et culture: funding awarded'
+  name_fr: Liste du financement accordé par le Fonds de recherche du Québec - Société et culture
+  description: Grants and awards made by FRQSC (social sciences, humanities, arts) before the 2024 merger of the Quebec research funds; CSV.
+  url: https://www.donneesquebec.ca/recherche/dataset/liste-du-financement-accorde-par-le-fonds-de-recherche-du-quebec-societe-et-culture
+  type: dataset
+  publisher: Fonds de recherche du Québec – Société et culture
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - science_and_technology
+    - society_and_culture
+  licence: cc-by-nc-4.0
+  openness_note: CC BY-NC 4.0 (non-commercial).
+  formats:
+    - PDF
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 54686932-09f2-4a7f-8bad-a6dbf97b610f
+  metadata_modified: '2026-01-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-novascience-program
+  name: Programme NovaScience (Quebec science promotion and R&D funding)
+  name_fr: Programme NovaScience
+  description: Administrative data on Quebec NovaScience program grants supporting science outreach, young scientists and business R&D.
+  url: https://www.donneesquebec.ca/recherche/dataset/programme-novascience
+  type: dataset
+  publisher: Ministère de l'Économie, de l'Innovation et de l'Énergie du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - science_and_technology
+    - education_and_training
+  licence: qc-cc-by
+  formats:
+    - PDF
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 6016cdbe-1cd0-4f75-9667-bc3c390ebb93
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mcgill-escholarship
+  name: eScholarship@McGill
+  description: McGill University open repository of theses, dissertations and research outputs, with DSpace REST and OAI-PMH interfaces.
+  url: https://mcgill.scholaris.ca/
+  type: portal
+  publisher: McGill University Library
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - science_and_technology
+    - education_and_training
+  licence: mixed
+  openness_note: Open access works; rights and licences set per item.
+  formats:
+    - PDF
+    - JSON
+    - XML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: umontreal-papyrus
+  name: Papyrus (Université de Montréal institutional repository)
+  description: Université de Montréal open repository of theses, articles and research outputs, with DSpace REST and OAI-PMH interfaces.
+  url: https://umontreal.scholaris.ca/
+  type: portal
+  publisher: Université de Montréal (Bibliothèques)
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - science_and_technology
+    - education_and_training
+  licence: mixed
+  openness_note: Open access works; rights and licences set per item.
+  formats:
+    - PDF
+    - JSON
+    - XML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: concordia-spectrum
+  name: 'Spectrum: Concordia University Research Repository'
+  description: Concordia University open access research repository of theses and faculty research.
+  url: https://spectrum.library.concordia.ca/
+  type: portal
+  publisher: Concordia University Library
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - science_and_technology
+    - education_and_training
+  licence: mixed
+  openness_note: Open access works; rights and licences set per item.
+  formats:
+    - PDF
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: maelstrom-research-catalogue
+  name: Maelstrom Research catalogue of epidemiological studies
+  description: Metadata catalogue of epidemiological cohort studies, networks and harmonization initiatives, with variable-level search across studies.
+  url: https://www.maelstrom-research.org/page/catalogue
+  type: portal
+  publisher: Maelstrom Research
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - health_and_safety
+    - science_and_technology
+  licence: terms-of-use
+  openness_note: Metadata only; study data are held and released by each study.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-nunavik-permafrost
+  name: Permafrost in Nunavik (distribution and thaw subsidence susceptibility)
+  name_fr: Pergélisol au Nunavik
+  description: Maps of permafrost distribution and susceptibility to thaw subsidence across Nunavik, Québec; GeoTIFF with documentation.
+  url: https://www.donneesquebec.ca/recherche/dataset/pergelisol-au-nunavik
+  type: dataset
+  publisher: Gouvernement du Québec (Ministère des Ressources naturelles et des Forêts)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: qc-cc-by
+  formats:
+    - GeoTIFF
+    - HTML
+    - PDF
+    - XLS
+  frequency: not_planned
+  auth: none
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-lidar-derived-models
+  name: Québec lidar derived models (terrain, canopy height, slope, contours)
+  name_fr: Lidar - Modèles numériques (terrain, canopée, pente, courbe de niveau)
+  description: Lidar-derived digital terrain, canopy height, slope and contour products for Québec, indexed by tile with download URL lists.
+  url: https://www.donneesquebec.ca/recherche/dataset/produits-derives-de-base-du-lidar
+  type: bulk
+  publisher: Gouvernement du Québec (Ministère des Ressources naturelles et des Forêts)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - HTML
+    - LYR
+    - PDF
+    - SHP
+    - ZIP
+  frequency: P1Y
+  auth: none
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: amundsen-science-data
+  name: Amundsen Science data (CCGS Amundsen Arctic expeditions)
+  description: Open oceanographic, meteorological and multibeam data from the research icebreaker CCGS Amundsen's annual Arctic expeditions, served through the CIOOS catalogue.
+  url: https://amundsenscience.com/data/
+  type: portal
+  publisher: Amundsen Science (Université Laval)
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - science_and_technology
+    - nature_and_environment
+  licence: cc-by-4.0
+  openness_note: Central equipment pool data are CC BY 4.0; some biodiversity or community-knowledge datasets may be access-restricted.
+  formats:
+    - CSV
+    - NetCDF
+  frequency: P1Y
   auth: none
   verified:
     date: '2026-12-03'
