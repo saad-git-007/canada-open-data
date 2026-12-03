@@ -53,3 +53,29 @@
     status: ok
     code: 200
     via: http
+- id: nl-st-johns-faith-communities
+  name: St. John's Faith Communities
+  description: Faith community locations from the City of St. John's community map service.
+  url: https://www.arcgis.com/home/item.html?id=6c244ffa72a24088818a41b5e5756d47
+  docs_url: https://map.stjohns.ca/mapsrv/rest/services/community/Communities/MapServer/7
+  type: api
+  publisher: City of St. John's
+  jurisdiction:
+    level: municipal
+    region: NL
+    place: St. John's
+  subjects:
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: Licence field blank on the item.
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

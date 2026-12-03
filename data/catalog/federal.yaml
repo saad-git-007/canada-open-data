@@ -5453,8 +5453,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: cbsa-border-wait-times
   name: CBSA Current Border Wait Times
@@ -5475,8 +5475,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: ogp-cbsa-traveller-volumes
   name: CBSA Traveller Volumes by Port of Entry
@@ -6051,6 +6051,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: hc-noc-api
   name: Health Canada Notice of Compliance (NOC) Database API
   description: Drug approvals (Notices of Compliance) for human and veterinary drugs since 1994 via JSON/XML API and bulk extract; for tracking market authorizations.
@@ -6506,8 +6507,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: ogp-ingenium-artifacts
   name: Ingenium Artifact Collection Open Data
@@ -6970,8 +6971,8 @@
   auth: free-key
   verified:
     date: '2026-12-03'
-    status: broken
-    code: 503
+    status: ok
+    code: 200
     via: http
 - id: cioos-national-catalogue
   name: CIOOS national data catalogue
@@ -13354,8 +13355,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: eccc-shellfish-harvest-area-classification
   name: Shellfish Water Classification Program (SWCP) – Shellfish Harvest Area Classification in Canada
@@ -17389,6 +17390,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: nrcan-national-forest-inventory
   name: National Forest Inventory (NFI)
   name_fr: Inventaire forestier national (IFN)
@@ -18387,8 +18389,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: cfi-funded-projects-dashboard
   name: CFI funded projects dashboard and dataset
@@ -19824,8 +19826,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: cbsa-sima-measures-in-force
   name: CBSA anti-dumping and countervailing duty measures in force (SIMA)
@@ -19849,8 +19851,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: gac-trade-investment-agreements
   name: Canada's international trade and investment agreements (Global Affairs Canada)
@@ -21877,8 +21879,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: irb-statistics
   name: Immigration and Refugee Board statistics
@@ -23442,6 +23444,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: statcan-population-estimates-csd
   name: Population estimates, July 1, by census subdivision, 2021 boundaries (17-10-0155-01)
   name_fr: Estimations de la population, 1er juillet, selon la subdivision de recensement, limites de 2021 (17-10-0155-01)
@@ -29046,8 +29049,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: cirnac-modern-treaties
   name: Modern treaties (comprehensive land claim and self-government agreement boundaries)
@@ -33774,6 +33777,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: ircc-welcome-afghans-key-figures
   name: '#WelcomeAfghans: key figures'
   description: IRCC key figures on Afghan refugees and vulnerable Afghans resettled by program (special immigration measures, humanitarian, extended family).
@@ -33798,7 +33802,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: pch-nso-sport-funding
   name: National Sport Organizations funding (Sport Support Program, Athlete Assistance Program, Hosting Program)
   name_fr: Organismes nationaux de sport - financement (Programme de soutien au sport, Programme d'aide aux athlètes, Programme d'accueil)
@@ -42728,8 +42731,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: vanier-cgs-results
   name: Vanier Canada Graduate Scholarships results (scholar lists by year)
@@ -47544,8 +47547,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: edc-reporting-on-transactions
   name: Export Development Canada reporting on transactions (individual and aggregate)
@@ -50757,8 +50760,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: csa-sedar-plus
   name: SEDAR+ (securities filings and issuer profiles)
@@ -54633,6 +54636,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: cfia-registered-livestock-feeds
   name: List of Registered Livestock Feeds in Canada
   description: CFIA searchable list of livestock feeds registered under the Feeds Regulations by product name; companion to CFIA's list of approved feed ingredients.
@@ -54865,9 +54869,10 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
+    final_url: https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/province-territory-energy-profiles/
 - id: cer-residential-electricity-bill
   name: What is in a Canadian Residential Electricity Bill? (CER)
   name_fr: Qu'y a-t-il dans une facture d'électricité résidentielle au Canada? (REC)
@@ -54888,8 +54893,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: cer-renewable-energy-canada
   name: Renewable Energy in Canada - Current Status and Near-Term Developments (CER)
@@ -54912,8 +54917,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: nrcan-hydrokinetic-river-open-water
   name: Hydrokinetic Resource Assessment - open water regions in ice-covered rivers for off-grid diesel-reliant communities
@@ -56151,8 +56156,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: rsf-grants-awarded
   name: Research Support Fund grants awarded by institution
@@ -58444,6 +58449,4252 @@
     - HTML (search and download)
   frequency: irregular
   auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: lop-history-federal-electoral-ridings-1867-2010
+  name: History of the Federal Electoral Ridings, 1867-2010 (Library of Parliament)
+  name_fr: Historique des circonscriptions, 1867-2010
+  description: Name, gender, occupation, party and election results of all candidates in every federal election by riding since Confederation, 1867-2010.
+  url: https://open.canada.ca/data/en/dataset/ea8f2c37-90b6-4fee-857e-984d3060184e
+  type: dataset
+  publisher: Library of Parliament
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+    - history_and_archaeology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - TXT
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: ea8f2c37-90b6-4fee-857e-984d3060184e
+  metadata_modified: '2024-11-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: crkn-canadian-parliamentary-historical-resources
+  name: Canadian Parliamentary Historical Resources (digitized debates, journals and sessional papers since 1867)
+  name_fr: Ressources historiques du Parlement canadien
+  description: Searchable digitized Senate and Commons debates, journals, bills, committees and sessional papers from 1867 until coverage on parl.ca begins.
+  url: https://parl.canadiana.ca/
+  type: portal
+  publisher: Library of Parliament and Canadian Research Knowledge Network
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+    - history_and_archaeology
+    - law
+  licence: terms-of-use
+  licence_url: https://www.canadiana.ca/terms
+  openness_note: Free to search and read; Canadiana terms of service apply and are under review; no stated open licence for bulk reuse.
+  formats:
+    - HTML
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: borealis-federal-elections-superconstituencies-1867-2015
+  name: Data Set on Federal Elections with Superconstituencies, Canada 1867-2015 (Elections 1-42)
+  description: Constituency-level federal election results for elections 1 to 42 (1867-2015) with superconstituencies that link ridings across redistributions.
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP2/1N4Y1G
+  type: dataset
+  publisher: Stanley Winer (Carleton University), via Borealis
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - government_and_politics
+    - history_and_archaeology
+  licence: cc0-1.0
+  licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+  formats:
+    - XLSX
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: canadian-elections-database
+  name: Canadian Elections Database (federal and provincial results since 1867)
+  description: Browse federal and provincial elections, candidates, districts and parties since Confederation, with over 70,000 candidate profiles.
+  url: https://www.canadianelectionsdatabase.ca/
+  type: portal
+  publisher: Canadian Elections Database (Anthony Sayers)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - government_and_politics
+    - history_and_archaeology
+  licence: terms-of-use
+  licence_url: https://www.canadianelectionsdatabase.ca/about/
+  openness_note: Free to browse; footer states all rights reserved, no bulk download or open licence.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-historical-urban-rural-population
+  name: Historical statistics, urban and rural population (17-10-0068-01)
+  name_fr: Statistiques historiques, population urbaine et rurale (17-10-0068-01)
+  description: Archived census series of urban and rural population for Canada and provinces, 1871-1971, for long-run urbanization history.
+  url: https://open.canada.ca/data/en/dataset/651dfbb1-0084-455c-a6c2-5a5834ae55a8
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 651dfbb1-0084-455c-a6c2-5a5834ae55a8
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-historical-origins-of-population
+  name: Historical statistics, origins of the population (43-10-0003-01)
+  name_fr: Statistiques historiques, origines de la population (43-10-0003-01)
+  description: Archived census series of population by ethnic origin, 1871-1971, for studying the historical composition of Canada's population.
+  url: https://open.canada.ca/data/en/dataset/df3a2f18-4415-49e1-ac7c-dc804cdec689
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - persons
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: df3a2f18-4415-49e1-ac7c-dc804cdec689
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-historical-mother-tongues
+  name: Historical statistics, mother tongues of the population (15-10-0002-01)
+  name_fr: Statistiques historiques, langues maternelles de la population (15-10-0002-01)
+  description: Archived census series of population by mother tongue, 1931-1971, for historical language studies.
+  url: https://open.canada.ca/data/en/dataset/ef9cf970-6b27-4d14-9106-7e9ca691c2c1
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - language_and_linguistics
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: ef9cf970-6b27-4d14-9106-7e9ca691c2c1
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-historical-population-birthplace-sex
+  name: Historical statistics, population by birthplace and sex (43-10-0004-01)
+  name_fr: Statistiques historiques, population selon le lieu de naissance et le sexe (43-10-0004-01)
+  description: Archived census series of Canadian-born and foreign-born population by birthplace and sex, 1871-1971.
+  url: https://open.canada.ca/data/en/dataset/02396a38-08cb-4a55-9c66-235f6237eed1
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 02396a38-08cb-4a55-9c66-235f6237eed1
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-historical-country-of-birth-foreign-born
+  name: Historical statistics, country of birth of other British-born and foreign-born population (43-10-0008-01)
+  name_fr: Statistiques historiques, pays de naissance de la population née dans d'autres pays britanniques et à l'étranger (43-10-0008-01)
+  description: Archived census series of the British-born and foreign-born population by country of birth, 1871-1971, for immigration history.
+  url: https://open.canada.ca/data/en/dataset/e9a06986-7dab-44c0-a0de-dd8c1ed9b1ae
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e9a06986-7dab-44c0-a0de-dd8c1ed9b1ae
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-historical-population-density
+  name: Historical statistics, population and population density per square mile (17-10-0067-01)
+  name_fr: Statistiques historiques, population et densité de la population par mille carré (17-10-0067-01)
+  description: Archived census series of population and density per square mile for Canada and provinces from 1851 to 1971.
+  url: https://open.canada.ca/data/en/dataset/a12e0196-3be9-4977-9061-7f11e0bbf4cf
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a12e0196-3be9-4977-9061-7f11e0bbf4cf
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-historical-incorporated-centres
+  name: Historical statistics, population in incorporated centres, by size groups (17-10-0069-01)
+  name_fr: Statistiques historiques, population des centres constitués, selon la taille (17-10-0069-01)
+  description: Archived census series of the number and population of incorporated cities, towns and villages by size group, 1871-1971.
+  url: https://open.canada.ca/data/en/dataset/c179b6e7-9137-4a09-9aff-631bb42182a2
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c179b6e7-9137-4a09-9aff-631bb42182a2
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-historical-households-families
+  name: Historical statistics, number of and average number of persons per household and family (17-10-0075-01)
+  name_fr: Statistiques historiques, nombre de ménages et de familles et nombre moyen de personnes (17-10-0075-01)
+  description: Archived census series of households, families and average household and family size, 1881-1971.
+  url: https://open.canada.ca/data/en/dataset/0c3efb99-9f2d-4c35-b536-4f81842e2036
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 0c3efb99-9f2d-4c35-b536-4f81842e2036
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-historical-immigration-by-country
+  name: Historical statistics, immigration to Canada, by country of last permanent residence (43-10-0002-01)
+  name_fr: Statistiques historiques, immigration au Canada selon le pays de dernière résidence permanente (43-10-0002-01)
+  description: Archived annual series of immigrant arrivals by country of last permanent residence, 1956-1976.
+  url: https://open.canada.ca/data/en/dataset/2894b1fa-d71e-4793-959f-48329bd38132
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2894b1fa-d71e-4793-959f-48329bd38132
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-historical-immigration-intended-occupations
+  name: Historical statistics, immigration to Canada, by intended occupations and dependents (14-10-0275-01)
+  name_fr: Statistiques historiques, immigration au Canada selon la profession projetée et les personnes à charge (14-10-0275-01)
+  description: Archived annual series of immigrants by intended occupation and dependants, 1953-1976, for postwar immigration and labour history.
+  url: https://open.canada.ca/data/en/dataset/141c08ca-2b0b-4e33-88cc-3c5a6b41f9f6
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - labour
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 141c08ca-2b0b-4e33-88cc-3c5a6b41f9f6
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-canada-year-book-historical-collection
+  name: Canada Year Book Historical Collection (1867-1974)
+  name_fr: Collection historique de l'Annuaire du Canada
+  description: Digitized Canada Year Book editions from 1867 onward, browsable by year, a primary source for historical statistics on every aspect of Canadian life.
+  url: https://www66.statcan.gc.ca/acyb_000-eng.htm
+  type: portal
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - economics_and_industry
+    - society_and_culture
+  licence: statcan-ol
+  licence_url: https://www.statcan.gc.ca/en/terms-conditions/open-licence
+  formats:
+    - HTML
+    - PDF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-historical-statistics-of-canada
+  name: Historical Statistics of Canada (11-516-X)
+  name_fr: Statistiques historiques du Canada (11-516-X)
+  description: Statistics Canada catalogue 11-516-X, the Historical Statistics of Canada compendium of long-run series.
+  url: https://www150.statcan.gc.ca/n1/en/catalogue/11-516-X
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - economics_and_industry
+  licence: statcan-ol
+  licence_url: https://www.statcan.gc.ca/en/terms-conditions/open-licence
+  formats:
+    - HTML
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: blocked
+    code: 403
+    via: http
+- id: nrcan-atlas-distribution-of-population-1851-1921
+  name: Distribution of Population, 1851, 1871, 1901, 1921 (Atlas of Canada)
+  name_fr: Répartition de la population, 1851, 1871, 1901, 1921
+  description: Atlas of Canada (4th ed., 1974) maps of population distribution in 1851, 1871, 1901 and 1921 by historical region.
+  url: https://open.canada.ca/data/en/dataset/7e33098a-b721-56b6-9210-7fb564c80890
+  type: dataset
+  publisher: Natural Resources Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - JPG
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 7e33098a-b721-56b6-9210-7fb564c80890
+  metadata_modified: '2022-03-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-atlas-mapping-the-coasts-1492-1874
+  name: Mapping the Coasts, 1492-1874 (Atlas of Canada)
+  name_fr: Cartes côtières (1492-1874)
+  description: Atlas of Canada (3rd ed., 1957) plate of reproduced historical maps showing how European mapping of Canada's coasts developed 1492-1874.
+  url: https://open.canada.ca/data/en/dataset/3ff407ff-9782-520f-91fd-234944aa79e9
+  type: dataset
+  publisher: Natural Resources Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - nature_and_environment
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - JPG
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3ff407ff-9782-520f-91fd-234944aa79e9
+  metadata_modified: '2022-03-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-atlas-territorial-evolution-1667-1873
+  name: Territorial Evolution of Canada, 1667 to 1873 (Atlas of Canada)
+  name_fr: Évolution territoriale du Canada, 1667 à 1873
+  description: Atlas of Canada (4th ed., 1974) series of 15 maps tracing territorial change from the European colonies of 1667 to PEI joining in 1873.
+  url: https://open.canada.ca/data/en/dataset/ae607339-800b-50d7-8d1e-4309d17d10c3
+  type: dataset
+  publisher: Natural Resources Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - JPG
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: ae607339-800b-50d7-8d1e-4309d17d10c3
+  metadata_modified: '2022-03-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-atlas-territorial-evolution-1876-1949
+  name: Territorial Evolution of Canada, 1876 to 1949 (Atlas of Canada)
+  name_fr: Évolution territoriale du Canada, 1876 à 1949
+  description: Atlas of Canada (4th ed., 1974) series of nine maps of boundary changes from the creation of Keewatin in 1876 to Newfoundland in 1949.
+  url: https://open.canada.ca/data/en/dataset/17827eb0-5fb4-5c31-a237-b1625237a204
+  type: dataset
+  publisher: Natural Resources Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - JPG
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 17827eb0-5fb4-5c31-a237-b1625237a204
+  metadata_modified: '2022-03-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-atlas-northwest-campaign-1885
+  name: The Northwest Campaign, 1885 (Atlas of Canada)
+  name_fr: La campagne du Nord-Ouest, 1885
+  description: National Atlas (5th ed.) map of Canada's 1885 boundaries and settlements with troop routes to the North-West Resistance campaign area.
+  url: https://open.canada.ca/data/en/dataset/130e8ee5-6255-5a47-8156-d24a40cbc0c1
+  type: dataset
+  publisher: Natural Resources Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - military
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - JPG
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 130e8ee5-6255-5a47-8156-d24a40cbc0c1
+  metadata_modified: '2022-03-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-atlas-aboriginal-peoples-circa-1823
+  name: Aboriginal Peoples circa 1823 (Atlas of Canada)
+  name_fr: Les peuples autochtones vers 1823
+  description: Atlas of Canada map of Indigenous peoples' distribution around 1823, when the Hudson's Bay Company dominated the fur trade, by linguistic family.
+  url: https://open.canada.ca/data/en/dataset/c9bc8461-8893-11e0-baff-6cf049291510
+  type: dataset
+  publisher: Natural Resources Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - JP2
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c9bc8461-8893-11e0-baff-6cf049291510
+  metadata_modified: '2022-03-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-atlas-new-france-circa-1740
+  name: New France circa 1740 (Atlas of Canada)
+  name_fr: Nouvelle-France vers 1740
+  description: Atlas of Canada map of New France at its territorial height around 1740 with territorial claims, administrative divisions and settlement.
+  url: https://open.canada.ca/data/en/dataset/cb3fa1f0-8893-11e0-8e20-6cf049291510
+  type: dataset
+  publisher: Natural Resources Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - government_and_politics
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - JP2
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: cb3fa1f0-8893-11e0-8e20-6cf049291510
+  metadata_modified: '2022-03-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-atlas-british-north-america-circa-1823
+  name: British North America circa 1823 (Atlas of Canada)
+  name_fr: L'Amérique du Nord britannique vers 1823
+  description: Atlas of Canada map of British North America about 1823 (Lower and Upper Canada and other colonies) before Confederation.
+  url: https://open.canada.ca/data/en/dataset/cb2deeb0-8893-11e0-bf75-6cf049291510
+  type: dataset
+  publisher: Natural Resources Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - government_and_politics
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - JP2
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: cb2deeb0-8893-11e0-bf75-6cf049291510
+  metadata_modified: '2022-03-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-atlas-routes-of-explorers
+  name: Routes of Explorers (Atlas of Canada)
+  name_fr: Routes des explorateurs
+  description: Atlas of Canada (3rd ed., 1957) plate of four maps of routes followed by the principal explorers of what is now Canada before Confederation.
+  url: https://open.canada.ca/data/en/dataset/274dc154-4a5d-5257-a47a-81a49c58133b
+  type: dataset
+  publisher: Natural Resources Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - nature_and_environment
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - JPG
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 274dc154-4a5d-5257-a47a-81a49c58133b
+  metadata_modified: '2022-03-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-atlas-canada-confederation
+  name: Canada - Confederation (National Atlas of Canada)
+  name_fr: Canada - Confédération
+  description: National Atlas (5th ed.) map of populated places, canals and transport routes at Confederation, with 1871 census population tables.
+  url: https://open.canada.ca/data/en/dataset/2573458d-becb-5f6b-9562-a206d592e663
+  type: dataset
+  publisher: Natural Resources Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - transport
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - JPG
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2573458d-becb-5f6b-9562-a206d592e663
+  metadata_modified: '2022-03-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: gac-canada-treaty-series-index
+  name: Index - Canada Treaty Series (bilateral and multilateral treaties)
+  name_fr: Index - Recueil des traités du Canada (traités bilatéraux et multilatéraux)
+  description: Archived index of the Canada Treaty Series listing Canada's bilateral and multilateral international treaties, for diplomatic history research.
+  url: https://open.canada.ca/data/en/dataset/03cce5d9-27aa-488e-97a7-956ddc62be7a
+  type: dataset
+  publisher: Global Affairs Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - law
+    - government_and_politics
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 03cce5d9-27aa-488e-97a7-956ddc62be7a
+  metadata_modified: '2026-09-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cirnac-pre-1975-treaty-summaries
+  name: Summaries of Pre-1975 Treaties (Crown-Indigenous Relations)
+  name_fr: Sommaires des traités conclus avant 1975
+  description: Summaries of historic treaties between the Crown and First Nations, from Peace and Friendship treaties of 1701-1760 to the numbered treaties.
+  url: https://www.rcaanc-cirnac.gc.ca/eng/1370362690208/1544619449449
+  type: dataset
+  publisher: Crown-Indigenous Relations and Northern Affairs Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - law
+    - society_and_culture
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  openness_note: Web content under Government of Canada terms; complements the existing historic treaty boundaries dataset.
+  formats:
+    - HTML
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: dnd-dhh-official-lineages
+  name: Official Lineages of Canadian Armed Forces units (Directorate of History and Heritage)
+  name_fr: Lignées officielles des unités des Forces armées canadiennes
+  description: Reference charts for every authorized unit formed since 1855 with lineage, badge, marches, perpetuations, battle honours and operational history.
+  url: https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages.html
+  type: dataset
+  publisher: National Defence (Directorate of History and Heritage)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - history_and_archaeology
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  openness_note: Published as web pages under Government of Canada terms, not as a downloadable dataset.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cmi-pier21-ship-arrival-database
+  name: Pier 21 Ship Arrival Database (Halifax, 1928-1971)
+  description: Searchable scheduled arrivals of passenger ships at Pier 21 in Halifax, 1928-1971, for immigration and family history research.
+  url: https://pier21.ca/immigration-records/ship-arrival-database
+  type: dataset
+  publisher: Canadian Museum of Immigration at Pier 21
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - transport
+    - persons
+  licence: terms-of-use
+  licence_url: https://pier21.ca/collections/reproductions-use-and-loans
+  openness_note: Online search only; no bulk download or open licence. Database notes gaps (1960, 1962-1966 missing).
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cmi-pier21-passenger-list-database
+  name: Pier 21 Passenger List Database
+  description: Searchable index of over 100,000 passenger records (name, departure date, ship) of immigrants arriving through Pier 21.
+  url: https://pier21.ca/immigration-records/passenger-list-database
+  type: dataset
+  publisher: Canadian Museum of Immigration at Pier 21
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - history_and_archaeology
+  licence: terms-of-use
+  licence_url: https://pier21.ca/collections/reproductions-use-and-loans
+  openness_note: Online search only; no bulk download or open licence; museum states the index is incomplete.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: historica-memory-project-archive
+  name: The Memory Project Archive (veterans' testimonies)
+  name_fr: Le Projet Mémoire - archives
+  description: Over 3,000 testimonies from veterans and families on the First and Second World Wars, Korean War and peacekeeping, hosted by Historica Canada.
+  url: https://www.thecanadianencyclopedia.ca/en/the-memory-project
+  docs_url: https://www.thememoryproject.com/
+  type: dataset
+  publisher: Historica Canada
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - military
+    - history_and_archaeology
+    - persons
+  licence: terms-of-use
+  licence_url: https://www.thememoryproject.com/
+  openness_note: Online oral history archive; no open licence stated; archive host returned 403 to automated client.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: blocked
+    code: 403
+    via: http
+- id: canadian-letters-and-images-project
+  name: Canadian Letters and Images Project (war letters archive)
+  description: Online archive of letters, diaries and images documenting Canadians' wartime experience at home and abroad, pre-1914 through Korea and later.
+  url: https://www.canadianletters.ca/
+  type: portal
+  publisher: The Canadian Letters and Images Project
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - military
+    - history_and_archaeology
+  licence: terms-of-use
+  licence_url: https://www.canadianletters.ca/
+  openness_note: Free to read; no open licence stated; site notes a static rebuild with some functions lost.
+  formats:
+    - HTML
+    - JPG
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: unicen-standardized-census-tables
+  name: UNI-CEN Standardized Census Data Tables (1851-2021)
+  description: Harmonized aggregate census tables for five geographic levels from 1851 to 2021, with standardized variable codes across time.
+  url: https://borealisdata.ca/dataverse/unicen
+  docs_url: https://borealisdata.ca/dataverse/unicen_docs
+  type: bulk
+  publisher: UNI-CEN project (Western University)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: cc-by-4.0
+  formats:
+    - DTA
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: unicen-digital-boundary-files
+  name: UNI-CEN Digital Boundary Files (historical census and electoral boundaries)
+  description: Harmonized GeoPackage boundaries for census geographies and federal electoral districts from 1851/1867 to 2021, joinable to UNI-CEN tables.
+  url: https://borealisdata.ca/dataverse/unicen_boundaries
+  type: bulk
+  publisher: UNI-CEN project (Western University)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - government_and_politics
+  licence: cc-by-4.0
+  formats:
+    - GPKG
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: chgis-canadian-historical-gis-aggregate
+  name: The Canadian Historical GIS, 1851-1921 [Aggregate census data]
+  description: Aggregate data digitized from published census volumes 1851 to 1921 (one dataset per census year) for historical GIS mapping.
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/NRPFY5
+  type: dataset
+  publisher: Geoff Cunfer et al. (University of Saskatchewan HGIS Lab), via Borealis
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - TSV
+    - PDF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ccri-1911-census-microdata
+  name: CCRI 1911 Census of Canada microdata (5% sample)
+  description: Canadian Century Research Infrastructure 5% sample of individual records from the 1911 census, for historical demography and social history.
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/2TJGSV
+  docs_url: https://borealisdata.ca/dataverse/ccri
+  type: dataset
+  publisher: Canadian Century Research Infrastructure (CCRI)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - persons
+  licence: terms-of-use
+  licence_url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/2TJGSV
+  openness_note: Files are unrestricted but no licence is stated; record advises contacting the depositor before use.
+  formats:
+    - TAB
+    - ZIP
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ccri-census-aggregate-geography-1911-1951
+  name: CCRI Census of Canada aggregate data and geography, 1911-1951
+  description: CCRI census division and subdivision shapefiles, reference maps and digitized published tables for the 1911, 1921, 1931, 1941 and 1951 censuses.
+  url: https://borealisdata.ca/dataverse/ccri
+  type: bulk
+  publisher: Canadian Century Research Infrastructure (CCRI)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: terms-of-use
+  licence_url: https://borealisdata.ca/dataverse/ccri
+  openness_note: Files are unrestricted but records give limited usage information; check with depositor before reuse.
+  formats:
+    - SHP
+    - XLS
+    - PDF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: odesi-census-1881-complete-count
+  name: Census 1881 [Canada] complete-count microdata (East, Quebec, Ontario, West and Territories)
+  description: 100% individual-level database of the 1881 census (about 4.3 million people) in four regional files, for historical population research.
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/MGSOG9
+  docs_url: https://borealisdata.ca/dataverse/odesi-1881census
+  type: dataset
+  publisher: Data Resource Centre, via Scholars Portal Borealis (ODESI)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - persons
+  licence: terms-of-use
+  licence_url: https://borealisdata.ca/dataverse/odesi-1881census
+  openness_note: Files unrestricted on Borealis but no licence stated on the record.
+  formats:
+    - SAV
+    - SAS
+    - PDF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: odesi-census-1871-sample
+  name: Census of Canada, 1871 sample (Canadian Historical Mobility Project)
+  description: Sample microdata file extracted from the 1871 nominal census by York University's Canadian Historical Mobility Project.
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/RTXRZA
+  type: dataset
+  publisher: Canadian Historical Mobility Project (York University), via Borealis
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - persons
+  licence: terms-of-use
+  licence_url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/RTXRZA
+  openness_note: Files unrestricted on Borealis but no licence stated on the record.
+  formats:
+    - SAV
+    - SAS
+    - PDF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: odesi-census-1901-national-sample
+  name: National Sample of the 1901 Census of Canada (Canadian Families Project)
+  description: University of Victoria Canadian Families Project national sample of individual records from the 1901 census, for family and social history.
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/RL4ROU
+  type: dataset
+  publisher: University of Victoria, Canadian Families Project, via Borealis
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - persons
+  licence: terms-of-use
+  licence_url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/RL4ROU
+  openness_note: Files unrestricted on Borealis but no licence stated on the record.
+  formats:
+    - SAV
+    - SAS
+    - PDF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ipums-napp-historical-census-microdata
+  name: North Atlantic Population Project (NAPP) historical census microdata incl. Canada
+  description: Harmonized 18th-early 20th century census microdata including Canadian censuses, now distributed through IPUMS International.
+  url: https://www.nappdata.org/napp/
+  docs_url: https://international.ipums.org/international/
+  type: dataset
+  publisher: IPUMS (University of Minnesota) and partners
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - persons
+  licence: terms-of-use
+  licence_url: https://www.nappdata.org/napp/
+  openness_note: Free registered access via IPUMS International; users must register and accept IPUMS conditions; non-Canadian host.
+  formats:
+    - CSV
+    - SAS
+    - SPSS
+    - Stata
+  frequency: not_planned
+  auth: account
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: borealis-historical-nts-topographic-maps
+  name: Historical National Topographic System 1:50,000 maps (georeferenced scans)
+  description: Thousands of digitized, georeferenced historical 1:50,000 NTS map sheets from 1948 onward for studying landscape and urban change.
+  url: https://borealisdata.ca/dataverse/topomaps
+  type: bulk
+  publisher: Scholars Portal / Canadian university libraries, via Borealis
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - nature_and_environment
+  licence: cc0-1.0
+  licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+  openness_note: Licence is set per map sheet; the sheets sampled are CC0 1.0.
+  formats:
+    - TIFF
+    - JPG
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mcgill-canadian-county-atlas-digital-project
+  name: Canadian County Atlas Digital Project (McGill University)
+  description: Digitized 19th-century Canadian county atlases with searchable property owners' names, maps and portraits for local and family history.
+  url: https://digital.library.mcgill.ca/countyatlas/
+  type: portal
+  publisher: McGill University Library
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - persons
+  licence: terms-of-use
+  licence_url: https://digital.library.mcgill.ca/countyatlas/
+  openness_note: Copyright McGill University 2001; free to view, no open licence.
+  formats:
+    - HTML
+    - JPG
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ia-canadian-libraries-collection
+  name: Internet Archive Canadian Libraries collection
+  description: Over one million digitized books and documents from Canadian libraries and archives scanned since 2004, with full text and an API.
+  url: https://archive.org/details/toronto
+  docs_url: https://archive.org/developers/
+  type: portal
+  publisher: Internet Archive Canada
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - arts_music_literature
+  licence: terms-of-use
+  licence_url: https://archive.org/about/terms.php
+  openness_note: Mostly public-domain scans; rights vary by item and Internet Archive terms apply.
+  formats:
+    - PDF
+    - EPUB
+    - TXT
+    - JSON
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ucalgary-indigenous-historical-periodicals
+  name: Indigenous Historical Periodicals Dataset
+  description: Listing of Indigenous newspapers, newsletters, magazines and journals, arranged by title, mainly published in Canada, for press and Indigenous history.
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/JGN15S
+  type: dataset
+  publisher: University of Calgary (Ruddock and Reid), via Borealis
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - information_and_communications
+    - society_and_culture
+  licence: cc0-1.0
+  licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+  formats:
+    - TSV
+    - PDF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-census-2021-religion-gender-age-pt
+  name: 'Religion by gender and age: Canada, provinces and territories, 2021 Census (98-10-0353-01)'
+  name_fr: 'Religion selon le genre et l''âge : Canada, provinces et territoires'
+  description: 2021 Census counts and percentages of the population by religion (25 categories), age and gender for Canada, provinces and territories.
+  url: https://open.canada.ca/data/en/dataset/e2fb7095-53e0-4fc5-9227-b23ef6a0f6f9
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810035301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e2fb7095-53e0-4fc5-9227-b23ef6a0f6f9
+  metadata_modified: '2023-06-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-census-2021-religion-gender-age-cd
+  name: 'Religion by gender and age: census divisions, 2021 Census (98-10-0354-01)'
+  name_fr: 'Religion selon le genre et l''âge : Divisions de recensement'
+  description: 2021 Census population by religion (25 categories), age and gender for every census division, for regional comparisons of religious affiliation.
+  url: https://open.canada.ca/data/en/dataset/d4eb5985-cd11-4132-b4df-554f7427ce15
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810035401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d4eb5985-cd11-4132-b4df-554f7427ce15
+  metadata_modified: '2023-06-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-census-2021-religion-visible-minority
+  name: Religion by visible minority and generation status, 2021 Census (98-10-0342-01)
+  name_fr: 'Religion selon la minorité visible et le statut des générations : Canada, provinces et territoires, régions métropolitaines de recensement et agglomérations de recensement y compris les parties'
+  description: 2021 Census cross-tabulation of detailed religion (168 categories) by visible minority group, generation status, age and gender for Canada, provinces, CMAs and CAs.
+  url: https://open.canada.ca/data/en/dataset/2c21abb0-8fbc-436c-859b-4ed6305e2efd
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810034201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2c21abb0-8fbc-436c-859b-4ed6305e2efd
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-census-2021-religion-immigrant-status-cma
+  name: 'Religion by immigrant status and period of immigration: CMAs and CAs, 2021 Census (98-10-0345-01)'
+  name_fr: 'Religion selon le statut d''immigrant et la période d''immigration : Canada, provinces et territoires, régions métropolitaines de recensement et agglomérations de recensement y compris les parties'
+  description: 2021 Census detailed religion (168 categories) by immigrant status and period of immigration, age and gender, down to census metropolitan areas and agglomerations.
+  url: https://open.canada.ca/data/en/dataset/0e46d8cc-8de2-4331-a7ca-8c497b5b863e
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810034501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 0e46d8cc-8de2-4331-a7ca-8c497b5b863e
+  metadata_modified: '2025-08-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-census-2021-religion-place-of-birth
+  name: Religion by immigrant status, period of immigration and place of birth, 2021 Census (98-10-0343-01)
+  name_fr: 'Religion selon le statut d''immigrant et la période d''immigration, et le lieu de naissance : Canada, provinces et territoires'
+  description: 2021 Census religion (25 categories) by immigrant status, period of immigration and detailed place of birth for Canada, provinces and territories.
+  url: https://open.canada.ca/data/en/dataset/1089bf42-2a0b-4304-a8e5-9201fd8bf841
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810034301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1089bf42-2a0b-4304-a8e5-9201fd8bf841
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-census-2021-religion-ethnic-origin
+  name: Religion by ethnic or cultural origins, 2021 Census (98-10-0341-01)
+  name_fr: 'Religion selon l''origine ethnique ou culturelle : Canada, provinces et territoires et régions métropolitaines de recensement y compris les parties'
+  description: 2021 Census religion (25 categories) by detailed ethnic or cultural origin (530), generation status, age and gender for Canada, provinces and CMAs.
+  url: https://open.canada.ca/data/en/dataset/d165e6ac-3c82-43b3-a376-b5037b70a906
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810034101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d165e6ac-3c82-43b3-a376-b5037b70a906
+  metadata_modified: '2023-05-11'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-census-2021-religion-indigenous-identity
+  name: Religion by Indigenous identity, 2021 Census (98-10-0288-01)
+  name_fr: 'Religion par identité autochtone : Canada, provinces et territoires'
+  description: 2021 Census religion (25 categories, including Traditional (North American Indigenous) spirituality) by Indigenous identity, age and gender, Canada, provinces and territories.
+  url: https://open.canada.ca/data/en/dataset/a7b34dfa-6a1e-4851-a140-36b3dcbd4525
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810028801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a7b34dfa-6a1e-4851-a140-36b3dcbd4525
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-census-2021-household-type-religion
+  name: Household type of person by visible minority, religion and selected characteristics, 2021 Census (98-10-0657-01)
+  name_fr: 'Type de ménage de la personne selon la minorité visible, la religion et certaines caractéristiques : Canada, provinces et territoires et régions métropolitaines de recensement y compris les parties'
+  description: 2021 Census household type of person by religion (10 groups), visible minority, marital status, generation status, age and gender, Canada, provinces and CMAs.
+  url: https://open.canada.ca/data/en/dataset/39ce6f6d-dbe8-42e3-82af-59a01d6e6919
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810065701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 39ce6f6d-dbe8-42e3-82af-59a01d6e6919
+  metadata_modified: '2024-12-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-census-2021-ethnocultural-religion-data-quality-csd
+  name: 'Long-form data quality indicators for ethnic or cultural origin, population group and religion: CDs and CSDs, 2021 Census (98-10-0564-01)'
+  name_fr: 'Indicateurs de la qualité des données du questionnaire détaillé pour l''origine ethnique ou culturelle, le groupe de population et la religion : Canada, provinces et territoires, divisions de recenseme'
+  description: Global non-response and other long-form data quality indicators for the 2021 Census religion, population group and ethnic origin questions, by census division and subdivision.
+  url: https://open.canada.ca/data/en/dataset/56817ab9-98cd-4f62-8594-bf411eaf3294
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810056401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 56817ab9-98cd-4f62-8594-bf411eaf3294
+  metadata_modified: '2023-02-08'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-historical-religious-denominations-1871-1971
+  name: Historical statistics, principal religious denominations of the population, 1871-1971 (17-10-0073-01)
+  name_fr: Statistiques historiques, principales confessions religieuses de la population
+  description: Historical series of the population by principal religious denomination from the censuses of 1871 to 1971, Canada and provinces.
+  url: https://open.canada.ca/data/en/dataset/659d94fb-611d-419e-9c15-ae89331dd3aa
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710007301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - history_and_archaeology
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 659d94fb-611d-419e-9c15-ae89331dd3aa
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-gvp-donor-rate-religious-attendance
+  name: Donor rate and average annual donations, by religious attendance (45-10-0038-01)
+  name_fr: Taux de donateurs et montant moyen des dons annuels, selon la pratique religieuse
+  description: Survey on Giving, Volunteering and Participating estimates of donor rates and average donations by frequency of religious attendance, Canada and provinces.
+  url: https://open.canada.ca/data/en/dataset/253ce98b-ecf4-40b3-9a9a-4cdd28b8fced
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4510003801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 253ce98b-ecf4-40b3-9a9a-4cdd28b8fced
+  metadata_modified: '2025-11-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-gvp-volunteer-rate-religious-attendance
+  name: Volunteer rate and average annual volunteer hours, by definition of volunteering and religious attendance (45-10-0045-01)
+  name_fr: Taux de bénévolat et heures annuelles moyennes de bénévolat, selon la définition du bénévolat et la pratique religieuse
+  description: Survey on Giving, Volunteering and Participating volunteer rates and hours (formal and informal) by frequency of religious attendance, Canada and provinces.
+  url: https://open.canada.ca/data/en/dataset/ea72dd6f-54bb-42be-b00c-edd2313bcd7b
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4510004501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - labour
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: ea72dd6f-54bb-42be-b00c-edd2313bcd7b
+  metadata_modified: '2025-11-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-gvp-donor-rate-religious-attendance-2013
+  name: Donor rate and average annual donations, by religious attendance, inactive (45-10-0011-01)
+  name_fr: Taux de donateurs et montant moyen des dons annuels, selon la pratique religieuse, inactif
+  description: Earlier (archived) General Social Survey on Giving, Volunteering and Participating table of donor rates and average donations by religious attendance.
+  url: https://open.canada.ca/data/en/dataset/cf02512b-813e-4b8b-b872-210e2dbad021
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4510001101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: cf02512b-813e-4b8b-b872-210e2dbad021
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-gvp-volunteer-rate-religious-attendance-2013
+  name: Volunteer rate and average annual volunteer hours, by religious attendance, inactive (45-10-0019-01)
+  name_fr: Taux de bénévolat et heures annuelles moyennes de bénévolat, selon la pratique religieuse, inactif
+  description: Earlier (archived) General Social Survey on Giving, Volunteering and Participating table of volunteer rates and hours by religious attendance.
+  url: https://open.canada.ca/data/en/dataset/3ea93cd0-1281-4be5-8cda-1e7e2f41cdd7
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4510001901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - labour
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3ea93cd0-1281-4be5-8cda-1e7e2f41cdd7
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-cchs-importance-of-spirituality
+  name: Importance of spirituality, by age group and sex, selected health regions (45-10-0029-01)
+  name_fr: Importance de la spiritualité, selon le groupe d'âge et le sexe, population à domicile de 12 ans et plus, certaines provinces, territoires et régions sociosanitaires (limites de janvier 2000)
+  description: Canadian Community Health Survey estimates of the importance of spirituality, by age group and sex, for selected provinces, territories and health regions (2000 boundaries).
+  url: https://open.canada.ca/data/en/dataset/a2b79d72-4d50-489d-bb41-5a42be2c3159
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4510002901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a2b79d72-4d50-489d-bb41-5a42be2c3159
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-farm-population-religion-2021
+  name: Farm population and total population classified by religion, Agriculture-Population Linkage, 2021 (32-10-0397-01)
+  name_fr: Population agricole et population totale classées selon la religion, Couplage Agriculture–Population, 2021
+  description: Agriculture-Population Linkage counts of the farm population and the total population by religion, 2021, Canada and provinces.
+  url: https://open.canada.ca/data/en/dataset/46615d41-2be3-46ff-85ca-57e7fa940c87
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3210039701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - agriculture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 46615d41-2be3-46ff-85ca-57e7fa940c87
+  metadata_modified: '2023-09-18'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-farm-population-religion-2011
+  name: Total population and farm population classified by religious affiliation, Agriculture-NHS Linkage, 2011, inactive (32-10-0198-01)
+  name_fr: Population totale et population agricole classées selon l'appartenance religieuse, Couplage agriculture-enquête nationale auprès des ménages, 2011, inactif
+  description: Agriculture-National Household Survey Linkage counts of the farm and total population by religious affiliation, 2011, Canada and provinces.
+  url: https://open.canada.ca/data/en/dataset/4a352e6b-f25a-416c-9c84-f4ba1b1b82ee
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3210019801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - agriculture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4a352e6b-f25a-416c-9c84-f4ba1b1b82ee
+  metadata_modified: '2024-08-15'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-marriages-religion-bride-groom
+  name: Marriages, by religion of groom and religion of bride, opposite-sex marriages, inactive (39-10-0015-01)
+  name_fr: Mariages, selon la religion de l'époux et la religion de l'épouse, mariages entre personnes de sexe opposé, inactif
+  description: Vital statistics counts of marriages cross-classified by religion of groom and religion of bride, by province of marriage, 2000-2003 (archived).
+  url: https://open.canada.ca/data/en/dataset/bb0d3357-8e7e-4a9d-af69-d24555ceafa7
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3910001501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: bb0d3357-8e7e-4a9d-af69-d24555ceafa7
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nhs-2011-religion-immigrant-status
+  name: Religion (108), immigrant status and period of immigration, age and sex, 2011 National Household Survey
+  name_fr: Religion (108), statut d'immigrant et période d'immigration (11), groupes d'âge (10) et sexe (3) pour la population dans les ménages privés du Canada, provinces, territoires, régions métropolitaines…
+  description: 2011 NHS detailed religion (108 categories) by immigrant status, period of immigration, age and sex for Canada, provinces, CMAs and CAs.
+  url: https://open.canada.ca/data/en/dataset/cb7cc5f4-d518-4775-b9e5-eef9db9e7558
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: cb7cc5f4-d518-4775-b9e5-eef9db9e7558
+  metadata_modified: '2022-03-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nhs-2011-religion-characteristics
+  name: Religion (19) by selected demographic, cultural, labour force and educational characteristics, 2011 National Household Survey
+  name_fr: Religion (19), groupes d'âge (10), sexe (3), certaines caractéristiques démographiques, culturelles, de la population active et de la scolarité (268) pour la population dans les ménages privés du…
+  description: 2011 NHS religion (19 groups) by age, sex and 268 demographic, cultural, labour force and education characteristics, Canada, provinces, CMAs and CAs.
+  url: https://open.canada.ca/data/en/dataset/72802197-ffff-474c-9e7b-aa782244a64d
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 72802197-ffff-474c-9e7b-aa782244a64d
+  metadata_modified: '2022-02-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-census-1991-2001-religion-age-sex
+  name: Religion (95A), age groups and sex, 1991 and 2001 Censuses
+  name_fr: Religion (95A), groupes d'âge (7A) et sexe (3) pour la population, pour le Canada, les provinces, les territoires, les régions métropolitaines de recensement et les agglomérations de recensement…
+  description: Detailed religion (95 categories) by age group and sex from the 1991 and 2001 Censuses for Canada, provinces, territories, CMAs and CAs.
+  url: https://open.canada.ca/data/en/dataset/de409d21-33d3-46b0-be65-9e26835e0144
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: de409d21-33d3-46b0-be65-9e26835e0144
+  metadata_modified: '2022-03-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-census-2001-religion-cd-csd
+  name: Religion (13) and age groups for census divisions and subdivisions, 2001 Census
+  name_fr: Religion (13) et groupes d'âge (8) pour la population, pour le Canada, les provinces, les territoires, les divisions de recensement et les subdivisions de recensement, recensement de 2001…
+  description: 2001 Census population by religion (13 groups) and age group for every census division and census subdivision.
+  url: https://open.canada.ca/data/en/dataset/891f3b73-b245-4a4b-a128-a68686b66c2d
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 891f3b73-b245-4a4b-a128-a68686b66c2d
+  metadata_modified: '2022-03-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-census-2001-religion-census-tracts
+  name: Religion (13) and age groups for census tracts, 2001 Census
+  name_fr: Religion (13) et groupes d'âge (8) pour la population, pour les régions métropolitaines de recensement, les agglomérations de recensement subdivisées en secteurs de recensement et les secteurs de…
+  description: 2001 Census population by religion (13 groups) and age group for census tracts in CMAs and tracted CAs, for neighbourhood-level analysis.
+  url: https://open.canada.ca/data/en/dataset/2c2c9613-4fc6-472f-a820-2b477621fd54
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2c2c9613-4fc6-472f-a820-2b477621fd54
+  metadata_modified: '2022-03-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-census-2001-religion-visible-minority
+  name: Religion (95) and visible minority groups, 2001 Census
+  name_fr: Religion (95) et groupes de minorités visibles (15) pour la population, pour le Canada, les provinces, les territoires, les régions métropolitaines de recensement et les agglomérations de…
+  description: 2001 Census detailed religion (95 categories) by visible minority group for Canada, provinces, territories, CMAs and CAs.
+  url: https://open.canada.ca/data/en/dataset/2a0f6945-41bc-4214-97eb-7fb1727ca2d3
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2a0f6945-41bc-4214-97eb-7fb1727ca2d3
+  metadata_modified: '2022-03-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-census-2001-selected-religions-characteristics
+  name: Selected demographic and cultural characteristics by selected religions, 2001 Census
+  name_fr: Certaines caractéristiques démographiques et culturelles (104), certaines religions (35A), groupes d'âge (6) et sexe (3) pour la population, pour le Canada, les provinces, les territoires et les…
+  description: 2001 Census demographic and cultural characteristics (104) for selected religions (35) by age and sex, Canada, provinces, territories and CMAs.
+  url: https://open.canada.ca/data/en/dataset/795e6f9a-cf61-47bd-a889-f007aeee28d4
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - XML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 795e6f9a-cf61-47bd-a889-f007aeee28d4
+  metadata_modified: '2022-03-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pch-religion-ethnic-origin-visible-minority-2011
+  name: Religion, ethnic origin, Aboriginal identity and visible minority, 2011 NHS (Canadian Heritage extraction)
+  name_fr: Religion, origine ethnique, identité autochtone et minorité visible, pour la population dans les ménages privés du Canada, provinces, territoires et régions métropolitaines de recensement, Enquête…
+  description: Canadian Heritage research extraction of 2011 NHS religion cross-tabulated with ethnic origin, Aboriginal identity and visible minority, Canada, provinces and CMAs.
+  url: https://open.canada.ca/data/en/dataset/5ac5edd0-1e0e-4160-9802-88437b5059ee
+  type: dataset
+  publisher: Canadian Heritage
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 5ac5edd0-1e0e-4160-9802-88437b5059ee
+  metadata_modified: '2024-11-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pch-religion-economic-characteristics-2011
+  name: Religion and selected economic characteristics, 2011 NHS (Canadian Heritage extraction)
+  name_fr: Religion, certaines caractéristiques économiques pour la population âgée de 15 ans et plus, dans les ménages privés du Canada, les provinces, les territoires, les régions métropolitaines de…
+  description: Canadian Heritage extraction of 2011 NHS religion by income and other economic characteristics, Canada, provinces, CMAs and large CSDs.
+  url: https://open.canada.ca/data/en/dataset/86c37418-0efb-4b4c-b8fe-7d54b1833055
+  type: dataset
+  publisher: Canadian Heritage
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 86c37418-0efb-4b4c-b8fe-7d54b1833055
+  metadata_modified: '2024-11-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-atlas-religions-4th-edition
+  name: Religions map, National Atlas of Canada 4th edition
+  name_fr: Religions
+  description: Scanned National Atlas of Canada (4th edition) map plate of religions in Canada, as JPG and PDF.
+  url: https://open.canada.ca/data/en/dataset/a0d7acf0-e250-57ee-8802-ac8c3a7df986
+  type: dataset
+  publisher: Natural Resources Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - history_and_archaeology
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - JPG
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a0d7acf0-e250-57ee-8802-ac8c3a7df986
+  metadata_modified: '2022-03-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-atlas-principal-religions-3rd-edition
+  name: Principal Religions map, National Atlas of Canada 3rd edition
+  name_fr: Religions principales
+  description: Scanned National Atlas of Canada (3rd edition) map plate of principal religions in Canada, as JPG and PDF.
+  url: https://open.canada.ca/data/en/dataset/971dcbe6-279b-513c-a373-2404e6b62321
+  type: dataset
+  publisher: Natural Resources Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - history_and_archaeology
+  licence: ca-ogl-lgo
+  formats:
+    - JPG
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 971dcbe6-279b-513c-a373-2404e6b62321
+  metadata_modified: '2022-03-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-atlas-religious-affiliation-2001-series
+  name: Religious Affiliation, 2001 maps by census division and subdivision (National Atlas 6th edition)
+  name_fr: Appartenance religieuse, 2001 - Catholiques romains par subdivision de recensement
+  description: National Atlas of Canada (6th edition) map series of 2001 religious affiliation (Roman Catholic, Protestant, other religions, no religion) by CD and CSD.
+  url: https://open.canada.ca/data/en/dataset/ef802e40-8893-11e0-a615-6cf049291510
+  type: dataset
+  publisher: Natural Resources Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - JP2
+    - ZIP
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: ef802e40-8893-11e0-a615-6cf049291510
+  metadata_modified: '2022-03-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ari-religion-faith-canada-today-2015
+  name: Religion and Faith in Canada Today, 2015 (survey microdata)
+  description: Angus Reid Institute national survey microdata on religious belief, practice and attitudes in Canada (2015), with questionnaire and codebook.
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP/78RONJ
+  type: dataset
+  publisher: Angus Reid Institute (via Borealis)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: cc-by-4.0
+  formats:
+    - TSV
+    - XLSX
+    - SPSS
+    - PDF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ari-prayer-canadian-public-life-2015
+  name: Prayer in Canadian Public Life, 2015 (survey microdata)
+  description: Angus Reid Institute survey microdata on attitudes to prayer at public meetings and religion in public life in Canada (2015).
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP/REZNCT
+  type: dataset
+  publisher: Angus Reid Institute (via Borealis)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: cc-by-4.0
+  formats:
+    - TSV
+    - XLSX
+    - SPSS
+    - PDF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: issp-2008-canada-religion-iii
+  name: 'International Social Survey Programme 2008 [Canada]: Religion III'
+  description: 'Canadian component of the ISSP 2008 Religion module: microdata on belief, religious practice, upbringing and attitudes, collected by Carleton University Survey Centre.'
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP2/JQLZLB
+  type: dataset
+  publisher: Carleton University Survey Centre (via Borealis)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: cc0-1.0
+  licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+  formats:
+    - TSV
+    - PDF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: issp-1998-canada-religion-ii
+  name: 'International Social Survey Programme 1998 [Canada]: Religion II'
+  description: 'Canadian component of the ISSP 1998 Religion II module: survey microdata on religious belief, practice and attitudes.'
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP2/4NQTLQ
+  type: dataset
+  publisher: Carleton University Survey Centre (via Borealis)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: cc0-1.0
+  licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+  formats:
+    - TSV
+    - PDF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: environics-survey-muslims-canada-2006
+  name: Survey of Muslims in Canada, 2006 (Environics)
+  description: Environics Research Group survey microdata of Muslims in Canada (December 2006) on identity, religious practice, discrimination and views of Canada.
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/AM9Y5P
+  type: dataset
+  publisher: Environics Research Group (via Borealis, CORA)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: cc-by-nc-4.0
+  formats:
+    - CSV
+    - SPSS
+    - Stata
+    - SAS
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-census-2021-ethnocultural-religious-diversity-tables-borealis
+  name: 'Census of Population 2021: Data Tables, Ethnocultural and Religious Diversity [B2020 & CSV]'
+  description: Borealis-archived bundle of the 2021 Census ethnocultural and religious diversity data tables in Beyond 20/20 and CSV formats.
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/M3TBYM
+  type: dataset
+  publisher: Statistics Canada (via Borealis)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - IVT
+    - ZIP
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-census-2001-religions-in-canada-tabulations
+  name: 'Census of Population 2001: Topic-based Tabulations, Religions in Canada [B2020]'
+  description: Archived 2001 Census topic-based tabulations on religions in Canada, as Beyond 20/20 tables with documentation.
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/PLEDEY
+  type: dataset
+  publisher: Statistics Canada (via Borealis)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - history_and_archaeology
+  licence: terms-of-use
+  openness_note: Borealis lists no explicit licence; terms say the dataset has limited usage information.
+  formats:
+    - IVT
+    - PDF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-gss-2013-social-identity-pumf
+  name: 'General Social Survey 2013, Cycle 27: Social Identity (PUMF)'
+  description: Public use microdata from the 2013 GSS on social identity, including religious affiliation, attendance and importance of religious beliefs.
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/GKMEW6
+  type: dataset
+  publisher: Statistics Canada (via Borealis)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - SPSS
+    - Stata
+    - SAS
+    - PDF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-ethnic-diversity-survey-2002-pumf
+  name: Ethnic Diversity Survey, 2002 (PUMF)
+  description: Public use microdata from the 2002 Ethnic Diversity Survey, covering ethnic and religious identity, religious participation and social belonging.
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/6TUG11
+  type: dataset
+  publisher: Statistics Canada (via Borealis)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SPSS
+    - Stata
+    - PDF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ucc-find-a-location-directory
+  name: 'United Church of Canada: Find a Location directory'
+  description: Searchable directory of United Church congregations, pastoral charges, regional councils, camps and ministries, with affirming and Indigenous filters; updated weekly.
+  url: https://united-church.ca/search/locator
+  type: portal
+  publisher: The United Church of Canada
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: Directory web pages; no open licence.
+  formats:
+    - HTML
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: anglican-elcic-findachurch
+  name: findachurch.ca (Anglican Church of Canada and ELCIC congregations)
+  description: Searchable directory of Anglican Church of Canada and Evangelical Lutheran Church in Canada congregations.
+  url: https://findachurch.ca/
+  type: portal
+  publisher: Anglican Church of Canada; Evangelical Lutheran Church in Canada
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: Directory web site; no open licence.
+  formats:
+    - HTML
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cccb-directory-dioceses-eparchies
+  name: CCCB Directory of Latin Dioceses, Eparchies and Ordinariates
+  description: Directory of Catholic Latin-rite dioceses, Eastern Catholic eparchies and ordinariates in Canada, from the Canadian Conference of Catholic Bishops.
+  url: https://www.cccb.ca/the-catholic-church-in-canada/directory-of-dioceses-eparchies-ordinariates/
+  type: dataset
+  publisher: Canadian Conference of Catholic Bishops
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: Web directory; no open licence.
+  formats:
+    - HTML
+  frequency: unknown
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ca-211-canada-needs-data
+  name: 211 Canada Needs Data Dashboard and data requests
+  description: Dashboard of needs identified and referrals made by 211 services across Canada, with a data dictionary and a request form for the underlying raw data.
+  url: https://211.ca/data/
+  docs_url: https://findhelp.knack.com/211-data-sharing-portal
+  type: portal
+  publisher: 211 Canada
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Dashboard is public; raw data behind it is released on request through the 211 data-sharing portal, not under an open licence.
+  formats:
+    - Dashboard
+    - CSV
+  frequency: irregular
+  auth: application
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-dimensions-of-poverty-hub
+  name: Dimensions of Poverty Hub (Canada's Official Poverty Line indicators)
+  name_fr: Carrefour des dimensions de la pauvreté
+  description: Statistics Canada hub tracking Canada's Official Poverty Line (MBM) and the Poverty Reduction Strategy indicators, e.g. food insecurity, low-paid work, access to health care.
+  url: https://www.statcan.gc.ca/en/topics-start/poverty
+  type: portal
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: statcan-ol
+  formats:
+    - HTML
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: maytree-welfare-in-canada
+  name: Welfare in Canada (Maytree) - social assistance incomes by province and territory
+  description: Annual estimates of total welfare incomes for example households in every province and territory, with a national workbook and one per jurisdiction.
+  url: https://maytree.com/changing-systems/data-measuring/welfare-in-canada/
+  docs_url: https://maytree.com/wp-content/uploads/Welfare_in_Canada_2025.xlsx
+  type: dataset
+  publisher: Maytree
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: terms-of-use
+  licence_url: https://maytree.com/terms-of-use/
+  openness_note: Maytree terms of use reserve copyright; downloadable educational content may be copied for non-commercial use with the Maytree copyright notice.
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: maytree-social-assistance-summaries
+  name: Social Assistance Summaries (Maytree) - caseloads by province and territory
+  description: Annual social assistance caseload and beneficiary counts for each province and territory (e.g. Saskatchewan SIS and SAID, Manitoba EIA), with total, relative and disaggregated data.
+  url: https://maytree.com/changing-systems/data-measuring/social-assistance-summaries/
+  docs_url: https://maytree.com/wp-content/uploads/Social_Assistance_Summaries_Data_2025.xlsx
+  type: dataset
+  publisher: Maytree
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: terms-of-use
+  licence_url: https://maytree.com/terms-of-use/
+  openness_note: Compiled from provincial and territorial government data; Maytree terms of use allow non-commercial copying with attribution only.
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-cpp-benefits-by-place-of-residence
+  name: Canada Pension Plan (CPP) - Number of Benefits, by Place of Residence and Benefit Type
+  name_fr: Régime de pensions du Canada (RPC) - Nombre de prestations, selon le lieu de résidence et le type de prestation
+  description: CPP benefits in pay by place of residence (province/territory and abroad) and benefit type, monthly from the CPP and OAS Statistical Bulletin.
+  url: https://open.canada.ca/data/en/dataset/1fab2afd-4f3c-4922-a07e-58d7bed9dcfc
+  type: dataset
+  publisher: Employment and Social Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1fab2afd-4f3c-4922-a07e-58d7bed9dcfc
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-cpp-new-benefits-by-place-of-residence
+  name: Canada Pension Plan (CPP) - Number of New Benefits, by Place of Residence and Benefit Type
+  name_fr: Régime de pensions du Canada (RPC) - Nombre de nouvelles prestations, selon le lieu de résidence et le type de prestation
+  description: New CPP benefits taken up each month by place of residence and benefit type (retirement, disability, survivor, etc.), from the monthly CPP/OAS bulletin.
+  url: https://open.canada.ca/data/en/dataset/1a63b19e-2a86-4d4d-a36d-93d94f813187
+  type: dataset
+  publisher: Employment and Social Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1a63b19e-2a86-4d4d-a36d-93d94f813187
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-cpp-recipients-benefit-type-gender
+  name: Canada Pension Plan (CPP) - Number of CPP recipients by benefit type and gender
+  name_fr: Régime de pensions du Canada (RPC) -  Nombre de bénéficiaires du RPC selon le type de prestations et le sexe
+  description: Number of recipients of CPP retirement, disability and survivor benefits by gender for June of each year from 1981, for long-run pension trends.
+  url: https://open.canada.ca/data/en/dataset/32345685-dcf5-4c6e-922d-8a8e195d82a5
+  type: dataset
+  publisher: Employment and Social Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 32345685-dcf5-4c6e-922d-8a8e195d82a5
+  metadata_modified: '2026-10-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-cppd-benefits-by-diagnosis
+  name: Canada Pension Plan (CPP) - Disability Benefits by Class of Diagnosis and Age Group
+  name_fr: Régime de pensions du Canada (RPC) - Prestations d'invalidité selon la cause d'invalidité et le groupe d'âge des bénéficiaires
+  description: CPP disability beneficiaries in pay each December by class of diagnosis and age group, updated annually.
+  url: https://open.canada.ca/data/en/dataset/2abf6a97-6c0e-473e-9976-dfa9aba831bf
+  type: dataset
+  publisher: Employment and Social Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2abf6a97-6c0e-473e-9976-dfa9aba831bf
+  metadata_modified: '2026-04-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-cppd-monthly-average-benefits-province
+  name: Monthly average number of Canada Pension Plan (CPP) disability benefits by province, gender, and calendar year
+  name_fr: Nombre moyen mensuel de prestations d'invalidité du Régime de pensions du Canada (RPC) selon la province, le sexe et l'année civile
+  description: Monthly average number of CPP disability benefit recipients by province/territory and gender, by calendar year.
+  url: https://open.canada.ca/data/en/dataset/15e31370-ac4a-45a6-926b-02dd372bfd7a
+  type: dataset
+  publisher: Employment and Social Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 15e31370-ac4a-45a6-926b-02dd372bfd7a
+  metadata_modified: '2026-02-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-cppd-net-amount-paid-province
+  name: Net amount paid for Canada Pension Plan (CPP) disability benefits by province and calendar year ($'000)
+  name_fr: Montant net versé pour les prestations d'invalidité du Régime de pensions du Canada (RPC) par province et année civile ($'000)
+  description: Net amount paid ($ thousands) for CPP disability benefits by province/territory and calendar year from 1970 onward.
+  url: https://open.canada.ca/data/en/dataset/e6c250de-a41e-4c29-bf80-ee7c22d79c52
+  type: dataset
+  publisher: Employment and Social Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e6c250de-a41e-4c29-bf80-ee7c22d79c52
+  metadata_modified: '2026-02-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-cppd-reassessments
+  name: Canada Pension Plan Disability (CPPD) Benefit Reassessments
+  name_fr: Réévaluations des Prestations d'invalidité du Régime de pensions du Canada (PIRPC)
+  description: Number of CPP disability benefit reassessments initiated from 2010, by age group, gender and province/territory.
+  url: https://open.canada.ca/data/en/dataset/62d50728-17bf-4bf3-9f99-fb7357ac0ee7
+  type: dataset
+  publisher: Employment and Social Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 62d50728-17bf-4bf3-9f99-fb7357ac0ee7
+  metadata_modified: '2026-04-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-cppd-terminations
+  name: Canada Pension Plan Disability (CPPD) Benefit Terminations
+  name_fr: Prestations d'invalidité du Régime de pensions du Canada (PIRPC) terminées
+  description: CPP disability benefit terminations from 2010, including terminations due to return to work, by age group, gender and province/territory.
+  url: https://open.canada.ca/data/en/dataset/1f9666a9-c603-4794-a354-41c06901bdc8
+  type: dataset
+  publisher: Employment and Social Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1f9666a9-c603-4794-a354-41c06901bdc8
+  metadata_modified: '2026-04-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-social-security-agreement-benefits-paid
+  name: Benefits Paid in Countries with which Canada has concluded a Social Security Agreement by Calendar Year
+  name_fr: Prestations versées dans les pays avec lesquels le Canada a conclu un accord de sécurité sociale par Année Civile
+  description: Number and amount of Canadian benefits paid each calendar year in countries with which Canada has a social security agreement.
+  url: https://open.canada.ca/data/en/dataset/80a96113-1f7a-4718-92df-4832cd5eb2ba
+  type: dataset
+  publisher: Employment and Social Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 80a96113-1f7a-4718-92df-4832cd5eb2ba
+  metadata_modified: '2025-02-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-one-time-payment-seniors
+  name: Statistics on the Beneficiaries of the One-Time Payment for Seniors
+  name_fr: Statistiques sur les bénéficiaires du Paiement unique pour les aînés
+  description: Beneficiaries and amounts of the 2020 COVID-19 one-time payment for seniors receiving OAS, GIS and Allowance benefits.
+  url: https://open.canada.ca/data/en/dataset/960c4913-2cf9-4530-bf51-55f4aaff4b7b
+  type: dataset
+  publisher: Employment and Social Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 960c4913-2cf9-4530-bf51-55f4aaff4b7b
+  metadata_modified: '2024-11-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-oas-gis-benefits-age-group
+  name: Old Age Security (OAS) and Guaranteed Income Supplement (GIS) - Benefits by Age Group 65-74 and 75+
+  name_fr: Sécurité de la vieillesse (SV) et Sécurité du revenu garanti (SRG) - Prestations par groupe d’âge - 65 à 74 ans et 75 ans et plus
+  description: Monthly OAS pension and GIS beneficiaries and amounts paid from July 2022, for ages 65-74 and 75+, by gender and province/territory.
+  url: https://open.canada.ca/data/en/dataset/754e11cc-3e75-4148-816d-2509470a0f4f
+  type: dataset
+  publisher: Employment and Social Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 754e11cc-3e75-4148-816d-2509470a0f4f
+  metadata_modified: '2026-04-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-sbcci-capital-assistance-projects
+  name: Supporting Black Canadian Communities Initiative (SBCCI) - Close Projects Capital Assistance
+  name_fr: Initiative Appuyer les Communautés Noires du Canada (IACNC) - Assistance en Capital pour les projets clôturés
+  description: Projects funded by the Supporting Black Canadian Communities Initiative capital assistance stream (2019-2022) for Black-led, Black-serving nonprofits.
+  url: https://open.canada.ca/data/en/dataset/cad72695-257e-4b13-adc4-802cf044d794
+  type: dataset
+  publisher: Employment and Social Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - government_and_politics
+    - arts_music_literature
+    - economics_and_industry
+    - education_and_training
+    - information_and_communications
+    - labour
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: cad72695-257e-4b13-adc4-802cf044d794
+  metadata_modified: '2024-12-19'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cra-canada-dental-benefit-period-2
+  name: Canada Dental Benefit Period 2, July 1, 2023 – June 30, 2024
+  name_fr: Période 2 de la Prestation dentaire canadienne, du 1er juillet 2023 au 30 juin 2024
+  description: 'Interim Canada Dental Benefit statistics for July 2023 to June 2024: applications and payments for children under 12 in lower-income families.'
+  url: https://open.canada.ca/data/en/dataset/69035265-2714-4ffa-af3f-fa850209b616
+  type: dataset
+  publisher: Canada Revenue Agency
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - society_and_culture
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 69035265-2714-4ffa-af3f-fa850209b616
+  metadata_modified: '2025-05-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cra-ccb-statistics-federal-electoral-district
+  name: Canada Child Benefit (CCB) Statistics by Federal Electoral District – 2019-2020 Benefit Year
+  name_fr: Statistiques sur l'Allocation canadienne pour enfants (ACE) par circonscription électorale fédérale – année de prestation 2019-2020
+  description: Canada Child Benefit recipients, children and amounts by federal electoral district for the 2019-2020 benefit year.
+  url: https://open.canada.ca/data/en/dataset/ba9e7b19-729e-4229-ade7-a2a7653be6c2
+  type: dataset
+  publisher: Canada Revenue Agency
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: ba9e7b19-729e-4229-ade7-a2a7653be6c2
+  metadata_modified: '2024-12-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cra-canada-workers-benefit-2024
+  name: Canada Workers Benefit (CWB) (2024 Tax Year)
+  name_fr: Statistiques sur l’allocation canadienne pour les travailleurs (ACT) (année d’imposition 2024)
+  description: Canada Workers Benefit recipients and amounts for the 2024 tax year, from CRA processing of individual returns.
+  url: https://open.canada.ca/data/en/dataset/fffaeb45-c2e1-49c1-a273-7eeda973ff27
+  type: dataset
+  publisher: Canada Revenue Agency
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - society_and_culture
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: fffaeb45-c2e1-49c1-a273-7eeda973ff27
+  metadata_modified: '2026-10-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cra-disability-tax-credit-statistics
+  name: Disability Tax Credit Statistics – (2025 Edition) 2015 to 2024 Calendar Years
+  name_fr: Statistiques sur le crédit d’impôt pour personnes handicapées – (Édition 2025) Années civiles 2015 à 2024
+  description: Disability Tax Credit applications and claims, 2015 to 2024 calendar years (2025 edition), from CRA application and T1 return data.
+  url: https://open.canada.ca/data/en/dataset/57769f28-cd61-4dea-81dd-e7cd6e3beb01
+  type: dataset
+  publisher: Canada Revenue Agency
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 57769f28-cd61-4dea-81dd-e7cd6e3beb01
+  metadata_modified: '2026-02-16'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cra-hard-to-reach-benefit-participation
+  name: Statistical report on the participation of the hard-to-reach populations in the tax and benefit systems - 2024 Edition (2020 tax year)
+  name_fr: Rapport statistique sur la participation des populations difficiles à joindre aux systèmes d'imposition et de prestations -Édition de 2024 (année d’imposition 2020)
+  description: CRA-Census linked statistics on tax filing and benefit take-up by hard-to-reach groups (Indigenous Peoples, youth, seniors, newcomers, housing insecure).
+  url: https://open.canada.ca/data/en/dataset/97ac7acc-d75e-4e40-8762-458e3e18fb3a
+  type: dataset
+  publisher: Canada Revenue Agency
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 97ac7acc-d75e-4e40-8762-458e3e18fb3a
+  metadata_modified: '2026-01-19'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cra-canada-carbon-rebate-by-fsa
+  name: Number of Canada Carbon Rebate (CCR) Recipients and Amount Received by Forward Sortation Area (FSA) – 2023-2024 Benefit Year
+  name_fr: Nombre de bénéficiaires de la Remise canadienne sur le carbone (RCC) et le montant reçu par Région de Tri d’Acheminement (RTA) - année de prestation 2023-2024
+  description: Canada Carbon Rebate recipient counts and amounts by forward sortation area for the 2023-2024 benefit year.
+  url: https://open.canada.ca/data/en/dataset/b35ba70d-1b7e-4555-892c-a74c7726de06
+  type: dataset
+  publisher: Canada Revenue Agency
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b35ba70d-1b7e-4555-892c-a74c7726de06
+  metadata_modified: '2024-11-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: vac-service-standards
+  name: Veterans Affairs Canada Service Standards
+  name_fr: Anciens Combattants Canada Normes de service
+  description: Veterans Affairs Canada service standards and results for timely delivery of benefits, services and decisions.
+  url: https://open.canada.ca/data/en/dataset/111eb3cf-7774-4920-82fa-32231fb2f4ba
+  type: dataset
+  publisher: Veterans Affairs Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+    - military
+    - information_and_communications
+  licence: ca-ogl-lgo
+  formats:
+    - XLS
+    - CSV
+    - XLSX
+    - ODT
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 111eb3cf-7774-4920-82fa-32231fb2f4ba
+  metadata_modified: '2025-11-15'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: vac-programs-of-choice-benefit-grid
+  name: Veterans Affairs Canada Programs of Choice (POC) Benefit Grid
+  name_fr: Anciens Combattants CanadaTableaux d’avantages des programmes de choix
+  description: 'Machine-readable benefit grids for VAC Programs of Choice: services covered, dollar and frequency limits and approval requirements.'
+  url: https://open.canada.ca/data/en/dataset/a1450d35-2816-4a2c-8bac-ee1ee74a9738
+  type: dataset
+  publisher: Veterans Affairs Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - military
+    - health_and_safety
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - JSON
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a1450d35-2816-4a2c-8bac-ee1ee74a9738
+  metadata_modified: '2025-11-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-poverty-low-income-disability
+  name: Poverty and low-income statistics by disability status (11-10-0090-01)
+  name_fr: Statistiques sur la pauvreté et le faible revenu selon le statut d'incapacité (11-10-0090-01)
+  description: Canadian Income Survey poverty (MBM) and low-income rates by disability status, the basis of Official Poverty Line reporting for persons with disabilities.
+  url: https://open.canada.ca/data/en/dataset/5ac0dd76-f4ce-46b9-a3bf-9c35925156d6
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110009001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 5ac0dd76-f4ce-46b9-a3bf-9c35925156d6
+  metadata_modified: '2026-04-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-poverty-low-income-demographics
+  name: Poverty and low-income statistics by selected demographic characteristics (11-10-0093-01)
+  name_fr: Statistiques sur la pauvreté et le faible revenu selon certaines caractéristiques démographiques (11-10-0093-01)
+  description: Poverty (MBM) and low-income rates by selected demographic characteristics from the Canadian Income Survey.
+  url: https://open.canada.ca/data/en/dataset/9b5a9b21-42f8-4867-ac68-221f8f07b59b
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110009301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9b5a9b21-42f8-4867-ac68-221f8f07b59b
+  metadata_modified: '2026-04-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lim-thresholds
+  name: Low income measure (LIM) thresholds by income source and household size (11-10-0232-01)
+  name_fr: Seuils de la Mesure de faible revenu (MFR) selon la source de revenu et la taille du ménage (11-10-0232-01)
+  description: Low income measure (LIM) thresholds by income source and household size since 1976, for applying LIM poverty lines.
+  url: https://open.canada.ca/data/en/dataset/95be823a-fef8-490f-8dec-eb55cc13d632
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110023201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 95be823a-fef8-490f-8dec-eb55cc13d632
+  metadata_modified: '2026-04-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lico-thresholds
+  name: Low income cut-offs (LICOs) before and after tax by community size and family size, in current dollars (11-10-0241-01)
+  name_fr: Seuils de faible revenu (SFR) avant et après impôt selon la taille de la communauté et la taille de la famille, en dollars courants (11-10-0241-01)
+  description: Low income cut-offs (LICOs) before and after tax by community size and family size, current dollars, since 1976.
+  url: https://open.canada.ca/data/en/dataset/bb9f8da1-f39e-4fbe-b861-109fc72fb3d3
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110024101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: bb9f8da1-f39e-4fbe-b861-109fc72fb3d3
+  metadata_modified: '2026-04-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-low-income-entry-exit-rates
+  name: Low income entry and exit rates of tax filers in Canada (11-10-0024-01)
+  name_fr: Les taux d'entrée et de sortie du faible revenu des déclarants au Canada (11-10-0024-01)
+  description: Annual rates at which tax filers enter and exit low income, from longitudinal administrative data, for poverty dynamics.
+  url: https://open.canada.ca/data/en/dataset/5213a147-c82a-4c77-9452-174760f94248
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110002401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 5213a147-c82a-4c77-9452-174760f94248
+  metadata_modified: '2025-10-31'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-child-care-share-family-income
+  name: Proportion of annual family income spent on child care, by economic family type (11-10-0080-01)
+  name_fr: Proportion du revenu familial annuel dépensé en frais de garde d’enfants, selon le type de famille économique (11-10-0080-01)
+  description: Share of annual family income spent on child care by economic family type, from the Canadian Income Survey.
+  url: https://open.canada.ca/data/en/dataset/0c8e6de1-4352-4117-b5a2-00fa04c0a484
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110008001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 0c8e6de1-4352-4117-b5a2-00fa04c0a484
+  metadata_modified: '2026-04-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-css-loneliness-province
+  name: Loneliness by gender and province (45-10-0048-01)
+  name_fr: La solitude selon le genre et la province (45-10-0048-01)
+  description: Canadian Social Survey quarterly estimates of loneliness by gender and province.
+  url: https://open.canada.ca/data/en/dataset/5f294de2-91af-4bc8-9e19-8ae8dc8ef6f4
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4510004801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 5f294de2-91af-4bc8-9e19-8ae8dc8ef6f4
+  metadata_modified: '2025-02-19'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-css-sense-of-belonging-community
+  name: Sense of belonging to local community by gender and province (45-10-0052-01)
+  name_fr: Le sentiment d'appartenance à une collectivité locale selon le genre et la province (45-10-0052-01)
+  description: Canadian Social Survey estimates of sense of belonging to the local community by gender and province.
+  url: https://open.canada.ca/data/en/dataset/13c9eb24-78c2-4a1c-8521-1573f13a8d52
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4510005201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 13c9eb24-78c2-4a1c-8521-1573f13a8d52
+  metadata_modified: '2025-02-19'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-css-life-satisfaction-province
+  name: Life satisfaction by gender and province (13-10-0843-01)
+  name_fr: La satisfaction à l’égard de la vie selon le genre et la province (13-10-0843-01)
+  description: Canadian Social Survey quality-of-life estimates of life satisfaction by gender and province.
+  url: https://open.canada.ca/data/en/dataset/1914e139-1721-4652-b2f4-d2c805125bec
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310084301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1914e139-1721-4652-b2f4-d2c805125bec
+  metadata_modified: '2025-09-10'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-css-difficulty-meeting-financial-needs
+  name: Difficulty meeting financial needs, by gender and province (45-10-0086-01)
+  name_fr: Difficulté à répondre à ses besoins financiers, selon le genre et la province (45-10-0086-01)
+  description: Canadian Social Survey share of people reporting difficulty meeting financial needs, by gender and province.
+  url: https://open.canada.ca/data/en/dataset/ba136c56-ee9a-457d-bdc5-75bc5db5484a
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4510008601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: ba136c56-ee9a-457d-bdc5-75bc5db5484a
+  metadata_modified: '2026-01-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-css-someone-to-count-on
+  name: Having someone to count on by gender and province (45-10-0050-01)
+  name_fr: Avoir quelqu'un sur qui compter selon le genre et la province (45-10-0050-01)
+  description: Canadian Social Survey estimates of having someone to count on (social support), by gender and province.
+  url: https://open.canada.ca/data/en/dataset/e266a1b7-be68-4dd6-b2fc-978fa2468044
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4510005001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e266a1b7-be68-4dd6-b2fc-978fa2468044
+  metadata_modified: '2025-02-19'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-donor-rate-age-group
+  name: Donor rate and average annual donations, by age group (45-10-0031-01)
+  name_fr: Taux de donateurs et montant moyen des dons annuels, selon le groupe d'âge (45-10-0031-01)
+  description: 'General Social Survey on Giving, Volunteering and Participating: donor rate and average annual donations by age group (2018 and 2023 reference years).'
+  url: https://open.canada.ca/data/en/dataset/aa4fea5c-220b-42c6-86ed-dfbe914294a2
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4510003101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: aa4fea5c-220b-42c6-86ed-dfbe914294a2
+  metadata_modified: '2025-11-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nonprofit-production-income-outlay
+  name: Production, income and outlay accounts of non-profit institutions (36-10-0613-01)
+  name_fr: Comptes de la production, des revenus et des dépenses des institutions sans but lucratif (36-10-0613-01)
+  description: 'Non-profit institutions satellite account: production, income and outlay accounts of the non-profit sector, annual from 2007.'
+  url: https://open.canada.ca/data/en/dataset/781d85e0-21de-4ccd-aa8c-d0e09349d435
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610061301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 781d85e0-21de-4ccd-aa8c-d0e09349d435
+  metadata_modified: '2026-03-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nonprofit-employment-by-activity
+  name: Employment in non-profit institutions by activity (36-10-0615-01)
+  name_fr: Emplois dans les institutions sans but lucratif par activité (36-10-0615-01)
+  description: Employment in non-profit institutions by activity, annual from 2007, non-profit satellite account.
+  url: https://open.canada.ca/data/en/dataset/1c0bb6e2-5a3d-4fac-a189-af1d3d9d0cb2
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610061501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1c0bb6e2-5a3d-4fac-a189-af1d3d9d0cb2
+  metadata_modified: '2026-03-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-economic-value-volunteering
+  name: Economic value of volunteering activity (36-10-0618-01)
+  name_fr: Valeur économique de l'activité bénévole (36-10-0618-01)
+  description: Estimated economic value of volunteering activity in Canada from the non-profit institutions satellite account.
+  url: https://open.canada.ca/data/en/dataset/85de805e-53d0-49f6-bd98-6133f0bc6250
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610061801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 85de805e-53d0-49f6-bd98-6133f0bc6250
+  metadata_modified: '2026-03-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nonprofit-employment-type-of-worker
+  name: Employment in the non-profit sector by type of worker (36-10-0650-01)
+  name_fr: Les emplois dans le secteur des organismes sans but lucratif par type de travailleur (36-10-0650-01)
+  description: Employment in the non-profit sector by type of worker, annual 2010-2021.
+  url: https://open.canada.ca/data/en/dataset/2e792c7f-0415-4ef8-94eb-0434b4bcd0ef
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610065001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2e792c7f-0415-4ef8-94eb-0434b4bcd0ef
+  metadata_modified: '2023-09-18'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-rural-nonprofits-geography
+  name: Rural Canada non-profits, estimates of active non-profit organization counts, revenues and employment by geography (45-10-0107-01)
+  name_fr: Organismes sans but lucratif du Canada Rural, estimations du nombre d'organisations sans but lucratif actifs, des revenus et de l'emploi selon la région géographique (45-10-0107-01)
+  description: Estimated counts, revenues and employment of active non-profit organizations in rural Canada by geography, 2019 onward.
+  url: https://open.canada.ca/data/en/dataset/56d679fc-5fd7-46c5-86f4-8e7f4f4e7258
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4510010701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 56d679fc-5fd7-46c5-86f4-8e7f4f4e7258
+  metadata_modified: '2026-03-13'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nonprofit-funding-sources-2023
+  name: Sources of funding received by non-profit organizations, 2023 (33-10-0798-01)
+  name_fr: Sources de financement reçu par les organismes sans but lucratif, 2023 (33-10-0798-01)
+  description: Sources of funding received by non-profit organizations in 2023, from Statistics Canada's survey of non-profit organizations.
+  url: https://open.canada.ca/data/en/dataset/17b3251b-25f4-4717-8eff-aa43c83d6030
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310079801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 17b3251b-25f4-4717-8eff-aa43c83d6030
+  metadata_modified: '2024-03-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nonprofit-demand-capacity-2023
+  name: Change in level of demand and overall capacity for non-profit organizations to meet demand for services and products, 2023 (33-10-0803-01)
+  name_fr: Changement du niveau global de la demande et de la capacité de l'organisme sans but lucratif à répondre à la demande pour des services ou des produits, 2023 (33-10-0803-01)
+  description: Change in demand for non-profit services and their capacity to meet it, 2023 survey of non-profit organizations.
+  url: https://open.canada.ca/data/en/dataset/9e9c04d1-ced2-43c6-9270-e68a05663c41
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310080301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9e9c04d1-ced2-43c6-9270-e68a05663c41
+  metadata_modified: '2024-03-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nonprofit-groups-served-2023
+  name: Groups served by non-profit organization through its programs and activities, 2023 (33-10-0800-01)
+  name_fr: Groupes auxquels l'organisme a offert des services par l'entremise de ses programmes et ses activités, 2023 (33-10-0800-01)
+  description: Population groups served by non-profit organizations' programs and activities, 2023.
+  url: https://open.canada.ca/data/en/dataset/50ae1b07-7698-4cca-8fdf-4a13ba23246d
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310080001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 50ae1b07-7698-4cca-8fdf-4a13ba23246d
+  metadata_modified: '2024-03-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-shelters-snapshot-women-children
+  name: One day snapshot of women and accompanying children (number, percent, rate per 100,000) residing in residential facilities for victims of abuse… (35-10-0055-01)
+  name_fr: Profil instantané d’une journée des femmes et des enfants qui accompagnent (nombre, pourcentage, taux pour 100 000 personnes) résidant dans un établissement d’hébergement pour les victimes de violence
+  description: 'Survey of Residential Facilities for Victims of Abuse: one-day snapshot of women and accompanying children in shelters, by age group, with rates.'
+  url: https://open.canada.ca/data/en/dataset/b72949f1-35e2-4a2d-99d7-c5c375f12642
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510005501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - health_and_safety
+    - law
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b72949f1-35e2-4a2d-99d7-c5c375f12642
+  metadata_modified: '2026-05-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-shelters-services-offered
+  name: Percent of residential facilities for victims of abuse offering selected services (35-10-0058-01)
+  name_fr: Pourcentage d’établissements d’hébergement pour les victimes de violence offrant certains services (35-10-0058-01)
+  description: Share of residential facilities for victims of abuse offering selected services, from the Survey of Residential Facilities for Victims of Abuse.
+  url: https://open.canada.ca/data/en/dataset/baa71b8c-8939-4f30-a55e-22d41ce2c0c4
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510005801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - health_and_safety
+    - law
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: baa71b8c-8939-4f30-a55e-22d41ce2c0c4
+  metadata_modified: '2026-05-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-csd-persons-with-disabilities
+  name: Persons with and without disabilities aged 15 years and over, by age group and gender (13-10-0374-01)
+  name_fr: Personnes avec et sans incapacité âgées de 15 ans et plus, selon le groupe d'âge et le genre (13-10-0374-01)
+  description: 'Canadian Survey on Disability: persons aged 15+ with and without disabilities by age group and gender (2017 and 2022).'
+  url: https://open.canada.ca/data/en/dataset/c1f48cb9-da70-4b59-ac4d-3d759d851825
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310037401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c1f48cb9-da70-4b59-ac4d-3d759d851825
+  metadata_modified: '2026-03-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-csd-type-of-disability
+  name: Type of disability for persons with disabilities aged 15 years and over, by age group and gender (13-10-0376-01)
+  name_fr: Type d'incapacité pour les personnes âgées de 15 ans et plus, selon le groupe d'âge et le genre (13-10-0376-01)
+  description: 'Canadian Survey on Disability: persons with disabilities by type of disability, age group and gender (2017 and 2022).'
+  url: https://open.canada.ca/data/en/dataset/20f94cee-a316-4a53-8ce9-83ad6e70eefd
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310037601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 20f94cee-a316-4a53-8ce9-83ad6e70eefd
+  metadata_modified: '2026-03-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-csd-disabilities-cma
+  name: Persons with and without disabilities aged 15 years and over, census metropolitan areas (13-10-0750-01)
+  name_fr: Personnes avec et sans incapacité âgées de 15 ans et plus, régions métropolitaines de recensement (13-10-0750-01)
+  description: 'Canadian Survey on Disability: persons with and without disabilities aged 15+ for census metropolitan areas.'
+  url: https://open.canada.ca/data/en/dataset/585053cb-3c62-45c9-b54c-cc6dafcbf311
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310075001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 585053cb-3c62-45c9-b54c-cc6dafcbf311
+  metadata_modified: '2025-03-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-csd-barriers-programs-services
+  name: Barriers to accessibility related to programs and services for persons with disabilities aged 15 years and over, by severity, age group and gen… (13-10-0928-01)
+  name_fr: Obstacles à l’accessibilité dans le cadre des programmes et des services destinés aux personnes de 15 ans et plus ayant une incapacité, selon la sévérité, le groupe d’âge et le genre (13-10-0928-01)
+  description: 'Canadian Survey on Disability 2022: barriers to accessibility in programs and services, by disability severity, age group and gender.'
+  url: https://open.canada.ca/data/en/dataset/11bdde81-2f7c-4cda-8701-646c9c76573d
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310092801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 11bdde81-2f7c-4cda-8701-646c9c76573d
+  metadata_modified: '2024-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-gss-caregivers-population
+  name: Population providing care to a family member or friend with a long-term illness, disability or aging needs by sex and age group (44-10-0001-01)
+  name_fr: Personnes fournissant de l'aide à un membre de la famille ou un ami ayant un problème de santé de longue durée, une incapacité ou des besoins liés au vieillissement selon le sexe et le groupe d'âge (4
+  description: 'General Social Survey on caregiving: population providing care to family or friends with long-term illness, disability or aging needs, by sex and age.'
+  url: https://open.canada.ca/data/en/dataset/178d1f0d-0afc-4fbf-a6d5-c1a21dc7388b
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4410000101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 178d1f0d-0afc-4fbf-a6d5-c1a21dc7388b
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-gss-caregivers-government-support
+  name: Caregivers receiving financial support from government programs for providing care to family members or friends with a long-term health conditi… (44-10-0012-01)
+  name_fr: Les aidants recevant du soutien financier des programmes gouvernementaux pour avoir fourni des soins à un membre de la famille ou à un ami ayant un problème de santé de longue durée, une incapacité ph
+  description: Caregivers receiving financial support from government programs for caring for family or friends, from the General Social Survey.
+  url: https://open.canada.ca/data/en/dataset/fed15f20-a3a0-4a09-b455-1ce45e621f1f
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4410001201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: fed15f20-a3a0-4a09-b455-1ce45e621f1f
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-child-care-waitlists
+  name: Waitlists for child care, children aged 0 to 5 years (42-10-0106-01)
+  name_fr: Listes d’attente pour les services de garde, enfants âgés de 0 à 5 ans (42-10-0106-01)
+  description: 'Survey on Early Learning and Child Care Arrangements: waitlists for child care for children aged 0 to 5 (2022-2025).'
+  url: https://open.canada.ca/data/en/dataset/01e7a093-a93d-45a9-9d80-e2c42bef7cd9
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4210010601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - education_and_training
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 01e7a093-a93d-45a9-9d80-e2c42bef7cd9
+  metadata_modified: '2025-10-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-elcc-use-children-0-5
+  name: Use of early learning and child care arrangements, children aged 0 to 5 years (42-10-0103-01)
+  name_fr: Recours aux services d'apprentissage et de garde des jeunes enfants, enfants âgés de 0 à 5 ans (42-10-0103-01)
+  description: Share of children aged 0-5 in early learning and child care arrangements, from the Survey on Early Learning and Child Care Arrangements.
+  url: https://open.canada.ca/data/en/dataset/181bb695-da25-46e4-bb8f-3902c10fb600
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4210010301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - education_and_training
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 181bb695-da25-46e4-bb8f-3902c10fb600
+  metadata_modified: '2025-10-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-ei-beneficiaries-type-of-benefit
+  name: Employment insurance beneficiaries by type of income benefits, monthly, unadjusted for seasonality (14-10-0009-01)
+  name_fr: Prestataires d'assurance-emploi selon le genre de prestations de revenu, données mensuelles non désaisonnalisées (14-10-0009-01)
+  description: Monthly EI beneficiaries by type of income benefit, unadjusted, since 1997.
+  url: https://open.canada.ca/data/en/dataset/877938bd-9730-4d43-9048-26da1d05d090
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410000901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 877938bd-9730-4d43-9048-26da1d05d090
+  metadata_modified: '2026-11-18'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-ei-coverage
+  name: Employment insurance coverage, monthly, unadjusted for seasonality (14-10-0006-01)
+  name_fr: Couverture d'assurance-emploi, données mensuelles non désaisonnalisées (14-10-0006-01)
+  description: Monthly Employment Insurance coverage statistics, unadjusted, from EI administrative data.
+  url: https://open.canada.ca/data/en/dataset/9bb5fd5a-3f6d-4689-badc-66fa03b581c8
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410000601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9bb5fd5a-3f6d-4689-badc-66fa03b581c8
+  metadata_modified: '2026-11-18'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-ei-beneficiaries-economic-region
+  name: Employment Insurance beneficiaries by economic region, monthly, unadjusted for seasonality (14-10-0343-01)
+  name_fr: Prestataires d'assurance-emploi par région économique, données mensuelles non désaisonnalisées (14-10-0343-01)
+  description: Monthly EI beneficiaries by economic region, unadjusted for seasonality, since 2000.
+  url: https://open.canada.ca/data/en/dataset/820b3aa9-09f0-4725-b50b-024914b6ce3c
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410034301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 820b3aa9-09f0-4725-b50b-024914b6ce3c
+  metadata_modified: '2026-11-18'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-census-low-income-csd-2021
+  name: 'Low-income status by age and gender: Canada, provinces and territories, census divisions and census subdivisions (98-10-0103-01)'
+  name_fr: 'Situation de faible revenu, selon l’âge et le genre : Canada, provinces et territoires, divisions de recensement et subdivisions de recensement (98-10-0103-01)'
+  description: 2021 Census low-income status by age and gender for provinces, census divisions and census subdivisions.
+  url: https://open.canada.ca/data/en/dataset/80cb1fa7-655b-44fd-b8d1-6bb39c298211
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810010301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 80cb1fa7-655b-44fd-b8d1-6bb39c298211
+  metadata_modified: '2023-11-08'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-census-northern-mbm-2021
+  name: 'Individual Northern Market Basket Measure poverty status by economic family characteristics of persons: Canada, territories, census divisions a… (98-10-0109-01)'
+  name_fr: 'Situation de pauvreté des personnes d’après la Mesure du panier de consommation du Nord, selon les caractéristiques de la famille économique des personnes : Canada, territoires, divisions de recenseme'
+  description: 2021 Census poverty status by the Northern Market Basket Measure for territories, census divisions and subdivisions, by economic family characteristics.
+  url: https://open.canada.ca/data/en/dataset/ba029b14-ac42-4641-a668-d88246fb137a
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810010901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: ba029b14-ac42-4641-a668-d88246fb137a
+  metadata_modified: '2023-11-15'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-youth-low-income-households
+  name: Percentage of the population aged 0 to 24 living in low-income households, by age group and type of living arrangement (37-10-0129-01)
+  name_fr: Pourcentage de la population âgée de 0 à 24 ans vivant dans un ménage à faible revenu, selon le groupe d’âge et la situation des particuliers dans le ménage (37-10-0129-01)
+  description: Share of children and youth aged 0-24 living in low-income households, by age group and living arrangement, since 1995.
+  url: https://open.canada.ca/data/en/dataset/c20c1ecd-9cd4-4df1-9bb5-bd211b90531e
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3710012901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - economics_and_industry
+    - education_and_training
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c20c1ecd-9cd4-4df1-9bb5-bd211b90531e
+  metadata_modified: '2026-10-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-t1ff-cflim-low-income
+  name: After-tax low income status of tax filers and dependants based on Census Family Low Income Measure (CFLIM-AT), by family type and family type c… (11-10-0018-01)
+  name_fr: Situation de faible revenu après impôt des déclarants et dépendants selon la Mesure de faible revenu de la famille de recensement (FRMFR - ApI), selon le type de famille et la composition de la famill
+  description: T1 Family File after-tax low income (CFLIM-AT) of tax filers and dependants by family type, available for small geographies.
+  url: https://open.canada.ca/data/en/dataset/9fca98d2-6f3e-47ff-b85f-b87963d29d9a
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110001801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9fca98d2-6f3e-47ff-b85f-b87963d29d9a
+  metadata_modified: '2025-07-18'
   verified:
     date: '2026-12-03'
     status: ok

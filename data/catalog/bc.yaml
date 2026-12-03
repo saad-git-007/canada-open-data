@@ -10316,3 +10316,281 @@
     status: ok
     code: 200
     via: http
+- id: uvic-landscapes-of-injustice-archive
+  name: Landscapes of Injustice research database (Japanese Canadian dispossession)
+  description: Thousands of digitized records and oral histories on the 1940s dispossession of Japanese Canadians, gathered from archives across Canada.
+  url: https://loi.uvic.ca/archive/
+  type: dataset
+  publisher: University of Victoria and Nikkei National Museum & Cultural Centre
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+    - law
+  licence: terms-of-use
+  licence_url: https://loi.uvic.ca/archive/
+  openness_note: Record-level XML metadata downloadable; publication and licensing set by the site's terms of use.
+  formats:
+    - HTML
+    - XML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-royal-bc-museum-collections-genealogy
+  name: Royal BC Museum and BC Archives collections search (incl. genealogy indexes)
+  description: Search BC Archives genealogy indexes (births, marriages, deaths, colonial records), archival descriptions and museum collections.
+  url: https://search-collections.royalbcmuseum.bc.ca/
+  type: portal
+  publisher: Royal BC Museum (BC Archives)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - history_and_archaeology
+    - persons
+  licence: terms-of-use
+  licence_url: https://search-collections.royalbcmuseum.bc.ca/
+  openness_note: Free online search; reuse of records and images subject to Royal BC Museum terms.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-mcfd-cases-in-care-demographics
+  name: Children and Family Development - Cases in Care Demographics (B.C.)
+  description: Monthly B.C. children in care by legal category, placement type, MCFD region and Aboriginal indicator.
+  url: https://catalogue.data.gov.bc.ca/dataset/children-and-family-development-cases-in-care-demographics
+  type: dataset
+  publisher: B.C. Ministry of Children and Family Development
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - persons
+  licence: bc-oglbc
+  formats:
+    - JSON
+    - XLSX
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: children-and-family-development-cases-in-care-demographics
+  metadata_modified: '2025-03-15'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-mcfd-cases-in-care-history
+  name: Children and Family Development - Cases in Care History (B.C.)
+  description: Monthly number of B.C. children in care by age group over time.
+  url: https://catalogue.data.gov.bc.ca/dataset/children-and-family-development-cases-in-care-history
+  type: dataset
+  publisher: B.C. Ministry of Children and Family Development
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - persons
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - JSON
+    - XLSX
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: children-and-family-development-cases-in-care-history
+  metadata_modified: '2025-03-15'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-fatalities-children-youth-in-care
+  name: Fatalities of Children and Youth in Care (B.C.)
+  description: Fatalities of B.C. children and youth in care as categorized by the Chief Coroner.
+  url: https://catalogue.data.gov.bc.ca/dataset/fatalities-of-children-and-youth-in-care
+  type: dataset
+  publisher: B.C. Ministry of Children and Family Development
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - persons
+    - health_and_safety
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: fatalities-of-children-and-youth-in-care
+  metadata_modified: '2023-04-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-respite-medical-benefits-special-needs
+  name: Respite and Medical Benefits Monthly Caseload for Children and Youth with Special Needs (B.C.)
+  description: Monthly Medical Benefits and Respite case files for children and youth with special needs by MCFD region, April 2002 onward.
+  url: https://catalogue.data.gov.bc.ca/dataset/respite-and-medical-benefits-monthly-caseload-for-children-and-youth-with-special-needs
+  type: dataset
+  publisher: B.C. Ministry of Children and Family Development
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - persons
+    - health_and_safety
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - JSON
+    - XLS
+    - TXT
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: respite-and-medical-benefits-monthly-caseload-for-children-and-youth-with-special-needs
+  metadata_modified: '2022-04-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-mcfd-offices-regions
+  name: Children and Family Development - Offices and Regions. (B.C.)
+  description: B.C. Ministry of Children and Family Development office locations and regional information.
+  url: https://catalogue.data.gov.bc.ca/dataset/children-and-family-development-offices-and-regions
+  type: dataset
+  publisher: B.C. Ministry of Children and Family Development
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - persons
+  licence: bc-oglbc
+  formats:
+    - XLSX
+    - CSV
+    - JSON
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: children-and-family-development-offices-and-regions
+  metadata_modified: '2025-03-15'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-eap-by-municipality
+  name: BC Employment and Assistance Program by Municipality
+  description: Monthly BC Employment and Assistance cases, recipients and dependent children for the 75 municipalities with the highest caseloads, 1995 onward.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-employment-and-assistance-program-by-municipality
+  type: dataset
+  publisher: B.C. Ministry of Social Development and Poverty Reduction
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - persons
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-employment-and-assistance-program-by-municipality
+  metadata_modified: '2026-11-28'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-eap-flow
+  name: BC Employment and Assistance Program Flow
+  description: 'Monthly BC Employment and Assistance caseload flow since 1997: starting (new and cycling), continuing, transitioning and stopping cases.'
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-employment-and-assistance-program-flow
+  type: dataset
+  publisher: B.C. Ministry of Social Development and Poverty Reduction
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - persons
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-employment-and-assistance-program-flow
+  metadata_modified: '2026-11-28'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-socioeconomic-index
+  name: B.C. Socioeconomic Index
+  description: BC Stats Socioeconomic, Community and Health Index summarizing socioeconomic wellbeing across B.C. geographic areas.
+  url: https://catalogue.data.gov.bc.ca/dataset/b-c-socioeconomic-index
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - persons
+    - health_and_safety
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: b-c-socioeconomic-index
+  metadata_modified: '2026-03-10'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

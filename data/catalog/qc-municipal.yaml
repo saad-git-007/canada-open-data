@@ -51,7 +51,7 @@
     platform: ckan
     endpoint: https://donnees.montreal.ca/api/3/action
     id: actes-criminels
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -8210,6 +8210,515 @@
     - SHP
   frequency: as_needed
   auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-aerial-photos-1958-1975
+  name: Vertical aerial views of the island of Montréal, 1958-1975
+  name_fr: Vues aériennes verticales de l'île de Montréal, 1958-1975
+  description: 2,096 archival vertical aerial photos of the island of Montréal taken in eight series from 1958 to 1975, showing urban growth.
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-vues-aeriennes-de-montreal-1958-1975
+  type: bulk
+  publisher: Ville de Montréal (Archives de Montréal)
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - history_and_archaeology
+  licence: terms-of-use
+  licence_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  openness_note: Archival photos under CC BY-NC-SA with required credit line.
+  formats:
+    - CSV
+    - XLS
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-historic-places-of-interest
+  name: Laval places of historical interest
+  name_fr: Localisation des lieux d'intérêt historique (Laval)
+  description: Locations of places of historical interest identified in Laval's revised land-use and development plan (cultural heritage component).
+  url: https://www.donneesquebec.ca/recherche/dataset/localisation-des-lieux-d-interet-historique
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - history_and_archaeology
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - GeoJSON
+    - KML
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-quebec-city-places-of-worship
+  name: Québec City places of worship
+  name_fr: Lieux de culte (Ville de Québec)
+  description: Cartographic inventory of places of worship on the territory of Québec City, with location and attributes for mapping and planning.
+  url: https://www.donneesquebec.ca/recherche/dataset/vque_45
+  type: dataset
+  publisher: Ville de Québec
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Québec
+  subjects:
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - KML
+    - GEOJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/915d7934-cbc7-4ae6-b968-4bdd801a8e95
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: vque_45
+  metadata_modified: '2026-08-18'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-indice-equite-milieux-vie
+  name: Indice d'équité des milieux de vie (Montréal)
+  name_fr: Indice d'équité des milieux de vie
+  description: Montréal territorial index locating neighbourhoods that combine urban vulnerabilities, to target equitable investment in services and facilities.
+  url: https://donnees.montreal.ca/dataset/indice-equite-milieux-vie
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: cc-by-4.0
+  formats:
+    - WEB
+    - CSV
+    - GEOJSON
+    - PDF
+    - SHP
+    - XLS
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: indice-equite-milieux-vie
+  metadata_modified: '2026-08-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-programmes-subventions-population
+  name: Programmes et subventions destinés à la population et aux organismes (Montréal)
+  name_fr: Programmes et subventions destinés à la population et aux organismes
+  description: Daily-updated list of City of Montréal programs and grants for residents and community organizations, as published on montreal.ca.
+  url: https://donnees.montreal.ca/dataset/programmes-subventions-destines-population
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - government_and_politics
+    - society_and_culture
+  licence: cc-by-4.0
+  formats:
+    - CSV
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: programmes-subventions-destines-population
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-lieux-batiments-vocation-publique
+  name: Lieux et bâtiments à vocation publique (Montréal)
+  name_fr: Lieux et bâtiments à vocation publique
+  description: Montréal public places and buildings with addresses, opening hours and available facilities and amenities, incl. universal accessibility services.
+  url: https://donnees.montreal.ca/dataset/lieux-batiments-vocation-publique
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - SHP
+    - GEOJSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: lieux-batiments-vocation-publique
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-lieux-publics-climatises
+  name: Lieux publics climatisés (Montréal cooling places)
+  name_fr: Lieux publics climatisés
+  description: Addresses of air-conditioned public places in Montréal where residents can cool off during heat waves.
+  url: https://donnees.montreal.ca/dataset/lieux-publics-climatises
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - health_and_safety
+    - society_and_culture
+  licence: cc-by-4.0
+  formats:
+    - CSV
+    - JSON
+  frequency: P1W
+  auth: none
+  also_listed_at:
+    - https://www.donneesquebec.ca/recherche/dataset/vmtl-lieux-publics-climatises
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: lieux-publics-climatises
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-subventions-comite-executif
+  name: Subventions - Comité exécutif (Montréal grants)
+  name_fr: Subventions du comité exécutif
+  description: Grants awarded by Montréal's executive committee for city-centre and agglomeration responsibilities.
+  url: https://donnees.montreal.ca/dataset/subventions-du-comite-executif
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: cc-by-4.0
+  formats:
+    - WEB
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: subventions-du-comite-executif
+  metadata_modified: '2026-05-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-portrait-pauvrete-2021
+  name: Portrait des arrondissements sur la pauvreté, 2021 (Montréal)
+  name_fr: Portrait des arrondissements sur la pauvreté, 2021
+  description: Thematic poverty profiles for the Montréal agglomeration, city and each borough from 2021 Census data; companion portraits cover seniors, youth, children.
+  url: https://donnees.montreal.ca/dataset/portrait-thematique-sur-la-pauvrete-2021
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: cc-by-4.0
+  formats:
+    - HTML (links to files)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: portrait-thematique-sur-la-pauvrete-2021
+  metadata_modified: '2025-02-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-portrait-aines-2021
+  name: Portrait des arrondissements sur les personnes aînées, 2021 (Montréal)
+  name_fr: Portrait des arrondissements sur les personnes aînées, 2021
+  description: Profiles of the 65+ population for the Montréal agglomeration, city and each borough, from 2021 Census data, for seniors' services planning.
+  url: https://donnees.montreal.ca/dataset/portrait-thematique-sur-les-personnes-ainees-2021
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+  licence: cc-by-4.0
+  formats:
+    - HTML (links to files)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: portrait-thematique-sur-les-personnes-ainees-2021
+  metadata_modified: '2025-02-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-library-top-borrowed
+  name: Palmarès des documents les plus empruntés (Bibliothèques de Montréal)
+  name_fr: Palmarès des documents les plus empruntés
+  description: Top 20 most-borrowed documents for each of Montréal's 45 libraries, published by Bibliothèques de Montréal.
+  url: https://donnees.montreal.ca/dataset/palmares-des-documents-les-plus-empruntes
+  type: dataset
+  publisher: Ville de Montréal (Bibliothèques de Montréal)
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - arts_music_literature
+  licence: cc-by-4.0
+  formats:
+    - TSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: palmares-des-documents-les-plus-empruntes
+  metadata_modified: '2025-02-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-saguenay-bottin-organismes
+  name: Bottin des organismes (Saguenay)
+  name_fr: Bottin des organismes
+  description: Directory of community organizations serving the population of Saguenay, with contact details.
+  url: https://www.donneesquebec.ca/recherche/dataset/sag_bottin-des-organismes
+  type: dataset
+  publisher: Ville de Saguenay
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Saguenay
+  subjects:
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: sag_bottin-des-organismes
+  metadata_modified: '2024-08-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-repentigny-lieux-publics-climatises
+  name: Lieux publics climatisés (Repentigny)
+  name_fr: Lieu public climatisé
+  description: Locations of air-conditioned public places in Repentigny for heat-wave relief.
+  url: https://www.donneesquebec.ca/recherche/dataset/lieu-public-climatise
+  type: dataset
+  publisher: Ville de Repentigny
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Repentigny
+  subjects:
+    - health_and_safety
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - SHP
+    - KML
+    - JSON
+    - GEOJSON
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: lieu-public-climatise
+  metadata_modified: '2026-11-28'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sherbrooke-batiments-services-municipaux
+  name: Bâtiments et services municipaux (Sherbrooke)
+  name_fr: Bâtiments et services municipaux
+  description: Main municipal buildings and service points in Sherbrooke with subtype and location.
+  url: https://www.donneesquebec.ca/recherche/dataset/4f4763db04234d578c6931465fa3d6a4_0
+  type: dataset
+  publisher: Ville de Sherbrooke
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Sherbrooke
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - ESRIREST
+    - GEOJSON
+    - CSV
+    - KML
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 4f4763db04234d578c6931465fa3d6a4_0
+  metadata_modified: '2026-06-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-rimouski-lieux-publics
+  name: Lieux publics (Rimouski)
+  name_fr: Lieux publics
+  description: Public places in Rimouski incl. cultural, leisure, recreation and sports centres and municipal offices, with locations.
+  url: https://www.donneesquebec.ca/recherche/dataset/lieux-publics
+  type: dataset
+  publisher: Ville de Rimouski
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Rimouski
+  subjects:
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - CSV
+    - GEOJSON
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: lieux-publics
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-gatineau-lieux-publics
+  name: Lieux publics normés (Gatineau)
+  name_fr: Lieux publics normé v1
+  description: Public places in Gatineau published in the standardized (normé) public-places schema, as GeoJSON.
+  url: https://www.donneesquebec.ca/recherche/dataset/vgat-lieux-publics-norme-v1
+  type: dataset
+  publisher: Ville de Gatineau
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Gatineau
+  subjects:
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: vgat-lieux-publics-norme-v1
+  metadata_modified: '2025-04-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-shawinigan-bibliotheques
+  name: Bibliothèques (Shawinigan)
+  name_fr: Bibliothèques - Ville de Shawinigan
+  description: Point layer of Shawinigan's municipal libraries.
+  url: https://www.donneesquebec.ca/recherche/dataset/shawi-bibliotheque-point
+  type: dataset
+  publisher: Ville de Shawinigan
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Shawinigan
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: shawi-bibliotheque-point
+  metadata_modified: '2026-07-27'
   verified:
     date: '2026-12-03'
     status: ok

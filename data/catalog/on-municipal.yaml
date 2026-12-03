@@ -3272,7 +3272,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: lobbyist-registry
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -6191,7 +6191,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: parks-drinking-fountains
-  metadata_modified: '2026-11-28'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -11241,7 +11241,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: catalogue-quality-scores
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -15090,6 +15090,2765 @@
     - SHP
     - GeoJSON
   frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-barrie-poppy-streets
+  name: Barrie Poppy Streets (streets named after Canadian war veterans)
+  description: Point locations of Barrie streets named after Canadian war veterans, used for the city's Poppy Streets remembrance map.
+  url: https://services3.arcgis.com/C964zBpHgJUpj4d0/arcgis/rest/services/Poppy_Street_WEB_MAP/FeatureServer
+  docs_url: https://www.arcgis.com/home/item.html?id=8f040708498a49b3bf575a9e60198208
+  type: api
+  publisher: City of Barrie
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Barrie
+  subjects:
+    - military
+    - history_and_archaeology
+  licence: terms-of-use
+  licence_url: https://www.arcgis.com/home/item.html?id=8f040708498a49b3bf575a9e60198208
+  openness_note: Item licence text states copyright City of Barrie with no warranty; no open licence named.
+  formats:
+    - Esri REST
+    - GeoJSON
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-historical-imagery-services
+  name: Kingston historical imagery services (1865 map, 1908-11 and 1924 fire insurance plans, air photos 1953-1990)
+  description: Map services of an orthorectified 1865 map of downtown Kingston, 1908-11 and 1924 fire insurance plans, and historical air photos.
+  url: https://api.cityofkingston.ca/gis_unfed/rest/services/Imagery
+  docs_url: https://www.arcgis.com/home/item.html?id=16060f6cbee54853b531a85badd56814
+  type: api
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - Esri REST
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-places-of-worship
+  name: Toronto Places of Worship
+  description: Point locations of churches, synagogues, temples, mosques, ashrams and other places of worship in Toronto (one-off 2006 capture, not refreshed).
+  url: https://open.toronto.ca/dataset/places-of-worship/
+  type: dataset
+  publisher: City of Toronto (Social Development, Finance & Administration)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: places-of-worship
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-niagara-region-places-of-worship
+  name: Niagara Region Places of Worship
+  description: Locations of places of worship across Niagara Region with name and denomination, for community and emergency planning.
+  url: https://niagaraopendata.ca/dataset/places-of-worship
+  type: dataset
+  publisher: Regional Municipality of Niagara
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Niagara Region
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://niagaraopendata.ca/pages/open-government-license-2-0-niagara-region
+  formats:
+    - WEB PAGE
+    - ARCGIS GEOSERVICES REST API
+    - CSV
+    - ZIP
+    - GEOJSON
+    - KML
+    - TXT
+    - XLSX
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://niagaraopendata.ca/api/3/action
+    id: places-of-worship
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-niagara-falls-places-of-worship
+  name: Niagara Falls Places of Worship
+  description: Inventory of places of worship in the City of Niagara Falls, maintained as organizations open and close.
+  url: https://niagaraopendata.ca/dataset/niagara-falls-places-of-worship
+  type: dataset
+  publisher: City of Niagara Falls
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Niagara Falls
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://niagaraopendata.ca/pages/open-government-license-2-0-niagara-region
+  formats:
+    - WEB PAGE
+    - ARCGIS GEOSERVICES REST API
+    - CSV
+    - ZIP
+    - GEOJSON
+    - KML
+    - TXT
+    - XLSX
+  frequency: irregular
+  auth: none
+  also_listed_at:
+    - https://www.arcgis.com/home/item.html?id=856f380cb5274c929fb9433e19a03946
+  source:
+    platform: ckan
+    endpoint: https://niagaraopendata.ca/api/3/action
+    id: niagara-falls-places-of-worship
+  metadata_modified: '2026-11-28'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-peel-places-of-worship
+  name: Peel Region Places of Worship
+  description: Known places of worship in Peel Region (Brampton, Mississauga, Caledon) with religion, address and location.
+  url: https://www.arcgis.com/home/item.html?id=ed9419082eb7427e9b4b8c4e7b4f745d
+  docs_url: https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Places_of_Worship/FeatureServer
+  type: api
+  publisher: Regional Municipality of Peel
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Peel Region
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: irregular
+  auth: none
+  also_listed_at:
+    - https://www.arcgis.com/home/item.html?id=e2755f3a31ab48489e6f07c542c2b6f8
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-places-of-worship
+  name: Hamilton Places of Worship
+  description: Locations of buildings used for religious congregations in the City of Hamilton.
+  url: https://www.arcgis.com/home/item.html?id=981f0900bd9f4554939d4751605b074b
+  docs_url: https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Places_of_Worship/FeatureServer
+  type: api
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-places-of-worship
+  name: Kitchener Places of Worship
+  description: Places of worship in the City of Kitchener as point locations, listed by the city as updated daily.
+  url: https://www.arcgis.com/home/item.html?id=bd8fbd5218104ab0b05513f75b089622
+  docs_url: https://services1.arcgis.com/qAo1OsXi67t7XgmS/arcgis/rest/services/Places_of_Worship/FeatureServer
+  type: api
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-waterloo-places-of-worship
+  name: Waterloo Places of Worship
+  description: Points representing places of worship throughout the City of Waterloo, Ontario.
+  url: https://www.arcgis.com/home/item.html?id=5d90eeb4db7d49ab99f0565ff612eb1c
+  docs_url: https://services.arcgis.com/ZpeBVw5o1kjit7LT/arcgis/rest/services/PlacesOfWorship/FeatureServer
+  type: api
+  publisher: City of Waterloo
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Waterloo
+  subjects:
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: Licence field is blank on the item; published by the City of Waterloo open data account.
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-cambridge-places-of-worship
+  name: Cambridge Places of Worship
+  description: Places of worship in the City of Cambridge, Ontario, from the city open data map service.
+  url: https://www.arcgis.com/home/item.html?id=49d826ef46ed4d1e8a6f52b1f4e84bcd
+  docs_url: https://maps.cambridge.ca/arcgispub03/rest/services/OpenData2/MapServer/0
+  type: api
+  publisher: City of Cambridge
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Cambridge
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-places-of-worship
+  name: Kingston Places of Worship
+  description: Places of worship (churches, synagogues, mosques and others) in the City of Kingston, tagged as critical facilities.
+  url: https://www.arcgis.com/home/item.html?id=961ada2638dd4c7fa3766aaf0ce698cc
+  docs_url: https://services1.arcgis.com/5GRYvurYYUwAecLQ/arcgis/rest/services/Place_of_Worship1/FeatureServer
+  type: api
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-oshawa-places-of-worship
+  name: Oshawa Places of Worship
+  description: Locations of places of worship throughout the City of Oshawa.
+  url: https://www.arcgis.com/home/item.html?id=9298228642fb4331834cab4ff65f8f8a
+  docs_url: https://map.oshawa.ca/arcgis/rest/services/Operational/OpenData/MapServer/5
+  type: api
+  publisher: City of Oshawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Oshawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ajax-places-of-worship
+  name: Ajax Places of Worship
+  description: Churches, mosques, temples, synagogues and other places of worship in the Town of Ajax.
+  url: https://www.arcgis.com/home/item.html?id=f95ea2ea33f842e8becab17551b234c2
+  docs_url: https://ajaxmaps.ajax.ca/gisernie/rest/services/Public/Ajax_Open_Data/MapServer/4
+  type: api
+  publisher: Town of Ajax
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ajax
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-orangeville-places-of-worship
+  name: Orangeville Places of Worship
+  description: Places of worship in the Town of Orangeville, Ontario, as point features.
+  url: https://www.arcgis.com/home/item.html?id=d1e7ea1c29274df3b30811575e593577
+  docs_url: https://services3.arcgis.com/pCmV4YWmyIH9CmGq/arcgis/rest/services/Places_of_Worship/FeatureServer
+  type: api
+  publisher: Town of Orangeville
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Orangeville
+  subjects:
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: Licence field blank on the item; published by the Open Data Orangeville account.
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-belleville-churches
+  name: Belleville Churches and Places of Worship
+  description: Locations of churches and places of worship in the City of Belleville, Ontario.
+  url: https://www.arcgis.com/home/item.html?id=74ca071f5d5b434a8b681a5f905bd801
+  docs_url: https://services2.arcgis.com/l8GRYtTYXpMUcOYV/arcgis/rest/services/Churches/FeatureServer
+  type: api
+  publisher: City of Belleville
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Belleville
+  subjects:
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: Item licence listed as Unknown.
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-peterborough-places-of-faith
+  name: Peterborough Places of Faith
+  description: Inventory of places of faith in the City of Peterborough, tagged as heritage and culture.
+  url: https://www.arcgis.com/home/item.html?id=442f35d85c3846dca0684e66e612d98e
+  docs_url: https://services1.arcgis.com/JOTjMnANji9YTrZ2/arcgis/rest/services/Places_of_Faith/FeatureServer
+  type: api
+  publisher: City of Peterborough
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Peterborough
+  subjects:
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: Licence field blank on the item.
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-essex-county-places-of-worship
+  name: County of Essex Places of Worship
+  description: Places of worship across the County of Essex, Ontario, from the county open data community information service.
+  url: https://www.arcgis.com/home/item.html?id=7ade7b73592e482ca763af6e8346d094
+  docs_url: https://cwserver.countyofessex.ca/arcgis/rest/services/OpenData/Community_Information/MapServer/0
+  type: api
+  publisher: County of Essex
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Essex County
+  subjects:
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: Item states County of Essex copyright and no warranty; no open licence named.
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-huron-county-places-of-worship
+  name: Huron County Places of Worship
+  description: Places of worship across Huron County, Ontario, as point features.
+  url: https://www.arcgis.com/home/item.html?id=cdf9ad022a744f7e88bcb01cbce15685
+  docs_url: https://services1.arcgis.com/Nl1VlZHemqspPW1n/arcgis/rest/services/Places_of_Worship/FeatureServer
+  type: api
+  publisher: County of Huron
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Huron County
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-chatham-kent-churches
+  name: Chatham-Kent Churches
+  description: Church locations in the Municipality of Chatham-Kent, published by the municipal open data account.
+  url: https://www.arcgis.com/home/item.html?id=13d5db10c73342fe88158cdce8aab786
+  docs_url: https://services1.arcgis.com/BlSm9A1poQIGIz9S/arcgis/rest/services/Churches/FeatureServer
+  type: api
+  publisher: Municipality of Chatham-Kent
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Chatham-Kent
+  subjects:
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: Licence field blank on the item; last modified 2017.
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-york-region-ethnocultural-religious-diversity-da
+  name: York Region ethnocultural and religious diversity by dissemination area, 2021 Census
+  description: 2021 Census ethnocultural and religious diversity breakdown for York Region dissemination areas, as a mappable feature layer.
+  url: https://www.arcgis.com/home/item.html?id=9842fcc1cbda41c6a4ef4fdb38264718
+  docs_url: https://services1.arcgis.com/GzvOwaQBbX7KLiuG/arcgis/rest/services/myProfile_of_Ethnocultural_and_Religious_Diversity_by_Dissemination_Area__2021_Census/FeatureServer
+  type: api
+  publisher: Regional Municipality of York
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-peel-census-2021-ethnic-diversity-religion
+  name: Peel Region 2021 Census ethnic diversity and religion (CD, CSD and census tract)
+  description: 2021 Census ethnic diversity and religion counts for Peel Region, its municipalities and (in a companion layer) census tracts.
+  url: https://www.arcgis.com/home/item.html?id=bae4c592ffe04e819c9d78a32ef00785
+  docs_url: https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Census2021_CDCSD_EthnicDiversityReligion/FeatureServer
+  type: api
+  publisher: Regional Municipality of Peel
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Peel Region
+  subjects:
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: not_planned
+  auth: none
+  also_listed_at:
+    - https://www.arcgis.com/home/item.html?id=068cf7c7bb164b0a83d190ca84be0d53
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-brampton-religion-census-tract-2021
+  name: Brampton 2021 religion by census tract
+  description: Statistics Canada 2021 Census religion data for Brampton census tracts, as a feature layer.
+  url: https://www.arcgis.com/home/item.html?id=e8964d2a97ad4466be0938bed7a8071d
+  docs_url: https://services3.arcgis.com/rl7ACuZkiFsmDA2g/ArcGIS/rest/services/Census_2021/FeatureServer/34
+  type: api
+  publisher: City of Brampton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Brampton
+  subjects:
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-census-religion
+  name: Hamilton census religion by ward
+  description: Census religion counts for each Hamilton ward and the city total.
+  url: https://www.arcgis.com/home/item.html?id=9dca266ba7a54108acfc4a015601b2c8
+  docs_url: https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Census_Religion/FeatureServer
+  type: api
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-peterborough-census-2021-religion
+  name: Peterborough 2021 Census religion by neighbourhood
+  description: Statistics Canada 2021 Census population by religion for Peterborough neighbourhoods and the city.
+  url: https://www.arcgis.com/home/item.html?id=a8f723a971ae493195f504302f89f1e3
+  docs_url: https://services1.arcgis.com/JOTjMnANji9YTrZ2/arcgis/rest/services/Census_2021_Religion/FeatureServer
+  type: api
+  publisher: City of Peterborough
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Peterborough
+  subjects:
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: Item requires acceptance of the City of Peterborough Open Data Terms of Use.
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-niagara-falls-census-2021-religion
+  name: Niagara Falls 2021 Census religion
+  description: Statistics Canada 2021 Census religion information for areas of the City of Niagara Falls.
+  url: https://www.arcgis.com/home/item.html?id=ea2d29eb61bd44bebce6fd9b3f06b3d8
+  docs_url: https://services9.arcgis.com/oMFQlUUrLd1Uh1bd/arcgis/rest/services/Niagara_Falls_2021_Census_All_Data/FeatureServer/6
+  type: api
+  publisher: City of Niagara Falls
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Niagara Falls
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-census-2021-ethnic-diversity-religion
+  name: Kingston 2021 Census ethnic diversity and religion (CMA and CSD)
+  description: 2021 Census ethnic diversity and religion counts for the Kingston CMA and its census subdivisions; a federal electoral district version is also published.
+  url: https://www.arcgis.com/home/item.html?id=367443b5828847678c94e4ba3b055f0d
+  docs_url: https://services1.arcgis.com/5GRYvurYYUwAecLQ/arcgis/rest/services/gCMA_Eth_Div_Rel_C21/FeatureServer
+  type: api
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: not_planned
+  auth: none
+  also_listed_at:
+    - https://www.arcgis.com/home/item.html?id=113e90518b2a464687f73cf4ee2aab2d
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-deaths-of-shelter-residents
+  name: Deaths of Shelter Residents (Toronto)
+  description: Monthly counts of deaths of people staying in Toronto's shelter system since 2007, with totals by gender, for monitoring shelter health outcomes.
+  url: https://open.toronto.ca/dataset/deaths-of-shelter-residents/
+  type: dataset
+  publisher: City of Toronto (Toronto Shelter & Support Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: deaths-of-shelter-residents
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-dashboard-key-indicators
+  name: Toronto's Dashboard key indicators (shelter use, social housing waitlist, child care, libraries, recreation)
+  description: City Manager's Office key performance metrics, incl. shelter use, social housing waitlist, child care fee subsidy waitlist, library use and recreation enrolment.
+  url: https://open.toronto.ca/dataset/toronto-s-dashboard-key-indicators/
+  type: dataset
+  publisher: City of Toronto (City Manager's Office)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - government_and_politics
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: toronto-s-dashboard-key-indicators
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-earlyon-child-family-centres
+  name: EarlyON Child and Family Centres (Toronto)
+  description: Locations, hours and contact details of EarlyON Child and Family Centres in Toronto offering free drop-in programs for children 0-6 and caregivers.
+  url: https://open.toronto.ca/dataset/earlyon-child-and-family-centres/
+  type: dataset
+  publisher: City of Toronto (Children's Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - education_and_training
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - JSON
+    - CSV
+    - SHP
+    - GPKG
+    - GEOJSON
+    - XML
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: earlyon-child-and-family-centres
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-drop-in-locations-tdin
+  name: Drop-In Locations (Toronto Drop-In Network members)
+  description: Point locations of drop-in centres in Toronto that are members of the Toronto Drop-In Network (TDIN).
+  url: https://open.toronto.ca/dataset/drop-in-locations-toronto-drop-in-network-members-tdin/
+  type: dataset
+  publisher: City of Toronto (Toronto Shelter & Support Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - SHP
+    - XLS
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: drop-in-locations-toronto-drop-in-network-members-tdin
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-homeless-shelter-locations
+  name: Hostel Services - Homeless Shelter Locations (Toronto)
+  description: Point file of the locations of emergency shelters within the City of Toronto, with a readme describing attributes.
+  url: https://open.toronto.ca/dataset/hostel-services-homeless-shelter-locations/
+  type: dataset
+  publisher: City of Toronto (Toronto Shelter & Support Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - SHP
+    - XLS
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: hostel-services-homeless-shelter-locations
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-wellbeing-youth-mental-health
+  name: Wellbeing Youth - Mental Health services (Toronto)
+  description: Directory of youth mental health services in Toronto (crisis lines, case management, support services) drawn from 211 Toronto, with locations.
+  url: https://open.toronto.ca/dataset/wellbeing-youth-mental-health/
+  type: dataset
+  publisher: City of Toronto (Social Development, Finance & Administration)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: wellbeing-youth-mental-health
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-wellbeing-youth-indigenous-services
+  name: Wellbeing Youth - Aboriginal Youth Services (Toronto)
+  description: Programs and services for First Nations, Inuit and Metis youth in Toronto from a taxonomy search of 211 Toronto, with service locations.
+  url: https://open.toronto.ca/dataset/wellbeing-youth-aboriginal-youth-services/
+  type: dataset
+  publisher: City of Toronto (Social Development, Finance & Administration)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: wellbeing-youth-aboriginal-youth-services
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-wellbeing-youth-lgbtq-resources
+  name: Wellbeing Youth - LGBTQ Resources (Toronto)
+  description: Directory of Toronto programs for 2SLGBTQ+ youth from a taxonomy search of 211 Toronto, with locations.
+  url: https://open.toronto.ca/dataset/wellbeing-youth-lgbtq-resources/
+  type: dataset
+  publisher: City of Toronto (Social Development, Finance & Administration)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: wellbeing-youth-lgbtq-resources
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-wellbeing-youth-employment-resources
+  name: Wellbeing Youth - Employment Resources (Toronto)
+  description: Directory of employment programs and resources for Toronto youth (Employment Ontario, entrepreneurship, job search) from 211 Toronto.
+  url: https://open.toronto.ca/dataset/wellbeing-youth-employment-resources/
+  type: dataset
+  publisher: City of Toronto (Social Development, Finance & Administration)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - labour
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: wellbeing-youth-employment-resources
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-youth-employment-programs
+  name: City Youth Employment Programs (Toronto)
+  description: Youth employment opportunities offered by City of Toronto divisions and agencies, with program or job source, job type and number of youth employed per year.
+  url: https://open.toronto.ca/dataset/youth-employment-programs/
+  type: dataset
+  publisher: City of Toronto (Social Development, Finance & Administration)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - labour
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: youth-employment-programs
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-retirement-homes
+  name: Retirement Homes (Toronto)
+  description: Locations of retirement homes in Toronto with address and bed capacity, for seniors' housing planning.
+  url: https://open.toronto.ca/dataset/retirement-homes/
+  type: dataset
+  publisher: City of Toronto (Social Development, Finance & Administration)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - SHP
+    - GEOJSON
+    - GPKG
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: retirement-homes
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-library-space-rentals
+  name: Toronto Public Library branch space rentals
+  description: Toronto Public Library rooms available for public rental by branch, with room type, square footage and maximum capacity.
+  url: https://open.toronto.ca/dataset/library-branch-space-rentals/
+  type: dataset
+  publisher: Toronto Public Library
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: library-branch-space-rentals
+  metadata_modified: '2026-11-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-library-circulation-cardholder-type
+  name: Toronto Public Library circulation by cardholder type
+  description: Annual Toronto Public Library circulation by branch and cardholder type (e.g. adult, child) from 2022.
+  url: https://open.toronto.ca/dataset/library-circulation-by-cardholder-type/
+  type: dataset
+  publisher: Toronto Public Library
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: library-circulation-by-cardholder-type
+  metadata_modified: '2026-11-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-library-z3950-catalogue
+  name: Toronto Public Library Z39.50 catalogue access
+  description: Z39.50 connection details for real-time search and retrieval of Toronto Public Library catalogue records by library software.
+  url: https://open.toronto.ca/dataset/z39-50-library-catalogue/
+  type: api
+  publisher: Toronto Public Library
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - arts_music_literature
+    - information_and_communications
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - TXT
+  frequency: realtime
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: z39-50-library-catalogue
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-city-building-washrooms
+  name: Corporate Real Estate Management portfolio washrooms (Toronto)
+  description: Public washrooms in City of Toronto-operated buildings with accessibility and gender-neutral options and locations.
+  url: https://open.toronto.ca/dataset/corporate-real-estate-management-portfolio-washrooms/
+  type: dataset
+  publisher: City of Toronto (Corporate Real Estate Management)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - SHP
+    - GPKG
+    - GEOJSON
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: corporate-real-estate-management-portfolio-washrooms
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-automated-public-washrooms
+  name: Street Furniture - Automated Public Washroom (Toronto)
+  description: Locations and status of Toronto's coin-operated automated public toilets on streets, with ward, BIA and status.
+  url: https://open.toronto.ca/dataset/street-furniture-public-washroom/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: street-furniture-public-washroom
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-neighbourhood-improvement-areas
+  name: Neighbourhood Improvement Areas (Toronto)
+  description: Toronto neighbourhoods specially designated as Neighbourhood Improvement Areas for having inequities on several indicators.
+  url: https://open.toronto.ca/dataset/neighbourhood-improvement-areas/
+  type: dataset
+  publisher: City of Toronto (Social Development, Finance & Administration)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - SHP
+    - CSV
+    - DOCX
+    - XLSX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: neighbourhood-improvement-areas
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-community-benefits-secured
+  name: Community Benefits Secured (Planning Act sections 37 and 45), Toronto
+  description: Community benefits and cash contributions secured from Toronto developments under sections 37/45 since 1988, with ward, location and benefit text.
+  url: https://open.toronto.ca/dataset/section-37/
+  type: dataset
+  publisher: City of Toronto (City Planning)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - government_and_politics
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: section-37
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-ontario-works-caseload
+  name: Ontario Works Caseload Data 2020 to 2025 (Ottawa)
+  description: Monthly average Ontario Works caseloads in Ottawa, 2020-2025, from the City's Employment and Social Services.
+  url: https://open.ottawa.ca/datasets/ottawa::ontario-works-caseload-data-2020-to-2025
+  type: dataset
+  publisher: City of Ottawa (Community and Social Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-point-in-time-count
+  name: Point-in-Time Count survey results (Ottawa)
+  description: Results of Ottawa's homelessness Point-in-Time counts (2018, 2021, 2024), a one-day snapshot survey of people experiencing homelessness.
+  url: https://open.ottawa.ca/datasets/ottawa::survey-results-point-in-time-count
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+  frequency: P3Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-emergency-shelter-use-indicator
+  name: Emergency shelter use - Well-being in Ottawa indicator
+  description: Community Safety and Well-Being indicator on the number of people using Ottawa emergency shelters by demographic group, bilingual.
+  url: https://open.ottawa.ca/datasets/ottawa::emergency-shelter-use
+  type: dataset
+  publisher: City of Ottawa (Community Safety and Well-Being Office)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - ArcGIS REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-sense-of-community-belonging
+  name: Sense of community belonging - Well-being in Ottawa indicator
+  description: Share of Ottawa residents reporting a strong sense of community belonging, by demographic group, from a custom data request; bilingual.
+  url: https://open.ottawa.ca/datasets/ottawa::sense-of-community-belonging
+  type: dataset
+  publisher: City of Ottawa (Community Safety and Well-Being Office)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - ArcGIS REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-families-long-term-housed-monthly
+  name: Housing Services monthly families long-term housed (Ottawa)
+  description: Monthly counts of unique clients and families leaving Ottawa's shelter system for long-term housing, from HIFIS.
+  url: https://open.ottawa.ca/datasets/ottawa::housing-services-monthly-families-long-term-housed-data
+  type: dataset
+  publisher: City of Ottawa (Housing Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - ArcGIS REST
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-recovered-needles-glass-pipes
+  name: Recovered Needles and Glass Pipes (Ottawa Public Health)
+  description: Reports of discarded needles and glass pipes recovered in the community, incl. by Ottawa Public Health's Needle Hunters.
+  url: https://open.ottawa.ca/datasets/ottawa::recovered-needles-and-glass-pipes
+  type: dataset
+  publisher: Ottawa Public Health
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.ottawa.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - ArcGIS REST
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-library-active-cardholders-neighbourhood
+  name: Ottawa Public Library active cardholders by neighbourhood (ONS)
+  description: Count of 1-year active Ottawa Public Library cardholders by Ottawa Neighbourhood Study neighbourhood (2022-2024 editions).
+  url: https://open.ottawa.ca/datasets/ottawa::ottawa-public-library-1-year-active-cardholders-by-neighbourhood-ons-2024
+  type: dataset
+  publisher: Ottawa Public Library
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - ArcGIS REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-library-bookmobile-stops
+  name: Ottawa Public Library Bookmobile stops
+  description: Locations of Ottawa Public Library Bookmobile stops across the city.
+  url: https://open.ottawa.ca/datasets/ottawa::ottawa-public-library-bookmobile-stops-2024
+  type: dataset
+  publisher: Ottawa Public Library
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-library-most-requested-titles
+  name: Ottawa Public Library most requested titles
+  description: Annual snapshot of holds aggregated by title for popular Ottawa Public Library item categories (2022-2025 editions).
+  url: https://open.ottawa.ca/datasets/ottawa::ottawa-public-library-most-requested-titles-of-2025
+  type: dataset
+  publisher: Ottawa Public Library
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - ArcGIS REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-shelter-occupancy
+  name: Shelter Occupancy (Hamilton)
+  description: Percentage of available emergency shelter beds occupied in Hamilton within each period, from HIFIS data reported by homeless-serving shelters.
+  url: https://open.hamilton.ca/datasets/shelter-occupancy
+  type: dataset
+  publisher: City of Hamilton (Housing Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-shelter-beds-available
+  name: Shelter Beds Available (Hamilton)
+  description: Total emergency shelter beds or rooms available in Hamilton on the last day of each month, from HIFIS.
+  url: https://open.hamilton.ca/datasets/shelter-beds-available
+  type: dataset
+  publisher: City of Hamilton (Housing Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-scale-of-homelessness
+  name: Scale of Homelessness (Hamilton)
+  description: Number of people experiencing homelessness in Hamilton and their length of homelessness (6 months or less vs longer), by month.
+  url: https://open.hamilton.ca/datasets/scale-of-homelessness
+  type: dataset
+  publisher: City of Hamilton (Housing Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-homelessness-inflow-outflow
+  name: Inflow/Outflow of Homelessness (Hamilton)
+  description: Monthly inflow to and outflow from homelessness in Hamilton, a key measure for tracking progress toward ending homelessness.
+  url: https://open.hamilton.ca/datasets/inflow-outflow-of-homelessness
+  type: dataset
+  publisher: City of Hamilton (Housing Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-chronic-homelessness
+  name: Chronic Homelessness (Hamilton)
+  description: Number of people experiencing chronic homelessness in Hamilton over time, from the homeless-serving system's HIFIS data.
+  url: https://open.hamilton.ca/datasets/chronic-homelessness
+  type: dataset
+  publisher: City of Hamilton (Housing Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-housing-placements
+  name: Housing Placements from homelessness programs (Hamilton)
+  description: Individuals housed through City-funded homelessness programs in Hamilton (Intensive Case Management, Rapid Re-housing, Transitional Living).
+  url: https://open.hamilton.ca/datasets/housing-placements
+  type: dataset
+  publisher: City of Hamilton (Housing Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-access-to-housing-waitlist
+  name: Access to Housing Waitlist (Hamilton social housing)
+  description: Number of applicant households eligible and waiting for rent-geared-to-income housing on Hamilton's centralized Access to Housing waitlist.
+  url: https://open.hamilton.ca/datasets/access-to-housing-waitlist
+  type: dataset
+  publisher: City of Hamilton (Housing Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-ontario-works-caseload
+  name: Ontario Works Caseload Size (Hamilton)
+  description: Number of Ontario Works cases (singles and families) administered by the City of Hamilton over time.
+  url: https://open.hamilton.ca/datasets/ontario-works-caseload-size
+  type: dataset
+  publisher: City of Hamilton (Ontario Works)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-ontario-works-by-ward
+  name: Ontario Works Assistance by Ward (Hamilton)
+  description: Proportion of each Hamilton ward's population that is a beneficiary of an active Ontario Works case.
+  url: https://open.hamilton.ca/datasets/ontario-works-assistance-by-ward
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - ArcGIS REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-recreation-community-centres
+  name: Recreation and Community Centres (Hamilton)
+  description: Locations of City of Hamilton recreation and community centres.
+  url: https://open.hamilton.ca/datasets/recreation-and-community-centres
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-children-services
+  name: Children Services performance (Hamilton)
+  description: City of Hamilton children's services measures - access to child care, annual cost of child care and client satisfaction rate.
+  url: https://open.hamilton.ca/datasets/children-services
+  type: dataset
+  publisher: City of Hamilton (Children's Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+    - education_and_training
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-public-library-services
+  name: Hamilton Public Library services (cardholders, circulation, visits)
+  description: Hamilton Public Library active cardholders, physical and digital items circulated, and in-person visits over time.
+  url: https://open.hamilton.ca/datasets/hamilton-public-library-services
+  type: dataset
+  publisher: Hamilton Public Library
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-red-book-community-information
+  name: Red Book of Community Information (Hamilton Public Library)
+  description: Hamilton Public Library's directory of social services and community resources in Hamilton, with locations; the open-data form of redbook.hpl.ca.
+  url: https://open.hamilton.ca/datasets/red-book-of-community-information
+  docs_url: https://redbook.hpl.ca/
+  type: dataset
+  publisher: Hamilton Public Library
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-licensed-residential-care-facilities
+  name: Licensed Residential Care Facilities (Hamilton)
+  description: Residential care facilities (4+ beds, 24-hour supervision) licensed by the City of Hamilton, with locations.
+  url: https://open.hamilton.ca/datasets/licensed-residential-care-facilities
+  type: dataset
+  publisher: City of Hamilton (Licensing)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-city-enrichment-fund-applicants
+  name: City Enrichment Fund applicants (Hamilton community grants)
+  description: City Enrichment Fund grant applicants by year with organization, program, amount requested, program budget and Council-approved funding.
+  url: https://open.hamilton.ca/datasets/city-enrichment-funds-applicants
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - government_and_politics
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-needle-disposal-drop-boxes
+  name: Needle Disposal Drop Boxes (Hamilton)
+  description: Locations of City of Hamilton needle disposal drop boxes on parks property, part of the harm reduction and needle litter strategy.
+  url: https://open.hamilton.ca/datasets/needle-disposal-drop-boxes
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-seniors-dental-waitlist
+  name: Dental Clinic Access - Ontario Seniors Dental Care Program waitlist (Hamilton)
+  description: Number of Ontario Seniors Dental Care Program clients on the waitlist for dental services in Hamilton.
+  url: https://open.hamilton.ca/datasets/dental-clinic-access
+  type: dataset
+  publisher: City of Hamilton (Public Health Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - health_and_safety
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-community-safety-wellbeing-data
+  name: Hamilton Community Safety and Well-Being data
+  description: Key community safety and well-being indicators for Hamilton from municipal, health and social service partners, behind the CSWB Data Dashboard.
+  url: https://open.hamilton.ca/datasets/hamiltons-community-safety-and-well-being-data
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-child-youth-network-data
+  name: Hamilton Child and Youth Network decision support data
+  description: Aggregated child and youth well-being statistics from Hamilton Child and Youth Network partners, behind the network's data dashboard.
+  url: https://open.hamilton.ca/datasets/hamiltons-child-and-youth-networks-decision-support-data
+  type: dataset
+  publisher: City of Hamilton (Child and Youth Network)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+    - education_and_training
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-homelessness-by-name-list
+  name: Homelessness By-Name List data (Kingston)
+  description: Aggregate data from the Kingston By-Name List of people experiencing homelessness (Built for Zero Canada), collected as real-time data.
+  url: https://opendatakingston.cityofkingston.ca/datasets/homelessness-by-name-list
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-social-housing-centralized-waitlist
+  name: Social Housing Registry - Centralized Waitlist (Kingston and Frontenac)
+  description: Monthly number of active applicants on the Kingston and Frontenac centralized waitlist for rent-geared-to-income housing.
+  url: https://opendatakingston.cityofkingston.ca/datasets/social-housing-registry-program-centralized-waitlist
+  type: dataset
+  publisher: City of Kingston (Service Manager)
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Kingston and Frontenac
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-community-food-resources
+  name: Community Food Resources (Kingston)
+  description: List of local food resources in Kingston with locations, published by the City to help address household food insecurity.
+  url: https://opendatakingston.cityofkingston.ca/datasets/community-food-resources
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-accessible-features-facilities
+  name: Accessible Features at Kingston Facilities
+  description: Accessible washrooms, parking, pathways, tables, benches and other accessible features at City of Kingston parks, arenas and buildings.
+  url: https://opendatakingston.cityofkingston.ca/datasets/accessible-features-at-kingston-facilities
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - society_and_culture
+    - persons
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-earlyon-centres
+  name: EarlyON Program locations (Kingston and Frontenac)
+  description: Locations of EarlyON Child and Family Centres in the City of Kingston and Frontenac County.
+  url: https://opendatakingston.cityofkingston.ca/datasets/earlyon-program
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - society_and_culture
+    - education_and_training
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-childcare
+  name: Childcare facilities (Kingston)
+  description: Point locations of all childcare facilities in the City of Kingston with names and attributes.
+  url: https://opendatakingston.cityofkingston.ca/datasets/childcare
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - society_and_culture
+    - education_and_training
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-peel-food-programs
+  name: Food Programs (Region of Peel)
+  description: Food programs in Peel Region (food banks, meal programs and others) with location, contact, website, days active and program type.
+  url: https://data.peelregion.ca/datasets/food-programs
+  type: dataset
+  publisher: Region of Peel
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Peel Region
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.peelregion.ca/pages/licence
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-peel-child-care-centres
+  name: Child Care Centres (Region of Peel)
+  description: Locations of licensed child care centres in Peel Region (Brampton, Caledon, Mississauga) with centre details.
+  url: https://data.peelregion.ca/datasets/child-care-centres
+  type: dataset
+  publisher: Region of Peel
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Peel Region
+  subjects:
+    - society_and_culture
+    - education_and_training
+  licence: municipal-ogl
+  licence_url: https://data.peelregion.ca/pages/licence
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-waterloo-region-warming-cooling-spaces
+  name: Warming, Cooling and Clean Air Spaces (Region of Waterloo)
+  description: Buildings across Waterloo Region where the public can get temporary relief from heat, cold or poor air quality during business hours.
+  url: https://rowopendata-rmw.opendata.arcgis.com/datasets/warming-cooling-and-clean-air-spaces
+  type: dataset
+  publisher: Region of Waterloo
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Region of Waterloo
+  subjects:
+    - health_and_safety
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://rowopendata-rmw.opendata.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-waterloo-region-child-care-centres
+  name: Child Care Centres (Region of Waterloo)
+  description: Child care centres in Waterloo Region with public health inspection information and locations.
+  url: https://rowopendata-rmw.opendata.arcgis.com/datasets/child-care-centres
+  type: dataset
+  publisher: Region of Waterloo
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Region of Waterloo
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://rowopendata-rmw.opendata.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-waterloo-older-adult-housing-directory
+  name: Older Adult Housing Directory (City of Waterloo)
+  description: Locations of housing for older adults in Waterloo - independent living, assisted and supportive living, and long-term care homes.
+  url: https://data.waterloo.ca/datasets/older-adult-housing-directory
+  type: dataset
+  publisher: City of Waterloo
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Waterloo
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata-city-of-waterloo.opendata.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-york-early-development-instrument
+  name: Early Development Instrument (EDI) results (York Region)
+  description: EDI results measuring kindergarten children's developmental health and school readiness by neighbourhood in York Region.
+  url: https://insights-york.opendata.arcgis.com/datasets/early-development-instrument-edi-results
+  type: dataset
+  publisher: The Regional Municipality of York
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - education_and_training
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://insights-york.opendata.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-durham-health-neighbourhoods-indicators
+  name: Health Neighbourhoods health indicators (Durham Region)
+  description: Indicator data behind Durham Region Health Department's Health Neighbourhoods profiles, by neighbourhood.
+  url: https://opendata.durham.ca/datasets/health-neighbourhoods-health-indicators
+  type: dataset
+  publisher: Regional Municipality of Durham (Health Department)
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Durham Region
+  subjects:
+    - health_and_safety
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - ArcGIS REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-oshawa-drop-in-program-schedule
+  name: Oshawa drop-in program schedule
+  description: City of Oshawa drop-in recreation schedule (drop-in sports, leisure swimming, leisure skating) with facility, times and reservation flags.
+  url: https://city-oshawa.opendata.arcgis.com/datasets/oshawa-drop-in-program-schedule-through-dec-20-2026
+  type: dataset
+  publisher: City of Oshawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Oshawa
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://map.oshawa.ca/OpenData/Open%20Government%20Licence%20version%202.0%20-%20Oshawa.pdf
+  formats:
+    - CSV
+    - ArcGIS REST
+  frequency: P4M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-oshawa-seniors-residences
+  name: Oshawa Seniors' Residences
+  description: Locations of residences and facilities for seniors in the City of Oshawa.
+  url: https://city-oshawa.opendata.arcgis.com/datasets/oshawa-seniors-residences
+  type: dataset
+  publisher: City of Oshawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Oshawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://map.oshawa.ca/OpenData/Open%20Government%20Licence%20version%202.0%20-%20Oshawa.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-oshawa-community-centres
+  name: Oshawa Community Centres
+  description: Locations of all community centres in the City of Oshawa.
+  url: https://city-oshawa.opendata.arcgis.com/datasets/oshawa-community-centres
+  type: dataset
+  publisher: City of Oshawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Oshawa
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://map.oshawa.ca/OpenData/Open%20Government%20Licence%20version%202.0%20-%20Oshawa.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-guelph-child-care
+  name: Child Care locations (Guelph)
+  description: Locations of child care centres in the City of Guelph.
+  url: https://explore.guelph.ca/datasets/child-care
+  type: dataset
+  publisher: City of Guelph
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Guelph
+  subjects:
+    - society_and_culture
+    - education_and_training
+  licence: municipal-ogl
+  licence_url: https://explore.guelph.ca/pages/terms-of-use
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-guelph-recreation-program-locations
+  name: Recreation Program Locations (Guelph)
+  description: Locations where City of Guelph recreation and community programs are offered.
+  url: https://explore.guelph.ca/datasets/program-locations
+  type: dataset
+  publisher: City of Guelph
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Guelph
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://explore.guelph.ca/pages/terms-of-use
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-brampton-recreation-centres
+  name: Recreation Centres (Brampton)
+  description: Locations of City of Brampton recreation centres.
+  url: https://geohub.brampton.ca/datasets/recreation-centres
+  type: dataset
+  publisher: City of Brampton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Brampton
+  subjects:
+    - society_and_culture
+  licence: cc-by-4.0
+  licence_url: https://geohub.brampton.ca/pages/terms-of-use
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-brampton-libraries
+  name: Libraries (Brampton)
+  description: Locations of all library branches within the City of Brampton.
+  url: https://geohub.brampton.ca/datasets/libraries
+  type: dataset
+  publisher: City of Brampton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Brampton
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: cc-by-4.0
+  licence_url: https://geohub.brampton.ca/pages/terms-of-use
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-oakville-community-social-services
+  name: Community and Social Services in Oakville (Halton Community Services Database)
+  description: Human services available to Oakville residents from the Halton Community Services Database, from basic needs to personal enrichment, with locations.
+  url: https://portal-exploreoakville.opendata.arcgis.com/datasets/community-and-social-services
+  type: dataset
+  publisher: Town of Oakville
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Oakville
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.oakville.ca/town-hall/town-studies-plans-projects/town-initiatives/open-data/open-data-licence/
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-niagara-falls-community-services
+  name: Niagara Falls Community Services facilities
+  description: Public facilities providing community services in the Niagara Falls area, with locations.
+  url: https://open.niagarafalls.ca/datasets/niagara-falls-community-services
+  type: dataset
+  publisher: City of Niagara Falls
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Niagara Falls
+  subjects:
+    - society_and_culture
+  licence: terms-of-use
+  licence_url: https://open.niagarafalls.ca/pages/terms-of-use
+  openness_note: Item links to the portal terms of use; licence wording not confirmed by automated check.
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-niagara-falls-care-centres
+  name: Niagara Falls Care Centres (child care and senior care)
+  description: Point locations of registered child care and senior care centres in Niagara Falls.
+  url: https://open.niagarafalls.ca/datasets/niagara-falls-care-centres
+  type: dataset
+  publisher: City of Niagara Falls
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Niagara Falls
+  subjects:
+    - society_and_culture
+  licence: terms-of-use
+  licence_url: https://open.niagarafalls.ca/pages/terms-of-use
+  openness_note: Item links to the portal terms of use; licence wording not confirmed by automated check.
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-niagara-falls-libraries
+  name: Niagara Falls Libraries
+  description: Locations of Niagara Falls Public Library branches, both conventional and newer service points.
+  url: https://open.niagarafalls.ca/datasets/niagara-falls-libraries
+  type: dataset
+  publisher: City of Niagara Falls
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Niagara Falls
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: terms-of-use
+  licence_url: https://open.niagarafalls.ca/pages/terms-of-use
+  openness_note: Item links to the portal terms of use; licence wording not confirmed by automated check.
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-greater-sudbury-earlyon-centres
+  name: EarlyON Child and Family Centres (Greater Sudbury)
+  description: Locations of free EarlyON Child and Family Centres in Greater Sudbury, located in schools and community spaces.
+  url: https://opendata.greatersudbury.ca/datasets/earlyon-child-and-family-centres
+  type: dataset
+  publisher: City of Greater Sudbury
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Greater Sudbury
+  subjects:
+    - society_and_culture
+    - education_and_training
+  licence: municipal-ogl
+  licence_url: https://www.greatersudbury.ca/city-hall/open-government/open-data/licence/
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-thunder-bay-community-youth-cultural-funding
+  name: Community, Youth and Cultural Funding Program allocations (Thunder Bay)
+  description: Sustaining and operating grants awarded to community organizations by the City of Thunder Bay's Community, Youth and Cultural Funding program.
+  url: https://opendata.thunderbay.ca/datasets/89cba2d85a7c4f2cba67041e2190f8af
+  type: dataset
+  publisher: City of Thunder Bay
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Thunder Bay
+  subjects:
+    - government_and_politics
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: Item says use is governed by City of Thunder Bay open data terms; not confirmed as an open licence.
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-york-newcomer-resources
+  name: Newcomer Resources (York Region)
+  description: Locations of community resources for newcomers to York Region, such as settlement and support services.
+  url: https://insights-york.opendata.arcgis.com/datasets/newcomerresources
+  type: dataset
+  publisher: The Regional Municipality of York
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://insights-york.opendata.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-york-community-food-assets
+  name: York Region Food Network community food asset locations
+  description: Community food asset locations across York Region mapped by the York Region Food Network and shared publicly for organizations and residents.
+  url: https://insights-york.opendata.arcgis.com/datasets/york-region-food-network-community-food-asset-locations-data
+  type: dataset
+  publisher: The Regional Municipality of York (with York Region Food Network)
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://insights-york.opendata.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-york-seniors-vulnerability
+  name: Seniors in York Region (demographic and vulnerability indicators)
+  description: Selected demographic and socio-economic variables on York Region residents aged 65+ linked to vulnerabilities such as low income, by small area.
+  url: https://insights-york.opendata.arcgis.com/datasets/seniors-in-york-region
+  type: dataset
+  publisher: The Regional Municipality of York
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://insights-york.opendata.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-peel-shelters
+  name: Region of Peel shelters
+  description: Point locations of all emergency shelters run by the Region of Peel.
+  url: https://data.peelregion.ca/datasets/shelters-peelregion
+  type: dataset
+  publisher: Region of Peel
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Peel Region
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.peelregion.ca/pages/licence
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-peel-neighbourhood-information-tool
+  name: Neighbourhood Information Tool 2021 (Region of Peel)
+  description: Census tract-level neighbourhood profile indicators for Peel Region from the 2021 Census, behind Peel's Neighbourhood Information Tool.
+  url: https://data.peelregion.ca/datasets/neighbourhood-information-tool-2021
+  type: dataset
+  publisher: Region of Peel
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Peel Region
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.peelregion.ca/pages/licence
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: P5Y
   auth: none
   verified:
     date: '2026-12-03'

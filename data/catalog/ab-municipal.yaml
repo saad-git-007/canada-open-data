@@ -52,7 +52,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: c2es-76ed
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -2715,7 +2715,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: 6933-unw5
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -2747,7 +2747,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: 33vi-ew4s
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -5548,7 +5548,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: rz7i-fryz
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -7004,3 +7004,580 @@
     code: 200
     via: http
     final_url: https://data.edmonton.ca/Environmental-Services/Historical-City-of-Edmonton-NAIT-Solar-Panel-Refer/uwuq-3zq3
+- id: ab-edmonton-naming-edmonton
+  name: Naming Edmonton (origins of Edmonton place and street names)
+  description: Provenance of Edmonton's place, neighbourhood and road names, combining historical research with City Naming Committee decisions.
+  url: https://data.edmonton.ca/d/8e7n-6xm5
+  type: dataset
+  publisher: City of Edmonton (with Matthew Dance)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - history_and_archaeology
+    - language_and_linguistics
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Externally-Sourced-Datasets/Naming-Edmonton/8e7n-6xm5
+- id: ab-edmonton-historical-archived-images
+  name: Edmonton Historical/Archived Images (City of Edmonton Archives)
+  description: Catalogue of historical photographs from City of Edmonton Archives fonds with titles and links to images on the archives site.
+  url: https://data.edmonton.ca/d/5ups-7xwm
+  type: dataset
+  publisher: City of Edmonton (City of Edmonton Archives)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Images/Historical-Archived-Images/5ups-7xwm
+- id: ab-edmonton-council-membership-history
+  name: Edmonton Council Membership History (since 1892)
+  description: Elected Edmonton mayors and councillors for each election since 1892, for municipal political history.
+  url: https://data.edmonton.ca/d/yqff-55ja
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - government_and_politics
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/City-Administration/Edmonton-Council-Membership-History/yqff-55ja
+- id: ab-edmonton-annexation-history
+  name: City of Edmonton Boundary (Annexation) History
+  description: Polygons of each change to Edmonton's municipal boundary through annexation since 1892, for mapping urban growth.
+  url: https://data.edmonton.ca/d/c2wd-nyfn
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - history_and_archaeology
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - GeoJSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Administrative/City-of-Edmonton-Boundary-Annexation-History/c2wd-nyfn
+- id: ab-airdrie-church-buildings
+  name: Airdrie Church Buildings
+  description: Religious facilities (church buildings) within the City of Airdrie, Alberta.
+  url: https://www.arcgis.com/home/item.html?id=38e21517dc2c4fa3900e16142004ec5e
+  docs_url: https://services1.arcgis.com/bctnJobT0aahg98G/arcgis/rest/services/Airdrie_Church_Buildings/FeatureServer
+  type: api
+  publisher: City of Airdrie
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Airdrie
+  subjects:
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: Item says no restrictions identified but names no licence; last modified 2018.
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-calgary-fair-entry-subsidy
+  name: Fair Entry Subsidy Assistance (Calgary)
+  description: Daily-updated data on Calgary's Fair Entry program, the single application for low-income subsidies on City programs and services.
+  url: https://data.calgary.ca/d/qgzu-cewh
+  type: dataset
+  publisher: City of Calgary (Recreation and Social Programs)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: qgzu-cewh
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Services-and-Amenities/Fair-Entry-Subsidy-Assistance-Management-System/qgzu-cewh
+- id: ab-calgary-corporate-structures-washrooms
+  name: Corporate Structures List incl. public washrooms (Calgary)
+  description: City of Calgary owned, leased and managed structures with attributes incl. public washroom availability; source of the Public Washrooms Map.
+  url: https://data.calgary.ca/d/7pez-dhxh
+  type: dataset
+  publisher: City of Calgary (Facility Management)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: 7pez-dhxh
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Government/Corporate-Structures/7pez-dhxh
+- id: ab-edmonton-affordable-supportive-housing-neighbourhood
+  name: Affordable/Supportive Housing by Neighbourhood (Edmonton)
+  description: Affordable and supportive housing developments supported by the City of Edmonton through land or grants, with operator, units, neighbourhood and ward.
+  url: https://data.edmonton.ca/d/ttbh-p2an
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: ttbh-p2an
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/dataset/Affordable-Supportive-Housing-by-Neighbourhood/ttbh-p2an
+- id: ab-edmonton-community-league-halls
+  name: Community League Halls (Edmonton)
+  description: Names, addresses and coordinates of all community league halls in Edmonton.
+  url: https://data.edmonton.ca/d/kaps-rk7z
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: kaps-rk7z
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Community-Centres/Community-League-Halls/kaps-rk7z
+- id: ab-edmonton-seniors-centres
+  name: Seniors Centres (Edmonton)
+  description: List and locations of seniors centres in Edmonton with addresses and coordinates.
+  url: https://data.edmonton.ca/d/zmac-3mxq
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: zmac-3mxq
+  metadata_modified: '2024-06-28'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Community-Centres/Seniors-Centres/zmac-3mxq
+- id: ab-edmonton-youth-services-directory
+  name: Youth Services Directory (Edmonton)
+  description: Directory of agencies providing services to youth in the Greater Edmonton Area, with category, address, website and coordinates.
+  url: https://data.edmonton.ca/d/px79-vegt
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: px79-vegt
+  metadata_modified: '2021-06-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Community-Services/Youth-Services-Directory/px79-vegt
+- id: ab-edmonton-leisure-access-pass-admissions
+  name: Leisure Access Pass Admissions (Edmonton)
+  description: Monthly number of admissions to City recreation facilities using Edmonton's low-income Leisure Access Pass (fee subsidy).
+  url: https://data.edmonton.ca/d/gdxz-73eq
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: gdxz-73eq
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Community-Centres/Leisure-Access-Pass-Admissions/gdxz-73eq
+- id: ab-edmonton-fcss-programs
+  name: Family and Community Support Services (FCSS) Programs - Edmonton Region
+  description: Directory of Family and Community Support Services (FCSS) programs in the Edmonton region with contacts, addresses and map points.
+  url: https://data.edmonton.ca/d/vjh2-z4yi
+  type: dataset
+  publisher: Family and Community Support Services Association of Alberta (via City of Edmonton)
+  jurisdiction:
+    level: regional
+    region: AB
+    place: Edmonton region
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: vjh2-z4yi
+  metadata_modified: '2019-06-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Externally-Sourced-Datasets/Family-and-Community-Support-Services-FCSS-Program/vjh2-z4yi
+- id: ab-edmonton-needles-collected
+  name: Needles Collected on Public Property (Edmonton)
+  description: Monthly number of discarded needles collected by the City of Edmonton following 311 calls, by neighbourhood.
+  url: https://data.edmonton.ca/d/iipf-jvj6
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - health_and_safety
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P2W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: iipf-jvj6
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Community-Development/Needles-Collected-by-the-City-of-Edmonton-on-Publi/iipf-jvj6
+- id: ab-edmonton-311-needle-calls
+  name: 311 Calls for Needle Collection (Edmonton)
+  description: Monthly number of 311 calls requesting needle pickup on public property in Edmonton, by neighbourhood.
+  url: https://data.edmonton.ca/d/6k27-tnmh
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - health_and_safety
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P2W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: 6k27-tnmh
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Community-Services/311-Calls-for-Needles-Collection/6k27-tnmh
+- id: ab-edmonton-water-filling-stations
+  name: Public Water Filling Stations (Edmonton)
+  description: Seasonal and year-round public water bottle filling stations in Edmonton with type, neighbourhood, ward and coordinates.
+  url: https://data.edmonton.ca/d/dj78-t8ab
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - health_and_safety
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: dj78-t8ab
+  metadata_modified: '2026-04-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/dataset/Public-Water-Filling-Stations/dj78-t8ab
+- id: ab-lethbridge-youth-services
+  name: Youth Services (Lethbridge)
+  description: Locations of youth services available within the City of Lethbridge.
+  url: https://opendata.lethbridge.ca/datasets/209afe2d691d41db839f7719a1d80a64_0
+  type: dataset
+  publisher: City of Lethbridge
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Lethbridge
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata.lethbridge.ca/pages/open-data-license
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-strathcona-library-kpis
+  name: Strathcona County Library key performance indicators
+  description: Forty-eight annual key performance indicators for Strathcona County Library from 2001 onward (not all measures in every year).
+  url: https://opendata-strathconacounty.hub.arcgis.com/datasets/library-key-performance-indicators
+  type: dataset
+  publisher: Strathcona County Library
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Strathcona County
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata-strathconacounty.hub.arcgis.com/pages/licence
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-strathcona-community-connection-grants
+  name: Community Connection Grants 2016-2022 (Strathcona County)
+  description: Grants awarded to Strathcona County Community Connection grant recipients, 2016-2022, with recipient and amount.
+  url: https://opendata-strathconacounty.hub.arcgis.com/datasets/community-connection-grants-2016-2022
+  type: dataset
+  publisher: Strathcona County
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Strathcona County
+  subjects:
+    - government_and_politics
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata-strathconacounty.hub.arcgis.com/pages/licence
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-grande-prairie-community-social-development-kpis
+  name: Community Social Development key performance indicators (Grande Prairie)
+  description: Number of participants accessing City of Grande Prairie community social development programs, by program and indicator.
+  url: https://opendata-cityofgp.hub.arcgis.com/datasets/community-social-development-key-performance-indicators
+  type: dataset
+  publisher: City of Grande Prairie
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Grande Prairie
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata-cityofgp.hub.arcgis.com/
+  formats:
+    - CSV
+    - ArcGIS REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

@@ -238,3 +238,64 @@
     status: ok
     code: 200
     via: http
+- id: sk-regina-neighbourhood-profiles-2021
+  name: Census 2021 neighbourhood profiles (Regina)
+  description: City of Regina neighbourhood profile dataset built from 2021 Census data (updated edition).
+  url: https://openregina.ca/dataset/census-dataset-2021-updated-neighborhood-profiles
+  type: dataset
+  publisher: City of Regina
+  jurisdiction:
+    level: municipal
+    region: SK
+    place: Regina
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.regina.ca/city-government/open-data/open-government-licence/
+  formats:
+    - XLSX
+  frequency: P5Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://openregina.ca/api/3/action
+    id: census-dataset-2021-updated-neighborhood-profiles
+  metadata_modified: '2023-08-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-regina-community-associations
+  name: Community Associations (Regina)
+  description: City of Regina community association boundaries with associated census data, for community-based recreation and service planning.
+  url: https://openregina.ca/dataset/community-associations
+  type: dataset
+  publisher: City of Regina
+  jurisdiction:
+    level: municipal
+    region: SK
+    place: Regina
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.regina.ca/city-government/open-data/open-government-licence/
+  formats:
+    - SHP
+    - KML
+    - JSON
+    - REST
+    - XML
+    - XLS
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://openregina.ca/api/3/action
+    id: community-associations
+  metadata_modified: '2018-11-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

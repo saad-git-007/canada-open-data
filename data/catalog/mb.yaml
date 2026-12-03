@@ -1862,3 +1862,27 @@
     status: ok
     code: 200
     via: http
+- id: mb-mhs-memorable-manitobans
+  name: Memorable Manitobans (Manitoba Historical Society biographical database)
+  description: Biographical entries on noteworthy Manitobans from the past, searchable by name, place and occupation and browsable by year of death.
+  url: https://www.mhs.mb.ca/docs/people/index.shtml
+  type: dataset
+  publisher: Manitoba Historical Society
+  jurisdiction:
+    level: public-institution
+    region: MB
+  subjects:
+    - persons
+    - history_and_archaeology
+  licence: terms-of-use
+  licence_url: https://www.mhs.mb.ca/docs/people/index.shtml
+  openness_note: Free to read online; no open licence stated.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

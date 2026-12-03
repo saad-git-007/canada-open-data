@@ -6415,3 +6415,748 @@
     code: 200
     via: http
     final_url: https://data.novascotia.ca/Environment-and-Energy/Solar-Electricity-for-Community-Buildings-Program/fkyr-wmdy
+- id: ns-top-twenty-baby-names-1920
+  name: Nova Scotia Top Twenty Baby Names, 1920 to current
+  description: Twenty most popular boys' and girls' names by year in Nova Scotia since 1920, for naming trends and social history.
+  url: https://data.novascotia.ca/d/emf8-vmuy
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - persons
+    - society_and_culture
+    - history_and_archaeology
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Population-and-Demographics/NS-Top-Twenty-Baby-Names-1920-Current/emf8-vmuy
+- id: ns-book-of-negroes-1783
+  name: '"Book of Negroes", 1783 (Nova Scotia Archives)'
+  description: Names of about 3,000 Black Loyalist refugees registered on the ships that carried them from New York to Nova Scotia in 1783.
+  url: https://data.novascotia.ca/d/xxcy-v3fh
+  type: dataset
+  publisher: Nova Scotia Archives
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - history_and_archaeology
+    - persons
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/53398a85-bbd4-61fa-6014-61c77c48ece9
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/-Book-of-Negroes-1783/xxcy-v3fh
+- id: ns-halifax-explosion-remembrance-book
+  name: Halifax Explosion Remembrance Book database, 1917-1918
+  description: Definitive listing of the 1,946 people killed in the 6 December 1917 Halifax Explosion, from the Halifax Explosion Remembrance Book.
+  url: https://data.novascotia.ca/d/5rdj-x7jn
+  type: dataset
+  publisher: Nova Scotia Archives
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - history_and_archaeology
+    - persons
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/a43ed9ca-1f6d-063a-6bc7-66dc422c363e
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/Halifax-Explosion-Remembrance-Book-database-1917-1/5rdj-x7jn
+- id: ns-death-registrations-1864-1974
+  name: Nova Scotia Death Registrations 1864-1877, 1908-1974 (and City of Halifax 1890-1908)
+  description: Index of Nova Scotia civil death registrations, including two City of Halifax registers, for genealogy and mortality history.
+  url: https://data.novascotia.ca/d/77h9-je62
+  type: dataset
+  publisher: Nova Scotia Archives
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - persons
+    - history_and_archaeology
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/Death-Registrations-1864-1877-1908-1974-City-of-Ha/77h9-je62
+- id: ns-birth-registrations-1864-1924
+  name: Nova Scotia Birth Registrations 1864-1877, 1908-1924 (delayed registrations 1830-1924)
+  description: Index of Nova Scotia civil birth registrations, including delayed registrations of births back to 1830, for genealogy research.
+  url: https://data.novascotia.ca/d/hr8e-zhmr
+  type: dataset
+  publisher: Nova Scotia Archives
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - persons
+    - history_and_archaeology
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/Birth-Registrations-1864-1877-1908-1924-delayed-re/hr8e-zhmr
+- id: ns-marriage-bonds-registrations-1763-1949
+  name: Nova Scotia Marriage Bonds 1763-1864 and Marriage Registrations 1864-1949
+  description: Index of marriage bonds from 1763 and civil marriage registrations to 1949 in Nova Scotia, for genealogy and social history.
+  url: https://data.novascotia.ca/d/nvp4-84se
+  type: dataset
+  publisher: Nova Scotia Archives
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - persons
+    - history_and_archaeology
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/Marriage-Bonds-1763-1864-Marriage-Registrations-18/nvp4-84se
+- id: ns-birth-registrations-1920-transcript
+  name: Nova Scotia Birth Registrations 1920 Full Transcript (Transcribe Nova Scotia)
+  description: Full-text transcriptions of 1920 Nova Scotia birth registrations produced by volunteers through the Archives' Transcribe Nova Scotia workspace.
+  url: https://data.novascotia.ca/d/9u7g-7sif
+  type: dataset
+  publisher: Nova Scotia Archives
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - persons
+    - history_and_archaeology
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/Birth-Registrations-1920-Full-Transcript/9u7g-7sif
+- id: ns-census-assessment-poll-tax-1767-1838
+  name: Nova Scotia Census, Assessment and Poll Tax Records 1767-1838
+  description: Database of 69,807 personal names from early Nova Scotia census, property assessment and poll tax records, 1767-1838.
+  url: https://data.novascotia.ca/d/ujzw-3aqh
+  type: dataset
+  publisher: Nova Scotia Archives
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - history_and_archaeology
+    - persons
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/Census-Assessment-and-Poll-Tax-Records-1767-1838/ujzw-3aqh
+- id: ns-acadian-parish-registers-annapolis-1702-1755
+  name: 'An Acadian Parish Remembered: Registers of St. Jean-Baptiste, Annapolis Royal, 1702-1755'
+  description: 3,551 baptisms, marriages and burials from Nova Scotia's earliest surviving church registers, recording the last generations of Acadians before 1755.
+  url: https://data.novascotia.ca/d/szq9-zgre
+  type: dataset
+  publisher: Nova Scotia Archives
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - history_and_archaeology
+    - persons
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/An-Acadian-Parish-Remembered-The-Registers-of-St-J/szq9-zgre
+- id: ns-crown-land-petitions-1765-1800
+  name: Nova Scotia Commissioner of Crown Lands petitions, 1765-1800
+  description: 11,464 names of intending settlers from 1,890 petitions for Crown land grants in early Nova Scotia, with year and location.
+  url: https://data.novascotia.ca/d/pfje-8tuj
+  type: dataset
+  publisher: Nova Scotia Archives
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - history_and_archaeology
+    - persons
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/Nova-Scotia-Commissioner-of-Crown-Lands/pfje-8tuj
+- id: ns-suffrage-petitions-1918
+  name: 'Suffrage in Nova Scotia: Making our Mark (1918 petitions)'
+  description: Names of 3,865 Nova Scotians who signed 18 petitions in 1918 calling for women's right to vote, for suffrage history.
+  url: https://data.novascotia.ca/d/3qyr-skbk
+  type: dataset
+  publisher: Nova Scotia Archives
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - history_and_archaeology
+    - government_and_politics
+    - persons
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/Suffrage-in-Nova-Scotia-Making-our-Mark/3qyr-skbk
+- id: ns-rms-titanic-list-of-bodies-1912
+  name: RMS Titanic, List of Bodies, 1912 (Halifax Medical Examiner)
+  description: Fatality reports for 328 Titanic victims whose bodies were recovered, from the records of the Halifax and Dartmouth medical examiner.
+  url: https://data.novascotia.ca/d/ugza-ajsn
+  type: dataset
+  publisher: Nova Scotia Archives
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - history_and_archaeology
+    - persons
+    - transport
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/RMS-Titanic-List-of-Bodies-1912/ugza-ajsn
+- id: ns-mine-fatalities-1838-1992
+  name: Nova Scotia Mine Fatalities, 1838-1992
+  description: 2,595 recorded deaths in Nova Scotia mines with name, date and cause of death, mine and location, for mining and labour history.
+  url: https://data.novascotia.ca/d/tch6-2vub
+  type: dataset
+  publisher: Nova Scotia Archives
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - history_and_archaeology
+    - labour
+    - health_and_safety
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/Nova-Scotia-Mine-Fatalities-1838-1992/tch6-2vub
+- id: ns-house-of-assembly-petitions-1758-1850
+  name: Nova Scotia House of Assembly Petitions and Correspondence, 1758-1850
+  description: Index of petitions, correspondence and documents of the Nova Scotia House of Assembly, 1758-1850, for legislative and social history.
+  url: https://data.novascotia.ca/d/w374-ykpq
+  type: dataset
+  publisher: Nova Scotia Archives
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - history_and_archaeology
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/Nova-Scotia-House-of-Assembly-Petitions-and-Corres/w374-ykpq
+- id: ns-divorce-court-case-files-1759-1963
+  name: Nova Scotia Court for Divorce and Matrimonial Causes case files, 1759-1963
+  description: Index of divorce and matrimonial case files of the Supreme Court of Nova Scotia (Halifax County), 1759-1963, for legal and family history.
+  url: https://data.novascotia.ca/d/8sd2-rnup
+  type: dataset
+  publisher: Nova Scotia Archives
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - history_and_archaeology
+    - law
+    - persons
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/Court-for-Divorce-and-Matrimonial-Causes-Case-File/8sd2-rnup
+- id: ns-supreme-court-appeal-case-books-1885-1900
+  name: Nova Scotia Supreme Court Appeal Case Books, 1885-1900
+  description: Index of appeal case books of the Supreme Court of Nova Scotia sitting as a court of appeal, 1885-1900, for legal history.
+  url: https://data.novascotia.ca/d/iei9-8m3a
+  type: dataset
+  publisher: Nova Scotia Archives
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - law
+    - history_and_archaeology
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/Appeal-Case-Books/iei9-8m3a
+- id: ns-community-counts-census-religion-archived
+  name: 'Nova Scotia Community Counts: Census long-form religion (archived)'
+  description: Archived Community Counts tables of religion from the 1991 and 2001 Census long form for Nova Scotia communities.
+  url: https://data.novascotia.ca/d/xhsu-bx75
+  type: dataset
+  publisher: Nova Scotia Department of Finance and Treasury Board
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/1ae7afd0-f4ac-5e88-cc6f-810d5ac92b0a
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: xhsu-bx75
+  metadata_modified: '2016-04-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Population-and-Demographics/-ARCHIVED-Census-Long-Form-Religion/xhsu-bx75
+- id: ns-community-counts-nhs-religion-archived
+  name: 'Nova Scotia Community Counts: 2011 NHS religion (archived)'
+  description: Archived Community Counts tables of religion from the 2011 National Household Survey for Nova Scotia communities.
+  url: https://data.novascotia.ca/d/iw4x-2bsx
+  type: dataset
+  publisher: Nova Scotia Department of Finance and Treasury Board
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/e0f7e347-f6bc-08bd-f199-76941b71743e
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: iw4x-2bsx
+  metadata_modified: '2016-04-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Population-and-Demographics/-ARCHIVED-NHS-Religion/iw4x-2bsx
+- id: ns-protection-persons-in-care-cases
+  name: Referrals, Investigations and Founded Cases - Licensing Services & Protection for Persons in Care (Nova Scotia)
+  description: Quarterly referrals, investigations and founded cases of abuse allegations in licensed Nova Scotia social services facilities (Protection for Persons in Care).
+  url: https://data.novascotia.ca/d/3iy7-qqzt
+  type: dataset
+  publisher: Government of Nova Scotia (Opportunities and Social Development)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - persons
+    - health_and_safety
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P3M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 3iy7-qqzt
+  metadata_modified: '2024-05-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Community-Services/Referrals-Investigations-and-Founded-Cases-Licensi/3iy7-qqzt
+- id: ns-osd-offices
+  name: Department of Opportunities and Social Development Offices (Nova Scotia)
+  description: Nova Scotia Department of Opportunities and Social Development office locations with address, hours and contact numbers.
+  url: https://data.novascotia.ca/d/kmt6-2fge
+  type: dataset
+  publisher: Government of Nova Scotia (Opportunities and Social Development)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: kmt6-2fge
+  metadata_modified: '2026-08-18'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Community-Services/Department-of-Opportunities-and-Social-Development/kmt6-2fge
+- id: ns-day-programs
+  name: Day Programs (Nova Scotia)
+  description: Locations of day programs offering employment, skills training and day activities for adults with disabilities in Nova Scotia.
+  url: https://data.novascotia.ca/d/99u3-pv3t
+  type: dataset
+  publisher: Government of Nova Scotia (Opportunities and Social Development)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 99u3-pv3t
+  metadata_modified: '2021-07-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Community-Services/Day-Programs/99u3-pv3t
+- id: ns-family-resource-programs
+  name: Family Resource Program (Nova Scotia)
+  description: Nova Scotia Family Resource Program locations offering parenting, family support and child development services.
+  url: https://data.novascotia.ca/d/rygu-jtaq
+  type: dataset
+  publisher: Government of Nova Scotia (Opportunities and Social Development)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: rygu-jtaq
+  metadata_modified: '2023-02-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Community-Services/Family-Resource-Program/rygu-jtaq
+- id: ns-womens-resources-services
+  name: Women's Resources and Services in Nova Scotia
+  description: Programs and services in Nova Scotia supporting women and families experiencing domestic violence (Status of Women Office resource map).
+  url: https://data.novascotia.ca/d/ftd4-srry
+  type: dataset
+  publisher: Government of Nova Scotia (Nova Scotia Status of Women Office)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - persons
+    - health_and_safety
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: ftd4-srry
+  metadata_modified: '2022-03-07'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Communities-and-Social-Services/Women-s-Resources-and-Services-in-Nova-Scotia/ftd4-srry
+- id: ns-age-friendly-communities-grants
+  name: Age-Friendly Communities Grant Funding Recipients (Nova Scotia)
+  description: Recipients of Nova Scotia Age-Friendly Communities Grant funding by year, 2015-16 onward.
+  url: https://data.novascotia.ca/d/izys-5emb
+  type: dataset
+  publisher: Government of Nova Scotia (Seniors and Long-term Care)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P3M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: izys-5emb
+  metadata_modified: '2024-08-12'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Community-Services/Age-Friendly-Communities-Grant-Funding-Recipients/izys-5emb
+- id: ns-home-support-waitlist
+  name: Home Support Waitlist (Nova Scotia)
+  description: Number of Nova Scotians waiting for full or partial Home Support services, weekly counts since 2014-15.
+  url: https://data.novascotia.ca/d/jwb6-ztxi
+  type: dataset
+  publisher: Government of Nova Scotia (Seniors and Long-term Care)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+    - society_and_culture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P3M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: jwb6-ztxi
+  metadata_modified: '2026-04-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Health-and-Wellness/Home-Support-Waitlist/jwb6-ztxi
+- id: ns-sexual-violence-prevention-community-grants
+  name: Sexual Violence Prevention Community Mobilization Program (Nova Scotia)
+  description: Organizations funded under Nova Scotia's Sexual Violence Prevention Community Mobilization Program, with locations.
+  url: https://data.novascotia.ca/d/vtrs-5ac4
+  type: dataset
+  publisher: Government of Nova Scotia (Opportunities and Social Development)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: vtrs-5ac4
+  metadata_modified: '2021-01-13'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Community-Services/Sexual-Violence-Prevention-Community-Mobilization-/vtrs-5ac4
+- id: ns-youth-outreach-program-locations
+  name: Youth Outreach Program Location (Nova Scotia)
+  description: Locations of Nova Scotia Youth Outreach Program providers serving vulnerable youth aged 16-18.
+  url: https://data.novascotia.ca/d/s6e3-fdmr
+  type: dataset
+  publisher: Government of Nova Scotia (Opportunities and Social Development)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: s6e3-fdmr
+  metadata_modified: '2023-02-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Community-Services/Youth-Outreach-Program-Location/s6e3-fdmr

@@ -1386,3 +1386,29 @@
     status: ok
     code: 200
     via: http
+- id: ns-halifax-youth-advocate-program
+  name: Youth Advocate Program service areas (Halifax)
+  description: Polygon boundaries of the Halifax Regional Municipality Youth Advocate Program serviced areas, for youth, parents and community members.
+  url: https://data-hrm.hub.arcgis.com/datasets/youth-advocate-program
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

@@ -2158,7 +2158,7 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: 660b82c5-71c0-4b2a-b51f-520bbdf65f74
-  metadata_modified: '2026-08-13'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -2243,7 +2243,7 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: a2073e4a-9426-4946-95b5-c560d43c216e
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -3802,7 +3802,7 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do;jsessionid=5A328CF6D356A7EC459A4A98CFE0186A?methode=afficher
+    final_url: https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do;jsessionid=FA6BCDF2EF77FBB004A4470872EBB020?methode=afficher
 - id: qc-mcc-classified-heritage-buildings
   name: Heritage buildings classified by the Québec Minister of Culture
   name_fr: Immeubles patrimoniaux classés par le ministre de la Culture et des Communications
@@ -9425,6 +9425,253 @@
     - NetCDF
   frequency: P1Y
   auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-banq-numerique
+  name: BAnQ numérique (digitized heritage collections of Bibliothèque et Archives nationales du Québec)
+  name_fr: BAnQ numérique
+  description: BAnQ's online platform for its digitized heritage library and archival collections.
+  url: https://numerique.banq.qc.ca/
+  type: portal
+  publisher: Bibliothèque et Archives nationales du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - history_and_archaeology
+    - arts_music_literature
+  licence: terms-of-use
+  licence_url: https://numerique.banq.qc.ca/
+  openness_note: Bot check prevented reading terms; reuse conditions unverified.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mrnf-historical-forest-maps
+  name: Cartes forestières historiques (Québec, 1924-1946)
+  name_fr: Cartes forestières historiques
+  description: Digitized Québec forest maps from 1924-1946 by the former Department of Lands and Forests, classifying young/old forest, burns, cuts and settlement.
+  url: https://www.donneesquebec.ca/recherche/dataset/cartes-forestieres-historiques
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - history_and_archaeology
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - PDF
+    - TIFF
+    - CSV
+    - GeoJSON
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-cieq-parish-registration-places
+  name: CIEQ parishes and civil registration places (Québec)
+  name_fr: Paroisses et lieux d'enregistrement (CIEQ)
+  description: Locations of civil-status registers kept by religious institutions (parishes, missions) in Québec, from the Centre interuniversitaire d'études québécoises.
+  url: https://www.arcgis.com/home/item.html?id=8f71e2b31ad14045a925eca8f21d88de
+  docs_url: https://services3.arcgis.com/F77upWE9kmPKRMqm/arcgis/rest/services/Paroisses_Lieux_enregistrement/FeatureServer
+  type: api
+  publisher: Centre interuniversitaire d'études québécoises (CIEQ)
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: cc-by-sa-4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-cprq-inventaire-lieux-de-culte
+  name: Inventaire des lieux de culte du Québec
+  name_fr: Inventaire des lieux de culte du Québec (ILCQ)
+  description: Inventory of places of worship of all religious traditions built in Québec before 1975, with a record and photos per building and current-use updates.
+  url: https://www.lieuxdeculte.qc.ca/
+  type: portal
+  publisher: Conseil du patrimoine religieux du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: Searchable website only; site states all rights reserved (Conseil du patrimoine religieux du Québec).
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-basic-income-program-clientele
+  name: 04_Clientèle au Programme de revenu de base (Québec)
+  name_fr: 04_Clientèle au Programme de revenu de base
+  description: Monthly statistics on households and adults in Québec's Programme de revenu de base and benefits paid.
+  url: https://www.donneesquebec.ca/recherche/dataset/04_clientele-au-programme-de-revenu-de-base
+  type: dataset
+  publisher: Ministère de l'Emploi et de la Solidarité sociale (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - society_and_culture
+    - persons
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 04_clientele-au-programme-de-revenu-de-base
+  metadata_modified: '2026-11-10'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-objectif-emploi-clientele
+  name: 02_Clientèle au Programme objectif emploi (Québec)
+  name_fr: 02_Clientèle au Programme objectif emploi
+  description: Monthly statistics on Québec's Programme objectif emploi clientele and basic benefits paid to households.
+  url: https://www.donneesquebec.ca/recherche/dataset/02_clientele-programme-objectif-emploi
+  type: dataset
+  publisher: Ministère de l'Emploi et de la Solidarité sociale (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - society_and_culture
+    - persons
+    - labour
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 02_clientele-programme-objectif-emploi
+  metadata_modified: '2026-11-10'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-social-assistance-newly-admitted
+  name: 05_Clientèle nouvellement admise (Québec)
+  name_fr: 05_Clientèle nouvellement admise
+  description: Monthly households newly admitted to Québec social assistance programs, by reason for the application.
+  url: https://www.donneesquebec.ca/recherche/dataset/05_clientele-nouvellement-admise
+  type: dataset
+  publisher: Ministère de l'Emploi et de la Solidarité sociale (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - society_and_culture
+    - persons
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 05_clientele-nouvellement-admise
+  metadata_modified: '2026-11-10'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-allocation-famille
+  name: Allocation Famille (Québec)
+  name_fr: Allocation Famille
+  description: Retraite Québec statistics on the Allocation famille child benefit paid to eligible families with children under 18.
+  url: https://www.donneesquebec.ca/recherche/dataset/allocation-famille
+  type: dataset
+  publisher: Retraite Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - society_and_culture
+    - persons
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: allocation-famille
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-curateur-representation-by-region
+  name: Adultes bénéficiant d'une mesure de représentation selon la région sociosanitaire et le genre (Québec)
+  name_fr: Adultes bénéficiant d'une mesure de représentation selon la région sociosanitaire et le genre
+  description: Adults under a public or private representation (protection) measure by health and social services region and gender, at March 31 each year since 2007.
+  url: https://www.donneesquebec.ca/recherche/dataset/adultes-beneficiant-d-une-mesure-de-protection-selon-la-region-sociosanitaire-et-le-genre
+  type: dataset
+  publisher: Curateur public du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - society_and_culture
+    - persons
+    - law
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: adultes-beneficiant-d-une-mesure-de-protection-selon-la-region-sociosanitaire-et-le-genre
+  metadata_modified: '2026-05-07'
   verified:
     date: '2026-12-03'
     status: ok

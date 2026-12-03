@@ -402,8 +402,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 504
     via: http
 - id: nt-established-protected-conservation-areas
   name: NWT Established Protected and Conservation Areas
@@ -817,6 +817,34 @@
     endpoint: https://open.canada.ca/data/api/action
     id: 00a5697f-e8b9-6928-d36e-2eace38fb912
   metadata_modified: '2026-07-08'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-income-assistance-cases
+  name: Income Assistance Cases (Northwest Territories)
+  description: NWT Income Assistance cases, published by the NWT Bureau of Statistics as part of its poverty indicators.
+  url: https://opendata.gov.nt.ca/dataset/income-assistance-cases
+  docs_url: https://www.statsnwt.ca/Poverty%20Indicators/index.html
+  type: dataset
+  publisher: NWT Bureau of Statistics
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - society_and_culture
+    - persons
+  licence: nwt-tno
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://opendata.gov.nt.ca/api/3/action
+    id: income-assistance-cases
+  metadata_modified: '2023-01-13'
   verified:
     date: '2026-12-03'
     status: ok

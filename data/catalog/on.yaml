@@ -2080,8 +2080,8 @@
   metadata_modified: '2022-03-31'
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 502
     via: http
 - id: on-land-ambulance-response-times
   name: Land Ambulance Response Time Standard - response times
@@ -2107,8 +2107,8 @@
   metadata_modified: '2024-10-02'
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 502
     via: http
 - id: on-child-youth-mental-health-services
   name: Child and youth mental health services (Ontario)
@@ -2189,8 +2189,8 @@
   metadata_modified: '2026-11-19'
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 502
     via: http
 - id: on-public-health-unit-boundaries
   name: Public health unit boundaries (Ontario)
@@ -3441,8 +3441,8 @@
   metadata_modified: '2026-07-29'
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 502
     via: http
 - id: on-college-enrolment
   name: College enrolment
@@ -3894,8 +3894,8 @@
   metadata_modified: '2025-12-15'
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 502
     via: http
 - id: on-elections-ontario-efrs
   name: Elections Ontario Electronic Financial Reporting System (contributions)
@@ -6048,8 +6048,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 502
     via: http
 - id: on-sexual-assault-centres
   name: Ontario Sexual Assault Centres statistics
@@ -6270,8 +6270,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 502
     via: http
 - id: on-police-reported-crime-children-youth
   name: Police-reported crime statistics on children and youth (Ontario)
@@ -8304,8 +8304,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: on-dmg-gtha-cordon-count
   name: GTHA cordon count data (Durham, Halton, Hamilton, Peel, Toronto, York)
@@ -8327,8 +8327,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: on-vehicle-population
   name: Ontario registered vehicle population data
@@ -10413,8 +10413,8 @@
   metadata_modified: '2022-12-23'
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 502
     via: http
 - id: on-multi-watershed-nutrient-study
   name: Ontario Multi-Watershed Nutrient Study
@@ -11271,6 +11271,746 @@
   frequency: as_needed
   auth: none
   metadata_modified: '2026-10-07'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: borealis-federal-elections-ontario-1867-1911
+  name: Federal Elections in Ontario (1867-1911) Voting and Census Data File
+  description: Ontario federal riding vote returns 1867-1911 linked to census religion and ethnic-origin data, for studying historical voting patterns.
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/IL1UMF
+  type: dataset
+  publisher: Donald G. Kerr and UWO Social Science Computing Laboratory, via Borealis
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - government_and_politics
+    - history_and_archaeology
+  licence: terms-of-use
+  licence_url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/IL1UMF
+  openness_note: Files are unrestricted but the record states no usage licence; contact depositor before reuse.
+  formats:
+    - TXT
+    - SAS
+    - SPSS
+    - Stata
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ocul-historical-topographic-maps-ontario
+  name: OCUL Historical Topographic Map Digitization Project (Ontario, early-mid 20th century)
+  description: Over 1,000 georeferenced scans of early-to-mid 20th century Ontario topographic maps at 1:25,000 and 1:63,360, free to download.
+  url: https://topomaps.scholarsportal.info/
+  docs_url: https://github.com/scholarsportal/historical-topos
+  type: bulk
+  publisher: Ontario Council of University Libraries (OCUL)
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - history_and_archaeology
+    - nature_and_environment
+  licence: pddl-1.0
+  licence_url: https://topomaps.scholarsportal.info/faq/
+  openness_note: FAQ states the maps are open access and in the public domain; citation requested.
+  formats:
+    - JPG
+    - TIFF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: tmu-historic-ontario-roads-rail-counties
+  name: Historic Ontario Road, Rail, Municipality, County and District Shapefiles
+  description: GIS layers of historic southern Ontario roads, railways, municipalities, counties and districts digitized from georeferenced historic maps.
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP2/TCIKKQ
+  type: dataset
+  publisher: Toronto Metropolitan University (Penfound and Vaz), via Borealis
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - history_and_archaeology
+    - transport
+  licence: cc0-1.0
+  licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+  formats:
+    - SHP
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: uoft-don-valley-historical-mapping
+  name: Don Valley Historical Mapping Project (Toronto)
+  description: Historical maps and GIS layers (shapefiles, KML) documenting the history and settlement of Toronto's Don River Valley.
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP2/PONAP6
+  type: dataset
+  publisher: University of Toronto Map and Data Library (Fortin and Bonnell), via Borealis
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - history_and_archaeology
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP2/PONAP6
+  openness_note: 96 unrestricted files but no licence stated on the record.
+  formats:
+    - SHP
+    - KML
+    - TAR
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cramahe-township-tenants-in-time-database
+  name: Cramahe Township database (Tenants in Time), Upper Canada
+  description: Linked records of owners and tenants traced from the 1842 census of Cramahe Township, Upper Canada, used for the book Tenants in Time.
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP2/HWTUCX
+  type: dataset
+  publisher: Catharine A. Wilson (University of Guelph), via Borealis
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - history_and_archaeology
+    - agriculture
+    - persons
+  licence: terms-of-use
+  licence_url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP2/HWTUCX
+  openness_note: Use subject to special permissions and citation conditions set in the dataset terms.
+  formats:
+    - ZIP
+    - PDF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-archeion-archival-network
+  name: Archeion, Ontario's archival information network (with OAI-PMH)
+  description: Union catalogue of archival descriptions, creators and digitized items from Ontario archives, harvestable via OAI-PMH.
+  url: https://www.archeion.ca/
+  docs_url: https://www.archeion.ca/;oai?verb=Identify
+  type: api
+  publisher: Archives Association of Ontario
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - history_and_archaeology
+    - information_and_communications
+  licence: terms-of-use
+  licence_url: https://www.archeion.ca/
+  openness_note: Free public catalogue; contributing institutions hold rights; no open licence stated.
+  formats:
+    - HTML
+    - XML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-oht-provincial-plaques-map
+  name: Ontario Heritage Trust provincial plaques map
+  description: Ontario Heritage Trust map and search of its provincial historical plaques across Ontario.
+  url: https://maps.heritagetrust.on.ca/search?view=plaques
+  type: dataset
+  publisher: Ontario Heritage Trust
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - history_and_archaeology
+  licence: terms-of-use
+  licence_url: https://www.heritagetrust.on.ca/
+  openness_note: Interactive web map only; no download or open licence found. Distinct from the existing Ontario Heritage Act Register entry.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ontarioplaques-com
+  name: Ontario historical plaques (ontarioplaques.com transcriptions)
+  description: Transcribed text, photos and locations of 1,564 Ontario historical plaques, mostly provincial plaques, organized county by county.
+  url: https://www.ontarioplaques.com/
+  type: dataset
+  publisher: Alan L. Brown (ontarioplaques.com)
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - history_and_archaeology
+  licence: terms-of-use
+  licence_url: https://www.ontarioplaques.com/
+  openness_note: Private volunteer site; free to read, no open licence stated.
+  formats:
+    - HTML
+    - JPG
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: uoft-survey-of-muslims-in-canada
+  name: The Survey of Muslims in Canada (University of Toronto)
+  description: Survey of Muslims in Canada deposited by the University of Toronto Institute of Islamic Studies; some data files are restricted to approved researchers.
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP4/JAVN6H
+  type: dataset
+  publisher: University of Toronto Institute of Islamic Studies (via Borealis)
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - persons
+  licence: restricted
+  openness_note: Terms limit use to not-for-profit research; 4 of 7 files are restricted and need an access request.
+  formats:
+    - TSV
+    - XLSX
+    - PDF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-otf-grants-since-2000
+  name: Ontario Trillium Foundation grants awarded, 2000 to present
+  description: Every approved OTF grant since 2000 with organization, programme, catchment area, amounts applied for and awarded, term and purpose; core data on Ontario community-sector funding.
+  url: https://otf.ca/open
+  docs_url: https://otf.ca/sites/default/files/OTF-Grants_since2000.csv
+  type: dataset
+  publisher: Ontario Trillium Foundation
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-social-assistance-caseloads
+  name: Social Assistance Caseloads (Ontario)
+  name_fr: Cas d’aide sociale
+  description: Monthly Ontario Works and ODSP cases and beneficiaries plus pre-1998 programs such as general welfare assistance and family benefits; updated quarterly.
+  url: https://data.ontario.ca/dataset/social-assistance-caseloads
+  type: dataset
+  publisher: Ontario Ministry of Children, Community and Social Services
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - persons
+  licence: on-oglo
+  formats:
+    - WEB
+    - XLSX
+    - CSV
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: social-assistance-caseloads
+  metadata_modified: '2026-11-18'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-social-assistance-case-characteristics-cma
+  name: Ontario Social Assistance case characteristics by census metropolitan area
+  name_fr: Aide sociale de l’Ontario – Caractéristiques des cas par région métropolitaine de recensement
+  description: Characteristics of Ontario Works and ODSP cases (family type and size, applicant age/sex, months on assistance) by census metropolitan area.
+  url: https://data.ontario.ca/dataset/ontario-social-assistance-case-characteristics-by-census-metropolitan-area
+  type: dataset
+  publisher: Ontario Ministry of Children, Community and Social Services
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - persons
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: ontario-social-assistance-case-characteristics-by-census-metropolitan-area
+  metadata_modified: '2026-11-18'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ow-employment-assistance
+  name: Social Assistance Ontario Works Employment Assistance, 2016-17 to 2022-23
+  name_fr: Bénéficiaires de l’aide sociale participant aux activités d’aide à l’emploi, 2016-17 à 2022-23
+  description: Average monthly Ontario Works and ODSP participants in Ontario Works employment assistance activities, by type of activity, 2016-17 to 2022-23.
+  url: https://data.ontario.ca/dataset/social-assistance-ontario-works-employment-assistance-2016-17-to-2022-23
+  type: dataset
+  publisher: Ontario Ministry of Labour, Immigration, Training and Skills Development
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - society_and_culture
+  licence: on-oglo
+  formats:
+    - CSV
+    - DOCX
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: social-assistance-ontario-works-employment-assistance-2016-17-to-2022-23
+  metadata_modified: '2026-08-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-cas-service-delivery-indicators
+  name: Children’s aid society service delivery and efficiency indicator data (Ontario)
+  name_fr: Données sur la prestation des services et les indicateurs d'efficacité des sociétés d'aide à l'enfance
+  description: Service delivery and efficiency indicators for Ontario children's aid societies, organized by society groupings.
+  url: https://data.ontario.ca/dataset/childrens-aid-society-service-delivery-and-efficiency-indicator-data
+  type: dataset
+  publisher: Ontario Ministry of Children, Community and Social Services
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - persons
+  licence: terms-of-use
+  licence_url: https://data.ontario.ca/dataset/childrens-aid-society-service-delivery-and-efficiency-indicator-data
+  openness_note: The data.ontario.ca record lists the licence as not specified, although published on Ontario's open data catalogue.
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: childrens-aid-society-service-delivery-and-efficiency-indicator-data
+  metadata_modified: '2024-06-28'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-licensed-childrens-residences
+  name: Licensed Children’s Residences in Ontario
+  name_fr: Foyers agréés pour enfants en Ontario
+  description: 'Licensed children''s residences in Ontario (excluding youth justice): agency, licence ID, licensed capacity, expiry, site and city.'
+  url: https://data.ontario.ca/dataset/licensed-childrens-residences-in-ontario
+  type: dataset
+  publisher: Ontario Ministry of Children, Community and Social Services
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - persons
+  licence: on-oglo
+  formats:
+    - XLSX
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: licensed-childrens-residences-in-ontario
+  metadata_modified: '2026-06-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-developmental-disability-client-profiles
+  name: 'Developmental disability support: client profiles (Ontario)'
+  name_fr: 'Soutien des personnes ayant une déficience intellectuelle : profils de clients'
+  description: 'Snapshot profiles of about 33,600 adults receiving developmental services: age, living arrangement, income source, support needs (2010 survey).'
+  url: https://data.ontario.ca/dataset/developmental-disability-support-client-profiles
+  type: dataset
+  publisher: Ontario Ministry of Children, Community and Social Services
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - persons
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - DOCX
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: developmental-disability-support-client-profiles
+  metadata_modified: '2026-06-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ontario-child-benefit-recipients
+  name: Ontario Child Benefit (OCB) amounts and recipients
+  name_fr: Montants et bénéficiaires de la Prestation ontarienne pour enfants (POE)
+  description: Ontario Child Benefit recipients and entitlements by family type, number of children, family income and child year of birth.
+  url: https://data.ontario.ca/dataset/ontario-child-benefit-ocb-amounts-and-recipients
+  type: dataset
+  publisher: Ontario Ministry of Children, Community and Social Services
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - persons
+  licence: on-oglo
+  formats:
+    - XLSX
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: ontario-child-benefit-ocb-amounts-and-recipients
+  metadata_modified: '2022-12-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-adoption-homestudies-waitlists
+  name: Adoption homestudies and homestudy waiting lists (Ontario)
+  name_fr: Listes d’attente pour les études du milieu familial
+  description: Adoption homestudies completed by children's aid societies and homestudy waiting lists, by fiscal year.
+  url: https://data.ontario.ca/dataset/adoption-homestudies-and-homestudy-waiting-lists
+  type: dataset
+  publisher: Ontario Ministry of Children, Community and Social Services
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - persons
+  licence: on-oglo
+  formats:
+    - CSV
+    - TXT
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: adoption-homestudies-and-homestudy-waiting-lists
+  metadata_modified: '2022-12-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-first-nations-child-protection-expenditures
+  name: Ministry of Children and Youth Services expenditures for First Nations child protection (CP) youth at risk (CYR) (Ontario)
+  name_fr: Page Title Dépenses du Ministère des Services à l’enfance et à la jeunesse pour la protection de l’enfance (PE) et des jeunes à risque (EJR) des Premières Nations
+  description: Ontario ministry expenditures on child protection and youth-at-risk services for First Nations children with reserve status, by society.
+  url: https://data.ontario.ca/dataset/ministry-of-children-and-youth-services-expenditures-for-first-nations-child-protection-cp-youth-at
+  type: dataset
+  publisher: Ontario Ministry of Children, Community and Social Services
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - persons
+    - government_and_politics
+  licence: on-oglo
+  formats:
+    - XLSX
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: ministry-of-children-and-youth-services-expenditures-for-first-nations-child-protection-cp-youth-at
+  metadata_modified: '2026-06-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-seniors-active-living-centre-programs
+  name: Seniors Active Living Centres Programs in Ontario
+  name_fr: Programmes des centres de vie active pour personnes âgées en Ontario
+  description: Organizations funded to run Seniors Active Living Centre programs (social, learning and recreation programs for older adults) across Ontario.
+  url: https://data.ontario.ca/dataset/seniors-active-living-centres-programs-in-ontario
+  type: dataset
+  publisher: Ontario Ministry for Seniors and Accessibility
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - persons
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: seniors-active-living-centres-programs-in-ontario
+  metadata_modified: '2026-08-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-seniors-community-grants
+  name: Seniors Community Grants (Ontario)
+  name_fr: Subventions aux projets communautaires pour l’inclusion des aînés
+  description: Province-wide list of current Seniors Community Grant recipients (grants of $1,000-$25,000 to local non-profits serving seniors).
+  url: https://data.ontario.ca/dataset/seniors-community-grants
+  type: dataset
+  publisher: Ontario Ministry for Seniors and Accessibility
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: seniors-community-grants
+  metadata_modified: '2026-07-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-inclusive-community-grants
+  name: Inclusive Community Grants project recipients (Ontario)
+  name_fr: Bénéficiaires du projet de subventions pour des collectivités inclusives
+  description: 'Inclusive Community Grants project recipients: local governments, non-profits and Indigenous organizations funded for age-friendly, accessible planning.'
+  url: https://data.ontario.ca/dataset/inclusive-community-grants-project-recipients
+  type: dataset
+  publisher: Ontario Ministry for Seniors and Accessibility
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: inclusive-community-grants-project-recipients
+  metadata_modified: '2025-04-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-enabling-change-program
+  name: EnAbling Change Program - project recipients (Ontario)
+  name_fr: Programme InterActions pour le changement – bénéficiaires des projets
+  description: EnAbling Change Program project recipients funded to promote accessibility compliance and inclusion in Ontario.
+  url: https://data.ontario.ca/dataset/enabling-change-program-project-recipients
+  type: dataset
+  publisher: Ontario Ministry for Seniors and Accessibility
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: enabling-change-program-project-recipients
+  metadata_modified: '2025-04-15'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-grant-for-womens-centres
+  name: Grant for Women’s Centres (Ontario)
+  name_fr: Subvention pour les centres de femmes
+  description: Ontario Women's Directorate grants to 25 women's centres (organization, location, amount) supporting women facing poverty and violence, 2012-13.
+  url: https://data.ontario.ca/dataset/grant-for-womens-centres
+  type: dataset
+  publisher: Ontario Ministry of Children, Community and Social Services
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: grant-for-womens-centres
+  metadata_modified: '2022-12-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-youth-opportunities-fund-recipients
+  name: Youth Opportunities Fund recipients (2013-16) (Ontario)
+  name_fr: Bénéficiaires du Fonds Perspectives Jeunesse (2013-2016)
+  description: Youth Opportunities Fund grants (2013-16) delivered through OTF to community initiatives in priority neighbourhoods across Ontario.
+  url: https://data.ontario.ca/dataset/youth-opportunities-fund-recipients-2013-16
+  type: dataset
+  publisher: Ontario Ministry of Children, Community and Social Services
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: on-oglo
+  formats:
+    - XLSX
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: youth-opportunities-fund-recipients-2013-16
+  metadata_modified: '2026-06-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-gains-benefit-rates
+  name: Ontario Guaranteed Annual Income System benefit rates
+  name_fr: Taux de prestations du Régime de revenu annuel garanti de l’Ontario
+  description: Ontario Guaranteed Annual Income System (GAINS) maximum payments and allowable private income for low-income seniors, by period.
+  url: https://data.ontario.ca/dataset/ontario-guaranteed-annual-income-system-benefit-rates
+  type: dataset
+  publisher: Ontario Ministry of Finance
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - persons
+  licence: on-oglo
+  formats:
+    - XLSX
+    - CSV
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: ontario-guaranteed-annual-income-system-benefit-rates
+  metadata_modified: '2026-10-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-nonprofit-funding-assistance
+  name: Funding and financial assistance for not-for-profits (Ontario)
+  name_fr: Aide financière pour les organismes sans but lucratif
+  description: Directory of Ontario government funding, loans and other financial assistance programs available to not-for-profit organizations.
+  url: https://data.ontario.ca/dataset/funding-and-financial-assistance-for-not-for-profits
+  type: dataset
+  publisher: Ontario Ministry of Public and Business Service Delivery
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: funding-and-financial-assistance-for-not-for-profits
+  metadata_modified: '2023-09-27'
   verified:
     date: '2026-12-03'
     status: ok

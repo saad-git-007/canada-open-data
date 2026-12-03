@@ -100,7 +100,7 @@ def licence_cell(e):
              "yk-oglyk": "OGL-YT", "nwt-tno": "OGL-NT", "mb-omb": "OpenMB", "sk-suudl": "SK Unrestricted",
              "qc-cc-by": "CC BY 4.0 (QC)", "cc-by-4.0": "CC BY 4.0", "municipal-ogl": "City OGL", "terms-of-use": "Terms of use ⚠",
              "restricted": "Restricted ⚠", "mixed": "Mixed", "ca-cihi-icis": "OGL-CIHI", "ca-rflo-drlf": "Federal Laws Order",
-             "ca-odla-aldg": "OCL Open Data", "odbl-1.0": "ODbL", "pddl-1.0": "PDDL",
+             "ca-odla-aldg": "OCL Open Data", "odbl-1.0": "ODbL", "pddl-1.0": "PDDL", "cc0-1.0": "CC0", "cc-by-sa-4.0": "CC BY-SA 4.0",
              "cc-by-nc-4.0": "CC BY-NC 4.0 ⚠", "cc-by-nc-nd-4.0": "CC BY-NC-ND 4.0 ⚠"}.get(e["licence"], lic["name"])
     return f"[{short}]({url})"
 

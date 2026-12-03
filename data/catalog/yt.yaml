@@ -1639,3 +1639,25 @@
     status: ok
     code: 200
     via: http
+- id: uoft-klondike-historical-gis
+  name: Historical GIS Layers of the Klondike
+  description: Historical GIS layers (shapefiles) of the Klondike region of Yukon, deposited by the University of Toronto Map and Data Library.
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/10PNGW
+  type: dataset
+  publisher: University of Toronto Map and Data Library, via Borealis
+  jurisdiction:
+    level: public-institution
+    region: YT
+  subjects:
+    - history_and_archaeology
+    - nature_and_environment
+  licence: cc-by-4.0
+  formats:
+    - SHP
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

@@ -770,3 +770,109 @@
     code: 200
     via: http
     final_url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/a5c55a36da3447e8bf2607e6c9eb5936_0
+- id: nb-saint-john-places-of-worship
+  name: Saint John Places of Worship
+  name_fr: Lieux de culte (Saint John)
+  description: Point features for places of worship (churches, synagogues, mosques) in the City of Saint John; a French-language twin layer is also published.
+  url: https://www.arcgis.com/home/item.html?id=2e3a3cd52b7e4d2e8a405c39205b4949
+  docs_url: https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Places_of_Worship/FeatureServer
+  type: api
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: irregular
+  auth: none
+  also_listed_at:
+    - https://www.arcgis.com/home/item.html?id=febcbe910eba4ab18e1f63d60f714e15
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nb-southeast-rsc-faith-groups
+  name: Southeast Regional Service Commission Faith Groups
+  description: Point layer of faith groups and churches in the Southeast Regional Service Commission area of New Brunswick (Moncton, Dieppe region); French layer also published.
+  url: https://www.arcgis.com/home/item.html?id=c120e3963fa6494eab0667bc71c1a0e5
+  docs_url: https://services2.arcgis.com/EFg39h3DBNzpxORa/arcgis/rest/services/Churches/FeatureServer
+  type: api
+  publisher: Southeast Regional Service Commission
+  jurisdiction:
+    level: regional
+    region: NB
+    place: Southeast Region
+  subjects:
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: Item carries a disclaimer only; no open licence named.
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+  frequency: irregular
+  auth: none
+  also_listed_at:
+    - https://www.arcgis.com/home/item.html?id=1d2d20a3fd2e45569f20960c3df1fa79
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-daycares
+  name: Daycares (Saint John)
+  description: Point locations of daycares in Saint John, New Brunswick.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/daycares
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - society_and_culture
+    - education_and_training
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-after-school-programs
+  name: After-School Programs (Saint John)
+  description: Locations of after-school programs in Saint John, New Brunswick.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/after-school-programs
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - society_and_culture
+    - education_and_training
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - ArcGIS REST
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

@@ -2517,3 +2517,282 @@
     code: 200
     via: http
     final_url: https://data.winnipeg.ca/City-Planning/OurWPG-Rural-Agricultural/2h9x-q656
+- id: mb-winnipeg-cemetery-burial-records
+  name: Winnipeg Burial Records (Brookside, St. Vital and Transcona cemeteries)
+  description: Locations of all deceased interred in City of Winnipeg cemeteries (Brookside, St. Vital, Transcona), for genealogy and cemetery history.
+  url: https://data.winnipeg.ca/d/iibp-28fx
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - persons
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Cemeteries/Burial-Records/iibp-28fx
+- id: mb-winnipeg-census-religion
+  name: Winnipeg Census - Religion
+  description: Religion or faith of residents by Winnipeg neighbourhood, neighbourhood cluster, ward, community area, downtown and city total.
+  url: https://data.winnipeg.ca/d/rxt8-rqzn
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - society_and_culture
+    - persons
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: rxt8-rqzn
+  metadata_modified: '2016-02-08'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Census/Census-Religion/rxt8-rqzn
+- id: mb-winnipeg-library-locations-services
+  name: Winnipeg Public Library locations and services
+  description: Winnipeg Public Library branches with address, Wi-Fi, accessibility, room rentals, parking and website details.
+  url: https://data.winnipeg.ca/d/bt47-pkkm
+  type: dataset
+  publisher: City of Winnipeg (Winnipeg Public Library)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: bt47-pkkm
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Libraries/Library/bt47-pkkm
+- id: mb-winnipeg-naloxone-administrations
+  name: Naloxone Administrations (Winnipeg Fire Paramedic Service)
+  description: Incidents where WFPS crews administered naloxone, one record per patient with date, age group, gender, ward and neighbourhood.
+  url: https://data.winnipeg.ca/d/qd6b-q49i
+  type: dataset
+  publisher: City of Winnipeg (Winnipeg Fire Paramedic Service)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: qd6b-q49i
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Fire-and-Paramedic-Service/Naloxone-Administrations/qd6b-q49i
+- id: mb-winnipeg-substance-use-incidents
+  name: Substance Use incidents (Winnipeg Fire Paramedic Service)
+  description: Paramedic-documented patient incidents involving alcohol, cocaine, crystal meth, cannabis or opioids, with date, age, gender, ward and neighbourhood.
+  url: https://data.winnipeg.ca/d/6x82-bz5y
+  type: dataset
+  publisher: City of Winnipeg (Winnipeg Fire Paramedic Service)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P3M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: 6x82-bz5y
+  metadata_modified: '2026-10-31'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Fire-and-Paramedic-Service/Substance-Use/6x82-bz5y
+- id: mb-winnipeg-community-safety-engagements
+  name: Community Safety Team engagements (Winnipeg)
+  description: Monthly counts of Winnipeg Community Safety Team engagements by engagement type (types are not mutually exclusive).
+  url: https://data.winnipeg.ca/d/heid-jv5i
+  type: dataset
+  publisher: City of Winnipeg (Community Safety Team)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P3M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: heid-jv5i
+  metadata_modified: '2026-10-31'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/dataset/Community-Safety-Engagements/heid-jv5i
+- id: mb-winnipeg-higher-poverty-areas-2021
+  name: Higher Poverty Areas from the 2021 Census (Winnipeg)
+  description: Dissemination areas flagged as higher or concentrated poverty areas in Winnipeg (2016 and 2021), data behind the Poverty Reduction Strategy map.
+  url: https://data.winnipeg.ca/d/ige9-5jxk
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P5Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: ige9-5jxk
+  metadata_modified: '2025-02-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/dataset/Higher-Poverty-Areas-From-the-2021-Census/ige9-5jxk
+- id: mb-winnipeg-centreplan-housing-unhoused
+  name: CentrePlan Housing the Unhoused (Winnipeg)
+  description: Annual number of individuals experiencing chronic homelessness who were rehoused, a CentrePlan 2050 downtown indicator.
+  url: https://data.winnipeg.ca/d/sitk-xxmf
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: sitk-xxmf
+  metadata_modified: '2026-05-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Housing/CentrePlan-Housing-the-Unhoused/sitk-xxmf
+- id: mb-winnipeg-leisureonline-activity-charges
+  name: LeisureONLINE activity charges (Winnipeg recreation fees)
+  description: Current and historical prices for Winnipeg recreation activities in LeisureONLINE, by activity ID, charge name and type.
+  url: https://data.winnipeg.ca/d/92vb-ibgb
+  type: dataset
+  publisher: City of Winnipeg (Community Services)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: 92vb-ibgb
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Recreation/LeisureONLINE-Activity-Charges/92vb-ibgb

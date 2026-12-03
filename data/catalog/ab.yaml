@@ -24,8 +24,8 @@
     fq: type:opendata
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 502
     via: http
 - id: ab-511-api
   name: 511 Alberta developer API
@@ -456,8 +456,8 @@
     endpoint: https://osmdatacatalog.alberta.ca/api/3/action
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 520
     via: http
 - id: ab-water-wells
   name: Alberta Water Well Information Database
@@ -2016,8 +2016,8 @@
   metadata_modified: '2026-10-15'
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: ab-elections-financial-disclosure
   name: Elections Alberta Financial Disclosure
@@ -2317,8 +2317,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: ab-visitor-profiles
   name: Alberta visitor profiles
@@ -3425,7 +3425,7 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.albertalobbyistregistry.ca/apex/f?p=171:CMS:15918921602968::::CMS_SITE%2CCMS_PAGE:ABLBY%2CHOME
+    final_url: https://www.albertalobbyistregistry.ca/apex/f?p=171:CMS:13717441638283::::CMS_SITE%2CCMS_PAGE:ABLBY%2CHOME
 - id: ab-purchasing-connection
   name: Alberta Purchasing Connection
   description: Alberta's public tendering portal for government, MASH-sector and agency opportunities, with addenda and award information.
@@ -4536,10 +4536,9 @@
   metadata_modified: '2026-08-11'
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
-    final_url: https://open.alberta.ca/opendata/alberta-annual-births-totals
 - id: ab-annual-deaths-totals
   name: Alberta annual deaths totals
   description: Total number of deaths occurring in Alberta, by year, from Vital Statistics.
@@ -4676,8 +4675,8 @@
   metadata_modified: '2026-04-20'
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: ab-vehicle-registrations-fuel-type
   name: Motorized vehicle registrations by fuel type, Alberta
@@ -6435,6 +6434,396 @@
   frequency: continual
   auth: none
   metadata_modified: '2026-08-19'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ualberta-edmonton-1913-buildings-fire-insurance
+  name: City of Edmonton buildings in 1913 from Fire Insurance Plans (addresses, material, heights)
+  description: 5,806 building points digitized from Edmonton's 1913 fire insurance plans with address, construction material and height.
+  url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.7939/DVN/10011
+  type: dataset
+  publisher: University of Alberta (Williams and Laliberte), via Borealis
+  jurisdiction:
+    level: public-institution
+    region: AB
+  subjects:
+    - history_and_archaeology
+  licence: terms-of-use
+  licence_url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.7939/DVN/10011
+  openness_note: Files unrestricted but no licence stated on the record.
+  formats:
+    - SHP
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: error
+    code: null
+    via: http
+- id: ab-alberta-on-record
+  name: Alberta On Record (provincial archival descriptions database)
+  description: Union catalogue of archival descriptions, digital materials and authority records from Alberta archival institutions.
+  url: https://albertaonrecord.ca/
+  type: portal
+  publisher: Archives Society of Alberta
+  jurisdiction:
+    level: public-institution
+    region: AB
+  subjects:
+    - history_and_archaeology
+    - information_and_communications
+  licence: terms-of-use
+  licence_url: https://albertaonrecord.ca/
+  openness_note: Free public catalogue; rights held by contributing institutions; no open licence stated.
+  formats:
+    - HTML
+    - XML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-pdd-active-caseload
+  name: PDD Active Caseload (Alberta)
+  description: Number of Albertans eligible for Persons with Developmental Disabilities (PDD) who are accessing services, by region.
+  url: https://open.alberta.ca/opendata/pdd-active-caseload
+  type: dataset
+  publisher: Government of Alberta (Community and Social Services)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ab-ogla
+  formats:
+    - XLSX
+    - PDF
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: pdd-active-caseload
+  metadata_modified: '2026-07-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-pdd-caseload-service-type
+  name: PDD - Caseload by Service Type (Alberta)
+  description: PDD caseload since April 2018 by service type (e.g. home living, employment).
+  url: https://open.alberta.ca/opendata/pdd-caseload-by-service-type
+  type: dataset
+  publisher: Government of Alberta (Community and Social Services)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ab-ogla
+  formats:
+    - XLSX
+    - PDF
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: pdd-caseload-by-service-type
+  metadata_modified: '2026-04-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-pdd-waiting-for-services
+  name: PDD - Waiting for Services (Alberta)
+  description: Number of PDD-eligible Albertans waiting for services, by region.
+  url: https://open.alberta.ca/opendata/pdd-waiting-for-services
+  type: dataset
+  publisher: Government of Alberta (Community and Social Services)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ab-ogla
+  formats:
+    - XLSX
+    - PDF
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: pdd-waiting-for-services
+  metadata_modified: '2026-07-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-fscd-active-caseload-region
+  name: FSCD - Active Caseload by Region (Alberta)
+  description: Active caseload of Family Support for Children with Disabilities (FSCD) by region, Alberta.
+  url: https://open.alberta.ca/opendata/fscd-active-caseload
+  type: dataset
+  publisher: Government of Alberta (Community and Social Services)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ab-ogla
+  formats:
+    - PDF
+    - XLSX
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: fscd-active-caseload
+  metadata_modified: '2026-04-16'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-fscd-cost-service-category
+  name: FSCD - Cost by Service Category (Alberta)
+  description: Alberta FSCD program costs by service category.
+  url: https://open.alberta.ca/opendata/fscd-cost-by-service-category
+  type: dataset
+  publisher: Government of Alberta (Community and Social Services)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - persons
+    - government_and_politics
+  licence: ab-ogla
+  formats:
+    - XLSX
+    - PDF
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: fscd-cost-by-service-category
+  metadata_modified: '2026-04-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-child-intervention-placement-indigenous
+  name: Children and Youth Receiving Child Intervention Services - by Placement Type and Indigenous Status (Alberta)
+  description: Alberta children and youth receiving child intervention services by placement type and Indigenous status.
+  url: https://open.alberta.ca/opendata/children-youth-receiving-child-intervention-services-by-placement-and-indigenous-status
+  type: dataset
+  publisher: Government of Alberta (Children and Family Services)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ab-ogla
+  formats:
+    - XLSX
+    - CSV
+    - URI
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: children-youth-receiving-child-intervention-services-by-placement-and-indigenous-status
+  metadata_modified: '2026-06-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-child-intervention-permanency-outcomes
+  name: Child Intervention Permanency Outcomes Achieved by Indigenous/non-Indigenous Status (Alberta)
+  description: Indigenous and non-Indigenous children and youth in Alberta child intervention achieving a permanency outcome.
+  url: https://open.alberta.ca/opendata/child-intervention-permanency-outcomes-achieved-by-indigenous-non-indigenous-status
+  type: dataset
+  publisher: Government of Alberta (Children and Family Services)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ab-ogla
+  formats:
+    - XLSX
+    - CSV
+    - URI
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: child-intervention-permanency-outcomes-achieved-by-indigenous-non-indigenous-status
+  metadata_modified: '2026-06-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-supports-for-permanency-caseload
+  name: Supports for Permanency (SFP) Caseload by Age Group (Alberta)
+  description: Children receiving Supports for Permanency (financial support after adoption or private guardianship) by age group, Alberta.
+  url: https://open.alberta.ca/opendata/supports-for-permanency-sfp-caseload-by-age-group
+  type: dataset
+  publisher: Government of Alberta (Children and Family Services)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ab-ogla
+  formats:
+    - XLSX
+    - CSV
+    - URI
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: supports-for-permanency-sfp-caseload-by-age-group
+  metadata_modified: '2025-12-15'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-post18-support-agreements-caseload
+  name: Post-18 Intervention Support Agreement Caseload by Indigenous Status (Alberta)
+  description: Young adults 18-24 receiving Transition to Adulthood Program (post-18 intervention) support agreements, by Indigenous status, Alberta.
+  url: https://open.alberta.ca/opendata/support-and-financial-assistance-sfa-agreement-caseload-by-indigenous-status
+  type: dataset
+  publisher: Government of Alberta (Children and Family Services)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ab-ogla
+  formats:
+    - XLSX
+    - CSV
+    - URI
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: support-and-financial-assistance-sfa-agreement-caseload-by-indigenous-status
+  metadata_modified: '2026-03-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-opgt-caseload
+  name: Office of the Public Guardian and Trustee Caseload (Alberta)
+  description: Caseload of Alberta's Office of the Public Guardian and Trustee (guardianship and trusteeship services).
+  url: https://open.alberta.ca/opendata/office-of-the-public-guardian-and-trustee-caseload
+  type: dataset
+  publisher: Government of Alberta (Assisted Living and Social Services)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - persons
+    - law
+  licence: ab-ogla
+  formats:
+    - XLSX
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: office-of-the-public-guardian-and-trustee-caseload
+  metadata_modified: '2026-10-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-appeals-overview
+  name: Appeals Overview (Alberta)
+  description: Quarterly statistics on Alberta's Citizen's Appeal Panel for appeals of social services decisions of Alberta social services ministries.
+  url: https://open.alberta.ca/opendata/appeals-overview
+  type: dataset
+  publisher: Government of Alberta (Assisted Living and Social Services)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - persons
+    - law
+  licence: ab-ogla
+  formats:
+    - PDF
+    - XLSX
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: appeals-overview
+  metadata_modified: '2026-09-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-non-profit-listing
+  name: Alberta Non-Profit Listing
+  description: Monthly list of non-profit organizations incorporated or registered in Alberta under the Societies Act, Agricultural Societies Act, Companies Act and other statutes.
+  url: https://open.alberta.ca/opendata/alberta-non-profit-listing
+  type: dataset
+  publisher: Government of Alberta (Service Alberta and Red Tape Reduction)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: alberta-non-profit-listing
+  metadata_modified: '2026-11-03'
   verified:
     date: '2026-12-03'
     status: ok
