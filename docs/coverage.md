@@ -1,6 +1,6 @@
 # Coverage
 
-Measured 2026-12-02 by `scripts/harvest.py` against the portals' own catalogue APIs. These numbers come from the publishers, not from this project. They show how much each portal holds and how much of it this list features.
+Measured 2026-12-03 by `scripts/harvest.py` against the portals' own catalogue APIs. These numbers come from the publishers, not from this project. They show how much each portal holds and how much of it this list features.
 
 ## Portal sizes
 
@@ -16,7 +16,6 @@ Measured 2026-12-02 by `scripts/harvest.py` against the portals' own catalogue A
 | Oil Sands Monitoring Program Data Catalogue | Alberta | ckan | 978 | 10 | 0 |  |
 | Nova Scotia Open Data Portal | Nova Scotia | socrata | 711 | – | 102 |  |
 | City of Toronto Open Data | Ontario | ckan | 557 | 1 | 105 |  |
-| Niagara Open Data | Ontario | ckan | 549 | 11 | 0 |  |
 | City of Waterloo Open Data | Ontario | arcgis-hub | 437 | 4 | 0 |  |
 | Cambridge GeoHub | Ontario | arcgis-hub | 437 | 4 | 0 |  |
 | Open Calgary | Alberta | socrata | 416 | – | 45 |  |
@@ -27,23 +26,22 @@ Measured 2026-12-02 by `scripts/harvest.py` against the portals' own catalogue A
 | City of Oshawa Open Data | Ontario | arcgis-hub | 314 | 11 | 0 |  |
 | Open Ottawa | Ontario | arcgis-hub | 302 | 1 | 25 |  |
 | Halifax Open Data | Nova Scotia | arcgis-hub | 250 | 2 | 8 |  |
-| Ontario GeoHub (Land Information Ontario) | Ontario | arcgis-hub | 246 | 19 | 1 |  |
+| Ontario GeoHub (Land Information Ontario) | Ontario | arcgis-hub | 246 | 18 | 1 |  |
 | Mississauga Open Data | Ontario | arcgis-hub | 241 | 1 | 8 |  |
 | Winnipeg Open Data | Manitoba | socrata | 237 | – | 34 |  |
 | Saint John Open Data | New Brunswick | arcgis-hub | 231 | 1 | 1 |  |
 | Open Data Kingston | Ontario | arcgis-hub | 201 | 3 | 0 |  |
 | City of Vancouver Open Data Portal | British Columbia | opendatasoft | 200 | 2 | 24 |  |
 | Open Data Prince George | British Columbia | arcgis-hub | 167 | 1 | 0 |  |
-| Kamloops Open Data Catalogue | British Columbia | arcgis-hub | 156 | 1 | 0 |  |
+| Kamloops Open Data Catalogue | British Columbia | arcgis-hub | 156 | 2 | 0 |  |
 | City of Abbotsford Open Data Hub | British Columbia | arcgis-hub | 136 | 1 | 0 |  |
 | London Open Data | Ontario | arcgis-hub | 131 | 2 | 2 |  |
 | Saskatchewan GeoHub | Saskatchewan | arcgis-hub | 128 | 6 | 0 |  |
-| Manitoba GeoPortal | Manitoba | arcgis-hub | 122 | 27 | 10 |  |
+| Manitoba GeoPortal | Manitoba | arcgis-hub | 122 | 25 | 10 |  |
 | City of Barrie Open Data | Ontario | arcgis-hub | 116 | 1 | 0 |  |
 | District of Squamish Open Data | British Columbia | arcgis-hub | 101 | 3 | 0 |  |
 | Prince Edward Island Open Data | Prince Edward Island | arcgis-hub | 90 | 4 | 11 |  |
 | Township of Langley Open Data | British Columbia | arcgis-hub | 75 | 1 | 0 |  |
-| Metro Vancouver Open Data Portal | British Columbia | arcgis-hub | 75 | 3 | 0 |  |
 | Toronto Police Service Public Safety Data Portal | Ontario | arcgis-hub | 71 | 1 | 0 |  |
 | Burnaby Open Data | British Columbia | arcgis-hub | 66 | 3 | 1 |  |
 | City of Grande Prairie Open Data | Alberta | arcgis-hub | 64 | 1 | 0 |  |
@@ -52,6 +50,7 @@ Measured 2026-12-02 by `scripts/harvest.py` against the portals' own catalogue A
 | Moncton Open Data | New Brunswick | arcgis-hub | 56 | 1 | 0 |  |
 | Saanich Open Data Portal | British Columbia | arcgis-hub | 51 | 1 | 0 |  |
 | Greater Sudbury Open Data | Ontario | arcgis-hub | 51 | 2 | 0 |  |
+| Metro Vancouver Open Data Portal | British Columbia | arcgis-hub | 45 | 3 | 0 |  |
 | Ville de Trois-Rivières open data | Quebec | ckan | 42 | 1 | 191 | `organization:ville-de-trois-rivieres` |
 | Alberta Geological Survey Open Data | Alberta | arcgis-hub | 41 | 2 | 0 |  |
 | Medicine Hat Open Data | Alberta | arcgis-hub | 40 | 1 | 0 |  |
@@ -67,7 +66,6 @@ Measured 2026-12-02 by `scripts/harvest.py` against the portals' own catalogue A
 | Government of Newfoundland and Labrador GeoHub | Newfoundland and Labrador | arcgis-hub | 25 | 1 | 0 |  |
 | Ville de Shawinigan open data | Quebec | ckan | 23 | 1 | 191 | `organization:ville-de-shawinigan` |
 | Ville de Rouyn-Noranda open data | Quebec | ckan | 20 | 1 | 191 | `organization:ville-de-rouyn-noranda` |
-| TRCA open data | Ontario | ckan | 19 | 4 | 0 |  |
 | Edmundston open data / Données ouvertes Edmundston | New Brunswick | arcgis-hub | 18 | 1 | 0 |  |
 | City of Delta Open Data | British Columbia | arcgis-hub | 17 | 1 | 0 |  |
 | St. Catharines Open Data | Ontario | arcgis-hub | 15 | 4 | 0 |  |
@@ -77,6 +75,8 @@ Measured 2026-12-02 by `scripts/harvest.py` against the portals' own catalogue A
 | Ville de Sherbrooke open data | Quebec | ckan | 7 | 1 | 191 | `organization:ville-de-sherbrooke` |
 | Coquitlam Open Data | British Columbia | arcgis-hub | – | – | 0 |  |
 | New Westminster Open Data Portal | British Columbia | arcgis-hub | – | – | 0 |  |
+| TRCA open data | Ontario | ckan | – | – | 0 |  |
+| Niagara Open Data | Ontario | ckan | – | – | 0 |  |
 
 Notes:
 - Alberta's portal also holds about 35,000 publications. The count above is filtered to `type:opendata`.
@@ -238,8 +238,8 @@ Source: the [GEO.ca](https://geo.ca/) search API (`geocore.api.geo.ca`), sorted 
 | Rank | Record | Publisher | Status |
 |---|---|---|---|
 | 1 | [Principal Mineral Areas, Producing Mines, and Oil and Gas Fields (900A)](https://app.geo.ca/en-ca/map-browser/record/000183ed-8864-42f0-ae43-c4313a860720) | Government of Canada | listed as `ogp-mineral-areas-900a` |
-| 2 | [Collection - RADARSAT Constellation Mission, CEOS-ARD](https://app.geo.ca/en-ca/map-browser/record/eodms-rcm-ard) | Government of Canada | listed as `eodms` |
-| 3 | [Collection - Sentinel-1](https://app.geo.ca/en-ca/map-browser/record/eodms-sentinel-1) | Government of Canada | listed as `eodms` |
+| 2 | [Collection - Sentinel-1](https://app.geo.ca/en-ca/map-browser/record/eodms-sentinel-1) | Government of Canada | listed as `eodms` |
+| 3 | [Collection - RADARSAT Constellation Mission, CEOS-ARD](https://app.geo.ca/en-ca/map-browser/record/eodms-rcm-ard) | Government of Canada | listed as `eodms` |
 | 4 | [High Resolution Digital Elevation Model Mosaic (HRDEM Mosaic) - CanElevation Series](https://app.geo.ca/en-ca/map-browser/record/0fe65119-e96e-4a57-8bfe-9d9245fba06b) | Government of Canada | listed as `ogp-hrdem-mosaic` |
 | 5 | [Automatically Extracted Buildings](https://app.geo.ca/en-ca/map-browser/record/7a5cda52-c7df-427f-9ced-26f19a8a64d6) | Government of Canada | listed as `ogp-automated-buildings` |
 | 6 | [Record - S1A-EW-GRDM-1SDH-20240523T063959-20240523T064104-053995-069068-596B-Sentinel-1](https://app.geo.ca/en-ca/map-browser/record/eodms-sentinel-1-885aa4c3-a4cc-46de-9da3-f8277ce77612) | Government of Canada | excluded: Single Sentinel-1 scene; the collection is listed as eodms |

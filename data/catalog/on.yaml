@@ -232,10 +232,10 @@
     id: school-information-and-student-demographics
   metadata_modified: '2026-11-04'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-sunshine-list
   name: Public sector salary disclosure (sunshine list)
   description: Ontario public sector employees paid $100,000 or more, by employer and year (the sunshine list); 1996–2018 also on the catalogue.
@@ -283,10 +283,10 @@
     id: serviceontario-wait-times-in-person
   metadata_modified: '2022-07-27'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-death-registrations
   name: Death registrations in Ontario (by location)
   name_fr: Enregistrement des décès en Ontario (par lieu)
@@ -342,10 +342,10 @@
     id: registered-marriage-officiants
   metadata_modified: '2026-11-27'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-extreme-flow-statistics
   name: Extreme Flow Statistics
   name_fr: Statistiques sur les débits extrêmes
@@ -764,10 +764,10 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-oeb-open-data
   name: Ontario Energy Board open data
   description: Electricity and natural gas rates, distributor performance scorecards, reliability (SAIDI/SAIFI) and reporting data filed with the OEB; useful for utility benchmarking.
@@ -837,10 +837,11 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
-    status: ok
-    code: 200
-    via: http
+    date: '2026-12-03'
+    status: error
+    code: 406
+    via: browser
+    note: page rendered without content
 - id: on-ocj-statistics
   name: Ontario Court of Justice statistics
   description: 'Criminal and family caseload statistics for the Ontario Court of Justice: cases received, disposed, pending and time to disposition, by region and court location.'
@@ -983,10 +984,11 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
-    status: ok
-    code: 200
-    via: http
+    date: '2026-12-03'
+    status: blocked
+    code: 403
+    via: browser
+    note: human verification required
 - id: on-ontario-health-performance
   name: Ontario Health system performance reporting
   description: Public indicators on Ontario wait times, ED time, cancer and primary care performance (formerly Health Quality Ontario / CSQI).
@@ -1359,10 +1361,10 @@
     id: renewable-energy-approval-projects
   metadata_modified: '2026-02-06'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-wholesale-fuel-prices
   name: Ontario Wholesale Fuel Prices
   name_fr: Prix de gros des carburants
@@ -1690,10 +1692,10 @@
     id: 538bc077-334c-41a7-8a5e-283dd06efd32
   metadata_modified: '2022-01-10'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-agricultural-resource-inventory
   name: Ontario Agricultural Resource Inventory (1983)
   name_fr: Inventaire des ressources agricoles
@@ -2505,10 +2507,10 @@
     id: provincial-groundwater-monitoring-network
   metadata_modified: '2026-08-13'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-great-lakes-nearshore-water-chemistry
   name: Water Chemistry (Great Lakes Nearshore Areas)
   name_fr: Chimie de l'eau (zones riveraines des Grands Lacs)
@@ -2787,10 +2789,10 @@
     id: 6889a142-7a14-4998-9095-5332bac40703
   metadata_modified: '2026-08-28'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-forest-resources-inventory-t2
   name: Forest Resources Inventory Term 2 (T2) 2018-2028
   name_fr: Inventaire des ressources forestières – Période 2 (P2), 2018-2028
@@ -3035,10 +3037,10 @@
     id: c7c12417-0d5c-40fb-9289-442a9821d04f
   metadata_modified: '2025-11-07'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-forest-resources-of-ontario
   name: Forest Resources of Ontario 2021
   name_fr: Rapport sur les ressources forestières de l'Ontario 2021
@@ -3136,10 +3138,10 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
-    status: blocked
+    date: '2026-12-03'
+    status: ok
     code: 200
-    via: http
+    via: browser
 - id: on-rpra-resource-recovery-reports
   name: RPRA Resource Recovery Reports (Blue Box, batteries, electronics, tires, HSP)
   description: Annual data reported by producers on materials supplied into Ontario and recycling/reuse performance under the Resource Recovery and Circular Economy Act.
@@ -3241,10 +3243,10 @@
     id: 71244894-f3e1-4be0-a69a-9bdc4eb45ac1
   metadata_modified: '2026-11-25'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-suspension-expulsion-rates
   name: Suspension rates by school board
   name_fr: Taux de suspension à l’échelle du conseil scolaire
@@ -3328,10 +3330,10 @@
     id: b498b7ab-c6d0-4791-b8bd-c25c58e5bdbf
   metadata_modified: '2026-08-20'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-educators-fte-by-board
   name: Number of full-time equivalent educators by gender and school board in Ontario
   name_fr: Nombre d’éducatrices/d’éducateurs en équivalent temps plein selon le sexe et le conseil scolaire en Ontario
@@ -3523,10 +3525,10 @@
     id: 1d2f74c5-7bf7-453f-8622-111a71d875f2
   metadata_modified: '2025-12-03'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-university-graduate-survey
   name: Ontario university graduate survey
   name_fr: Sondage sur les diplômés universitaires de l’Ontario
@@ -3580,10 +3582,10 @@
     id: be17cf1d-671b-43b6-9447-00ef1806fcc0
   metadata_modified: '2021-04-14'
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-average-osap-debt
   name: Average OSAP debt
   name_fr: Dette moyenne au RAFEO
@@ -3941,10 +3943,11 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
-    status: ok
-    code: 200
-    via: http
+    date: '2026-12-03'
+    status: error
+    code: 429
+    via: browser
+    note: page rendered without content
 - id: on-corrections-use-of-force
   name: Use of force in Ontario correctional institutions
   name_fr: Recours à la force dans les établissements correctionnels
@@ -3992,10 +3995,10 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-coroner-inquest-recommendations
   name: Ontario coroner's inquest recommendations and responses
   name_fr: Recommandations des enquêtes du coroner et réponses
@@ -4134,10 +4137,10 @@
   frequency: not_planned
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-population-projections
   name: Ontario population projections
   description: Ontario Ministry of Finance annual projections to 2051 by age and gender for Ontario, its 6 regions and 49 census divisions, with scenarios.
@@ -4156,10 +4159,10 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-franco-ontarian-statistical-profile
   name: Franco-Ontarian statistical profile
   description: Statistics on Ontario's francophone population by year, age, language, parental language, gender, geography, household and family type.
@@ -4373,10 +4376,10 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: ok
-    code: 200
-    via: http
+    code: 429
+    via: browser
 - id: on-outbound-visits
   name: Ontario outbound visits
   name_fr: Visites de sortie

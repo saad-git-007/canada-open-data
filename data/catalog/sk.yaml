@@ -573,7 +573,8 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
-    status: ok
-    code: 200
-    via: http
+    date: '2026-12-03'
+    status: error
+    code: 502
+    via: browser
+    note: page rendered without content

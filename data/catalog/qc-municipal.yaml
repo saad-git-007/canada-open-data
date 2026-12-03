@@ -645,10 +645,11 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: exo-gtfs
   name: exo GTFS feeds
   name_fr: Données ouvertes exo (GTFS)

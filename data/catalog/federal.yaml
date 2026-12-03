@@ -131,10 +131,11 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: statcan-wds
   name: Statistics Canada Web Data Service (WDS)
   description: 'REST API for every Statistics Canada table: metadata, series by vector or coordinate, and full-table CSV downloads.'
@@ -201,10 +202,11 @@
   frequency: P5Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: health-infobase
   name: Health Infobase
   description: Interactive public-health data tools (chronic disease, opioids, respiratory virus surveillance) with downloadable tables.
@@ -408,11 +410,11 @@
   frequency: P3M
   auth: none
   verified:
-    date: '2026-12-02'
-    status: ok
-    code: 200
-    via: http
-    final_url: https://www.canada.ca/errors/404.html
+    date: '2026-12-03'
+    status: broken
+    code: 404
+    via: browser
+    note: page renders as not found
 - id: wateroffice-realtime
   name: Real-time hydrometric data
   description: Provisional water level and discharge readings, updated every few minutes, from the national hydrometric network.
@@ -661,8 +663,8 @@
   verified:
     date: '2026-12-02'
     status: ok
-    code: 403
-    via: manual
+    code: 200
+    via: http
 - id: first-nation-profiles
   name: First Nation Profiles
   description: 'Per-First Nation profiles: reserves, registered population, governance, and federal funding.'
@@ -5474,10 +5476,10 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-02'
-    status: timeout
+    date: '2026-12-03'
+    status: ok
     code: null
-    via: http
+    via: browser
 - id: ogp-cbsa-traveller-volumes
   name: CBSA Traveller Volumes by Port of Entry
   description: Monthly counts of travellers processed at each Canadian port of entry by mode; for tourism, border operations and cross-border traffic analysis.
@@ -5544,8 +5546,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: gac-project-browser
   name: Global Affairs Canada Project Browser (International Assistance)
@@ -5617,9 +5619,10 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: blocked
-    code: 403
+    status: ok
+    code: 200
     via: http
+    final_url: http://lop.parl.ca/en/parlinfo
 - id: scc-judgments
   name: Supreme Court of Canada Judgments
   description: Full text of Supreme Court of Canada decisions and leave bulletins with RSS feeds; for legal research and case-law datasets.
@@ -6144,10 +6147,11 @@
   frequency: P1D
   auth: account
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: phac-notifiable-diseases
   name: Notifiable Diseases Online
   description: Annual national counts and rates of nationally notifiable diseases since 1924 by age, sex and province; for infectious disease trend analysis.
@@ -6220,7 +6224,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: eccc-long-term-water-quality
   name: National Long-term Water Quality Monitoring Data
   description: Freshwater quality measurements (nutrients, metals, physical parameters) from federal and federal-provincial river monitoring sites; for water research.
@@ -6265,7 +6268,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: eccc-species-at-risk-registry
   name: Species at Risk Public Registry
   description: Official registry of species listed under SARA with status, COSEWIC assessments, recovery documents and critical habitat; for conservation work.
@@ -6630,6 +6632,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: ogp-cafc-fraud-reports
   name: Canadian Anti-Fraud Centre Fraud Reporting System Data
   description: Fraud and identity-crime reports to the CAFC by fraud type, solicitation method, victim age/province and dollar loss; for fraud trend analysis.
@@ -6743,10 +6746,11 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: borealis-dataverse
   name: Borealis, the Canadian Dataverse Repository
   description: Shared Dataverse repository for Canadian universities and research bodies; searchable research datasets with a REST search and access API.
@@ -6997,8 +7001,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: blocked
-    code: 403
+    status: ok
+    code: 200
     via: http
 - id: polar-data-catalogue
   name: Polar Data Catalogue
@@ -7235,10 +7239,11 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
-    status: ok
-    code: 200
-    via: http
+    date: '2026-12-03'
+    status: blocked
+    code: 403
+    via: browser
+    note: human verification required
 - id: cfi-research-facilities-navigator
   name: CFI Research Facilities Navigator
   description: Directory of research facilities, equipment and services at Canadian universities, colleges and hospitals funded by the CFI.
@@ -7256,10 +7261,11 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
-    status: ok
-    code: 200
-    via: http
+    date: '2026-12-03'
+    status: blocked
+    code: 403
+    via: browser
+    note: human verification required
 - id: canadiana
   name: Canadiana (CRKN digital collections)
   description: Millions of digitized pages of Canadian historical books, periodicals, government publications and archives, with IIIF image access.
@@ -7661,10 +7667,11 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
-    status: broken
+    date: '2026-12-03'
+    status: error
     code: 500
-    via: http
+    via: browser
+    note: page rendered without content
 - id: nrcan-comprehensive-energy-use-database
   name: Comprehensive Energy Use Database (CEUD)
   name_fr: Base de données complète sur la consommation d’énergie
@@ -10017,10 +10024,11 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
-    status: broken
+    date: '2026-12-03'
+    status: error
     code: 500
-    via: http
+    via: browser
+    note: page rendered without content
 - id: csa-mopitt
   name: MOPITT (Measurements of Pollution in the Troposphere) data archive
   name_fr: MOPITT - Instrument de mesure de la pollution dans la troposphère
@@ -13355,10 +13363,10 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
-    status: timeout
+    date: '2026-12-03'
+    status: ok
     code: null
-    via: http
+    via: browser
 - id: eccc-shellfish-harvest-area-classification
   name: Shellfish Water Classification Program (SWCP) – Shellfish Harvest Area Classification in Canada
   name_fr: Programme de classification des eaux coquillières (PCEC) – Classification des secteurs coquilliers au Canada
@@ -18388,10 +18396,10 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
-    status: timeout
+    date: '2026-12-03'
+    status: ok
     code: null
-    via: http
+    via: browser
 - id: cfi-funded-projects-dashboard
   name: CFI funded projects dashboard and dataset
   name_fr: Tableau de bord des projets financés de la FCI
@@ -18415,10 +18423,11 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
-    status: ok
-    code: 200
-    via: http
+    date: '2026-12-03'
+    status: blocked
+    code: 403
+    via: browser
+    note: human verification required
 - id: sshrc-awards-search
   name: SSHRC awards search engine
   name_fr: Moteur de recherche des subventions et bourses du CRSH
@@ -18468,6 +18477,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: cicic-directory-educational-institutions
   name: Directory of Educational Institutions in Canada (CICIC)
   name_fr: Répertoire des établissements d’enseignement au Canada (CICDI)
@@ -19351,10 +19361,11 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: ised-canadian-cooperatives
   name: Canadian Co-operatives (ISED co-operatives statistics)
   name_fr: Coopératives canadiennes (statistiques d'ISDE)
@@ -19825,10 +19836,10 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
-    status: timeout
+    date: '2026-12-03'
+    status: ok
     code: null
-    via: http
+    via: browser
 - id: cbsa-sima-measures-in-force
   name: CBSA anti-dumping and countervailing duty measures in force (SIMA)
   name_fr: ASFC, mesures antidumping et compensatoires en vigueur (LMSI)
@@ -19850,10 +19861,10 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
-    status: timeout
+    date: '2026-12-03'
+    status: ok
     code: null
-    via: http
+    via: browser
 - id: gac-trade-investment-agreements
   name: Canada's international trade and investment agreements (Global Affairs Canada)
   name_fr: Accords commerciaux et d'investissement internationaux du Canada (Affaires mondiales Canada)
@@ -21878,10 +21889,10 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
-    status: timeout
+    date: '2026-12-03'
+    status: ok
     code: null
-    via: http
+    via: browser
 - id: irb-statistics
   name: Immigration and Refugee Board statistics
   name_fr: Statistiques de la Commission de l’immigration et du statut de réfugié
@@ -25162,10 +25173,11 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: cmn-natural-history-collections
   name: Canadian Museum of Nature natural history collection data (IPT)
   description: Specimen records from the national natural history collections (herbarium, insects, fishes, birds, mammals, fossils, molluscs and more) published as Darwin Core.
@@ -29048,8 +29060,8 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: cirnac-modern-treaties
   name: Modern treaties (comprehensive land claim and self-government agreement boundaries)
@@ -29970,10 +29982,11 @@
   frequency: P5Y
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: statcan-indigenous-peoples-statistics-hub
   name: Statistics on Indigenous peoples (Statistics Canada subject hub)
   name_fr: Statistiques sur les peuples autochtones
@@ -30203,10 +30216,10 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
-    status: timeout
+    date: '2026-12-03'
+    status: ok
     code: null
-    via: http
+    via: browser
 - id: cmhc-starts-completions-cmas-monthly
   name: Housing starts, under construction and completions in centres 10,000 and over, Canada, provinces, selected CMAs (CMHC)
   name_fr: Logements mis en chantier, en construction et achèvements dans les centres de 10 000 habitants et plus, pour Canada, provinces, et certaines régions métropolitaines de recensement
@@ -33800,3 +33813,4 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html

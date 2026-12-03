@@ -22,8 +22,8 @@
     endpoint: https://opendata.gov.nt.ca/api/3/action
   verified:
     date: '2026-12-02'
-    status: broken
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: nt-bureau-statistics
   name: NWT Bureau of Statistics
@@ -67,10 +67,10 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
-    status: broken
-    code: null
-    via: http
+    date: '2026-12-03'
+    status: ok
+    code: 504
+    via: browser
 - id: nt-discovery-portal
   name: NWT Discovery Portal
   description: GNWT catalogue of environmental monitoring data, reports and traditional knowledge for the NWT, incl. all NWT CIMP project results.
@@ -402,6 +402,6 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: broken
-    code: 504
+    status: ok
+    code: 200
     via: http

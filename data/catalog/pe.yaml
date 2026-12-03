@@ -43,10 +43,11 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: blocked
     code: 200
-    via: http
+    via: browser
+    note: human verification required
 - id: pe-gis-data-catalogue
   name: Prince Edward Island GIS data catalogue
   description: Provincial GIS layers for PEI (property parcels, civic addresses, roads, hydrography, land use, orthophotos); some free, some at cost.
@@ -68,10 +69,10 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
-    status: blocked
+    date: '2026-12-03'
+    status: ok
     code: 200
-    via: http
+    via: browser
 - id: pe-elections-results
   name: Elections PEI results
   description: Official PEI provincial election and by-election results by district and poll, with district maps; for electoral analysis.
@@ -92,7 +93,7 @@
   auth: none
   verified:
     date: '2026-12-02'
-    status: blocked
+    status: ok
     code: 200
     via: http
 - id: pe-corporate-land-use-inventory-2020
@@ -391,10 +392,11 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: blocked
     code: 200
-    via: http
+    via: browser
+    note: human verification required
 - id: pe-seniors-housing-units
   name: Seniors Housing Program units (Prince Edward Island)
   description: Current number of units in government-owned seniors housing buildings in PEI, by city, town or unincorporated area.

@@ -96,10 +96,10 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-02'
-    status: blocked
+    date: '2026-12-03'
+    status: ok
     code: 403
-    via: http
+    via: browser
 - id: qc-land-occupation
   name: Cartographie de l’occupation des terres du Québec
   name_fr: Cartographie de l’occupation des terres du Québec
@@ -1259,10 +1259,10 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-02'
-    status: blocked
+    date: '2026-12-03'
+    status: ok
     code: 403
-    via: http
+    via: browser
 - id: qc-erudit
   name: Érudit
   description: French- and English-language Canadian scholarly journals, books and theses with metadata harvestable via OAI-PMH.
@@ -2390,10 +2390,11 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: qc-stq-ferries-gtfs
   name: Société des traversiers du Québec ferry GTFS
   name_fr: GTFS pour les traverses de la Société des traversiers du Québec
@@ -3802,7 +3803,7 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do?methode=afficher
+    final_url: https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do;jsessionid=5C321ADA562986FFCEEFB3C2FFEACA11?methode=afficher
 - id: qc-mcc-classified-heritage-buildings
   name: Heritage buildings classified by the Québec Minister of Culture
   name_fr: Immeubles patrimoniaux classés par le ministre de la Culture et des Communications

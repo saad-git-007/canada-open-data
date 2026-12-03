@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "portals": [
   {
    "id": "calgary-open-data",
@@ -167,7 +167,7 @@
    "filter": "",
    "featured": 0,
    "datasets": 156,
-   "publishers": 1
+   "publishers": 2
   },
   {
    "id": "prince-george-open-data",
@@ -262,7 +262,7 @@
    "api": "https://open-data-portal-metrovancouver.hub.arcgis.com",
    "filter": "",
    "featured": 0,
-   "datasets": 75,
+   "datasets": 45,
    "publishers": 3
   },
   {
@@ -323,7 +323,7 @@
    "filter": "",
    "featured": 10,
    "datasets": 122,
-   "publishers": 27
+   "publishers": 25
   },
   {
    "id": "moncton-open-data",
@@ -514,8 +514,8 @@
    "api": "https://data.trca.ca/api/3/action",
    "filter": "",
    "featured": 0,
-   "datasets": 19,
-   "publishers": 4
+   "datasets": null,
+   "publishers": null
   },
   {
    "id": "on-niagara-open-data",
@@ -526,8 +526,8 @@
    "api": "https://niagaraopendata.ca/api/3/action",
    "filter": "",
    "featured": 0,
-   "datasets": 549,
-   "publishers": 11
+   "datasets": null,
+   "publishers": null
   },
   {
    "id": "markham-open-data",
@@ -659,7 +659,7 @@
    "filter": "",
    "featured": 1,
    "datasets": 246,
-   "publishers": 19
+   "publishers": 18
   },
   {
    "id": "pe-open-data",
@@ -854,7 +854,10 @@
    "publishers": 6
   }
  ],
- "errors": [],
+ "errors": [
+  "on-trca-open-data: HTTPSConnectionPool(host='data.trca.ca', port=443): Max retries exceeded with url: /api/3/action/package_search?rows=0&facet.field=%5B%22organization%22%5D&facet.limit=-1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.trca.ca', port=443) at 0x717b124e9670>, 'Connection to data.trca.ca timed out. (connect timeout=90)'))",
+  "on-niagara-open-data: Expecting value: line 1 column 1 (char 0)"
+ ],
  "ogp_jurisdictions": {
   "provincial": 11883,
   "municipal": 286,
@@ -1897,8 +1900,8 @@
    },
    {
     "rank": 2,
-    "id": "eodms-rcm-ard",
-    "title": "Collection - RADARSAT Constellation Mission, CEOS-ARD",
+    "id": "eodms-sentinel-1",
+    "title": "Collection - Sentinel-1",
     "popularity": 1500000,
     "publisher": "Government of Canada",
     "entry": "eodms",
@@ -1906,8 +1909,8 @@
    },
    {
     "rank": 3,
-    "id": "eodms-sentinel-1",
-    "title": "Collection - Sentinel-1",
+    "id": "eodms-rcm-ard",
+    "title": "Collection - RADARSAT Constellation Mission, CEOS-ARD",
     "popularity": 1500000,
     "publisher": "Government of Canada",
     "entry": "eodms",

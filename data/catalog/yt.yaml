@@ -18,10 +18,11 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: yt-511
   name: 511 Yukon developer API
   description: Live road conditions, events and cameras on Yukon highways.
@@ -63,10 +64,10 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-02'
-    status: blocked
+    date: '2026-12-03'
+    status: ok
     code: 403
-    via: http
+    via: browser
 - id: yt-geoyukon
   name: GeoYukon
   description: 'Yukon spatial data viewer with downloadable layers: land, mining claims, environment and infrastructure.'
@@ -111,10 +112,11 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
 - id: yt-yesab-registry
   name: YESAB Online Registry
   description: Public registry of Yukon environmental and socio-economic assessments - project proposals, documents, comments and recommendations.
@@ -712,10 +714,10 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
-    status: blocked
+    date: '2026-12-03'
+    status: ok
     code: 403
-    via: http
+    via: browser
 - id: yt-indigenous-boundaries
   name: Yukon Indigenous Boundaries (1:250,000)
   description: Boundaries associated with Indigenous governments and groups with rights in Yukon (elected governments and designated rights-holder entities), 1:250k.
@@ -736,10 +738,10 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
-    status: blocked
+    date: '2026-12-03'
+    status: ok
     code: 403
-    via: http
+    via: browser
 - id: yt-first-nations-traditional-territories-maps
   name: Yukon First Nations Traditional Territories maps
   description: Map sheets of the Traditional Territory of each Yukon First Nation, where land claim rights apply on and off Settlement Land.
@@ -759,10 +761,10 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-02'
-    status: blocked
+    date: '2026-12-03'
+    status: ok
     code: 403
-    via: http
+    via: browser
 - id: yt-first-nation-heritage-sites
   name: Yukon First Nation Heritage Sites
   description: Locations of Yukon First Nation heritage sites as published by the Government of Yukon on GeoYukon, for land-use planning and heritage work.
@@ -783,7 +785,8 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-02'
+    date: '2026-12-03'
     status: blocked
     code: 403
-    via: http
+    via: browser
+    note: human verification required
