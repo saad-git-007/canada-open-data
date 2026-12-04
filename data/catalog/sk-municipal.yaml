@@ -20,7 +20,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -44,7 +44,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -69,7 +69,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -92,7 +92,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -127,7 +127,7 @@
     id: parks-and-amenities
   metadata_modified: '2025-09-12'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -161,7 +161,7 @@
     id: pathways
   metadata_modified: '2018-10-12'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -187,7 +187,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -210,7 +210,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -234,7 +234,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -262,7 +262,7 @@
     id: census-dataset-2021-updated-neighborhood-profiles
   metadata_modified: '2023-08-17'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -295,7 +295,7 @@
     id: community-associations
   metadata_modified: '2018-11-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -324,7 +324,7 @@
     id: building-permit-report
   metadata_modified: '2026-12-03'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -348,7 +348,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -372,7 +372,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -399,7 +399,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -426,7 +426,35 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: sk-regina-indoor-aquatic-facility-research-2021
+  name: Regina Indoor Aquatic Facility Community Research (Fall 2021)
+  description: Raw responses from Regina household and open public surveys on use of and needs for a new indoor aquatic facility.
+  url: https://openregina.ca/dataset/indoor-aquatic-facility-community-research-fall-2021
+  type: dataset
+  publisher: City of Regina
+  jurisdiction:
+    level: municipal
+    region: SK
+    place: Regina
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.regina.ca/city-government/open-data/open-government-licence/
+  formats:
+    - XLSX
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://openregina.ca/api/3/action
+    id: indoor-aquatic-facility-community-research-fall-2021
+  metadata_modified: '2021-12-08'
+  verified:
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http

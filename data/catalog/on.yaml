@@ -22,7 +22,7 @@
     endpoint: https://data.ontario.ca/api/3/action
     fq: access_level:open
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -48,7 +48,7 @@
     platform: arcgis-hub
     endpoint: https://geohub.lio.gov.on.ca
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -71,7 +71,7 @@
   frequency: realtime
   auth: free-key
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -94,9 +94,9 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-03'
-    status: ok
-    code: 200
+    date: '2026-12-04'
+    status: error
+    code: null
     via: http
 - id: on-well-records
   name: Well Records
@@ -123,7 +123,7 @@
     id: well-records
   metadata_modified: '2026-08-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -151,7 +151,7 @@
     id: personal-income-tax-rates-and-credits
   metadata_modified: '2025-12-12'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -178,7 +178,7 @@
     id: incidents-and-closures
   metadata_modified: '2025-01-08'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -205,7 +205,7 @@
     id: ontario-top-baby-names-female
   metadata_modified: '2026-03-03'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -232,7 +232,7 @@
     id: school-information-and-student-demographics
   metadata_modified: '2026-11-04'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -254,7 +254,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -283,7 +283,7 @@
     id: serviceontario-wait-times-in-person
   metadata_modified: '2022-07-27'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -312,7 +312,7 @@
     id: death-registrations-in-ontario-by-location
   metadata_modified: '2026-11-06'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -342,7 +342,7 @@
     id: registered-marriage-officiants
   metadata_modified: '2026-11-27'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -374,7 +374,7 @@
     id: 126ba69b-f646-4f3b-8c2d-6984f2af82d7
   metadata_modified: '2026-10-07'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -406,7 +406,7 @@
     id: 289a0f56-b04d-4742-b1b7-353270e837c0
   metadata_modified: '2026-10-07'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -428,7 +428,7 @@
   frequency: P1W
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -450,7 +450,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -472,7 +472,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -494,7 +494,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -517,7 +517,7 @@
   frequency: P1W
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -539,7 +539,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -561,7 +561,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -583,7 +583,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -605,7 +605,7 @@
   frequency: P3M
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -629,7 +629,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -651,7 +651,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -673,7 +673,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -698,7 +698,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -720,7 +720,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -742,7 +742,7 @@
   frequency: P4Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -764,7 +764,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -786,7 +786,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -813,7 +813,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -837,7 +837,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -860,7 +860,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -884,7 +884,7 @@
   frequency: P1W
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -906,7 +906,7 @@
   frequency: irregular
   auth: application
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -933,7 +933,7 @@
   frequency: irregular
   auth: account
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -956,7 +956,7 @@
   frequency: irregular
   auth: application
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -983,7 +983,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1006,7 +1006,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1028,7 +1028,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1050,7 +1050,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1073,7 +1073,7 @@
   frequency: P1D
   auth: free-key
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1095,7 +1095,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1118,7 +1118,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1142,7 +1142,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1165,7 +1165,7 @@
   frequency: realtime
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1188,7 +1188,7 @@
   frequency: as_needed
   auth: application
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1216,7 +1216,7 @@
     id: energy-and-water-usage-of-large-buildings-in-ontario
   metadata_modified: '2026-10-07'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1244,7 +1244,7 @@
     id: energy-use-and-greenhouse-gas-emissions-for-the-broader-public-sector
   metadata_modified: '2026-10-07'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1272,7 +1272,7 @@
     id: electric-vehicles-in-ontario-by-forward-sortation-area
   metadata_modified: '2026-11-24'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1300,7 +1300,7 @@
     id: ontario-ldc-boundaries-map
   metadata_modified: '2026-08-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1328,7 +1328,7 @@
     id: default-emission-factors-for-electricity-imports-in-ontario
   metadata_modified: '2026-08-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1359,7 +1359,7 @@
     id: renewable-energy-approval-projects
   metadata_modified: '2026-02-06'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1386,7 +1386,7 @@
     id: wholesale-gasoline-prices-toronto-and-new-york-harbor
   metadata_modified: '2026-08-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1413,7 +1413,7 @@
     id: gasoline-report-canadian-gasoline-prices
   metadata_modified: '2026-08-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1441,7 +1441,7 @@
     id: gasoline-report-international-gasoline-prices
   metadata_modified: '2026-08-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1468,7 +1468,7 @@
     id: petroleum-wells
   metadata_modified: '2025-11-07'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1497,7 +1497,7 @@
     id: emissions-performance-standards-eps-program-aggregated-compliance-data
   metadata_modified: '2026-07-27'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1525,7 +1525,7 @@
     id: carbon-storage-offshore-reference-zones
   metadata_modified: '2026-09-17'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1552,7 +1552,7 @@
     id: designated-gas-storage-area
   metadata_modified: '2025-10-23'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1573,7 +1573,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1595,7 +1595,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1617,7 +1617,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1639,7 +1639,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1661,7 +1661,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1690,7 +1690,7 @@
     id: 538bc077-334c-41a7-8a5e-283dd06efd32
   metadata_modified: '2022-01-10'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1718,7 +1718,7 @@
     id: 77934fa1-2844-4f23-879a-9ab0268cb647
   metadata_modified: '2025-08-20'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1747,7 +1747,7 @@
     id: e9936477-864d-4567-a388-052e60f96add
   metadata_modified: '2024-08-22'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1774,7 +1774,7 @@
     id: e12b6c1b-8319-429e-8440-50a7edf0d840
   metadata_modified: '2025-12-10'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1801,7 +1801,7 @@
     id: 4d2854a0-8b8c-45d9-82ed-065c5394cedf
   metadata_modified: '2026-09-02'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1832,7 +1832,7 @@
     id: 3199756f-41d1-4cc9-a1fd-10f37bacdb36
   metadata_modified: '2026-05-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1860,7 +1860,7 @@
     id: 62998e7f-2575-42e4-a8b7-0cb7e7dcfea5
   metadata_modified: '2026-09-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1888,7 +1888,7 @@
     id: d2e8ae9c-625b-434e-8986-4c492e1dc9cf
   metadata_modified: '2026-09-14'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1916,7 +1916,7 @@
     id: d4461f70-cab3-46c0-8adc-f4d77945a273
   metadata_modified: '2026-06-01'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1944,7 +1944,7 @@
     id: 69f0dc2a-7662-40a7-beb3-b949a328c659
   metadata_modified: '2026-06-25'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1972,7 +1972,7 @@
     id: 7d2ab894-d94d-4365-8fc0-a0f388a148ca
   metadata_modified: '2026-11-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -1996,7 +1996,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2024,7 +2024,7 @@
     id: e100b1d5-b7fb-40fd-b7a0-50289d13c574
   metadata_modified: '2026-11-06'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2051,7 +2051,7 @@
     id: f0ce7406-c685-445e-a627-dec40eda4eb6
   metadata_modified: '2026-06-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2079,7 +2079,7 @@
     id: c4f6da5e-9716-4405-9b80-929be5140f29
   metadata_modified: '2022-03-31'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2106,7 +2106,7 @@
     id: 0c4c8e2d-5e72-4a72-9101-1570e5a28677
   metadata_modified: '2024-10-02'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2133,7 +2133,7 @@
     id: 5c829a81-9f56-4404-845d-3ea03e457e97
   metadata_modified: '2026-06-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2160,7 +2160,7 @@
     id: d9e685f0-edc2-4ba7-a4ca-425a9bd8283b
   metadata_modified: '2025-06-03'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2188,7 +2188,7 @@
     id: 10c5ed66-95d1-48c0-b0e0-25920e54b8e8
   metadata_modified: '2026-11-19'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2216,7 +2216,7 @@
     id: da278386-f1d2-4b27-b57e-8d44080f775a
   metadata_modified: '2023-06-30'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2244,7 +2244,7 @@
     id: 9ccc78a3-0418-438c-9d49-d8882fff2c5f
   metadata_modified: '2026-08-25'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2272,7 +2272,7 @@
     id: f4f86e54-872d-43f8-8a86-3892fd3cb5e6
   metadata_modified: '2024-12-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2294,7 +2294,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2316,7 +2316,7 @@
   frequency: unknown
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2339,7 +2339,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2361,7 +2361,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2390,7 +2390,7 @@
     id: ontario-road-safety-annual-report
   metadata_modified: '2024-02-28'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2418,7 +2418,7 @@
     id: bridge-conditions
   metadata_modified: '2024-02-28'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2448,7 +2448,7 @@
     id: pavement-condition-for-provincial-highways
   metadata_modified: '2026-06-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2475,7 +2475,7 @@
     id: commercial-vehicle-origin-and-destination-data
   metadata_modified: '2022-01-17'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2505,7 +2505,7 @@
     id: provincial-groundwater-monitoring-network
   metadata_modified: '2026-08-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2534,7 +2534,7 @@
     id: water-chemistry-great-lakes-nearshore-areas
   metadata_modified: '2026-08-14'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2562,7 +2562,7 @@
     id: ontario-lake-partner
   metadata_modified: '2026-08-17'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2590,7 +2590,7 @@
     id: inland-waters-lakes-and-streams-water-chemistry
   metadata_modified: '2026-08-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2618,7 +2618,7 @@
     id: fire-disturbance-area-firedstb
   metadata_modified: '2025-11-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2647,7 +2647,7 @@
     id: forest-fire-danger-rating
   metadata_modified: '2026-01-12'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2674,7 +2674,7 @@
     id: ontario-snow-survey-location-and-data
   metadata_modified: '2025-02-11'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2698,7 +2698,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2729,7 +2729,7 @@
     id: 13cab7d0-4dac-4b44-b102-eaf3ca83684d
   metadata_modified: '2025-12-19'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2758,7 +2758,7 @@
     id: 0599bcd8-2c9b-497b-8d2d-1b35c7fa7da3
   metadata_modified: '2026-03-27'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2787,7 +2787,7 @@
     id: 6889a142-7a14-4998-9095-5332bac40703
   metadata_modified: '2026-08-28'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2814,7 +2814,7 @@
     id: c4760737-da46-4653-bdf1-b87957260886
   metadata_modified: '2025-10-22'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2841,7 +2841,7 @@
     id: f04ea1cf-0821-4d65-8613-8dabfd1e94de
   metadata_modified: '2024-07-23'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2868,7 +2868,7 @@
     id: 5fb7cb08-f91e-4cb5-bd71-4cfd84db91e1
   metadata_modified: '2025-03-19'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2895,7 +2895,7 @@
     id: d8805d53-40d6-4e13-bbc0-93677c0c9c7f
   metadata_modified: '2025-11-12'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2924,7 +2924,7 @@
     id: 57ea9ca7-ca04-4ad5-923c-dae250dc316f
   metadata_modified: '2025-10-23'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2952,7 +2952,7 @@
     id: deb6e8be-5b71-4d4e-8d50-1ae08c8dbf3c
   metadata_modified: '2026-02-12'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -2981,7 +2981,7 @@
     id: d46a91b9-727d-45d6-9e8c-e2b3b265ea5d
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3008,7 +3008,7 @@
     id: bacdecf7-9476-4de5-9e85-3ac61708a13e
   metadata_modified: '2025-11-07'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3035,7 +3035,7 @@
     id: c7c12417-0d5c-40fb-9289-442a9821d04f
   metadata_modified: '2025-11-07'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3064,7 +3064,7 @@
     id: 59c91e90-d8e1-4c3b-b653-b24d81565592
   metadata_modified: '2025-10-22'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3088,7 +3088,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3112,7 +3112,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3136,7 +3136,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: blocked
     code: 403
     via: http
@@ -3160,7 +3160,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3183,7 +3183,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3214,7 +3214,7 @@
     id: f9393864-17ae-43f4-a0e1-062fddc6c99c
   metadata_modified: '2026-07-31'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3241,7 +3241,7 @@
     id: 71244894-f3e1-4be0-a69a-9bdc4eb45ac1
   metadata_modified: '2026-11-25'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3269,7 +3269,7 @@
     id: 1f711bda-8953-46df-a09f-a66035a01717
   metadata_modified: '2024-01-11'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3298,7 +3298,7 @@
     id: 5d00661a-b662-4027-a61a-1a6969f16598
   metadata_modified: '2026-08-20'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3328,7 +3328,7 @@
     id: b498b7ab-c6d0-4791-b8bd-c25c58e5bdbf
   metadata_modified: '2026-08-20'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3357,7 +3357,7 @@
     id: 97fda937-af9a-420a-ac95-fd1870a903d6
   metadata_modified: '2021-04-14'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3384,7 +3384,7 @@
     id: 07586958-ffd4-4293-aec0-3b32e0f7de7b
   metadata_modified: '2026-07-21'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3412,7 +3412,7 @@
     id: 70611b4f-807a-4a28-b227-d0ff75986c26
   metadata_modified: '2026-11-18'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3440,7 +3440,7 @@
     id: 66561997-d844-454d-bb0c-dbca0a8af7aa
   metadata_modified: '2026-07-29'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3467,7 +3467,7 @@
     id: e9634682-b9dc-46a6-99b4-e17c86e00190
   metadata_modified: '2026-03-23'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3495,7 +3495,7 @@
     id: f69dd189-37a4-4faa-b83e-c771ec826a7f
   metadata_modified: '2025-01-02'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3523,7 +3523,7 @@
     id: 1d2f74c5-7bf7-453f-8622-111a71d875f2
   metadata_modified: '2025-12-03'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3551,7 +3551,7 @@
     id: c8835c55-47ad-46b7-ab82-2e64e05679ed
   metadata_modified: '2024-12-31'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3580,7 +3580,7 @@
     id: be17cf1d-671b-43b6-9447-00ef1806fcc0
   metadata_modified: '2021-04-14'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3608,7 +3608,7 @@
     id: 86bc05cb-b5c2-407c-aa7c-f1f3646c8baf
   metadata_modified: '2021-10-18'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3637,7 +3637,7 @@
     id: f7cd759c-958d-4c76-866f-a94f89df8a65
   metadata_modified: '2022-12-05'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3660,7 +3660,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3685,7 +3685,7 @@
   also_listed_at:
     - https://open.canada.ca/data/en/dataset/ad0c625b-a525-4ddb-9770-dc3f3a74da4e
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3708,7 +3708,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3731,7 +3731,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3756,7 +3756,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3780,7 +3780,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3810,7 +3810,7 @@
     id: public-accounts-ministry-statements-and-schedules
   metadata_modified: '2026-09-24'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3840,7 +3840,7 @@
     id: public-accounts-detailed-schedule-of-payments
   metadata_modified: '2026-09-24'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3864,7 +3864,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3893,7 +3893,7 @@
     id: ontario-s-housing-supply-progress
   metadata_modified: '2025-12-15'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3915,7 +3915,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3941,7 +3941,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3966,7 +3966,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -3992,7 +3992,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4017,7 +4017,7 @@
   frequency: P6M
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4042,7 +4042,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4068,7 +4068,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4089,7 +4089,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4111,7 +4111,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4134,7 +4134,7 @@
   frequency: not_planned
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4156,7 +4156,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4178,7 +4178,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4201,7 +4201,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4226,7 +4226,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4253,7 +4253,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4281,7 +4281,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4305,7 +4305,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4329,7 +4329,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4351,7 +4351,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4373,7 +4373,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4395,7 +4395,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4417,7 +4417,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4440,7 +4440,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4464,7 +4464,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4489,7 +4489,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4512,7 +4512,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4542,7 +4542,7 @@
     id: emergency-management-historical-events
   metadata_modified: '2025-10-23'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4570,7 +4570,7 @@
     id: emergency-management-analysis
   metadata_modified: '2022-12-05'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4599,7 +4599,7 @@
     id: 25422df1-401b-42fc-adc4-b717a44f11f1
   metadata_modified: '2023-11-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4627,7 +4627,7 @@
     id: ltb-order-catalogue
   metadata_modified: '2026-11-30'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4656,7 +4656,7 @@
     id: affordable-residential-units-for-the-purposes-of-the-development-charges-act-1997-bulletin
   metadata_modified: '2026-06-16'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4686,7 +4686,7 @@
     id: federal-funding-for-housing-and-homelessness
   metadata_modified: '2021-04-14'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4711,7 +4711,7 @@
   also_listed_at:
     - https://open.canada.ca/data/en/dataset/1e702c06-9711-451e-acc2-e79c18d205d7
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4736,7 +4736,7 @@
   also_listed_at:
     - https://open.canada.ca/data/en/dataset/861f4388-feb8-4a9f-8b99-5701a0867e72
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4761,7 +4761,7 @@
   also_listed_at:
     - https://open.canada.ca/data/en/dataset/cc8cc470-2529-475b-9352-c8df34533c2f
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4786,7 +4786,7 @@
   also_listed_at:
     - https://open.canada.ca/data/en/dataset/404fbfa7-6954-489b-bf92-9a5efa36dbf4
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4814,7 +4814,7 @@
     id: 7b05eb79-302a-4122-b039-fe593feba0f3
   metadata_modified: '2026-11-24'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4843,7 +4843,7 @@
     id: cfb5fdfe-e491-4b23-80fa-401c0deb33c4
   metadata_modified: '2021-04-14'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4871,7 +4871,7 @@
     id: 90339053-493a-456a-89e2-c8555e587a91
   metadata_modified: '2021-07-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4899,7 +4899,7 @@
     id: 7e956fd0-5428-4cb2-b8a0-829eef068452
   metadata_modified: '2021-04-14'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4927,7 +4927,7 @@
     id: 0085f7eb-c87c-4d5f-962b-b8866be3b0f7
   metadata_modified: '2022-12-05'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4951,7 +4951,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -4979,7 +4979,7 @@
     id: dcdddcc3-4f27-41cf-96b9-7c027e659bf2
   metadata_modified: '2024-09-03'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5006,7 +5006,7 @@
     id: 70f89542-1352-4667-9782-688e6d2aaf58
   metadata_modified: '2025-08-12'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5034,7 +5034,7 @@
     id: cc0de32b-23dc-451d-9113-e4140df45af3
   metadata_modified: '2026-03-26'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5064,7 +5064,7 @@
     id: 07be5783-3f14-44d5-b93f-eb980df10e0d
   metadata_modified: '2026-04-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5094,7 +5094,7 @@
     id: 7e9bfc50-d956-4d5d-849b-68bc26fe4549
   metadata_modified: '2025-02-14'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5123,7 +5123,7 @@
     id: crown-land-use-policy-area-provincial
   metadata_modified: '2025-10-16'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5153,7 +5153,7 @@
     id: conservation-authority-administrative-area
   metadata_modified: '2021-11-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5182,7 +5182,7 @@
     id: non-government-agency-nature-reserve
   metadata_modified: '2025-10-27'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5211,7 +5211,7 @@
     id: restricted-fire-zone-rfirezon
   metadata_modified: '2025-11-07'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5235,7 +5235,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5260,7 +5260,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5284,7 +5284,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5306,7 +5306,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5329,7 +5329,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5351,7 +5351,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5374,7 +5374,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5403,7 +5403,7 @@
     id: c9d80c5c-c16b-4cc2-90c1-46772f8f467f
   metadata_modified: '2026-08-14'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5433,7 +5433,7 @@
     id: c3413230-b784-4e4a-befd-d325840235cc
   metadata_modified: '2026-08-10'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5463,7 +5463,7 @@
     id: d194c6fc-ddf0-4913-a4e4-eb7144914e52
   metadata_modified: '2026-08-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5492,7 +5492,7 @@
     id: 7bbece68-dc2c-4cf5-ade0-5247c72be440
   metadata_modified: '2026-08-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5522,7 +5522,7 @@
     id: 79f037d9-0b3a-41d1-abfa-7b3b1ef6882f
   metadata_modified: '2026-08-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5551,7 +5551,7 @@
     id: 324d6422-f8a9-4601-bba4-c5b97a6bb220
   metadata_modified: '2026-08-14'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5581,7 +5581,7 @@
     id: c615d2b7-f8e4-49c0-ab2c-2274b70146e9
   metadata_modified: '2026-07-29'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5609,7 +5609,7 @@
     id: dc76c676-416f-4210-b2d9-526ae26860c4
   metadata_modified: '2026-08-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5638,7 +5638,7 @@
     id: 78d2aeec-8daa-4f43-bdcc-5cb006e9f3c5
   metadata_modified: '2024-05-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5662,7 +5662,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5689,7 +5689,7 @@
     id: b989f5fb-e5f7-4230-a53a-bfcd69754496
   metadata_modified: '2025-10-27'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5718,7 +5718,7 @@
     id: ontario-landfills
   metadata_modified: '2025-10-17'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5747,7 +5747,7 @@
     id: landfill-gas-collection-use-and-destruction
   metadata_modified: '2026-07-27'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5774,7 +5774,7 @@
     id: service-territory-boundaries-of-ontario-natural-gas-distributors
   metadata_modified: '2026-08-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5802,7 +5802,7 @@
     id: utility-line
   metadata_modified: '2025-11-12'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5825,7 +5825,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5847,7 +5847,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5869,7 +5869,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5892,7 +5892,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5915,7 +5915,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5937,7 +5937,7 @@
   frequency: not_planned
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5959,7 +5959,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -5981,7 +5981,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6003,7 +6003,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6025,7 +6025,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6047,7 +6047,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6069,7 +6069,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6091,7 +6091,7 @@
   frequency: P1W
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6113,7 +6113,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6135,7 +6135,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6157,7 +6157,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6178,7 +6178,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6200,7 +6200,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6223,7 +6223,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6246,7 +6246,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6269,7 +6269,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6291,7 +6291,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6315,7 +6315,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6337,7 +6337,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6368,7 +6368,7 @@
     id: government-of-ontario-employee-and-organization-directory-info-go
   metadata_modified: '2026-08-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6396,7 +6396,7 @@
     id: ontario-public-appointments
   metadata_modified: '2026-06-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6417,7 +6417,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6441,7 +6441,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6465,7 +6465,7 @@
   frequency: unknown
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6489,7 +6489,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6512,7 +6512,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6537,7 +6537,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6560,7 +6560,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6582,7 +6582,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6606,7 +6606,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6628,7 +6628,7 @@
   frequency: not_planned
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6652,7 +6652,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6676,7 +6676,7 @@
   frequency: unknown
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6701,7 +6701,7 @@
   frequency: unknown
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6729,7 +6729,7 @@
     id: archives-of-ontario-photographs-and-maps
   metadata_modified: '2021-04-14'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6757,7 +6757,7 @@
     id: archives-descriptive-guide
   metadata_modified: '2024-03-15'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6785,7 +6785,7 @@
     id: black-and-white-aerial-forestry-photo-collection-database
   metadata_modified: '2021-04-14'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6812,7 +6812,7 @@
     id: ontario-archaeological-sites
   metadata_modified: '2023-05-01'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6842,7 +6842,7 @@
     id: second-language-course-enrolment
   metadata_modified: '2025-10-24'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6866,7 +6866,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6891,7 +6891,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6919,7 +6919,7 @@
     id: freedom-of-information-compliance
   metadata_modified: '2022-12-04'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6947,7 +6947,7 @@
     id: ontario-public-school-contact-information
   metadata_modified: '2026-11-18'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -6975,7 +6975,7 @@
     id: school-board-and-school-authority-contact-information
   metadata_modified: '2026-11-18'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7002,7 +7002,7 @@
     id: trillium-list-of-approved-textbooks-kindergarten-to-grade-12-for-use-in-ontario-schools
   metadata_modified: '2026-09-17'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7029,7 +7029,7 @@
     id: quick-facts-ontario-schools
   metadata_modified: '2026-09-10'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7056,7 +7056,7 @@
     id: elementary-class-size
   metadata_modified: '2026-04-29'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7085,7 +7085,7 @@
     id: course-enrolment-in-secondary-schools
   metadata_modified: '2026-03-10'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7114,7 +7114,7 @@
     id: early-development-instrument-edi
   metadata_modified: '2025-10-21'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7141,7 +7141,7 @@
     id: public-school-education-capital-information
   metadata_modified: '2026-01-28'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7170,7 +7170,7 @@
     id: specialist-high-skills-major-shsm-program-list
   metadata_modified: '2026-02-25'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7198,7 +7198,7 @@
     id: ministry-defined-courses
   metadata_modified: '2025-09-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7228,7 +7228,7 @@
     id: summary-of-cases-in-schools
   metadata_modified: '2024-10-08'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7256,7 +7256,7 @@
     id: online-learning-course-enrolment-totals-by-course
   metadata_modified: '2026-08-10'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7285,7 +7285,7 @@
     id: public-schools-offering-french-as-a-second-language-fsl-programs
   metadata_modified: '2026-03-02'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7312,7 +7312,7 @@
     id: expulsion-rates-by-school-board
   metadata_modified: '2024-01-12'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7340,7 +7340,7 @@
     id: private-school-enrolment-by-gender
   metadata_modified: '2022-07-05'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7369,7 +7369,7 @@
     id: college-program-standards
   metadata_modified: '2026-06-10'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7396,7 +7396,7 @@
     id: ontario-public-college-programs-postsecondary-field-of-study-table
   metadata_modified: '2026-11-27'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7425,7 +7425,7 @@
     id: osap-repayment-assistance-plan-usage
   metadata_modified: '2026-05-04'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7453,7 +7453,7 @@
     id: indigenous-institute-programs-for-in-demand-careers
   metadata_modified: '2026-03-31'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7481,7 +7481,7 @@
     id: ontario-research-funding-summary-current
   metadata_modified: '2026-03-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7512,7 +7512,7 @@
     id: college-and-university-strategic-mandate-agreements-historical-data-targets-and-results
   metadata_modified: '2021-05-31'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7540,7 +7540,7 @@
     id: capital-grants-to-colleges-and-universities
   metadata_modified: '2021-04-14'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7568,7 +7568,7 @@
     id: private-career-colleges-pcc-notices-orders-and-financial-penalties
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7595,7 +7595,7 @@
     id: college-graduate-rate
   metadata_modified: '2025-01-02'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7623,7 +7623,7 @@
     id: second-career-program-participation
   metadata_modified: '2022-12-05'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7652,7 +7652,7 @@
     id: labour-force-estimates-for-full-and-part-time-students
   metadata_modified: '2021-04-14'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7675,7 +7675,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7697,7 +7697,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: blocked
     code: 403
     via: http
@@ -7725,7 +7725,7 @@
     id: cc4ad2f2-192e-4509-9535-dd5d5048546b
   metadata_modified: '2026-11-19'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7753,7 +7753,7 @@
     id: 759225bf-c4f2-4bc8-909c-6eb95c1fb937
   metadata_modified: '2026-11-19'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7780,7 +7780,7 @@
     id: aac6695e-a8c0-4e0b-ae47-55f3a840ec21
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7808,7 +7808,7 @@
     id: 86311e51-5d45-4745-998f-9418755dd6f3
   metadata_modified: '2026-03-24'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7835,7 +7835,7 @@
     id: 0987af23-934f-4063-800b-9ae34e9dc10d
   metadata_modified: '2026-11-10'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7862,7 +7862,7 @@
     id: c71e3dc5-ba1e-4620-a097-dcec620f83e1
   metadata_modified: '2026-06-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7891,7 +7891,7 @@
     id: 8d022bfa-9ae4-479d-99fc-1cdf42eb5723
   metadata_modified: '2022-03-31'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7919,7 +7919,7 @@
     id: f5fefe85-c353-4518-b6b2-a5c8e0c362ac
   metadata_modified: '2022-03-30'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7946,7 +7946,7 @@
     id: 9485d74f-7711-41f2-b8fc-3822417de022
   metadata_modified: '2023-06-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -7973,7 +7973,7 @@
     id: a1675c43-7584-43c0-88e2-0c1c6bc9107d
   metadata_modified: '2025-08-14'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8000,7 +8000,7 @@
     id: 2789f33a-b27e-4d03-b4a3-6f5fdb9f30ef
   metadata_modified: '2026-12-02'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8028,7 +8028,7 @@
     id: 1fe686dc-1c11-4c93-99fb-ce65f67e53b0
   metadata_modified: '2026-06-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8056,7 +8056,7 @@
     id: 2d628396-13e0-4f79-8d19-b7867724f101
   metadata_modified: '2026-06-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8084,7 +8084,7 @@
     id: 6a2ee0c2-b3f1-4af2-9c86-735377a961af
   metadata_modified: '2026-02-18'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8112,7 +8112,7 @@
     id: 56d12085-a546-44ea-8e06-1cb20e50deb0
   metadata_modified: '2026-02-18'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8140,7 +8140,7 @@
     id: 86c39199-5786-4953-bcd6-6ac14d91450e
   metadata_modified: '2022-12-05'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8164,7 +8164,7 @@
   frequency: unknown
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8187,7 +8187,7 @@
   frequency: unknown
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8210,7 +8210,7 @@
   frequency: unknown
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8233,7 +8233,7 @@
   frequency: unknown
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8256,7 +8256,7 @@
   frequency: unknown
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8278,7 +8278,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: redirected
     code: 200
     via: http
@@ -8303,7 +8303,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8326,7 +8326,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8354,7 +8354,7 @@
     id: vehicle-population-data
   metadata_modified: '2026-01-27'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8382,7 +8382,7 @@
     id: driver-population-statistics
   metadata_modified: '2024-02-02'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8409,7 +8409,7 @@
     id: green-licence-plate-program
   metadata_modified: '2026-11-18'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8437,7 +8437,7 @@
     id: government-approved-driving-schools
   metadata_modified: '2026-11-27'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8465,7 +8465,7 @@
     id: remote-northern-airports
   metadata_modified: '2026-06-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8494,7 +8494,7 @@
     id: safety-performance-functions
   metadata_modified: '2024-01-16'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8522,7 +8522,7 @@
     id: average-truck-travel-speed-and-performance-indices
   metadata_modified: '2022-01-24'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8549,7 +8549,7 @@
     id: type-6-motor-vehicle-inspection-stations
   metadata_modified: '2023-10-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8579,7 +8579,7 @@
     id: environmental-occurrences-and-spills
   metadata_modified: '2026-07-27'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8609,7 +8609,7 @@
     id: annual-air-pollutant-statistics
   metadata_modified: '2026-08-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8639,7 +8639,7 @@
     id: air-quality-alerts
   metadata_modified: '2026-07-29'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8667,7 +8667,7 @@
     id: greenhouse-gas-emissions-by-sector
   metadata_modified: '2024-08-06'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8696,7 +8696,7 @@
     id: ontario-s-emissions-trading-program-data
   metadata_modified: '2026-06-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8725,7 +8725,7 @@
     id: toxics-reduction-act-reporting
   metadata_modified: '2023-05-24'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8754,7 +8754,7 @@
     id: climate-data-high-resolution-projections
   metadata_modified: '2025-06-30'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8782,7 +8782,7 @@
     id: in-filled-climate-data
   metadata_modified: '2025-10-22'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8810,7 +8810,7 @@
     id: standardized-precipitation-index
   metadata_modified: '2025-11-12'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8837,7 +8837,7 @@
     id: 852767c1-d6be-424b-b53e-48276e0d0db5
   metadata_modified: '2025-11-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8864,7 +8864,7 @@
     id: 240e4af0-3aa3-4874-87ed-06cf3eeced87
   metadata_modified: '2025-02-07'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8891,7 +8891,7 @@
     id: 510959a0-cd68-42f1-b814-0995eea7f83b
   metadata_modified: '2025-10-21'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8918,7 +8918,7 @@
     id: be314202-a293-4180-b1e0-c0d2d43e7e16
   metadata_modified: '2025-10-23'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8945,7 +8945,7 @@
     id: fca45f18-2d4a-4acc-9c98-fc362af6ac91
   metadata_modified: '2025-10-23'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -8973,7 +8973,7 @@
     id: c13a1b55-b8d8-4f4d-81d7-72bd93f5289b
   metadata_modified: '2026-02-12'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9001,7 +9001,7 @@
     id: 187dbcbc-7cc5-4a41-8e70-f2fa838f88d6
   metadata_modified: '2026-02-12'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9029,7 +9029,7 @@
     id: c14b7d2b-7c42-4727-92c6-99f140ed3a57
   metadata_modified: '2026-02-12'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9057,7 +9057,7 @@
     id: 377a23ec-d365-4c45-9389-ff9b75f464b7
   metadata_modified: '2026-02-12'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9084,7 +9084,7 @@
     id: 3d26ebab-fe03-4c99-bce3-9f0af91e1ede
   metadata_modified: '2026-02-20'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9111,7 +9111,7 @@
     id: 30a513f6-855c-40ea-8e06-ab7b85c7a61a
   metadata_modified: '2025-02-07'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9138,7 +9138,7 @@
     id: ed9f7faa-e34e-4450-abf1-fc49b5df259e
   metadata_modified: '2025-10-22'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9165,7 +9165,7 @@
     id: dd17d211-5038-479a-8f23-dafcb26c829b
   metadata_modified: '2026-04-21'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9193,7 +9193,7 @@
     id: 7ca6d449-3d69-462f-a04d-773fb2bca16b
   metadata_modified: '2025-05-14'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9221,7 +9221,7 @@
     id: 9edf7410-365a-4197-989f-51cb1634efda
   metadata_modified: '2026-06-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9251,7 +9251,7 @@
     id: e7479c14-ae7e-473d-bdba-2f93aa11cedf
   metadata_modified: '2025-02-11'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9278,7 +9278,7 @@
     id: 856a5bf5-6ce9-411a-9a8b-386327ae0fb1
   metadata_modified: '2025-08-12'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9306,7 +9306,7 @@
     id: ab8bcedd-fc37-4c66-9f7f-04f2181dea72
   metadata_modified: '2026-09-16'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9329,7 +9329,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9351,7 +9351,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9373,7 +9373,7 @@
   frequency: not_planned
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9395,7 +9395,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9418,7 +9418,7 @@
   frequency: not_planned
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9441,7 +9441,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9464,7 +9464,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9491,7 +9491,7 @@
     id: ontario-gross-domestic-product
   metadata_modified: '2026-06-25'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9521,7 +9521,7 @@
     id: price-indices
   metadata_modified: '2025-09-24'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9549,7 +9549,7 @@
     id: tax-interest-rates
   metadata_modified: '2026-10-01'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9576,7 +9576,7 @@
     id: ontario-field-crop-area-and-production-estimates-by-county
   metadata_modified: '2026-06-25'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9605,7 +9605,7 @@
     id: ontario-livestock-by-county
   metadata_modified: '2026-09-02'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9633,7 +9633,7 @@
     id: estimated-value-and-rental-rate-of-farmland-by-county-and-township
   metadata_modified: '2025-08-20'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9661,7 +9661,7 @@
     id: digital-soil-mapping
   metadata_modified: '2025-10-22'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9689,7 +9689,7 @@
     id: constructed-drains
   metadata_modified: '2024-08-22'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9718,7 +9718,7 @@
     id: ontario-milk-shipments-by-county
   metadata_modified: '2025-08-20'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9745,7 +9745,7 @@
     id: ontario-fruit-and-vegetable-production
   metadata_modified: '2026-08-25'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9773,7 +9773,7 @@
     id: ontario-farm-financial-analysis-data
   metadata_modified: '2026-11-10'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9801,7 +9801,7 @@
     id: average-weekly-corn-prices
   metadata_modified: '2026-11-02'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9829,7 +9829,7 @@
     id: average-weekly-soybean-prices
   metadata_modified: '2026-11-02'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9857,7 +9857,7 @@
     id: average-weekly-cattle-prices
   metadata_modified: '2026-11-02'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9884,7 +9884,7 @@
     id: ontario-honey-production
   metadata_modified: '2025-12-17'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9911,7 +9911,7 @@
     id: ontario-maple-syrup-production
   metadata_modified: '2025-12-17'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9938,7 +9938,7 @@
     id: queen-and-nucleus-colony-permits-issued
   metadata_modified: '2026-11-04'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9967,7 +9967,7 @@
     id: honey-bee-pests-and-pathogens-in-ontario-apiaries
   metadata_modified: '2023-01-06'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -9995,7 +9995,7 @@
     id: provincially-licensed-meat-plants
   metadata_modified: '2026-12-01'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10023,7 +10023,7 @@
     id: direct-government-payments-to-farmers
   metadata_modified: '2026-05-29'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10051,7 +10051,7 @@
     id: farm-capital-in-ontario
   metadata_modified: '2026-09-17'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10079,7 +10079,7 @@
     id: ontario-farm-income
   metadata_modified: '2026-05-29'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10107,7 +10107,7 @@
     id: the-ontario-wildlife-damage-compensation-program-fair-market-value-valuation-table
   metadata_modified: '2026-11-19'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10136,7 +10136,7 @@
     id: ontario-custom-farmwork-rates
   metadata_modified: '2025-09-05'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10163,7 +10163,7 @@
     id: census-of-agriculture
   metadata_modified: '2023-11-14'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10192,7 +10192,7 @@
     id: ontario-farm-data-by-county
   metadata_modified: '2026-09-14'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10220,7 +10220,7 @@
     id: ontario-agri-food-value-chain-by-county
   metadata_modified: '2026-06-25'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10247,7 +10247,7 @@
     id: aggregated-ontario-greenhouse-vegetable-production
   metadata_modified: '2026-08-19'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10274,7 +10274,7 @@
     id: ontario-potatoes-production
   metadata_modified: '2026-08-06'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10303,7 +10303,7 @@
     id: ontario-grape-production-and-yield
   metadata_modified: '2026-09-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10330,7 +10330,7 @@
     id: ontario-total-farm-area
   metadata_modified: '2025-10-22'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10357,7 +10357,7 @@
     id: agricultural-tile-drainage-contractors
   metadata_modified: '2024-08-22'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10384,7 +10384,7 @@
     id: red-meat-slaughter
   metadata_modified: '2026-09-28'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10412,7 +10412,7 @@
     id: greenbelt-specialty-crop-areas
   metadata_modified: '2022-12-23'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10443,7 +10443,7 @@
     id: multi-watershed-nutrient-study
   metadata_modified: '2026-08-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10473,7 +10473,7 @@
     id: drinking-water-neonicotinoid-monitoring-study
   metadata_modified: '2025-06-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10496,7 +10496,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10519,7 +10519,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10542,7 +10542,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10565,7 +10565,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10591,7 +10591,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10615,7 +10615,7 @@
   frequency: P3M
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10637,7 +10637,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10659,7 +10659,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10681,7 +10681,7 @@
   frequency: P1M
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10702,7 +10702,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10727,7 +10727,7 @@
   frequency: unknown
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10751,7 +10751,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10775,7 +10775,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10798,7 +10798,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10821,7 +10821,7 @@
   frequency: as_needed
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10845,7 +10845,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10868,7 +10868,7 @@
   frequency: as_needed
   auth: application
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10896,7 +10896,7 @@
     id: gasoline-report-pump-price-revenue-shares
   metadata_modified: '2026-08-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10924,7 +10924,7 @@
     id: fuel-and-gasoline-tax-registrant-list
   metadata_modified: '2026-02-24'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10951,7 +10951,7 @@
     id: data-tables-for-cost-effective-energy-pathways-study-final-report
   metadata_modified: '2026-08-13'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -10979,7 +10979,7 @@
     id: energy-consumption-and-greenhouse-gas-ghg-emission-report
   metadata_modified: '2024-01-19'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11007,7 +11007,7 @@
     id: d8391c91-723f-4f10-ae31-61c6676a37fa
   metadata_modified: '2025-04-30'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11037,7 +11037,7 @@
     id: f270accf-cace-4d14-b8c7-7efc23b8a5f9
   metadata_modified: '2022-12-05'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11067,7 +11067,7 @@
     id: 2ccb275c-9e32-46d9-84c0-28a994542c0f
   metadata_modified: '2022-12-05'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11092,7 +11092,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11117,7 +11117,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11142,7 +11142,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11169,9 +11169,9 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
-    status: broken
-    code: 500
+    date: '2026-12-04'
+    status: ok
+    code: 200
     via: http
 - id: utoronto-borealis-dataverse
   name: U of T Dataverse
@@ -11196,9 +11196,9 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
-    status: broken
-    code: 500
+    date: '2026-12-04'
+    status: ok
+    code: 200
     via: http
 - id: queens-borealis-dataverse
   name: Queen's University Dataverse Collection
@@ -11223,9 +11223,9 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
-    status: broken
-    code: 500
+    date: '2026-12-04'
+    status: ok
+    code: 200
     via: http
 - id: icgc-argo-data-platform
   name: ICGC ARGO Data Platform
@@ -11247,7 +11247,7 @@
   frequency: continual
   auth: account
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11272,7 +11272,7 @@
   auth: none
   metadata_modified: '2026-10-07'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11299,9 +11299,9 @@
   frequency: not_planned
   auth: none
   verified:
-    date: '2026-12-03'
-    status: broken
-    code: 500
+    date: '2026-12-04'
+    status: ok
+    code: 200
     via: http
 - id: ocul-historical-topographic-maps-ontario
   name: OCUL Historical Topographic Map Digitization Project (Ontario, early-mid 20th century)
@@ -11325,7 +11325,7 @@
   frequency: not_planned
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11348,9 +11348,9 @@
   frequency: not_planned
   auth: none
   verified:
-    date: '2026-12-03'
-    status: broken
-    code: 500
+    date: '2026-12-04'
+    status: ok
+    code: 200
     via: http
 - id: uoft-don-valley-historical-mapping
   name: Don Valley Historical Mapping Project (Toronto)
@@ -11374,9 +11374,9 @@
   frequency: not_planned
   auth: none
   verified:
-    date: '2026-12-03'
-    status: broken
-    code: 500
+    date: '2026-12-04'
+    status: ok
+    code: 200
     via: http
 - id: cramahe-township-tenants-in-time-database
   name: Cramahe Township database (Tenants in Time), Upper Canada
@@ -11400,9 +11400,9 @@
   frequency: not_planned
   auth: none
   verified:
-    date: '2026-12-03'
-    status: broken
-    code: 500
+    date: '2026-12-04'
+    status: ok
+    code: 200
     via: http
 - id: on-archeion-archival-network
   name: Archeion, Ontario's archival information network (with OAI-PMH)
@@ -11426,7 +11426,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11449,7 +11449,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11473,7 +11473,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11498,9 +11498,9 @@
   frequency: not_planned
   auth: none
   verified:
-    date: '2026-12-03'
-    status: broken
-    code: 500
+    date: '2026-12-04'
+    status: error
+    code: null
     via: http
 - id: on-otf-grants-since-2000
   name: Ontario Trillium Foundation grants awarded, 2000 to present
@@ -11521,7 +11521,7 @@
   frequency: irregular
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11551,7 +11551,7 @@
     id: social-assistance-caseloads
   metadata_modified: '2026-11-18'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11579,7 +11579,7 @@
     id: ontario-social-assistance-case-characteristics-by-census-metropolitan-area
   metadata_modified: '2026-11-18'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11608,7 +11608,7 @@
     id: social-assistance-ontario-works-employment-assistance-2016-17-to-2022-23
   metadata_modified: '2026-08-06'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11638,7 +11638,7 @@
     id: childrens-aid-society-service-delivery-and-efficiency-indicator-data
   metadata_modified: '2024-06-28'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11667,7 +11667,7 @@
     id: licensed-childrens-residences-in-ontario
   metadata_modified: '2026-06-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11697,7 +11697,7 @@
     id: developmental-disability-support-client-profiles
   metadata_modified: '2026-06-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11726,7 +11726,7 @@
     id: ontario-child-benefit-ocb-amounts-and-recipients
   metadata_modified: '2022-12-05'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11756,7 +11756,7 @@
     id: adoption-homestudies-and-homestudy-waiting-lists
   metadata_modified: '2022-12-05'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11786,7 +11786,7 @@
     id: ministry-of-children-and-youth-services-expenditures-for-first-nations-child-protection-cp-youth-at
   metadata_modified: '2026-06-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11814,7 +11814,7 @@
     id: seniors-active-living-centres-programs-in-ontario
   metadata_modified: '2026-08-04'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11842,7 +11842,7 @@
     id: seniors-community-grants
   metadata_modified: '2026-07-27'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11870,7 +11870,7 @@
     id: inclusive-community-grants-project-recipients
   metadata_modified: '2025-04-17'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11898,7 +11898,7 @@
     id: enabling-change-program-project-recipients
   metadata_modified: '2025-04-15'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11926,7 +11926,7 @@
     id: grant-for-womens-centres
   metadata_modified: '2022-12-04'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11955,7 +11955,7 @@
     id: youth-opportunities-fund-recipients-2013-16
   metadata_modified: '2026-06-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -11984,7 +11984,7 @@
     id: ontario-guaranteed-annual-income-system-benefit-rates
   metadata_modified: '2026-10-01'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12012,7 +12012,7 @@
     id: funding-and-financial-assistance-for-not-for-profits
   metadata_modified: '2023-09-27'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12035,7 +12035,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12058,7 +12058,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12086,7 +12086,7 @@
     id: f3e63186-8401-4c9e-a490-1f9e7d7eb00b
   metadata_modified: '2025-10-22'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12116,7 +12116,7 @@
     id: 01742c1e-4d99-485c-a2a4-c51163da542f
   metadata_modified: '2025-08-08'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12145,7 +12145,7 @@
     id: 7b3152eb-879a-4545-b5f9-fb52dc42cf65
   metadata_modified: '2026-07-03'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12170,7 +12170,7 @@
   frequency: P1D
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12198,7 +12198,7 @@
     id: 7abe0857-3840-4fef-8313-fd664206052e
   metadata_modified: '2022-12-05'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12227,7 +12227,7 @@
     id: 1f14addd-e4fc-4a07-9982-ad98db07ef86
   metadata_modified: '2025-04-03'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12255,7 +12255,7 @@
     id: ce0dee83-b93a-4526-971d-191298da29e9
   metadata_modified: '2022-12-05'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12284,7 +12284,7 @@
     id: ae6b1bc1-50e3-4a76-8b34-f21f69e196f8
   metadata_modified: '2022-12-05'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12315,7 +12315,7 @@
     id: 706a2e5c-b34c-43a4-ae32-a0d93af9afaa
   metadata_modified: '2026-05-04'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12346,7 +12346,7 @@
     id: 26c0f241-e307-4387-a9b4-48c5522fb8f1
   metadata_modified: '2026-07-31'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12368,7 +12368,7 @@
   frequency: P3M
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12393,7 +12393,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12417,7 +12417,7 @@
   frequency: continual
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12443,7 +12443,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12472,7 +12472,7 @@
     id: 6e2da84c-6aa6-4ac4-a1ff-c84f480cf7ac
   metadata_modified: '2022-12-05'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12501,7 +12501,7 @@
     id: 5fa90c65-8624-4451-9dbe-8c410031611c
   metadata_modified: '2022-12-05'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12529,7 +12529,7 @@
     id: 07d10385-557a-42e7-8f63-5ebf79ae3324
   metadata_modified: '2021-01-14'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12556,7 +12556,7 @@
     id: inbound-visits
   metadata_modified: '2025-09-25'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12583,7 +12583,7 @@
     id: inbound-visits-by-country
   metadata_modified: '2025-09-23'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12610,7 +12610,7 @@
     id: inbound-visits-by-us-state
   metadata_modified: '2025-09-25'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12637,7 +12637,7 @@
     id: inbound-visitor-spending
   metadata_modified: '2025-09-25'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12664,7 +12664,7 @@
     id: overnight-visits
   metadata_modified: '2025-09-24'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12691,7 +12691,7 @@
     id: overnight-visits-by-country
   metadata_modified: '2025-09-25'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12718,7 +12718,7 @@
     id: overnight-visitor-spending-by-country
   metadata_modified: '2025-09-26'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12745,7 +12745,7 @@
     id: outbound-visitor-spending
   metadata_modified: '2025-09-25'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12772,7 +12772,7 @@
     id: outbound-visits-by-country
   metadata_modified: '2026-06-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12799,7 +12799,7 @@
     id: outbound-overnight-visits
   metadata_modified: '2025-09-25'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12827,7 +12827,7 @@
     id: tourism-regions
   metadata_modified: '2023-11-15'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12858,7 +12858,7 @@
     id: number-of-visitors-at-international-border-crossings
   metadata_modified: '2026-06-09'
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12883,7 +12883,7 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
@@ -12906,7 +12906,202 @@
   frequency: P1Y
   auth: none
   verified:
-    date: '2026-12-03'
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-fishing-access-points
+  name: Ontario fishing access points
+  name_fr: Points d’accès à la pêche
+  description: 'Locations of public fishing access in Ontario: shoreline access, docks or piers, and boat launches, as shown in Fish ON-Line.'
+  url: https://data.ontario.ca/dataset/fishing-access-points
+  type: dataset
+  publisher: Government of Ontario (Ministry of Natural Resources)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - society_and_culture
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 5fc1052f-54a7-4832-8afc-6c8b84090d1b
+  metadata_modified: '2025-10-22'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-recreational-fishing-regulations-data
+  name: Ontario recreational fishing regulations data
+  name_fr: Données sur les règlements de la pêche récréative
+  description: 'Machine-readable summary of Ontario fishing regulations: seasons, catch and size limits, sanctuaries and gear rules by fisheries management zone and waterbody.'
+  url: https://data.ontario.ca/dataset/recreational-fishing-regulations-data
+  type: dataset
+  publisher: Government of Ontario (Ministry of Natural Resources)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - law
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - XLSX
+    - DOCX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 74d0fda9-a83b-4191-a6b8-1b6109057f91
+  metadata_modified: '2026-11-03'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-moose-tag-allocation-results
+  name: Ontario moose tag allocation process results (detailed)
+  name_fr: Résultats du processus d’attribution de vignettes de chasse à l’orignal – détails
+  description: 'Moose tag draw results by year, WMU, moose type, season, stage, choice and applicant points: applicants, tags available, awarded and claimed.'
+  url: https://data.ontario.ca/dataset/moose-tag-allocation-process-results
+  type: dataset
+  publisher: Government of Ontario (Ministry of Natural Resources)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 07fc6d4f-d197-4caa-86e5-6da30f7c1d5c
+  metadata_modified: '2026-01-16'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-trail-segments
+  name: Ontario trail segments (LIO)
+  name_fr: Tronçons de sentiers
+  description: Provincial line layer of trails used for hiking, backpacking, biking, horseback riding, cross-country skiing, snowmobiling and campground access.
+  url: https://data.ontario.ca/dataset/trail-segments
+  type: dataset
+  publisher: Government of Ontario (Ministry of Natural Resources)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - society_and_culture
+    - transport
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 2bf9f4e2-7fdb-4568-9f55-731ad96c94e2
+  metadata_modified: '2025-11-12'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-bear-management-areas
+  name: Ontario bear management areas
+  name_fr: Zone de gestion des ours noirs
+  description: Polygons of ministry-regulated bear management areas used to administer the licensed black bear hunting tourism (outfitter) program.
+  url: https://data.ontario.ca/dataset/bear-management-area
+  type: dataset
+  publisher: Government of Ontario (Ministry of Natural Resources)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - law
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 353dc9d5-cf42-400e-b1a3-662bc1e34952
+  metadata_modified: '2025-10-16'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-crown-game-preserves
+  name: Ontario Crown game preserves
+  name_fr: Réserves de chasse de la Couronne
+  description: Areas where hunting and trapping of wildlife are prohibited or regulated to restore local populations.
+  url: https://data.ontario.ca/dataset/crown-game-preserves
+  type: dataset
+  publisher: Government of Ontario (Ministry of Natural Resources)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - law
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: b6131840-e591-46bb-a4a8-7caf5784d40f
+  metadata_modified: '2025-10-16'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-newsroom-rss
+  name: Ontario Newsroom RSS feed (all news)
+  name_fr: Fil RSS de la salle de presse de l'Ontario
+  description: RSS feed of all Government of Ontario news releases, statements, backgrounders and advisories from Ontario Newsroom.
+  url: https://news.ontario.ca/newsroom/en/rss/allnews.rss
+  docs_url: https://news.ontario.ca/en/feeds
+  type: api
+  publisher: Government of Ontario
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - government_and_politics
+    - information_and_communications
+  licence: terms-of-use
+  licence_url: https://www.ontario.ca/page/copyright-information
+  openness_note: Government web content feed under ontario.ca copyright terms; not an open-licensed dataset.
+  formats:
+    - RSS
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-04'
     status: ok
     code: 200
     via: http
