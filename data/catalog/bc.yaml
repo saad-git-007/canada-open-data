@@ -1121,8 +1121,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 503
     via: http
 - id: firstvoices
   name: FirstVoices
@@ -10290,8 +10290,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: bc-health-research-bc-funded-research
   name: Michael Smith Health Research BC funded research
@@ -10589,6 +10589,636 @@
     endpoint: https://catalogue.data.gov.bc.ca/api/3/action
     id: b-c-socioeconomic-index
   metadata_modified: '2026-03-10'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-speculation-tax-regions
+  name: Speculation and Vacancy Tax Regions, British Columbia
+  description: List of designated taxable regions under the BC speculation and vacancy tax.
+  url: https://catalogue.data.gov.bc.ca/dataset/speculation-tax-regions
+  type: dataset
+  publisher: Government of British Columbia (Ministry of Finance, Property Taxation)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: restricted
+  openness_note: BC catalogue lists licence "Access Only"; CSV is publicly downloadable but no open licence is granted.
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: a8a8aada-d5da-49bc-91ca-2a82c54cf668
+  metadata_modified: '2024-02-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-svt-data-by-municipality
+  name: Speculation and Vacancy Tax data by municipality, British Columbia
+  description: Annual BC speculation and vacancy tax results by municipality (declarations, taxpayers, revenue) released with the yearly SVT report.
+  url: https://news.gov.bc.ca/files/SVT_DatabyMunicipality.pdf
+  type: dataset
+  publisher: Government of British Columbia (Ministry of Finance)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://www2.gov.bc.ca/gov/content/home/copyright
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-assessment-data-advice
+  name: BC Assessment Data Advice (property assessment roll extract)
+  description: 'Province-wide BC Assessment roll extract: folios, values, property descriptions, sales; restricted to named users via the BC catalogue.'
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-assessment-data-advice
+  docs_url: https://www.bcassessment.ca/Files/Misc/UserGuide/Data_Advice_User_Guide_External.pdf
+  type: dataset
+  publisher: BC Assessment Authority
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: restricted
+  openness_note: Licence "Access Only"; download audience "Named users" (government/authorised users), not public.
+  formats:
+    - PDF
+    - XML
+    - MULTIPLE
+    - XLSX
+    - GPKG
+  frequency: P1Y
+  auth: application
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: e67d97b0-f9f0-4797-8025-d6c96deb7d29
+  metadata_modified: '2026-11-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-assessment-property-sales-view
+  name: BC Assessment - Property Sales View
+  description: Parcel-level sales history derived from BC Assessment Data Advice joined to the assessment parcel fabric; restricted access.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-assessment-property-sales-view
+  type: dataset
+  publisher: BC Assessment Authority
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+  licence: restricted
+  openness_note: Licence "Access Only"; available to authorised users through the BC data catalogue.
+  formats:
+    - GPKG
+    - Oracle SDE
+  frequency: P1Y
+  auth: application
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-rtb-decision-archive
+  name: Residential Tenancy Branch decision search, British Columbia
+  description: Searchable text of BC Residential Tenancy Branch dispute resolution decisions (participatory and direct request) for tenancy research.
+  url: https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/decision-search
+  docs_url: https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/solving-problems/tenancy-dispute-resolution/past-decisions
+  type: portal
+  publisher: Government of British Columbia (Residential Tenancy Branch)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - law
+    - society_and_culture
+  licence: terms-of-use
+  licence_url: https://www2.gov.bc.ca/gov/content/home/copyright
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-housing-homeless-counts
+  name: BC Housing Homeless Counts
+  description: Provincially funded Point-in-Time homeless counts in BC communities, with community profiles and provincial reports.
+  url: https://www.bchousing.org/research-centre/housing-data/homeless-counts
+  type: dataset
+  publisher: BC Housing
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: terms-of-use
+  formats:
+    - PDF
+    - HTML
+  frequency: P2Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-cooperative-housing-units-2019
+  name: Cooperative Housing Units in BC (2019)
+  description: Number of units in BC housing co-operatives by co-op name, bedrooms per unit and location (2019 snapshot).
+  url: https://catalogue.data.gov.bc.ca/dataset/cooperative-housing-units-2019-
+  type: dataset
+  publisher: Government of British Columbia (Planning and Land Use Management)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+  licence: restricted
+  openness_note: BC catalogue licence "Access Only" although the XLS is publicly downloadable.
+  formats:
+    - XLS
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-public-service-workforce-profiles
+  name: BC Public Service - Workforce Profiles
+  description: B.C. Public Service representation statistics for employees identifying as women, Indigenous, persons with disabilities, racialized and 2SLGBTQ+, from BC Stats surveys.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-public-service-workforce-profiles
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - labour
+    - government_and_politics
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 55dacce5-8b63-471c-9feb-2d64ad88a567
+  metadata_modified: '2026-09-10'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-public-service-work-environment-survey
+  name: BC Public Service Work Environment Survey - Ministry Results
+  description: Results of the biennial BC Public Service Work Environment Survey (engagement, satisfaction, workplace drivers) by ministry since 2013.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-public-service-work-environment-survey-ministry-results
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - labour
+    - government_and_politics
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - XLSX
+  frequency: P2Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: fe9e08bd-453f-4e81-8a42-379b66233e65
+  metadata_modified: '2026-02-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-psec-public-sector-compensation
+  name: Public Sector Compensation (B.C. Public Sector Employers Act sectors)
+  description: Sectors and sub-sectors under B.C.'s Public Sector Employers Act with estimated FTEs, headcount and total labour costs.
+  url: https://catalogue.data.gov.bc.ca/dataset/public-sector-compensation
+  type: dataset
+  publisher: Public Sector Employers' Council Secretariat (B.C.)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - labour
+    - government_and_politics
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 8bbf0dd6-a557-40b2-a903-125c1fdc4ab0
+  metadata_modified: '2023-07-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-deputy-ministers-salary-travel
+  name: Deputy Ministers and Associate Deputy Ministers Salary and Travel Expenses (B.C.)
+  description: Annual salary and travel expenses of B.C. deputy ministers and associate deputy ministers, one CSV per fiscal year.
+  url: https://catalogue.data.gov.bc.ca/dataset/deputy-ministers-and-associate-deputy-ministers-salary-and-travel-expenses
+  type: dataset
+  publisher: Government of British Columbia (Financial Reporting and Advisory Services)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - labour
+    - government_and_politics
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: c5df3a4d-2520-4dcb-8445-0cff5107bb92
+  metadata_modified: '2026-08-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-lfs-median-wages-demographics
+  name: Labour Force Survey (LFS) Median Wages by Detailed Demographics (B.C.)
+  description: Annual B.C. median wages from LFS custom tabulations by detailed demographic groups, with more detail than StatCan's public tables.
+  url: https://catalogue.data.gov.bc.ca/dataset/labour-force-survey-lfs-median-wages-by-detailed-demographics
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - labour
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: e91c33e7-9355-4a12-b5af-73ba7d83e257
+  metadata_modified: '2026-10-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-lfs-disability-status
+  name: Labour Force Survey (LFS) Characteristics and Wages by Disability Status (B.C.)
+  description: B.C. labour force characteristics and wages by disability status from LFS custom tabulations, annual 2022-2024.
+  url: https://catalogue.data.gov.bc.ca/dataset/labour-force-survey-lfs-characteristics-and-wages-by-disability-status
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - labour
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 6084ff6e-a363-449a-97b3-87e36b14d1d7
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-economic-inclusion-earnings-gaps
+  name: 'Economic Inclusion: Earnings Gaps between White and Racialized BC Workers'
+  description: Anti-Racism Data Act statistics on earnings gaps between white and racialized workers in B.C. (2025 economic inclusion release), CSV and workbook.
+  url: https://catalogue.data.gov.bc.ca/dataset/economic-inclusion-earnings-gaps
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - labour
+    - society_and_culture
+  licence: bc-oglbc
+  formats:
+    - CSV
+    - XLSX
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: c2201a14-1781-4a58-b316-4acc4549e05b
+  metadata_modified: '2025-10-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-apprenticeship-student-outcomes
+  name: Survey results of Apprenticeship and Trades Students by Program Cluster (B.C.)
+  description: B.C. Apprenticeship Student Outcomes Survey results on satisfaction, usefulness of skills and employment outcomes by program area (surveys 2024-2026 aggregated).
+  url: https://catalogue.data.gov.bc.ca/dataset/survey-results-of-apprenticeship-and-trades-students-by-program-cluster
+  type: dataset
+  publisher: Government of British Columbia (Post-Secondary Education and Future Skills - Research and Analysis)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - labour
+    - education_and_training
+  licence: bc-oglbc
+  formats:
+    - XLSX
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: f164803a-1c2e-4c96-b1a4-dfd99c2c03be
+  metadata_modified: '2026-09-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-skilledtradesbc-certificates-by-region
+  name: Certificates of Qualification issued by SkilledTradesBC by Trade and Economic Development Region
+  description: Apprenticeship and trade qualifier certifications issued by SkilledTradesBC by trade and economic development region, April 2025 to March 2026.
+  url: https://catalogue.data.gov.bc.ca/dataset/certificates-of-qualification-issued-by-skilledtradesbc-by-trade-and-economic-development-region
+  type: dataset
+  publisher: SkilledTradesBC
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - labour
+    - education_and_training
+  licence: terms-of-use
+  licence_url: https://skilledtradesbc.ca/sites/default/files/2023-09/SkilledTradesBC_Open_Government_Licence_Final.pdf
+  openness_note: Open Government Licence - SkilledTradesBC (an open licence not yet in the catalogue vocabulary).
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 5e93b2e7-57b7-4fc2-af01-8d7f37ebc554
+  metadata_modified: '2026-09-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-skilledtradesbc-statistical-reports
+  name: SkilledTradesBC Annual Statistical Reports and Quarterly Performance Reports
+  description: Annual statistical reports (e.g. 2025-26) and quarterly performance reports on growth and performance of B.C.'s apprenticeship system (registrations, completions, certifications).
+  url: https://skilledtradesbc.ca/annual-statistical-reports
+  docs_url: https://skilledtradesbc.ca/open-data
+  type: dataset
+  publisher: SkilledTradesBC
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - labour
+    - education_and_training
+  licence: terms-of-use
+  licence_url: https://skilledtradesbc.ca/sites/default/files/2023-09/SkilledTradesBC_Open_Government_Licence_Final.pdf
+  openness_note: SkilledTradesBC Open Data page says published data is free to re-purpose under its Open Government Licence; reports are PDF.
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-lrb-collective-agreements
+  name: BC Labour Relations Board collective agreements registry
+  description: Searchable registry of collective agreements filed with the BC Labour Relations Board, by employer, union or industry, with agreement documents.
+  url: https://www.lrb.bc.ca/collective-agreements
+  type: portal
+  publisher: Labour Relations Board of British Columbia
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - labour
+    - law
+  licence: terms-of-use
+  licence_url: https://www.lrb.bc.ca/
+  openness_note: Public registry on the Board's website; no open licence or bulk download stated.
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-lrb-decisions
+  name: BC Labour Relations Board decisions
+  description: Searchable BC Labour Relations Board decisions by year, decision number or party; all decisions since January 1, 1990 online, with weekly new-decision notifications.
+  url: https://www.lrb.bc.ca/decisions
+  type: portal
+  publisher: Labour Relations Board of British Columbia
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - labour
+    - law
+  licence: terms-of-use
+  licence_url: https://www.lrb.bc.ca/
+  openness_note: Decisions published on the Board's website; no open licence or bulk download stated.
+  formats:
+    - HTML
+    - PDF
+  frequency: P1W
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-lrb-certification-unionization-reports
+  name: BC Labour Relations Board reports (certifications granted, decertifications, monthly unionization report)
+  description: BC LRB annual reports, annual certifications granted or varied, decertifications granted and monthly unionization reports for tracking union organizing in B.C.
+  url: https://www.lrb.bc.ca/reports
+  type: dataset
+  publisher: Labour Relations Board of British Columbia
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - labour
+  licence: terms-of-use
+  licence_url: https://www.lrb.bc.ca/
+  openness_note: Reports published on the Board's website (PDF); no open licence stated.
+  formats:
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-employment-standards-tribunal-decisions
+  name: BC Employment Standards Tribunal decisions
+  description: Decisions of the BC Employment Standards Tribunal on appeals of Employment Standards Branch determinations, plus noteworthy and judicial review decisions.
+  url: https://www.bcest.bc.ca/decisions/
+  type: portal
+  publisher: BC Employment Standards Tribunal
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - labour
+    - law
+  licence: terms-of-use
+  licence_url: https://www.bcest.bc.ca/
+  openness_note: Decisions posted on the Tribunal website; signed originals are authoritative; no open licence stated.
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-stats-interprovincial-international-migration
+  name: Inter-provincial and international migration (BC Stats)
+  description: BC Stats quarterly and annual estimates of B.C. international migration (immigrants, emigrants, non-permanent residents) and interprovincial flows.
+  url: https://catalogue.data.gov.bc.ca/dataset/inter-provincial-and-international-migration
+  type: dataset
+  publisher: Government of British Columbia (BC Stats)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - persons
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 56610cfc-02ba-41a7-92ef-d9609ef507f1
+  metadata_modified: '2026-06-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-stats-migration-by-regional-district
+  name: Migration by development region and regional district (BC Stats)
+  description: BC Stats estimates of international, interprovincial and intraprovincial migration for B.C. development regions and regional districts.
+  url: https://catalogue.data.gov.bc.ca/dataset/migration-by-development-region-and-regional-district
+  type: dataset
+  publisher: Government of British Columbia (BC Stats)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - persons
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 901bb383-ef2c-482b-97ee-d8e6adb352cb
+  metadata_modified: '2026-07-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-dip-career-paths-skilled-immigrants
+  name: Career Paths for Skilled Immigrants Program data (Data Innovation Program)
+  description: Metadata and codes for client records of B.C.'s Career Paths program for new permanent residents (Jan 2017-Mar 2023), for DIP research.
+  url: https://catalogue.data.gov.bc.ca/dataset/metadata-for-career-paths-for-skilled-immigrants-program
+  type: dataset
+  publisher: Government of British Columbia (Data Innovation Program)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - labour
+    - persons
+  licence: restricted
+  openness_note: 'Catalogue licence ''Access Only'': record-level data available only to approved Data Innovation Program projects; public files are metadata.'
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 9663306f-7ea6-49f4-96e2-e51edbdb505d
+  metadata_modified: '2026-07-16'
   verified:
     date: '2026-12-03'
     status: ok

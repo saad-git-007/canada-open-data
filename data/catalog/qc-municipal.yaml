@@ -8724,3 +8724,670 @@
     status: ok
     code: 200
     via: http
+- id: qc-montreal-unites-evaluation-fonciere
+  name: Property assessment units (Montréal)
+  name_fr: Unités d'évaluation foncière
+  description: Polygons of Montréal agglomeration property assessment units with land-use code (CUBF), approximate dimensions, floors and roll number; weekly.
+  url: https://donnees.montreal.ca/dataset/unites-evaluation-fonciere
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: unites-evaluation-fonciere
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-avis-deterioration
+  name: Building deterioration notices (Montréal)
+  name_fr: Avis de détérioration
+  description: Active deterioration notices registered against Montréal buildings for breaches of By-law 23-016 on building occupancy and maintenance.
+  url: https://donnees.montreal.ca/dataset/avis-deterioration
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - law
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: avis-deterioration
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-droit-preemption
+  name: Properties subject to the right of pre-emption (Montréal)
+  name_fr: Immeubles et terrains assujettis au droit de préemption
+  description: Lots and buildings Montréal may buy before other buyers under its right of pre-emption, used to secure sites for social housing and community projects.
+  url: https://donnees.montreal.ca/dataset/immeubles-terrains-assujettis-droit-preemption
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - CSV
+    - GEOJSON
+    - ZIP
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: immeubles-terrains-assujettis-droit-preemption
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-punaises-de-lit
+  name: Bedbug extermination declarations (Montréal)
+  name_fr: Déclarations des exterminations de punaises de lit par des gestionnaires de parasites
+  description: Pest-control operator declarations of bedbug exterminations in Montréal dwellings since July 2011 (unvalidated, third-party data).
+  url: https://donnees.montreal.ca/dataset/declarations-exterminations-punaises-de-lit
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - WEB
+    - CSV
+    - ZIP
+    - GEOJSON
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: declarations-exterminations-punaises-de-lit
+  metadata_modified: '2026-11-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-profils-menages-logements
+  name: Household and housing profiles 2021 (Montréal)
+  name_fr: Profils des ménages et des logements 2021
+  description: Housing-focused 2021 Census profiles for the Montréal agglomeration, city and boroughs, prepared by the Service de la stratégie immobilière et de l habitation.
+  url: https://donnees.montreal.ca/dataset/profils-menages-logements
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - HTML (links to files)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: profils-menages-logements
+  metadata_modified: '2026-05-07'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-delais-delivrance-permis
+  name: Harmonized permit issuance times (Montréal)
+  name_fr: Mesure harmonisée des délais de délivrance de permis
+  description: Quarterly processing-time measures for permits issued by Montréal boroughs under a harmonized procedure.
+  url: https://donnees.montreal.ca/dataset/mesure-harmonisee-delais-delivrance-permis
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - CSV
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: mesure-harmonisee-delais-delivrance-permis
+  metadata_modified: '2026-11-13'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-cartes-metropole-mixte
+  name: Mixed Metropolis By-law maps (Montréal)
+  name_fr: Cartes pour l'application du Règlement pour une métropole mixte
+  description: 'Polygons for the Mixed Metropolis By-law annexes: social housing value sectors and exempt sectors for social, affordable and family housing contributions.'
+  url: https://donnees.montreal.ca/dataset/cartes-reglement-metropole-mixte
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - SHP
+    - GEOJSON
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: cartes-reglement-metropole-mixte
+  metadata_modified: '2026-05-07'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-quartiers-reference-habitation
+  name: Housing reference neighbourhoods (Montréal)
+  name_fr: Quartiers de référence en habitation
+  description: Montréal neighbourhood boundaries designed for housing analysis, based on 1980s planning districts adjusted to borough limits.
+  url: https://donnees.montreal.ca/dataset/quartiers
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - GEOJSON
+    - SHP
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: quartiers
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-quebec-city-permis-delivres
+  name: Permits issued (Ville de Québec)
+  name_fr: Permis délivrés à la Ville de Québec
+  description: Building and other permits issued by Ville de Québec, with location; updated weekly.
+  url: https://www.donneesquebec.ca/recherche/dataset/permis-delivres-ville-de-quebec
+  type: dataset
+  publisher: Ville de Québec
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Québec
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: cc-by-4.0
+  licence_url: https://www.donneesquebec.ca/licence/
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: permis-delivres-ville-de-quebec
+  metadata_modified: '2026-11-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-quebec-city-zonage
+  name: Municipal zoning zones (Ville de Québec)
+  name_fr: Zonage municipal - Zones
+  description: Zoning zone boundaries for Ville de Québec, updated monthly.
+  url: https://www.donneesquebec.ca/recherche/dataset/vque_56
+  type: dataset
+  publisher: Ville de Québec
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Québec
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: cc-by-4.0
+  licence_url: https://www.donneesquebec.ca/licence/
+  formats:
+    - CSV
+    - KML
+    - GEOJSON
+    - SHP
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: vque_56
+  metadata_modified: '2026-11-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-gatineau-zonage
+  name: Zoning (Gatineau)
+  name_fr: Zonage
+  description: Zoning boundaries for Ville de Gatineau.
+  url: https://www.donneesquebec.ca/recherche/dataset/vgat-zonage
+  type: dataset
+  publisher: Ville de Gatineau
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Gatineau
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: cc-by-4.0
+  licence_url: https://www.donneesquebec.ca/licence/
+  formats:
+    - XML
+    - XLSX
+    - CSV
+    - SHP
+    - KML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: vgat-zonage
+  metadata_modified: '2025-04-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-image-role-evaluation
+  name: Assessment roll snapshot (Laval)
+  name_fr: Image du rôle d'évaluation
+  description: Anonymised copy of the Laval property assessment roll as presented publicly when each triennial roll takes effect.
+  url: https://www.donneesquebec.ca/recherche/dataset/image-du-role-d-evaluation
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: cc-by-4.0
+  licence_url: https://www.donneesquebec.ca/licence/
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P3Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: image-du-role-d-evaluation
+  metadata_modified: '2025-08-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-seuils-densite-residentielle
+  name: Minimum gross residential density thresholds (Laval)
+  name_fr: Délimitation des seuils de densité résidentielle minimale brute
+  description: Areas with minimum gross residential density thresholds from Laval revised land-use and development plan.
+  url: https://www.donneesquebec.ca/recherche/dataset/delimitation-des-seuils-de-densite-residentielle-minimale-brute
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: cc-by-4.0
+  licence_url: https://www.donneesquebec.ca/licence/
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: delimitation-des-seuils-de-densite-residentielle-minimale-brute
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-levis-unites-evaluation
+  name: Assessment units (Lévis)
+  name_fr: Unité d'évaluation
+  description: Property assessment unit polygons for Ville de Lévis, updated quarterly.
+  url: https://www.donneesquebec.ca/recherche/dataset/unite-evaluation-levis
+  type: dataset
+  publisher: Ville de Lévis
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Lévis
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: cc-by-4.0
+  licence_url: https://www.donneesquebec.ca/licence/
+  formats:
+    - FGDB
+    - GEOJSON
+    - SHP
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: unite-evaluation-levis
+  metadata_modified: '2026-11-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-levis-zonage
+  name: Zoning (Lévis)
+  name_fr: Zonage
+  description: Municipal zoning boundaries for Ville de Lévis.
+  url: https://www.donneesquebec.ca/recherche/dataset/zonage-levis
+  type: dataset
+  publisher: Ville de Lévis
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Lévis
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: cc-by-4.0
+  licence_url: https://www.donneesquebec.ca/licence/
+  formats:
+    - GEOJSON
+    - SHP
+    - FGDB
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: zonage-levis
+  metadata_modified: '2026-09-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-trois-rivieres-zonage
+  name: Zoning (Trois-Rivières)
+  name_fr: Zonage
+  description: Municipal zoning for Trois-Rivières under its 2021 urban planning by-law, updated weekly.
+  url: https://www.donneesquebec.ca/recherche/dataset/zonage-v3r
+  type: dataset
+  publisher: Ville de Trois-Rivières
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Trois-Rivières
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: cc-by-4.0
+  licence_url: https://www.donneesquebec.ca/licence/
+  formats:
+    - SHP
+    - CSV
+    - GEOJSON
+    - PDF
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: zonage-v3r
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sherbrooke-zonage
+  name: Zoning (Sherbrooke)
+  name_fr: Zonage
+  description: Zoning in force in Ville de Sherbrooke.
+  url: https://www.donneesquebec.ca/recherche/dataset/ae984df25d12471f9f3de4b84b3e2a53_0
+  type: dataset
+  publisher: Ville de Sherbrooke
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Sherbrooke
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: cc-by-4.0
+  licence_url: https://www.donneesquebec.ca/licence/
+  formats:
+    - ESRIREST
+    - GEOJSON
+    - CSV
+    - KML
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: ae984df25d12471f9f3de4b84b3e2a53_0
+  metadata_modified: '2026-06-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-saguenay-zonage
+  name: Zoning (Saguenay)
+  name_fr: Zonage
+  description: Zoning boundaries for Ville de Saguenay, updated weekly.
+  url: https://www.donneesquebec.ca/recherche/dataset/sag_zonage
+  type: dataset
+  publisher: Ville de Saguenay
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Saguenay
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: cc-by-4.0
+  licence_url: https://www.donneesquebec.ca/licence/
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - PDF
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: sag_zonage
+  metadata_modified: '2026-11-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-job-postings
+  name: Offres d'emploi et postulation (Ville de Montréal)
+  name_fr: Offres d'emploi et postulation
+  description: City of Montréal job postings extracted from its online application system, with weekly updates, for municipal hiring analysis.
+  url: https://donnees.montreal.ca/dataset/offres-demploi-et-postulation
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - labour
+    - government_and_politics
+  licence: cc-by-4.0
+  formats:
+    - WEB
+    - CSV
+  frequency: P1W
+  auth: none
+  also_listed_at:
+    - https://www.donneesquebec.ca/recherche/dataset/vmtl-offres-demploi-et-postulation
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: offres-demploi-et-postulation
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-job-postings
+  name: Offres d'emploi (Ville de Laval)
+  name_fr: Offres d'emploi
+  description: Job postings on the territory of the City of Laval, monthly, in CSV, JSON and XML.
+  url: https://www.donneesquebec.ca/recherche/dataset/offres-d-emploi
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - labour
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 570ae2a1-3665-4196-9ee0-bb5417d5a08f
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-immigration-borough-portrait-2021
+  name: Portrait des arrondissements sur l’immigration, 2021
+  name_fr: Portrait des arrondissements sur l’immigration, 2021
+  description: City of Montréal 2021 Census portraits of the immigrant population for the agglomeration, city and each borough.
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-portrait-thematique-sur-l-immigration
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - persons
+    - society_and_culture
+  licence: cc-by-4.0
+  formats:
+    - HTML (links to files)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 07a2b329-90db-410d-91d4-287c3d4a79d9
+  metadata_modified: '2025-03-11'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

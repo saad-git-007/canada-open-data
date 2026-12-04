@@ -876,3 +876,135 @@
     status: ok
     code: 200
     via: http
+- id: nb-saint-john-building-permits
+  name: Building Permits (Saint John)
+  description: Locations of current and historical building permits in the City of Saint John, as point data.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/54fe4177102a49979c35c36337aed0ac_0
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - ArcGIS REST
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-property-assessments
+  name: Property Assessments (Saint John)
+  description: Polygon boundaries of property assessment units in Kings and Saint John counties.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/c91291185c3c483dba9c5c019280bc6b_0
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - ArcGIS REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-zoning
+  name: Zoning (Saint John)
+  description: Zoning polygons for Saint John with zoning codes and descriptions per the Zoning By-law.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/9b3cb71daeae4944a7c9c2a628b50e1c_0
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - ArcGIS REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nb-moncton-zoning
+  name: Zoning (Moncton)
+  description: Zoning designation polygons approved in the City of Moncton Zoning By-law Z-213.
+  url: https://open.moncton.ca/datasets/7d1cedff68c14979aad864af7fae4631_0
+  type: dataset
+  publisher: City of Moncton
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Moncton
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://open.moncton.ca/pages/terms-of-use
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - ArcGIS REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nb-fredericton-zoning
+  name: Zoning (Fredericton)
+  description: Zoning polygons regulating land use and building development in Fredericton.
+  url: https://data-fredericton.opendata.arcgis.com/datasets/e4062febd3e54185afca8f56f4e6800c_0
+  type: dataset
+  publisher: City of Fredericton
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Fredericton
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data-fredericton.opendata.arcgis.com/pages/open-data-license
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - ArcGIS REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

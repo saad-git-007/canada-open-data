@@ -4586,3 +4586,188 @@
     status: ok
     code: 200
     via: http
+- id: bc-victoria-property-assessment-report
+  name: Property Assessment Report (City of Victoria)
+  description: Annual property-level assessment data for Victoria from BC Assessment and City sources (2026 edition; yearly editions back to 2018).
+  url: https://opendata.victoria.ca/datasets/e16bebe0199146f2b0f0dcc22fd36b47_0
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - ArcGIS REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-assessment-values-neighbourhood
+  name: Assessment Values by Neighbourhood and Property Type (Victoria)
+  description: Land, improvement and total assessed values summarised by Victoria neighbourhood and property type.
+  url: https://opendata.victoria.ca/datasets/5f642151af8d4f03ae6a8ad2687895f0_6
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - ArcGIS REST
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-development-applications-history
+  name: Development Applications History (City of Victoria)
+  description: All active, on-hold and completed development applications on file in Victoria, as a table (not mapped).
+  url: https://opendata.victoria.ca/datasets/4b5a7eec570b4235a6169cb357b00730_18
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - ArcGIS REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-zoning
+  name: Zoning (City of Victoria)
+  description: Zoning boundaries for the City of Victoria under its zoning bylaws, governing permitted uses and building size.
+  url: https://opendata.victoria.ca/datasets/84dde8f57dd7428f8a34d67f13c55051_12
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - ArcGIS REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-burnaby-zoning
+  name: Zoning (Burnaby)
+  description: Burnaby zoning layer with zone codes, labels and Comprehensive Development breakdowns.
+  url: https://data.burnaby.ca/datasets/e3830ef3df004f6eafe80c5b3880b872_8
+  type: dataset
+  publisher: City of Burnaby
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Burnaby
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.burnaby.ca/pages/open-government-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - ArcGIS REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-kelowna-zoning
+  name: Zoning (Kelowna)
+  description: Current Kelowna zoning boundaries with zoning codes, updated continuously.
+  url: https://opendata.kelowna.ca/datasets/b1d038483f9c4761b9023d2c69c7085c_2
+  type: dataset
+  publisher: City of Kelowna
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Kelowna
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://opendata.kelowna.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - ArcGIS REST
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-metro-vancouver-housing-data-dashboard
+  name: Metro Vancouver Housing Data Dashboard
+  description: 'Regional housing indicators for Metro Vancouver: household profile, housing stock, core need, rental market, non-market and co-op housing, ownership.'
+  url: https://metrovancouver.org/services/regional-planning/housing-data-dashboard
+  type: dataset
+  publisher: Metro Vancouver
+  jurisdiction:
+    level: regional
+    region: BC
+    place: Metro Vancouver
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://metrovancouver.org/Documents/copyright-notice-disclaimer.pdf
+  openness_note: Interactive dashboard; Metro Vancouver site copyright notice applies, no open licence stated.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

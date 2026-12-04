@@ -1008,7 +1008,7 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
+    status: blocked
     code: 200
     via: http
 - id: pe-irac-petroleum-prices
@@ -1255,5 +1255,123 @@
   verified:
     date: '2026-12-03'
     status: blocked
+    code: 200
+    via: http
+- id: pe-family-housing-program-activity
+  name: Family Housing Program activity (Prince Edward Island)
+  description: Annual program activity of the PEI Family Housing Program since 2010 (units, placements, wait list).
+  url: https://data.princeedwardisland.ca/datasets/8c5cfc39e54c485db8f89a0d49c573b8_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - society_and_culture
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - API (ArcGIS REST)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-seniors-housing-program-activity
+  name: Seniors Housing Program activity (Prince Edward Island)
+  description: PEI Seniors Housing Program units and rent supplements, placements, wait list and annual unit turnover.
+  url: https://data.princeedwardisland.ca/datasets/4d0d02ea4798481b8e1d3c78e1f6f262_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - society_and_culture
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - API (ArcGIS REST)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-irac-rental-appeal-orders
+  name: IRAC rental appeal orders, Prince Edward Island
+  description: Orders of PEI's Island Regulatory and Appeals Commission on appeals of Residential Tenancy Office decisions (LR-series PDFs).
+  url: https://irac.pe.ca/rental_section/rental/
+  type: portal
+  publisher: Island Regulatory and Appeals Commission
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - law
+    - society_and_culture
+  licence: terms-of-use
+  formats:
+    - PDF
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-wcb-assessment-rates
+  name: WCB PEI classification of industries and assessment rates
+  description: Workers Compensation Board of PEI industry classification and annual assessment rates by rate group, for employer premium and industry risk analysis.
+  url: https://www.wcb.pe.ca/resources/classification-industries-and-assessment-rates
+  type: dataset
+  publisher: Workers Compensation Board of PEI
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - labour
+    - health_and_safety
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.wcb.pe.ca/
+  openness_note: Published on the WCB PEI website; no open licence stated.
+  formats:
+    - PDF
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-wcb-workplace-fatality-data
+  name: WCB PEI workplace fatality data
+  description: How workplace fatalities are tracked and reported in PEI, including compensable and non-compensable fatalities and considerations for interpreting fatality data.
+  url: https://www.wcb.pe.ca/resources/understanding-workplace-fatality-data
+  type: dataset
+  publisher: Workers Compensation Board of PEI
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - labour
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://www.wcb.pe.ca/
+  openness_note: Resource on WCB PEI website; no open licence stated; data detail not confirmed beyond the page summary.
+  formats:
+    - HTML
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
     code: 200
     via: http

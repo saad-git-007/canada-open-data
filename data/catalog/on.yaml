@@ -2080,8 +2080,8 @@
   metadata_modified: '2022-03-31'
   verified:
     date: '2026-12-03'
-    status: broken
-    code: 502
+    status: ok
+    code: 200
     via: http
 - id: on-land-ambulance-response-times
   name: Land Ambulance Response Time Standard - response times
@@ -2107,8 +2107,8 @@
   metadata_modified: '2024-10-02'
   verified:
     date: '2026-12-03'
-    status: broken
-    code: 502
+    status: ok
+    code: 200
     via: http
 - id: on-child-youth-mental-health-services
   name: Child and youth mental health services (Ontario)
@@ -2189,8 +2189,8 @@
   metadata_modified: '2026-11-19'
   verified:
     date: '2026-12-03'
-    status: broken
-    code: 502
+    status: ok
+    code: 200
     via: http
 - id: on-public-health-unit-boundaries
   name: Public health unit boundaries (Ontario)
@@ -3441,8 +3441,8 @@
   metadata_modified: '2026-07-29'
   verified:
     date: '2026-12-03'
-    status: broken
-    code: 502
+    status: ok
+    code: 200
     via: http
 - id: on-college-enrolment
   name: College enrolment
@@ -3894,8 +3894,8 @@
   metadata_modified: '2025-12-15'
   verified:
     date: '2026-12-03'
-    status: broken
-    code: 502
+    status: ok
+    code: 200
     via: http
 - id: on-elections-ontario-efrs
   name: Elections Ontario Electronic Financial Reporting System (contributions)
@@ -6048,8 +6048,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: broken
-    code: 502
+    status: ok
+    code: 200
     via: http
 - id: on-sexual-assault-centres
   name: Ontario Sexual Assault Centres statistics
@@ -6270,8 +6270,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: broken
-    code: 502
+    status: ok
+    code: 200
     via: http
 - id: on-police-reported-crime-children-youth
   name: Police-reported crime statistics on children and youth (Ontario)
@@ -10413,8 +10413,8 @@
   metadata_modified: '2022-12-23'
   verified:
     date: '2026-12-03'
-    status: broken
-    code: 502
+    status: ok
+    code: 200
     via: http
 - id: on-multi-watershed-nutrient-study
   name: Ontario Multi-Watershed Nutrient Study
@@ -11170,8 +11170,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: utoronto-borealis-dataverse
   name: U of T Dataverse
@@ -11197,8 +11197,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: queens-borealis-dataverse
   name: Queen's University Dataverse Collection
@@ -11224,8 +11224,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: icgc-argo-data-platform
   name: ICGC ARGO Data Platform
@@ -11300,8 +11300,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: ocul-historical-topographic-maps-ontario
   name: OCUL Historical Topographic Map Digitization Project (Ontario, early-mid 20th century)
@@ -11349,8 +11349,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: uoft-don-valley-historical-mapping
   name: Don Valley Historical Mapping Project (Toronto)
@@ -11375,8 +11375,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: cramahe-township-tenants-in-time-database
   name: Cramahe Township database (Tenants in Time), Upper Canada
@@ -11401,8 +11401,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: on-archeion-archival-network
   name: Archeion, Ontario's archival information network (with OAI-PMH)
@@ -11499,8 +11499,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: on-otf-grants-since-2000
   name: Ontario Trillium Foundation grants awarded, 2000 to present
@@ -12011,6 +12011,523 @@
     endpoint: https://data.ontario.ca/api/3/action
     id: funding-and-financial-assistance-for-not-for-profits
   metadata_modified: '2023-09-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-land-transfer-tax-foreign-purchases
+  name: Land Transfer Tax Additional Information Collection (foreign purchases), Ontario
+  description: Annual Ontario tables of residential transfers and foreign-buyer purchases by land registry office, GGH vs rest of Ontario, since 2017.
+  url: https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-additional-information-collection
+  type: dataset
+  publisher: Government of Ontario (Ministry of Finance)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: terms-of-use
+  licence_url: https://www.ontario.ca/page/copyright-information
+  formats:
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-nrst-collected
+  name: Non-Resident Speculation Tax collected, Ontario
+  description: Ontario Non-Resident Speculation Tax (foreign buyer tax) amounts paid to the Ministry of Finance, by period since April 2017.
+  url: https://www.ontario.ca/document/non-resident-speculation-tax/non-resident-speculation-tax-collected
+  type: dataset
+  publisher: Government of Ontario (Ministry of Finance)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://www.ontario.ca/page/copyright-information
+  formats:
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ohs-fatality-critical-injury-counts
+  name: Occupational Health and Safety worker fatality and critical injury counts report (Ontario)
+  name_fr: Rapport en matière de santé et de la sécurité au travail - nombre de décès et de blessures critiques parmi les travailleurs
+  description: Counts of worker fatalities and critical injuries reported to Ontario's Ministry of Labour, by calendar year 2015-2024 (CSV), for workplace safety trend analysis.
+  url: https://data.ontario.ca/dataset/occupational-health-and-safety-worker-fatality-and-critical-injury-counts-report
+  type: dataset
+  publisher: Government of Ontario (Labour, Immigration, Training and Skills Development)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: f3e63186-8401-4c9e-a490-1f9e7d7eb00b
+  metadata_modified: '2025-10-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ohs-field-visits-orders
+  name: Occupational health and safety field visits, workplaces visited, and orders issued (Ontario)
+  name_fr: Visites de chantiers pour la santé et la sécurité au travail, lieux de travail visités, et ordres ou exigences (ou les deux) du ministère concernant la santé et la sécurité au travail
+  description: Yearly Ontario Ministry of Labour OHS inspector field visits, workplaces visited and orders issued under the OHSA, 2012 onward, for enforcement and compliance analysis.
+  url: https://data.ontario.ca/dataset/occupational-health-and-safety-field-visits-workplaces-visited-and-orders-issued
+  type: dataset
+  publisher: Government of Ontario (Labour, Immigration, Training and Skills Development)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - PDF
+    - XLSX
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 01742c1e-4d99-485c-a2a4-c51163da542f
+  metadata_modified: '2025-08-08'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ops-workforce-demographics
+  name: OPS workforce demographics (Ontario Public Service)
+  name_fr: Profil démographique de l’effectif de la FPO
+  description: Ontario Public Service size, age and tenure, sick leave credit usage, salaries and compensation by gender from the OPS payroll system, 2015-2026, with data dictionary.
+  url: https://data.ontario.ca/dataset/ops-workforce-demographics
+  type: dataset
+  publisher: Government of Ontario (Treasury Board Secretariat)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - government_and_politics
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 7b3152eb-879a-4545-b5f9-fb52dc42cf65
+  metadata_modified: '2026-07-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-collective-agreements-e-library
+  name: Ontario Collective Agreements e-Library portal
+  name_fr: Bibliothèque électronique des conventions collectives de l'Ontario
+  description: Self-serve online portal of public and private sector collective agreements filed in Ontario, searchable by employer, union and sector.
+  url: https://www.lr.labour.gov.on.ca/en-CA/Collective-Agreements/
+  docs_url: https://data.ontario.ca/dataset/collective-agreements-e-library-portal
+  type: portal
+  publisher: Government of Ontario (Labour, Immigration, Training and Skills Development)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - law
+  licence: on-oglo
+  formats:
+    - HTML
+    - PDF
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-labour-force-by-occupation
+  name: Labour force estimates by occupation (Ontario)
+  name_fr: Estimations de la main-d’œuvre par profession
+  description: Ontario labour force estimates by one- and two-digit NOC occupation group and age group (15+ to 65+), CSV with contextual documentation.
+  url: https://data.ontario.ca/dataset/labour-force-estimates-by-occupation
+  type: dataset
+  publisher: Government of Ontario (Labour, Immigration, Training and Skills Development)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+  licence: on-oglo
+  formats:
+    - DOCX
+    - CSV
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 7abe0857-3840-4fef-8313-fd664206052e
+  metadata_modified: '2022-12-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-wages-by-education-level
+  name: Wages by education level (Ontario and Canada)
+  name_fr: Salaire par niveau de scolarité
+  description: Wage rates by education level, age group, sex and full/part-time work for Canada and Ontario, 2006-2024, from Labour Force Survey tabulations.
+  url: https://data.ontario.ca/dataset/wages-by-education-level
+  type: dataset
+  publisher: Government of Ontario (Labour, Immigration, Training and Skills Development)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - education_and_training
+  licence: on-oglo
+  formats:
+    - DOCX
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 1f14addd-e4fc-4a07-9982-ad98db07ef86
+  metadata_modified: '2025-04-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-employment-in-public-sector
+  name: Employment in the public sector (Ontario, by class of worker)
+  name_fr: Emploi dans le secteur public
+  description: Employment by class of worker (public sector, private sector, self-employed) for Ontario and Employment Ontario regions, CSV.
+  url: https://data.ontario.ca/dataset/employment-in-the-public-sector
+  type: dataset
+  publisher: Government of Ontario (Labour, Immigration, Training and Skills Development)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+  licence: on-oglo
+  formats:
+    - DOCX
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: ce0dee83-b93a-4526-971d-191298da29e9
+  metadata_modified: '2022-12-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-employment-service-clients
+  name: Employment Service (Employment Ontario) client data
+  name_fr: Service d’emploi
+  description: Employment Ontario Employment Service participants, client gender and age, and service outcomes for assisted clients, with EN/FR definitions.
+  url: https://data.ontario.ca/dataset/employment-service
+  type: dataset
+  publisher: Government of Ontario (Labour, Immigration, Training and Skills Development)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - society_and_culture
+  licence: on-oglo
+  formats:
+    - CSV
+    - TXT
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: ae6b1bc1-50e3-4a76-8b34-f21f69e196f8
+  metadata_modified: '2022-12-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-jhsc-approved-trainers
+  name: Joint Health and Safety Committee (JHSC) Certification Training Program approved trainers (Ontario)
+  name_fr: Programme de formation à l'agrément du Comité mixte sur la santé et la sécurité au travail (CMSST) - Formateurs approuvés
+  description: List of training providers approved by Ontario's Chief Prevention Officer to deliver JHSC certification training, plus providers no longer approved (CSV, EN/FR).
+  url: https://data.ontario.ca/dataset/joint-health-and-safety-committee-jhsc-certification-training-program-approved-trainers
+  type: dataset
+  publisher: Government of Ontario (Labour, Immigration, Training and Skills Development)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - health_and_safety
+    - education_and_training
+  licence: terms-of-use
+  licence_url: https://www.ontario.ca/page/copyright-information
+  openness_note: Catalogue record lists licence "queens-printers-on" (Crown copyright terms), not the Open Government Licence - Ontario.
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 706a2e5c-b34c-43a4-ae32-a0d93af9afaa
+  metadata_modified: '2026-05-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-working-at-heights-training-providers
+  name: Approved training providers for working at heights (Ontario)
+  name_fr: Les fournisseurs de services de formation pour le travail en hauteur
+  description: Ontario's list of approved working-at-heights training providers required under O. Reg. 297/13 for construction fall protection, plus providers no longer approved.
+  url: https://data.ontario.ca/dataset/training-providers-for-working-at-heights
+  type: dataset
+  publisher: Government of Ontario (Labour, Immigration, Training and Skills Development)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - health_and_safety
+    - education_and_training
+  licence: terms-of-use
+  licence_url: https://www.ontario.ca/page/copyright-information
+  openness_note: Catalogue record lists licence "queens-printers-on" (Crown copyright terms), not the Open Government Licence - Ontario.
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 26c0f241-e307-4387-a9b4-48c5522fb8f1
+  metadata_modified: '2026-07-31'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-employment-reports
+  name: Ontario Employment Reports
+  description: Quarterly and annual Ontario Ministry of Finance assessment of Ontario labour market trends in employment and unemployment, based on the Labour Force Survey.
+  url: https://www.ontario.ca/document/ontario-employment-reports
+  type: dataset
+  publisher: Government of Ontario (Ministry of Finance)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - HTML
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-olrb-decisions
+  name: Ontario Labour Relations Board decisions
+  description: Decisions of the Ontario Labour Relations Board (certification, unfair labour practice, construction, OHSA and ESA reviews), published through CanLII.
+  url: https://www.olrb.gov.on.ca/en/decisions/
+  type: portal
+  publisher: Ontario Labour Relations Board
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - law
+  licence: terms-of-use
+  licence_url: https://www.olrb.gov.on.ca/en/
+  openness_note: Decisions are hosted on CanLII under CanLII's terms of use; no bulk open-data download.
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-skilled-trades-ontario-public-register
+  name: Skilled Trades Ontario Public Register
+  description: Searchable register confirming whether a skilled trades professional or apprentice is authorized to work in an Ontario compulsory trade, by name or STO ID.
+  url: https://www.skilledtradesontario.ca/public-register/
+  type: portal
+  publisher: Skilled Trades Ontario
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - education_and_training
+  licence: terms-of-use
+  licence_url: https://www.skilledtradesontario.ca/
+  openness_note: Look-up search only; no bulk download or open licence stated.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-wsib-past-premium-rates
+  name: WSIB premium rates from past years (Ontario)
+  description: Historical WSIB premium rate manuals and rate tables for Ontario employer classes, 2003 to present, for workers' compensation cost and industry risk analysis.
+  url: https://www.wsib.ca/en/pastpremiumrates
+  type: dataset
+  publisher: Workplace Safety and Insurance Board (WSIB)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - health_and_safety
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.wsib.ca/en/terms-use
+  openness_note: Published on WSIB website under its terms of use; mostly PDF manuals.
+  formats:
+    - PDF
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-unemployment-duration-by-immigrant-status
+  name: Duration of unemployment by immigrant status (Ontario)
+  name_fr: Durée du chômage par statut d’immigration
+  description: Ontario Labour Force Survey estimates of unemployment duration for very recent, recent and established immigrants versus Canadian-born.
+  url: https://data.ontario.ca/dataset/duration-of-unemployment-by-immigrant-status
+  type: dataset
+  publisher: Government of Ontario
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - persons
+  licence: on-oglo
+  formats:
+    - DOCX
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 6e2da84c-6aa6-4ac4-a1ff-c84f480cf7ac
+  metadata_modified: '2022-12-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-part-time-reason-by-immigration-status
+  name: Reason for part-time work by immigration status (Ontario)
+  name_fr: Raisons pour lesquelles les gens travaillent à temps partiel par statut d’immigration
+  description: Ontario Labour Force Survey estimates of reasons for part-time work among landed immigrants (by time since landing) and Canadian-born.
+  url: https://data.ontario.ca/dataset/reason-for-part-time-work-by-immigration-status
+  type: dataset
+  publisher: Government of Ontario
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - labour
+    - persons
+  licence: on-oglo
+  formats:
+    - DOCX
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 5fa90c65-8624-4451-9dbe-8c410031611c
+  metadata_modified: '2022-12-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-oinp-nominations-applications-annual
+  name: Annual OINP nominations issued and applications received (Ontario, under review)
+  name_fr: Données annuelles sur les désignations publiées et les demandes reçues en vertu du Programme ontarien des candidats à l’immigration (POCI)
+  description: Data inventory record for annual Ontario Immigrant Nominee Program nominations issued and applications received since 2007; not yet released.
+  url: https://data.ontario.ca/dataset/annual-ontario-immigrant-nominee-program-oinp-nominations-issued-and-applications-received-data
+  type: dataset
+  publisher: Government of Ontario
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - persons
+    - labour
+  licence: restricted
+  openness_note: Ontario data inventory entry with access level 'under review'; no data files published.
+  formats: []
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 07d10385-557a-42e7-8f63-5ebf79ae3324
+  metadata_modified: '2021-01-14'
   verified:
     date: '2026-12-03'
     status: ok

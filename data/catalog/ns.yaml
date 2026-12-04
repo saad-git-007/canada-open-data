@@ -7160,3 +7160,298 @@
     code: 200
     via: http
     final_url: https://data.novascotia.ca/Community-Services/Youth-Outreach-Program-Location/s6e3-fdmr
+- id: ns-government-employee-absenteeism
+  name: Nova Scotia Government Employee Absenteeism
+  description: Absences reported by Nova Scotia government employees by date, absence type, hours, employee type, gender and age cohort.
+  url: https://data.novascotia.ca/d/3kpf-veux
+  type: dataset
+  publisher: Government of Nova Scotia (Public Service Commission)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - labour
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 3kpf-veux
+  metadata_modified: '2024-11-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Public-Service/Nova-Scotia-Government-Employee-Absenteeism/3kpf-veux
+- id: ns-hows-work-going-survey
+  name: Employee Engagement Survey Results for "How's Work Going" (Nova Scotia)
+  description: How's Work Going? workplace engagement survey summary results for all questions, for the whole Nova Scotia government and by department.
+  url: https://data.novascotia.ca/d/m5ke-g2xy
+  type: dataset
+  publisher: Government of Nova Scotia (Public Service Commission)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - labour
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P2Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: m5ke-g2xy
+  metadata_modified: '2024-07-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Public-Service/Employee-Engagement-Survey-Results-for-How-s-Work-/m5ke-g2xy
+- id: ns-skilled-trades-centres
+  name: Skilled Trades Centres (Nova Scotia public schools)
+  description: Nova Scotia public schools offering Skilled Trades programming, with regional centre/board, school, civic and mailing address.
+  url: https://data.novascotia.ca/d/kyn8-d3kj
+  type: dataset
+  publisher: Government of Nova Scotia (Education and Early Childhood Development)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - education_and_training
+    - labour
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: kyn8-d3kj
+  metadata_modified: '2026-07-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Education-Primary-to-Grade-12/Skilled-Trades-Centres/kyn8-d3kj
+- id: ns-self-contained-labour-areas-2021
+  name: Boundary File of Nova Scotia's Self-contained Labour Areas (2021)
+  description: Boundary file of Nova Scotia functional economic regions defined as self-contained labour areas from 2021 census commuting data.
+  url: https://data.novascotia.ca/d/p3ve-n8ge
+  type: dataset
+  publisher: Government of Nova Scotia (Office of Priorities and Planning)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: p3ve-n8ge
+  metadata_modified: '2024-08-13'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Economy/Boundary-File-of-Nova-Scotia-s-Self-contained-Labo/p3ve-n8ge
+- id: ns-lmi-occupational-outlook
+  name: Nova Scotia Labour Market Information - Occupational Demand (Outlook)
+  description: Nova Scotia LMI site occupational outlook 2025-2027 with employment prospect ratings for 384 of 516 occupations and projected opportunities by occupational group and region.
+  url: https://lmi.novascotia.ca/OccupationDemand
+  docs_url: https://lmi.novascotia.ca/occupations
+  type: portal
+  publisher: Government of Nova Scotia (Labour, Skills and Immigration)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://novascotia.ca/terms/
+  openness_note: Web LMI site; no bulk download or open licence seen.
+  formats:
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-settlement-service-providers
+  name: Settlement Service Provider Directory (Nova Scotia)
+  description: Directory and map of Nova Scotia settlement service providers with addresses and services offered (orientation, language, employment).
+  url: https://data.novascotia.ca/d/7t4h-ktpk
+  type: dataset
+  publisher: Government of Nova Scotia (Labour, Skills and Immigration)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P6M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 7t4h-ktpk
+  metadata_modified: '2026-09-15'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Immigration-and-Migration/Settlement-Service-Provider-Directory/7t4h-ktpk
+- id: ns-immigration-survey-2017-q4
+  name: 2017 Q4 Immigration Survey Results (Nova Scotia)
+  description: Nova Scotia questions in the Atlantic Quarterly omnibus survey, November-December 2017, on public perceptions of immigration, by region and demographics.
+  url: https://data.novascotia.ca/d/pvu9-jvbe
+  type: dataset
+  publisher: Government of Nova Scotia (Labour, Skills and Immigration)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: pvu9-jvbe
+  metadata_modified: '2018-04-13'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Immigration-and-Migration/2017-Q4-Immigration-Survey-Results/pvu9-jvbe
+- id: ns-immigration-survey-2018-q2
+  name: 2018 Q2 Immigration Survey Results (Nova Scotia)
+  description: Nova Scotia questions in the Atlantic Quarterly omnibus survey, May 2018, on public perceptions of immigration, by region and demographics.
+  url: https://data.novascotia.ca/d/2jpc-xfg6
+  type: dataset
+  publisher: Government of Nova Scotia (Labour, Skills and Immigration)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 2jpc-xfg6
+  metadata_modified: '2019-02-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Immigration-and-Migration/2018-Q2-Immigration-Survey-Results/2jpc-xfg6
+- id: ns-immigration-survey-2019-q1-online
+  name: 2019 Q1 online Immigration Survey Results (Nova Scotia)
+  description: Nova Scotia questions in the Atlantic Quarterly omnibus survey, February 2019 (online), on public perceptions of immigration, by region and demographics.
+  url: https://data.novascotia.ca/d/jqdz-fanc
+  type: dataset
+  publisher: Government of Nova Scotia (Labour, Skills and Immigration)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: jqdz-fanc
+  metadata_modified: '2019-11-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Immigration-and-Migration/2019-Q1-Immigration-Online-Survey-Results/jqdz-fanc
+- id: ns-immigration-survey-2019-q1-phone
+  name: 2019 Q1 phone Immigration Survey Results (Nova Scotia)
+  description: Nova Scotia questions in the Atlantic Quarterly omnibus survey, February 2019 (phone), on public perceptions of immigration, by region and demographics.
+  url: https://data.novascotia.ca/d/5hrm-2nyt
+  type: dataset
+  publisher: Government of Nova Scotia (Labour, Skills and Immigration)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - society_and_culture
+    - persons
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 5hrm-2nyt
+  metadata_modified: '2019-11-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Immigration-and-Migration/2019-Q1-Immigration-Phone-Survey-Results/5hrm-2nyt

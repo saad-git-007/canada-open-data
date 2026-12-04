@@ -299,3 +299,32 @@
     status: ok
     code: 200
     via: http
+- id: sk-regina-building-permit-report
+  name: Building Permit Report (Regina)
+  description: Weekly year-to-date list of Regina building permits with application type, new residential units, construction value, issue date and location.
+  url: https://openregina.ca/dataset/building-permit-report
+  type: dataset
+  publisher: City of Regina
+  jurisdiction:
+    level: municipal
+    region: SK
+    place: Regina
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.regina.ca/city-government/open-data/open-government-licence/
+  formats:
+    - XLSX
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://openregina.ca/api/3/action
+    id: building-permit-report
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

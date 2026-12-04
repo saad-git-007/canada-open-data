@@ -1886,3 +1886,29 @@
     status: ok
     code: 200
     via: http
+- id: mb-labour-market-outlook
+  name: Manitoba Labour Market Outlook 2025-2029 and NOC data search
+  description: Manitoba's five-year labour market outlook with job openings by NOC occupation and region, expansion vs replacement demand, wages and shortage indicators.
+  url: https://www.gov.mb.ca/jec/lmi/outlook/2025-29/
+  docs_url: https://gov.mb.ca/jec/lmi/outlook/2025-29/search.html
+  type: dataset
+  publisher: Government of Manitoba (Economic and Labour Market Intelligence)
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.gov.mb.ca/legal/copyright.html
+  openness_note: Published on gov.mb.ca under Crown copyright terms; interactive search, no bulk file seen.
+  formats:
+    - HTML
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

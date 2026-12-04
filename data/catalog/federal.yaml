@@ -320,8 +320,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: msc-datamart
   name: MSC Datamart
@@ -367,8 +367,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: climate-normals
   name: Canadian Climate Normals
@@ -388,8 +388,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: hydat
   name: National Water Data Archive (HYDAT)
@@ -5453,8 +5453,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: cbsa-border-wait-times
   name: CBSA Current Border Wait Times
@@ -5544,8 +5544,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: gac-project-browser
   name: Global Affairs Canada Project Browser (International Assistance)
@@ -5952,8 +5952,8 @@
   auth: free-key
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: ogp-crtc-cmr-quarterly
   name: CRTC Communications Market Reports – Quarterly Trends
@@ -6192,8 +6192,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 504
     via: http
 - id: eccc-ghg-inventory
   name: Canada's Official Greenhouse Gas Inventory
@@ -6238,8 +6238,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 504
     via: http
 - id: eccc-cesi
   name: Canadian Environmental Sustainability Indicators (CESI)
@@ -6334,8 +6334,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: ogp-chs-nonna-bathymetry
   name: CHS Non-Navigational (NONNA) Bathymetric Data
@@ -6433,8 +6433,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: ogp-cgc-grain-statistics-weekly
   name: Canadian Grain Commission – Grain Statistics Weekly
@@ -9328,8 +9328,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: cnsc-radionuclide-release-datasets
   name: CNSC Radionuclide Release Datasets
@@ -12565,8 +12565,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: aafc-cansis
   name: Canadian Soil Information Service (CanSIS) and National Soil Database
@@ -12643,8 +12643,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: cfia-plants-novel-traits
   name: Plants with Novel Traits (PNT) and Novel Feeds from Plant Sources Approved in Canada
@@ -17390,7 +17390,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: nrcan-national-forest-inventory
   name: National Forest Inventory (NFI)
   name_fr: Inventaire forestier national (IFN)
@@ -23444,7 +23443,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: statcan-population-estimates-csd
   name: Population estimates, July 1, by census subdivision, 2021 boundaries (17-10-0155-01)
   name_fr: Estimations de la population, 1er juillet, selon la subdivision de recensement, limites de 2021 (17-10-0155-01)
@@ -24356,8 +24354,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: pspc-por-data-extracts
   name: Data Extracts from Annual Reports on Government of Canada Public Opinion Research Activities
@@ -33802,6 +33800,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: pch-nso-sport-funding
   name: National Sport Organizations funding (Sport Support Program, Athlete Assistance Program, Hosting Program)
   name_fr: Organismes nationaux de sport - financement (Programme de soutien au sport, Programme d'aide aux athlètes, Programme d'accueil)
@@ -34695,8 +34694,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: cfia-class-1-recalls-recalling-firm
   name: CFIA Class I recalls with public warnings listing recalling firm (2018-2021)
@@ -50760,8 +50759,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: csa-sedar-plus
   name: SEDAR+ (securities filings and issuer profiles)
@@ -50786,10 +50785,9 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
+    status: blocked
     code: 200
     via: http
-    final_url: https://www.sedarplus.ca/home/
 - id: csa-national-registration-search
   name: CSA National Registration Search
   name_fr: Recherche nationale des inscrits (ACVM)
@@ -54509,8 +54507,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: aafc-farm-income-forecast
   name: AAFC Farm Income Forecast
@@ -54534,8 +54532,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: aafc-agpal
   name: AgPal Program and Service Finder
@@ -54658,8 +54656,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: cfia-reportable-terrestrial-diseases-current
   name: Federally reportable diseases for terrestrial animals in Canada (current counts)
@@ -56205,8 +56203,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: blocked
-    code: 429
+    status: timeout
+    code: null
     via: http
 - id: statcan-he-ip-management
   name: Experimental estimates for intellectual property, IP outputs and IP management in Canadian higher education, by institution type (27-10-0406-01)
@@ -58530,8 +58528,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: canadian-elections-database
   name: Canadian Elections Database (federal and provincial results since 1867)
@@ -59281,6 +59279,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: cmi-pier21-ship-arrival-database
   name: Pier 21 Ship Arrival Database (Halifax, 1928-1971)
   description: Searchable scheduled arrivals of passenger ships at Pier 21 in Halifax, 1928-1971, for immigration and family history research.
@@ -59402,8 +59401,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: unicen-digital-boundary-files
   name: UNI-CEN Digital Boundary Files (historical census and electoral boundaries)
@@ -59424,8 +59423,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: chgis-canadian-historical-gis-aggregate
   name: The Canadian Historical GIS, 1851-1921 [Aggregate census data]
@@ -59448,8 +59447,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: ccri-1911-census-microdata
   name: CCRI 1911 Census of Canada microdata (5% sample)
@@ -59474,8 +59473,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: ccri-census-aggregate-geography-1911-1951
   name: CCRI Census of Canada aggregate data and geography, 1911-1951
@@ -59500,8 +59499,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: odesi-census-1881-complete-count
   name: Census 1881 [Canada] complete-count microdata (East, Quebec, Ontario, West and Territories)
@@ -59527,8 +59526,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: odesi-census-1871-sample
   name: Census of Canada, 1871 sample (Canadian Historical Mobility Project)
@@ -59553,8 +59552,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: odesi-census-1901-national-sample
   name: National Sample of the 1901 Census of Canada (Canadian Families Project)
@@ -59579,8 +59578,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: ipums-napp-historical-census-microdata
   name: North Atlantic Population Project (NAPP) historical census microdata incl. Canada
@@ -59632,8 +59631,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: mcgill-canadian-county-atlas-digital-project
   name: Canadian County Atlas Digital Project (McGill University)
@@ -60615,8 +60614,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: ari-prayer-canadian-public-life-2015
   name: Prayer in Canadian Public Life, 2015 (survey microdata)
@@ -60640,8 +60639,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: issp-2008-canada-religion-iii
   name: 'International Social Survey Programme 2008 [Canada]: Religion III'
@@ -60664,8 +60663,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: issp-1998-canada-religion-ii
   name: 'International Social Survey Programme 1998 [Canada]: Religion II'
@@ -60688,8 +60687,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: environics-survey-muslims-canada-2006
   name: Survey of Muslims in Canada, 2006 (Environics)
@@ -60713,8 +60712,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: statcan-census-2021-ethnocultural-religious-diversity-tables-borealis
   name: 'Census of Population 2021: Data Tables, Ethnocultural and Religious Diversity [B2020 & CSV]'
@@ -60761,8 +60760,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: statcan-gss-2013-social-identity-pumf
   name: 'General Social Survey 2013, Cycle 27: Social Identity (PUMF)'
@@ -60786,8 +60785,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: statcan-ethnic-diversity-survey-2002-pumf
   name: Ethnic Diversity Survey, 2002 (PUMF)
@@ -60811,8 +60810,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: ucc-find-a-location-directory
   name: 'United Church of Canada: Find a Location directory'
@@ -62700,3 +62699,4189 @@
     status: ok
     code: 200
     via: http
+- id: cmhc-starts-rural-areas
+  name: Housing starts, all rural areas, Canada and provinces (6-month moving average and SAAR)
+  name_fr: Logements mis en chantier, toutes les régions rurales, pour Canada et les provinces, moyennes mobiles de 6 mois
+  description: CMHC monthly rural housing starts for Canada and provinces as 6-month moving averages and seasonally adjusted annual rates.
+  url: https://open.canada.ca/data/en/dataset/cbc0fa64-5480-4cfe-aef0-9ab050882858
+  type: dataset
+  publisher: Canada Mortgage and Housing Corporation
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: cbc0fa64-5480-4cfe-aef0-9ab050882858
+  metadata_modified: '2026-09-16'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cmhc-absorptions-unabsorbed-inventory-cas
+  name: Absorptions and unabsorbed inventory of newly completed dwellings, census agglomerations of 50,000 and over
+  name_fr: Écoulements et inventaire non-écoulé, logements nouvellement achevés, agglomérations du recensement de 50 000 et plus
+  description: CMHC monthly absorptions and unabsorbed inventory of newly completed dwellings by dwelling type in census agglomerations of 50,000+.
+  url: https://open.canada.ca/data/en/dataset/da948165-5dd7-4366-b470-95617a9e2a56
+  type: dataset
+  publisher: Canada Mortgage and Housing Corporation
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: da948165-5dd7-4366-b470-95617a9e2a56
+  metadata_modified: '2026-09-16'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cmhc-starts-dwelling-market-type-10k-quarterly
+  name: Housing starts by type of dwelling unit and market type, centres of 10,000 and over, Canada and provinces (quarterly)
+  name_fr: Logements mis en chantier, selon le type de logement et le marché visé, centres de 10 000 habitants et plus, Canada et provinces
+  description: CMHC quarterly housing starts by dwelling type and intended market (homeowner, rental, condo, co-op) for centres of 10,000+.
+  url: https://open.canada.ca/data/en/dataset/0ffdcda6-7b93-411d-b7a4-69209ca7c568
+  type: dataset
+  publisher: Canada Mortgage and Housing Corporation
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 0ffdcda6-7b93-411d-b7a4-69209ca7c568
+  metadata_modified: '2026-09-16'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cmhc-under-construction-10k-quarterly
+  name: Housing under construction in all centres of 10,000 and over, Canada, provinces and selected CMAs (quarterly)
+  name_fr: Logements en construction dans les centres de 10 000 habitants et plus, Canada, provinces et certaines RMR
+  description: CMHC quarterly counts of dwelling units under construction by dwelling type for Canada, provinces and selected CMAs.
+  url: https://open.canada.ca/data/en/dataset/cde5899d-7205-4d37-90dc-b0c37f848a88
+  type: dataset
+  publisher: Canada Mortgage and Housing Corporation
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: cde5899d-7205-4d37-90dc-b0c37f848a88
+  metadata_modified: '2026-09-16'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cmhc-starts-under-construction-completions-all-areas
+  name: Housing starts, under construction and completions, all areas (annual and quarterly)
+  name_fr: Logements mis en chantier, en construction et achèvements, toutes les régions
+  description: CMHC annual and quarterly starts, units under construction and completions for all areas (urban and rural), Canada and provinces.
+  url: https://open.canada.ca/data/en/dataset/d04f6b39-db0b-45db-a293-fcd68d96b25c
+  type: dataset
+  publisher: Canada Mortgage and Housing Corporation
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d04f6b39-db0b-45db-a293-fcd68d96b25c
+  metadata_modified: '2026-09-16'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cmhc-vacancy-rates-apartments-urban-50k
+  name: Vacancy rates, apartment structures of six units and over, urban centres of 50,000 and over
+  name_fr: Taux d'inoccupation, immeubles d'appartements de six logements et plus, centres urbains de 50 000 habitants et plus
+  description: CMHC rental vacancy rates for privately initiated apartment structures of six or more units in urban centres of 50,000+.
+  url: https://open.canada.ca/data/en/dataset/bb74cfee-b1db-4fe2-9415-8472594ce61f
+  type: dataset
+  publisher: Canada Mortgage and Housing Corporation
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: bb74cfee-b1db-4fe2-9415-8472594ce61f
+  metadata_modified: '2026-09-16'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cra-first-home-savings-account-statistics
+  name: First Home Savings Account (FHSA) Statistics
+  name_fr: Statistiques relatives au Compte d'épargne libre d'impôt pour l'achat d'une première propriété (CELIAPP)
+  description: 'CRA aggregate FHSA data: holders, accounts, contributions, withdrawals and fair market values, by province/territory and demographics.'
+  url: https://open.canada.ca/data/en/dataset/978d8d2c-d1a1-4c11-af39-323ee48a8967
+  type: dataset
+  publisher: Canada Revenue Agency
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 978d8d2c-d1a1-4c11-af39-323ee48a8967
+  metadata_modified: '2026-10-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cra-canada-housing-benefit-top-up
+  name: One-time top-up to the Canada Housing Benefit statistics
+  name_fr: Supplément unique à l'Allocation canadienne pour le logement
+  description: CRA statistical tables on the one-time $500 top-up to the Canada Housing Benefit paid to low-income renters (2021 income year).
+  url: https://open.canada.ca/data/en/dataset/0f3765d1-3375-4423-8fd6-6da7f382fa1a
+  type: dataset
+  publisher: Canada Revenue Agency
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 0f3765d1-3375-4423-8fd6-6da7f382fa1a
+  metadata_modified: '2024-11-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-homeless-shelter-capacity-report
+  name: Homeless Shelter Capacity Report (ESDC, historical)
+  name_fr: Rapport sur la capacité des refuges pour sans-abri
+  description: Historical shelter facilities and permanent beds for emergency, transitional and VAW shelters by province/territory and community.
+  url: https://open.canada.ca/data/en/dataset/5800a008-02b1-4621-bc83-f745ae44931e
+  type: dataset
+  publisher: Employment and Social Development Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 5800a008-02b1-4621-bc83-f745ae44931e
+  metadata_modified: '2024-11-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cmhc-monthly-housing-starts-tables
+  name: CMHC Monthly Housing Starts and Other Construction Data Tables
+  description: Monthly Excel tables of actual and seasonally adjusted housing starts by region, province, CMA and dwelling type, with archived editions.
+  url: https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-data/data-tables/housing-market-data/monthly-housing-starts-construction-data-tables
+  type: dataset
+  publisher: Canada Mortgage and Housing Corporation
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: terms-of-use
+  licence_url: https://www.cmhc-schl.gc.ca/about-us/terms-conditions
+  formats:
+    - XLSX
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cmhc-starts-completions-intended-market-cities
+  name: CMHC Starts and Completions by Intended Market, by City
+  description: Excel tables of housing starts and completions split by intended market (homeowner, rental, condo, co-op) for cities.
+  url: https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-data/data-tables/housing-market-data/starts-completions-intended-market-cities
+  type: dataset
+  publisher: Canada Mortgage and Housing Corporation
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: terms-of-use
+  licence_url: https://www.cmhc-schl.gc.ca/about-us/terms-conditions
+  formats:
+    - XLSX
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cmhc-residential-conversions-demolitions
+  name: CMHC Residential Conversions and Demolitions Statistics
+  description: Excel tables of residential conversions and demolitions for census subdivisions in centres of 50,000+, useful for net housing supply.
+  url: https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-data/data-tables/housing-market-data/residential-conversions-demolitions-statistics
+  type: dataset
+  publisher: Canada Mortgage and Housing Corporation
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: terms-of-use
+  licence_url: https://www.cmhc-schl.gc.ca/about-us/terms-conditions
+  formats:
+    - XLSX
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cmhc-apartment-starts-completions
+  name: CMHC Apartment Starts and Completions by Canada, Provinces and Large Cities
+  description: Excel tables of apartment starts and completions for Canada, provinces, CMAs and large census agglomerations.
+  url: https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-data/data-tables/housing-market-data/apartment-starts-completions-canada-provinces-large-cities
+  type: dataset
+  publisher: Canada Mortgage and Housing Corporation
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: terms-of-use
+  licence_url: https://www.cmhc-schl.gc.ca/about-us/terms-conditions
+  formats:
+    - XLSX
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cmhc-seniors-housing-survey-tables
+  name: CMHC Seniors' Housing Survey Data Tables (discontinued)
+  description: Excel tables from CMHC's Seniors' Housing Survey (rents, vacancies, services in seniors' residences) by region, editions 2013-2021.
+  url: https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-data/data-tables/rental-market/seniors-housing-survey-data-tables
+  type: dataset
+  publisher: Canada Mortgage and Housing Corporation
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: terms-of-use
+  licence_url: https://www.cmhc-schl.gc.ca/about-us/terms-conditions
+  formats:
+    - XLSX
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cmhc-household-characteristics-data
+  name: CMHC Household Characteristics Data (incl. core housing need)
+  description: CMHC tables on tenure, dwelling condition, housing stock by structure type and core housing need (incidence, households, urban).
+  url: https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-data/data-tables/household-characteristics
+  type: dataset
+  publisher: Canada Mortgage and Housing Corporation
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: terms-of-use
+  licence_url: https://www.cmhc-schl.gc.ca/about-us/terms-conditions
+  formats:
+    - XLSX
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cmhc-social-affordable-housing-survey-tables
+  name: CMHC Social and Affordable Housing Survey - Rental Structures Data Tables
+  description: Excel tables on social and affordable rental housing units (stock, rents, vacancy) for Canada, provinces and territories.
+  url: https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-data/data-tables/rental-market/social-affordable-housing-survey-rental-structures-data
+  type: dataset
+  publisher: Canada Mortgage and Housing Corporation
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: terms-of-use
+  licence_url: https://www.cmhc-schl.gc.ca/about-us/terms-conditions
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cmhc-housing-accelerator-fund-progress
+  name: 'Housing Accelerator Fund: Progress Report'
+  description: 'CMHC interactive progress report on Housing Accelerator Fund communities: approved funding and progress by intake year and region.'
+  url: https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/funding-programs/all-funding-programs/housing-accelerator-fund/housing-accelerator-fund-rounds-data
+  type: portal
+  publisher: Canada Mortgage and Housing Corporation
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.cmhc-schl.gc.ca/about-us/terms-conditions
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: hicc-everyone-counts-pit-counts
+  name: 'Everyone Counts: nationally coordinated Point-in-Time counts of homelessness'
+  description: Federal reports on nationally coordinated Point-in-Time homelessness counts across participating communities, archived on Publications.gc.ca.
+  url: https://publications.gc.ca/site/eng/9.932260/publication.html
+  type: dataset
+  publisher: Housing, Infrastructure and Communities Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  formats:
+    - HTML
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-housing-stock-units-quarterly
+  name: Housing stock in units included in GDP by income and expenditure (36-10-0688-01)
+  name_fr: Stock de logements en unités compris dans le produit intérieur brut selon les revenus et les dépenses
+  description: Quarterly housing stock in dwelling units by province, institutional sector, housing type, occupation and dwelling type.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610068801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-hea-economic-impact
+  name: Housing Economic Account, economic impact by asset, industry and housing type (36-10-0679-01)
+  name_fr: Compte économique du logement, impact économique par actif, industrie, et type d’habitation
+  description: Annual GDP, jobs and output impact of housing investment by asset, producer industry and housing type.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610067901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-chs-persons-core-housing-need-province
+  name: Persons in core housing need, by tenure incl. first-time homebuyer and social housing status, by province (46-10-0073-01)
+  name_fr: Personnes ayant des besoins impérieux en matière de logement, selon le mode d'occupation, y compris le statut d'accédant à la propriété et de logement social et abordable, par province
+  description: Canadian Housing Survey counts and rates of persons in core housing need by tenure and province.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4610007301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-chs-persons-acceptable-housing
+  name: Persons living in acceptable housing, by tenure incl. first-time homebuyer and social housing status, by province (46-10-0071-01)
+  name_fr: Personnes vivant dans un logement acceptable, selon le mode d'occupation, y compris le statut d'accédant à la propriété et de logement social et abordable, par province
+  description: Canadian Housing Survey estimates of persons in acceptable (affordable, suitable, adequate) housing by tenure and province.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4610007101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-chs-indicators-moving
+  name: Indicators related to moving (Canadian Housing Survey) (46-10-0061-01)
+  name_fr: Indicateurs liés au déménagement
+  description: Canadian Housing Survey indicators on recent moves and reasons for moving, by geography.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4610006101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-chsp-properties-investment-status
+  name: Residential properties by investment status (CHSP) (46-10-0095-01)
+  name_fr: Propriétés résidentielles par statut d'investissement
+  description: Canadian Housing Statistics Program counts of residential properties by investment status, ownership type, property type and age.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4610009501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-chsp-owners-family-type
+  name: Residential property owners by family type and other demographic characteristics (CHSP) (46-10-0097-01)
+  name_fr: Propriétaires de propriétés résidentielles selon le type de famille et d’autres caractéristiques démographiques
+  description: Canadian Housing Statistics Program counts of property owners by sex, family type and age group.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4610009701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-chsp-business-government-owners
+  name: Legal type and industry of business and government owners of residential property (CHSP) (46-10-0035-01)
+  name_fr: Forme juridique et industrie des entreprises et administrations publiques détenant une propriété résidentielle
+  description: Canadian Housing Statistics Program data on corporate and government owners of residential property by legal type and NAICS sector.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4610003501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-htci-aggregate-das
+  name: 'Housing and Transportation Cost Index: Aggregate Dissemination Areas (46-10-0091-01)'
+  name_fr: 'Indice des coûts du logement et du transport : aires de diffusion agrégées'
+  description: Combined housing and transportation cost index for aggregate dissemination areas, for comparing neighbourhood affordability.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4610009101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-ccpi-social-housing-inventory
+  name: Inventory of publicly owned social and affordable housing assets by year of construction (46-10-0003-01)
+  name_fr: Stocks d’actifs relatifs au logement social et abordable de propriété publique selon l’année de construction, Infrastructure Canada
+  description: Canada Core Public Infrastructure Survey inventory of publicly owned social and affordable housing by asset type and construction year.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4610000301
+  type: dataset
+  publisher: Statistics Canada; Housing, Infrastructure and Communities Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-ccpi-social-housing-near-transit
+  name: Share of publicly owned social and affordable housing within 1,000 m of public transit (46-10-0013-01)
+  name_fr: Pourcentage des logements sociaux et abordables de propriété publique se trouvant à moins de 1 000 mètres du transport en commun, Infrastructure Canada
+  description: Percentage of publicly owned social and affordable housing assets within 1 km of a transit station or stop, by geography.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4610001301
+  type: dataset
+  publisher: Statistics Canada; Housing, Infrastructure and Communities Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-housing-maintenance-repair-expenditures
+  name: Maintenance and repair expenditures in housing (34-10-0095-01)
+  name_fr: Dépenses d'entretiens et de réparations dans le secteur du logement
+  description: Annual spending on housing maintenance and repairs by type of expenditure, Canada and provinces, from 1961.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410009501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-shs-dwelling-characteristics
+  name: Dwelling characteristics and household equipment at time of interview (SHS) (11-10-0228-01)
+  name_fr: Caractéristiques du logement et équipement ménager au moment de l’entrevue, Canada, régions et provinces
+  description: Survey of Household Spending shares of households by dwelling type, tenure, age and household equipment, Canada, regions and provinces.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110022801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-core-housing-need-sociocultural
+  name: Population in core housing need by sociocultural characteristics, economic family structure and gender (39-10-0048-01)
+  name_fr: Population ayant des besoins impérieux en matière de logement selon certaines caractéristiques socioculturelles, la structure de la famille économique et le genre
+  description: Census-based population in core housing need by selected sociocultural characteristics, family structure and gender.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3910004801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-csbc-housing-recruitment
+  name: Extent housing availability or cost affected businesses' ability to recruit employees (33-10-0927-01)
+  name_fr: Mesure dans laquelle la disponibilité ou le coût du logement a influé sur la capacité de l’entreprise ou de l’organisme à recruter du nouveau personnel au cours des 12 derniers mois, premier trimestre
+  description: Canadian Survey on Business Conditions results on how housing cost or availability affected hiring, by business characteristics.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310092701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - labour
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-boc-chartered-banks-mortgage-loans
+  name: Chartered banks, mortgage loans report, end of period (Bank of Canada) (10-10-0134-01)
+  name_fr: Banques à charte, relevé des prêts hypothécaires, fin de période, Banque du Canada
+  description: Quarterly chartered bank mortgage loan balances and changes by type of mortgage, from 1982.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1010013401
+  type: dataset
+  publisher: Statistics Canada; Bank of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-chs-housing-indicators-tenure
+  name: Housing indicators, by tenure including first-time homebuyer status (46-10-0084-01)
+  name_fr: Indicateurs de logement, selon le mode d'occupation, y compris le statut d'accédant à la propriété
+  description: Canadian Housing Survey housing indicators (costs, dwelling, satisfaction) by tenure incl. first-time homebuyers.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4610008401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-lfs-educational-attainment-monthly
+  name: Labour force characteristics by educational attainment, monthly, unadjusted for seasonality (14-10-0019-01)
+  name_fr: Caractéristiques de la population active selon le niveau de scolarité atteint, données mensuelles non désaisonnalisées (14-10-0019-01)
+  description: LFS employment, unemployment and participation by highest educational attainment, gender and age, monthly since 1990.
+  url: https://open.canada.ca/data/en/dataset/2b1d3ac6-79e4-409d-8765-fd2b4ecc0609
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410001901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2b1d3ac6-79e4-409d-8765-fd2b4ecc0609
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-class-of-worker-monthly
+  name: Employment by class of worker, monthly, seasonally adjusted and unadjusted (14-10-0288-01)
+  name_fr: Emploi selon la catégorie de travailleur, données mensuelles désaisonnalisées et non désaisonnalisées (14-10-0288-01)
+  description: LFS employment by class of worker and gender, monthly seasonally adjusted and unadjusted since 1976.
+  url: https://open.canada.ca/data/en/dataset/a5362e9d-f712-4ba9-809e-866506ca38b7
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410028801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a5362e9d-f712-4ba9-809e-866506ca38b7
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-part-time-reason-monthly
+  name: Part-time employment by reason, monthly, unadjusted for seasonality (14-10-0028-01)
+  name_fr: Emploi à temps partiel selon la raison, données mensuelles non désaisonnalisées (14-10-0028-01)
+  description: LFS part-time employment by reason for working part time, gender and age, monthly since 1997.
+  url: https://open.canada.ca/data/en/dataset/0b48fc6f-1ad1-4958-a4cd-ee31a96afe2d
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410002801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 0b48fc6f-1ad1-4958-a4cd-ee31a96afe2d
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-average-hours-full-part-time
+  name: Average usual and actual hours worked in a reference week by type of work (full- and part-time), monthly, unadjusted for seasonality (14-10-0042-01)
+  name_fr: Moyenne des heures habituellement et effectivement travaillées durant la semaine de référence selon le type de travail (temps plein et temps partiel), données mensuelles non désaisonn… (14-10-0042-01)
+  description: LFS average usual and actual weekly hours worked, main or all jobs, by full- and part-time work, gender and age, monthly since 1976.
+  url: https://open.canada.ca/data/en/dataset/f89cc4ee-eab4-41f5-95c1-8e7af71b020d
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410004201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f89cc4ee-eab4-41f5-95c1-8e7af71b020d
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-actual-hours-industry-monthly
+  name: Actual hours worked by industry, monthly, unadjusted for seasonality (14-10-0036-01)
+  name_fr: Heures effectivement travaillées selon l'industrie, données mensuelles non désaisonnalisées (14-10-0036-01)
+  description: LFS actual hours worked by NAICS industry and class of worker, monthly since 1987; a core input for hours-based labour market analysis.
+  url: https://open.canada.ca/data/en/dataset/0cc30d83-c409-450b-ab02-5ebdd251ab7d
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410003601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 0cc30d83-c409-450b-ab02-5ebdd251ab7d
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-multiple-jobholders-industry
+  name: Multiple jobholders by industry, monthly, unadjusted for seasonality (14-10-0045-01)
+  name_fr: Personnes ayant plus d'un emploi selon l'industrie, données mensuelles non désaisonnalisées (14-10-0045-01)
+  description: LFS counts of multiple jobholders by industry of main job, gender and age, monthly since 1987.
+  url: https://open.canada.ca/data/en/dataset/9c8b730d-9ba6-4113-a782-495a09a3f606
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410004501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9c8b730d-9ba6-4113-a782-495a09a3f606
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-job-tenure-industry-monthly
+  name: Job tenure by industry, monthly, unadjusted for seasonality (14-10-0054-01)
+  name_fr: Durée de l'emploi selon l'industrie, données mensuelles non désaisonnalisées (14-10-0054-01)
+  description: LFS job tenure (months with current employer) by NAICS industry and gender, monthly since 1987.
+  url: https://open.canada.ca/data/en/dataset/6a7698dd-ded8-4579-a434-345ec1f584d0
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410005401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 6a7698dd-ded8-4579-a434-345ec1f584d0
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-unemployment-search-method
+  name: Unemployment by type of work sought and search method, monthly, unadjusted for seasonality (14-10-0058-01)
+  name_fr: Chômeurs selon le type de travail recherché et la méthode de recherche, données mensuelles non désaisonnalisées (14-10-0058-01)
+  description: LFS unemployed persons by type of work sought and job search method, gender and age, monthly since 1976.
+  url: https://open.canada.ca/data/en/dataset/e5bc3854-3df3-4330-9521-99ec91e17b68
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410005801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e5bc3854-3df3-4330-9521-99ec91e17b68
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-retirement-age
+  name: Retirement age by class of worker, annual (14-10-0060-01)
+  name_fr: Âge de la retraite selon la catégorie de travailleur, données annuelles (14-10-0060-01)
+  description: LFS retirement age by class of worker (public, private, self-employed) and gender, annual since 1976.
+  url: https://open.canada.ca/data/en/dataset/8f8d6bc1-c362-4e75-8a00-c65889bba868
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410006001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8f8d6bc1-c362-4e75-8a00-c65889bba868
+  metadata_modified: '2026-01-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-establishment-size-monthly
+  name: Employment by establishment size, monthly, unadjusted for seasonality (14-10-0067-01)
+  name_fr: Emploi selon la taille d'établissement, données mensuelles non désaisonnalisées (14-10-0067-01)
+  description: LFS employment by establishment size (number of employees at the location) and industry, gender and age, monthly since 1997.
+  url: https://open.canada.ca/data/en/dataset/8d2e1cb8-e6fe-472c-897d-37a73d1386a6
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410006701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8d2e1cb8-e6fe-472c-897d-37a73d1386a6
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-job-permanency-industry
+  name: Job permanency (permanent and temporary) by industry, monthly, unadjusted for seasonality (14-10-0071-01)
+  name_fr: Permanence de l'emploi (permanent et temporaire) selon l'industrie, données mensuelles non désaisonnalisées (14-10-0071-01)
+  description: LFS permanent and temporary employees by NAICS industry, gender and age, monthly since 1997.
+  url: https://open.canada.ca/data/en/dataset/280a6895-2054-4dfe-a863-3838fbfa99c0
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410007101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 280a6895-2054-4dfe-a863-3838fbfa99c0
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-overtime-industry-monthly
+  name: Employees working overtime (weekly) by industry, monthly, unadjusted for seasonality (14-10-0075-01)
+  name_fr: Employés travaillant à temps supplémentaire (hebdomadaire) selon l'industrie, données mensuelles non désaisonnalisées (14-10-0075-01)
+  description: LFS employees working overtime (weekly) by NAICS industry, gender and age, monthly since 1997.
+  url: https://open.canada.ca/data/en/dataset/87134595-5939-45b6-8550-6e02c3b5bc63
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410007501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 87134595-5939-45b6-8550-6e02c3b5bc63
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-weekly-wage-distribution
+  name: Weekly wage distributions by type of work, monthly, unadjusted for seasonality (14-10-0109-01)
+  name_fr: Répartition des salaires hebdomadaires selon le type de travail, données mensuelles non désaisonnalisées (14-10-0109-01)
+  description: LFS distribution of employees across weekly wage ranges by full/part-time work, industry and gender, monthly since 1997.
+  url: https://open.canada.ca/data/en/dataset/1c4b7000-c960-4a60-81e7-b59e66434be8
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410010901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1c4b7000-c960-4a60-81e7-b59e66434be8
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-educational-degree-monthly
+  name: Labour force characteristics by educational degree, monthly, unadjusted for seasonality (14-10-0117-01)
+  name_fr: Caractéristiques de la population active selon le diplôme scolaire, données mensuelles non désaisonnalisées (14-10-0117-01)
+  description: LFS labour force characteristics by educational degree held, gender and age, monthly since 1990.
+  url: https://open.canada.ca/data/en/dataset/cac91d31-7276-49b9-8026-7ab163b8aaf8
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410011701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: cac91d31-7276-49b9-8026-7ab163b8aaf8
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-hours-lost-absence
+  name: Hours lost by reason of absence, monthly, unadjusted for seasonality (14-10-0121-01)
+  name_fr: Heures perdues selon la raison d'absence, données mensuelles non désaisonnalisées (14-10-0121-01)
+  description: LFS hours lost from work by reason of absence and gender, monthly since 1976.
+  url: https://open.canada.ca/data/en/dataset/02eb99f5-be62-4a1e-9e91-d76dc0f9adc3
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410012101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 02eb99f5-be62-4a1e-9e91-d76dc0f9adc3
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-reason-leaving-job
+  name: Reason for leaving job during previous year, monthly, unadjusted for seasonality (14-10-0125-01)
+  name_fr: Raison pour avoir quitté l'emploi durant l'année précédente, données mensuelles non désaisonnalisées (14-10-0125-01)
+  description: LFS persons who left a job during the previous year by reason and characteristics, gender and age, monthly since 1976.
+  url: https://open.canada.ca/data/en/dataset/61076a93-2bc1-4554-b430-863dbcd6bd29
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410012501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 61076a93-2bc1-4554-b430-863dbcd6bd29
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-reason-not-looking-for-work
+  name: Reason for not looking for work, monthly, unadjusted for seasonality (14-10-0127-01)
+  name_fr: Raison pour ne pas chercher d'emploi, données mensuelles non désaisonnalisées (14-10-0127-01)
+  description: LFS persons not looking for work by reason, gender and age, monthly since 1997.
+  url: https://open.canada.ca/data/en/dataset/970976bd-4903-4bd8-8cce-8c3baa2d168a
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410012701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 970976bd-4903-4bd8-8cce-8c3baa2d168a
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-union-status-geography
+  name: Union status by geography (14-10-0129-01)
+  name_fr: Situation syndicale selon la géographie (14-10-0129-01)
+  description: LFS union status (members, coverage, rates) by geography, gender and age, annual since 1997.
+  url: https://open.canada.ca/data/en/dataset/7f381cec-37c2-4da4-810f-e23b13736ea2
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410012901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 7f381cec-37c2-4da4-810f-e23b13736ea2
+  metadata_modified: '2026-01-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-earnings-by-union-status
+  name: Average weekly earnings, average hourly wage rate and average usual weekly hours by union status, annual (14-10-0134-01)
+  name_fr: Salaire hebdomadaire moyen, taux de salaire horaire et heures habituelles hebdomadaires moyennes selon la situation syndicale, données annuelles (14-10-0134-01)
+  description: LFS average weekly earnings, hourly wage and usual weekly hours of union vs non-union employees, by type of work, annual since 1997.
+  url: https://open.canada.ca/data/en/dataset/8f3ee8b2-8822-4bfd-b4ea-27f06ed08db7
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410013401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8f3ee8b2-8822-4bfd-b4ea-27f06ed08db7
+  metadata_modified: '2026-01-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-work-absence-industry
+  name: Work absence of full-time employees by industry, annual (14-10-0191-01)
+  name_fr: Absence du travail chez les employés à temps plein selon l'industrie, données annuelles (14-10-0191-01)
+  description: LFS work absence statistics for full-time employees by NAICS industry and gender, annual since 1987.
+  url: https://open.canada.ca/data/en/dataset/d8be571e-0491-4472-946f-7040ec8d5bfd
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410019101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d8be571e-0491-4472-946f-7040ec8d5bfd
+  metadata_modified: '2026-01-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-students-summer-employment
+  name: Unemployment rate and employment rate by type of student during summer months, monthly, unadjusted for seasonality (14-10-0286-01)
+  name_fr: Taux de chômage et taux d'emploi selon le type d'étudiant au cours des mois d'été, données mensuelles non désaisonnalisées (14-10-0286-01)
+  description: LFS unemployment and employment rates by type of student during summer months, gender and age, monthly since 1977.
+  url: https://open.canada.ca/data/en/dataset/0d90b799-4607-4715-9121-a2b0fd5e1570
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410028601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 0d90b799-4607-4715-9121-a2b0fd5e1570
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-territories
+  name: Labour force characteristics by territory, three-month moving average, seasonally adjusted and unadjusted (14-10-0292-01)
+  name_fr: Caractéristiques de la population active selon le territoire, moyennes mobiles de trois mois, données désaisonnalisées et non désaisonnalisées (14-10-0292-01)
+  description: LFS labour force characteristics for Yukon, Northwest Territories and Nunavut, three-month moving averages, seasonally adjusted and unadjusted, since 1992.
+  url: https://open.canada.ca/data/en/dataset/feedfa27-85d0-47d2-bf96-c38cf91c58b4
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410029201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: feedfa27-85d0-47d2-bf96-c38cf91c58b4
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-visible-minority-monthly
+  name: Labour force characteristics by visible minority group, three-month moving averages, monthly, unadjusted for seasonality (14-10-0373-01)
+  name_fr: Caractéristiques de la population active selon le groupe de minorités visibles, moyennes mobiles de trois mois, données mensuelles non désaisonnalisées (14-10-0373-01)
+  description: LFS labour force characteristics by visible minority group, gender and age, three-month moving averages, monthly since 2022.
+  url: https://open.canada.ca/data/en/dataset/bc728e9f-cca9-4f58-9f61-94005e7f5f0e
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410037301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: bc728e9f-cca9-4f58-9f61-94005e7f5f0e
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-family-structure-monthly
+  name: Labour force characteristics by family structure, monthly, unadjusted for seasonality (14-10-0397-01)
+  name_fr: Caractéristiques de la population active selon la structure de la famille, données mensuelles non désaisonnalisées (14-10-0397-01)
+  description: LFS labour force characteristics by family type and family age composition, age and gender, monthly since 1976.
+  url: https://open.canada.ca/data/en/dataset/37e618e4-96d4-4b1d-b959-e13b3cca6ac3
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410039701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 37e618e4-96d4-4b1d-b959-e13b3cca6ac3
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-gender-pay-ratio-occupation
+  name: Average and median gender pay ratio in annual wages, salaries and commissions (14-10-0324-01)
+  name_fr: Ratio de rémunération moyen et médian selon le genre pour les salaires, traitements et commissions annuels (14-10-0324-01)
+  description: Average and median gender pay ratio in annual wages, salaries and commissions by NOC occupation, age group and province, annual since 2012.
+  url: https://open.canada.ca/data/en/dataset/e15f2c98-b09a-4713-b957-aa440dc0f026
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410032401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e15f2c98-b09a-4713-b957-aa440dc0f026
+  metadata_modified: '2026-04-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-workplace-harassment-employees-2020
+  name: Proportion of employees who self-report being harassed or sexually assaulted in the workplace (14-10-0407-01)
+  name_fr: Proportion d’employés qui déclarent d’eux-mêmes être victimes de harcèlement ou d'agression sexuelle au travail (14-10-0407-01)
+  description: Proportion of employees who self-report being harassed or sexually assaulted in the workplace, by gender and population characteristics (2020).
+  url: https://open.canada.ca/data/en/dataset/7248ad5b-306d-4f2e-a422-14a97eb27875
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410040701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - law
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 7248ad5b-306d-4f2e-a422-14a97eb27875
+  metadata_modified: '2024-02-12'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-hours-wages-characteristics
+  name: Average usual hours and wages by selected characteristics, monthly, unadjusted for seasonality, last 5 months (14-10-0320-01)
+  name_fr: Heures habituelles et salaires moyens selon certaines caractéristiques, données mensuelles non désaisonnalisées, 5 derniers mois (14-10-0320-01)
+  description: LFS average usual weekly hours and wages by selected employee characteristics, monthly unadjusted, latest 5 months.
+  url: https://open.canada.ca/data/en/dataset/bbe01702-3a15-4ae5-8467-51a25056cb24
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410032001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: bbe01702-3a15-4ae5-8467-51a25056cb24
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-seph-hourly-earnings-hourly-paid
+  name: Average hourly earnings for employees paid by the hour, by industry, monthly, unadjusted for seasonality (14-10-0205-01)
+  name_fr: Rémunération horaire moyenne des salariés rémunérés à l'heure, selon l'industrie, données mensuelles non désaisonnalisées (14-10-0205-01)
+  description: SEPH average hourly earnings (including or excluding overtime) for employees paid by the hour, by NAICS industry, monthly since 2001.
+  url: https://open.canada.ca/data/en/dataset/2a4ece83-364c-4818-9096-be49c2da1589
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410020501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2a4ece83-364c-4818-9096-be49c2da1589
+  metadata_modified: '2026-11-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-seph-standard-work-week
+  name: Standard work week for salaried employees, by industry, monthly, unadjusted for seasonality (14-10-0211-01)
+  name_fr: Semaine normale de travail des employés à salaire fixe, selon l'industrie, données mensuelles non désaisonnalisées (14-10-0211-01)
+  description: SEPH standard work week (hours) for salaried employees by NAICS industry, monthly since 2001.
+  url: https://open.canada.ca/data/en/dataset/b71801f7-7f89-4dd7-af45-165a4ebd3d64
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410021101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b71801f7-7f89-4dd7-af45-165a4ebd3d64
+  metadata_modified: '2026-11-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-seph-employment-enterprise-size
+  name: Employment for all employees by enterprise size, quarterly, unadjusted for seasonality (14-10-0214-01)
+  name_fr: Emploi pour l'ensemble des salariés selon la taille d'entreprise, données trimestrielles non désaisonnalisées (14-10-0214-01)
+  description: SEPH payroll employment for all employees by enterprise size class and NAICS industry, quarterly since 2001.
+  url: https://open.canada.ca/data/en/dataset/22fd14c3-5611-463c-83c2-719a5ba58c6b
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410021401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 22fd14c3-5611-463c-83c2-719a5ba58c6b
+  metadata_modified: '2026-09-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-seph-employment-earnings-industry-sa
+  name: Employment and average weekly earnings (including overtime) for all employees by industry, monthly, seasonally adjusted, Canada (14-10-0220-01)
+  name_fr: Emploi et rémunération hebdomadaire moyenne (incluant le temps supplémentaire) pour l'ensemble des salariés selon l'industrie, données mensuelles désaisonnalisées, Canada (14-10-0220-01)
+  description: SEPH payroll employment and average weekly earnings by NAICS industry, monthly seasonally adjusted.
+  url: https://open.canada.ca/data/en/dataset/c8f5ce3f-4cbc-41cf-8c4e-ab2f1c198550
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410022001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c8f5ce3f-4cbc-41cf-8c4e-ab2f1c198550
+  metadata_modified: '2026-11-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-seph-real-time-vintages-industry
+  name: Historical (real-time) releases of employment and average weekly earnings (including overtime) for all employees by industry, monthly, seasonal… (14-10-0331-01)
+  name_fr: Diffusions historiques (temps réel) de l'emploi et la rémunération hebdomadaire moyenne (incluant temps supplémentaire) pour l'ensemble des salariés selon l'industrie, données mensuel… (14-10-0331-01)
+  description: Historical real-time releases (vintages) of SEPH employment and average weekly earnings by industry, for revision analysis and nowcasting.
+  url: https://open.canada.ca/data/en/dataset/99cf916b-5757-4154-88af-65fbaf6b9682
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410033101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 99cf916b-5757-4154-88af-65fbaf6b9682
+  metadata_modified: '2026-11-16'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-jvws-industry-sector-monthly
+  name: Job vacancies, payroll employees, and job vacancy rate by industry sector, monthly, unadjusted for seasonality (14-10-0372-01)
+  name_fr: Postes vacants, employés salariés, et taux de postes vacants selon le secteur de l'industrie, données mensuelles non désaisonnalisées (14-10-0372-01)
+  description: JVWS job vacancies, payroll employees and job vacancy rate by NAICS industry sector, monthly unadjusted since 2015.
+  url: https://open.canada.ca/data/en/dataset/56eb8de7-919c-4266-860b-8a001fb877bb
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410037201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 56eb8de7-919c-4266-860b-8a001fb877bb
+  metadata_modified: '2026-11-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-jvws-broad-occupation-sa
+  name: Job vacancies by occupation (broad occupational category), by type of work and position, quarterly, adjusted for seasonality (14-10-0399-01)
+  name_fr: Postes vacants selon la profession (grande catégorie des professions), le genre du travail et le type du poste, données trimestrielles désaisonnalisées (14-10-0399-01)
+  description: JVWS job vacancies by broad occupational category, type of work and job vacancy characteristics, quarterly seasonally adjusted since 2015.
+  url: https://open.canada.ca/data/en/dataset/dda0c262-6be5-4a16-ba45-9adb33a5bb90
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410039901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: dda0c262-6be5-4a16-ba45-9adb33a5bb90
+  metadata_modified: '2026-09-15'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-jvws-industry-sector-quarterly-sa
+  name: Job vacancies, payroll employees, and job vacancy rate by industry sector, quarterly, adjusted for seasonality (14-10-0400-01)
+  name_fr: Postes vacants, employés salariés et taux de postes vacants selon le secteur de l'industrie, données trimestrielles désaisonnalisées (14-10-0400-01)
+  description: JVWS job vacancies, payroll employees and vacancy rate by industry sector, quarterly seasonally adjusted since 2015.
+  url: https://open.canada.ca/data/en/dataset/3a6fe85b-5bc8-4b27-8de4-3a7e4dc93048
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410040001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3a6fe85b-5bc8-4b27-8de4-3a7e4dc93048
+  metadata_modified: '2026-09-15'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-ei-disqualifications-disentitlements
+  name: Employment insurance disqualifications and disentitlements, monthly, unadjusted for seasonality (14-10-0004-01)
+  name_fr: Exclusions et inadmissibilités à l'assurance-emploi, données mensuelles non désaisonnalisées (14-10-0004-01)
+  description: Employment Insurance disqualifications and disentitlements by geography, monthly unadjusted for seasonality.
+  url: https://open.canada.ca/data/en/dataset/d181cc51-635d-4d9e-9e40-3c744f26b695
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410000401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d181cc51-635d-4d9e-9e40-3c744f26b695
+  metadata_modified: '2026-11-18'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-ei-benefit-characteristics-class-worker
+  name: Employment insurance benefit characteristics by class of worker, monthly, unadjusted for seasonality (14-10-0007-01)
+  name_fr: Caractéristiques des prestations d'assurance-emploi par catégorie de travailleur, données mensuelles non désaisonnalisées (14-10-0007-01)
+  description: Employment Insurance benefit characteristics by type of income benefit and class of worker, monthly since 1997.
+  url: https://open.canada.ca/data/en/dataset/263cb0d1-cb5e-4aac-88e6-07de8461c6eb
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410000701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 263cb0d1-cb5e-4aac-88e6-07de8461c6eb
+  metadata_modified: '2026-11-18'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-ei-beneficiaries-age-group
+  name: Employment insurance beneficiaries by age group, monthly, unadjusted for seasonality (14-10-0010-01)
+  name_fr: Prestataires d'assurance-emploi selon le groupe d'âge, données mensuelles non désaisonnalisées (14-10-0010-01)
+  description: Employment Insurance beneficiaries by beneficiary detail, sex and age group, monthly unadjusted since 1997.
+  url: https://open.canada.ca/data/en/dataset/a1062220-021a-458b-bfeb-9bfc43c8610e
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410001001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a1062220-021a-458b-bfeb-9bfc43c8610e
+  metadata_modified: '2026-11-18'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-cis-employment-income-work-activity
+  name: Distribution of employment income of individuals by gender and work activity, Canada, provinces and selected census metropolitan areas (11-10-0240-01)
+  name_fr: Répartition du revenu d'emploi des particuliers selon le genre et le régime de travail, Canada, provinces et certaines régions métropolitaines de recensement (11-10-0240-01)
+  description: Canadian Income Survey distribution of employment income of individuals by gender and work activity, Canada, provinces and selected CMAs, annual.
+  url: https://open.canada.ca/data/en/dataset/04da95e7-30b4-4837-8aa3-67d89c8356a9
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110024001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 04da95e7-30b4-4837-8aa3-67d89c8356a9
+  metadata_modified: '2026-04-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-construction-union-wage-rates
+  name: Construction union wage rates, monthly (18-10-0139-01)
+  name_fr: Taux de salaires syndicaux dans la construction, mensuel (18-10-0139-01)
+  description: Construction union wage rates by construction trade, geography and type of wage rate, monthly since 1971.
+  url: https://open.canada.ca/data/en/dataset/8b52e862-cef2-4a2b-90f6-0bdfc2fd105c
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810013901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8b52e862-cef2-4a2b-90f6-0bdfc2fd105c
+  metadata_modified: '2026-07-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-compensation-of-employees-quarterly
+  name: Compensation of employees, Canada, quarterly (36-10-0114-01)
+  name_fr: Rémunération des salariés, Canada, trimestriel (36-10-0114-01)
+  description: National accounts compensation of employees (wages and salaries plus employer social contributions), Canada, quarterly since 1961.
+  url: https://open.canada.ca/data/en/dataset/749812b5-4b11-4483-a8ad-9ab2c6618239
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610011401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 749812b5-4b11-4483-a8ad-9ab2c6618239
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-sna-labour-statistics-employee-characteristics
+  name: Labour statistics consistent with the System of National Accounts, by employee characteristics and industry (36-10-0689-01)
+  name_fr: Statistiques du travail conformes au Système de comptabilité nationale, selon les caractéristiques des employés et l’industrie (36-10-0689-01)
+  description: Jobs and related labour statistics consistent with the national accounts, by employee characteristics and NAICS industry, annual since 2010.
+  url: https://open.canada.ca/data/en/dataset/a226ba04-f157-4bea-b23c-99780c24ac85
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610068901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a226ba04-f157-4bea-b23c-99780c24ac85
+  metadata_modified: '2025-06-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-paid-jobs-indigenous-people
+  name: Paid worker jobs occupied by Indigenous people in the Canadian economy by employee characteristics and industry (36-10-0696-01)
+  name_fr: Emplois salariés occupés par des autochtones dans l'économie canadienne selon les caractéristiques des employés et l'industrie (36-10-0696-01)
+  description: Paid worker jobs occupied by Indigenous people, by employee characteristics and NAICS industry, consistent with the national accounts, annual.
+  url: https://open.canada.ca/data/en/dataset/f395d26a-d867-415f-992e-8a38dbc94f7d
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610069601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - economics_and_industry
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f395d26a-d867-415f-992e-8a38dbc94f7d
+  metadata_modified: '2025-12-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-usual-hours-occupation-monthly
+  name: Usual hours worked by occupation, monthly, unadjusted for seasonality (14-10-0422-01)
+  name_fr: Heures habituellement travaillées selon la profession, données mensuelles non désaisonnalisées (14-10-0422-01)
+  description: LFS usual hours worked by NOC occupation and gender, monthly since 1987.
+  url: https://open.canada.ca/data/en/dataset/eb879abe-d917-47bc-8ef3-a26ac6d813c9
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410042201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: eb879abe-d917-47bc-8ef3-a26ac6d813c9
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-disability-type-indicators
+  name: Labour market indicators for persons with disabilities by disability type, annual (14-10-0478-01)
+  name_fr: Indicateurs du marché du travail pour personnes avec incapacité selon le type de l'incapacité, données annuelles (14-10-0478-01)
+  description: LFS labour market indicators (employment, unemployment, participation) for persons with disabilities by disability type, gender and age, annual.
+  url: https://open.canada.ca/data/en/dataset/ab20f976-d9f2-4602-aaf6-bb69a88016b5
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410047801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: ab20f976-d9f2-4602-aaf6-bb69a88016b5
+  metadata_modified: '2026-05-19'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-lfs-visible-minority-employment-annual
+  name: Employment characteristics by visible minority group, annual (14-10-0438-01)
+  name_fr: Caractéristiques de l'emploi selon le groupe de minorités visibles, données annuelles (14-10-0438-01)
+  description: LFS employment characteristics by visible minority group and gender, annual since 2022.
+  url: https://open.canada.ca/data/en/dataset/1f63a5ec-fadd-4f3f-aa6d-6799a9f4264f
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410043801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1f63a5ec-fadd-4f3f-aa6d-6799a9f4264f
+  metadata_modified: '2026-01-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-federal-occupational-injuries-province
+  name: Occupational injuries in the Canadian federal jurisdiction by province or territory, 2008-2024
+  name_fr: 'Accidents du travail dans la compétence fédérale canadienne, par province ou territoire : 2008 à 2024'
+  description: Labour Program occupational injury counts and rates for federally regulated employers by province or territory, 2008 to 2024, with explanatory notes.
+  url: https://open.canada.ca/data/en/dataset/4deb7637-3613-4012-84a2-882b06ab7458
+  type: dataset
+  publisher: Employment and Social Development Canada (Labour Program)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - TXT
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4deb7637-3613-4012-84a2-882b06ab7458
+  metadata_modified: '2026-05-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-union-coverage-canada
+  name: Union coverage in Canada (Labour Program survey of labour organizations)
+  name_fr: Couverture syndicale au Canada
+  description: Aggregate union coverage by organization type and affiliation from the Labour Program annual survey of labour organizations with bargaining units of 50+ workers.
+  url: https://open.canada.ca/data/en/dataset/007d51eb-77b7-4559-a0e9-460471c5a579
+  type: dataset
+  publisher: Employment and Social Development Canada (Labour Program)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 007d51eb-77b7-4559-a0e9-460471c5a579
+  metadata_modified: '2022-02-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-labour-organizations-30000-workers
+  name: Labour organizations with 30,000 or more covered workers
+  name_fr: Syndicats comptant plus de 30 000 travailleurs couverts
+  description: List of Canadian labour organizations (unions) covering 30,000 or more workers, from the Labour Program annual survey of labour organizations.
+  url: https://open.canada.ca/data/en/dataset/af3725bb-f4f4-45a5-9c74-0fa0b8f520de
+  type: dataset
+  publisher: Employment and Social Development Canada (Labour Program)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: af3725bb-f4f4-45a5-9c74-0fa0b8f520de
+  metadata_modified: '2016-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-union-composition-type-organization
+  name: Composition of unions in Canada, by type of organization
+  name_fr: Composition des syndicats au Canada, par type d'organisation
+  description: Unions and covered workers in Canada by type of labour organization, from the Labour Program annual survey of labour organizations.
+  url: https://open.canada.ca/data/en/dataset/7bcc63b3-c320-4959-b361-764603407563
+  type: dataset
+  publisher: Employment and Social Development Canada (Labour Program)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 7bcc63b3-c320-4959-b361-764603407563
+  metadata_modified: '2016-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-union-coverage-congress-affiliation
+  name: Union coverage, by congress affiliation
+  name_fr: Couverture syndicale, selon l'affliliation aux centrales syndicales
+  description: Union coverage in Canada broken down by central labour congress affiliation, from the Labour Program annual survey of labour organizations.
+  url: https://open.canada.ca/data/en/dataset/9f75b41b-8dbe-4cbd-b415-34009b3388b1
+  type: dataset
+  publisher: Employment and Social Development Canada (Labour Program)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9f75b41b-8dbe-4cbd-b415-34009b3388b1
+  metadata_modified: '2016-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-modern-labour-standards-survey-2018
+  name: Modern Labour Standards public survey data (2018)
+  name_fr: Données du sondage publique portant sur les normes du travail modernes
+  description: Responses to the January 2018 online public survey on modernizing federal labour standards under the Canada Labour Code (self-selected respondents).
+  url: https://open.canada.ca/data/en/dataset/7b7fd6a0-db05-400a-84be-94430a6d4567
+  type: dataset
+  publisher: Employment and Social Development Canada (Labour Program)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 7b7fd6a0-db05-400a-84be-94430a6d4567
+  metadata_modified: '2024-11-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-vehicle-drivers-hours-of-service
+  name: Vehicle drivers hours of service under federal jurisdiction
+  name_fr: Les heures de service des conducteurs de véhicules en vertu de la compétence fédérale
+  description: Hours-of-work rules for federally regulated bus, city and highway motor vehicle operators under the Motor Vehicle Operators Hours of Work Regulations.
+  url: https://open.canada.ca/data/en/dataset/be408f87-358f-4d79-9fb2-3fe938865688
+  type: dataset
+  publisher: Employment and Social Development Canada (Labour Program)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: be408f87-358f-4d79-9fb2-3fe938865688
+  metadata_modified: '2024-11-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-workplace-harassment-violence-survey-2017
+  name: Workplace Harassment and Violence Survey, 2017
+  name_fr: Enquête sur le harcèlement et la violence au travail, 2017
+  description: Microdata and questionnaire from the 2017 public online consultation survey on harassment, sexual harassment and violence in the workplace (self-selected respondents).
+  url: https://open.canada.ca/data/en/dataset/e32fed6f-9d5a-4823-93b8-5a07292935e1
+  type: dataset
+  publisher: Employment and Social Development Canada (Labour Program)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - health_and_safety
+    - persons
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - DOCX
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e32fed6f-9d5a-4823-93b8-5a07292935e1
+  metadata_modified: '2024-11-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-federal-jurisdiction-workplace-survey-2008
+  name: Federal Jurisdiction Workplace Survey 2008
+  name_fr: Enquête sur les milieux de travail de compétence fédérale 2008
+  description: 'Tables on federally regulated workplaces in 2008: companies by region, unionization by region and industry, occupational distribution of employees and more.'
+  url: https://open.canada.ca/data/en/dataset/823da612-17f4-46d1-a07d-8bb7770ecb6a
+  type: dataset
+  publisher: Employment and Social Development Canada (Labour Program)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 823da612-17f4-46d1-a07d-8bb7770ecb6a
+  metadata_modified: '2024-11-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-workforce-population-designated-groups-eeog
+  name: Workforce population of designated groups by Employment Equity Occupational Groups (2021 Census)
+  name_fr: Population apte au travail des groupes désignés selon la catégorie professionnelle de l’équité en matière d’emploi
+  description: 'Labour market availability benchmarks: workforce representation of women, Indigenous peoples, persons with disabilities and visible minorities by EE occupational group.'
+  url: https://open.canada.ca/data/en/dataset/93f81da5-a9e0-477d-b73f-7f54952ce580
+  type: dataset
+  publisher: Employment and Social Development Canada (Labour Program)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - PDF
+  frequency: P5Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 93f81da5-a9e0-477d-b73f-7f54952ce580
+  metadata_modified: '2025-01-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-citizen-pr-workforce-designated-groups-noc
+  name: Canadian citizen and permanent resident workforce population by designated groups, EE occupational groups and NOC (2021 Census)
+  name_fr: La population citoyenne canadienne et résident permanent apte au travail des groupes désignés selon la catégorie professionnelle de l'équité en matière d'emploi et le groupe de base
+  description: Workforce availability of women, Indigenous peoples and visible minorities among citizens and permanent residents by EE occupational group and NOC unit group, 2021 Census.
+  url: https://open.canada.ca/data/en/dataset/01c0f9da-f52d-4436-9899-f375b905e481
+  type: dataset
+  publisher: Employment and Social Development Canada (Labour Program)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - PDF
+  frequency: P5Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 01c0f9da-f52d-4436-9899-f375b905e481
+  metadata_modified: '2025-01-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-tfwp-lmia-statistics-2010-2017
+  name: Temporary Foreign Worker Program LMIA statistics 2010-2017
+  name_fr: Programme des travailleurs étrangers temporaires 2010-2017
+  description: Annual Labour Market Impact Assessment statistics 2010-2017 on TFW positions by location, occupation, sector and worker country of origin.
+  url: https://open.canada.ca/data/en/dataset/c65d2014-ef25-4781-b9b2-e13a7293b72d
+  type: dataset
+  publisher: Employment and Social Development Canada (Labour Program)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - economics_and_industry
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c65d2014-ef25-4781-b9b2-e13a7293b72d
+  metadata_modified: '2024-11-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-flexible-work-arrangements-survey
+  name: Flexible Work Arrangements online survey
+  name_fr: Conditions de travail souples
+  description: Responses to an ESDC online survey on letting federally regulated private-sector workers formally request flexible work arrangements from employers.
+  url: https://open.canada.ca/data/en/dataset/47a06948-c462-4c7e-9f0f-2fab1e9e29df
+  type: dataset
+  publisher: Employment and Social Development Canada (Labour Program)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 47a06948-c462-4c7e-9f0f-2fab1e9e29df
+  metadata_modified: '2024-11-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: tbs-pses-2022-2023
+  name: 2022/2023 Public Service Employee Survey results
+  name_fr: Résultats du Sondage auprès des fonctionnaires fédéraux de 2022-2023
+  description: 'Open dataset of 2022/2023 PSES results by question, department and demographic subsets: engagement, anti-racism, equity, inclusion and workplace well-being.'
+  url: https://open.canada.ca/data/en/dataset/9f9501f3-8188-4386-87ba-50730a979044
+  type: dataset
+  publisher: Treasury Board of Canada Secretariat
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - XLS
+    - CSV
+    - XLSX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9f9501f3-8188-4386-87ba-50730a979044
+  metadata_modified: '2024-12-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: tbs-gc-classifications-reference
+  name: Government of Canada classifications (reference data)
+  name_fr: Classifications du Gouvernement du Canada
+  description: Reference list coding federal public service bargaining agents, occupational classification groups, subgroups and levels, to standardize HR data.
+  url: https://open.canada.ca/data/en/dataset/c922e515-1ac1-442c-8b10-f26e798bab18
+  type: dataset
+  publisher: Treasury Board of Canada Secretariat
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c922e515-1ac1-442c-8b10-f26e798bab18
+  metadata_modified: '2025-11-12'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: tbs-executives-employment-equity-workforce-availability
+  name: Distribution and workforce availability of public service executives by employment equity designated group
+  name_fr: Répartition et estimation de la disponibilité des employés de la fonction publique du Canada par groupe désigné, Cadres
+  description: Representation of employment equity designated groups among federal public service executives compared with workforce availability estimates.
+  url: https://open.canada.ca/data/en/dataset/73fe0c0f-cdf8-4932-b8a6-c32f4edd3cea
+  type: dataset
+  publisher: Treasury Board of Canada Secretariat
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 73fe0c0f-cdf8-4932-b8a6-c32f4edd3cea
+  metadata_modified: '2020-03-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: psc-staffing-non-partisanship-survey-2025
+  name: 2025 Staffing and Non-Partisanship Survey results
+  name_fr: Sondage sur la dotation et l’impartialité politique de 2025
+  description: PSC survey results on federal public servants perceptions of staffing fairness and political impartiality, by department, EE group, official language and region.
+  url: https://open.canada.ca/data/en/dataset/8766bf91-d14c-423b-a5d1-ac47f5b4dd22
+  type: dataset
+  publisher: Public Service Commission of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - DOCX
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8766bf91-d14c-423b-a5d1-ac47f5b4dd22
+  metadata_modified: '2026-04-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: psc-employees-not-meeting-language-requirements
+  name: Number of employees who do not meet the language requirements of their bilingual positions
+  name_fr: Nombre de fonctionnaires qui ne satisfont pas aux exigences linguistiques de leurs postes bilingues dans les délais prévus
+  description: Annual counts of public servants exempted from meeting official language requirements of bilingual positions within the set timeline, by organization.
+  url: https://open.canada.ca/data/en/dataset/22ad2fe9-311a-4a1a-af04-0d42ebfc3351
+  type: dataset
+  publisher: Public Service Commission of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - language_and_linguistics
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 22ad2fe9-311a-4a1a-af04-0d42ebfc3351
+  metadata_modified: '2024-12-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ps-supply-chains-act-forced-labour-reports
+  name: S-211 Fighting Against Forced Labour and Child Labour in Supply Chains Act reports (2026)
+  name_fr: '2026 S-211: Loi sur la lutte contre le travail forcé et le travail des enfants dans les chaînes d''approvisionnement'
+  description: Index (title, date, sector subjects, URL) of entity reports filed under the Supply Chains Act on steps taken to prevent forced and child labour in their supply chains, 2026 collection.
+  url: https://open.canada.ca/data/en/dataset/1824b622-081d-45f8-9f08-6f43ecf0dfb2
+  type: dataset
+  publisher: Public Safety Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - law
+    - economics_and_industry
+    - information_and_communications
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1824b622-081d-45f8-9f08-6f43ecf0dfb2
+  metadata_modified: '2026-11-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pspc-ei-operating-account-transactions
+  name: Transactions in the Employment Insurance Operating Account (Public Accounts of Canada)
+  name_fr: Opérations du Compte des opérations de l’assurance-emploi selon les Comptes publics du Canada
+  description: Multi-year statement of EI Operating Account revenues (premiums, penalties) and expenses (benefits and other) from Public Accounts Volume I, since 2006/2007.
+  url: https://open.canada.ca/data/en/dataset/a0b27ff0-0f23-489e-840a-90464ba92e3a
+  type: dataset
+  publisher: Public Services and Procurement Canada (Receiver General)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - economics_and_industry
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a0b27ff0-0f23-489e-840a-90464ba92e3a
+  metadata_modified: '2026-11-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cirb-decisions
+  name: Canada Industrial Relations Board decisions
+  name_fr: Décisions du Conseil canadien des relations industrielles
+  description: Searchable database of CIRB reasons for decision, letter decisions and orders on federal labour relations, OHS appeals, employment standards and status of the artist.
+  url: https://decisia.lexum.com/cirb-ccri/en/nav.do
+  docs_url: https://www.cirb-ccri.gc.ca/en/decisions/decisions
+  type: portal
+  publisher: Canada Industrial Relations Board
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - law
+  licence: ca-rflo-drlf
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: fpslreb-decisions
+  name: Federal Public Sector Labour Relations and Employment Board decisions
+  name_fr: Décisions de la Commission des relations de travail et de l'emploi dans le secteur public fédéral
+  description: Searchable database of FPSLREB decisions on federal public sector labour relations, grievances, staffing complaints and collective bargaining.
+  url: https://decisions.fpslreb-crtespf.gc.ca/fpslreb-crtespf/en/nav.do
+  type: portal
+  publisher: Federal Public Sector Labour Relations and Employment Board
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - law
+  licence: ca-rflo-drlf
+  formats:
+    - HTML
+    - PDF
+    - RSS
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cirb-status-of-artist-certification-register
+  name: CIRB certification register under the Status of the Artist Act
+  name_fr: Registre des accréditations en vertu de la Loi sur le statut de l'artiste
+  description: Register of CIRB certification orders naming the artists association certified as exclusive bargaining agent for each sector of self-employed artists.
+  url: https://www.cirb-ccri.gc.ca/en/decisions/certification-register-under-status
+  type: dataset
+  publisher: Canada Industrial Relations Board
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - arts_music_literature
+  licence: terms-of-use
+  licence_url: https://www.cirb-ccri.gc.ca/en
+  openness_note: HTML register page with links to certification orders on Decisia; no open-licence statement or bulk download.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: esdc-employment-equity-act-annual-report-tables
+  name: Employment Equity Act annual report supplementary tables (federally regulated private sector)
+  name_fr: Tableaux supplémentaires du rapport annuel sur la Loi sur l'équité en matière d'emploi
+  description: Tables on representation and pay gaps for women, Indigenous peoples, persons with disabilities and visible minorities in the federally regulated private sector.
+  url: https://www.canada.ca/en/employment-social-development/corporate/portfolio/labour/programs/employment-equity/reports/2025-annual/supplementary-tables.html
+  docs_url: https://www.canada.ca/en/employment-social-development/corporate/portfolio/labour/programs/employment-equity/reports.html
+  type: dataset
+  publisher: Employment and Social Development Canada (Labour Program)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - society_and_culture
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  openness_note: HTML tables on Canada.ca under Canada.ca terms and conditions; not published as an open dataset.
+  formats:
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: awcbc-key-statistical-measures
+  name: AWCBC Key Statistical Measures (KSM) for workers' compensation
+  name_fr: Mesures statistiques clés de l'ACATC
+  description: 'Annual national comparison of workers'' compensation boards: injury rates, claim payments, assessment rates and administrative costs, with a custom report tool.'
+  url: https://awcbc.org/data-and-statistics/key-statistical-measures
+  type: dataset
+  publisher: Association of Workers' Compensation Boards of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: Non-government association; reports and customized KSM output offered on its site without an open licence.
+  formats:
+    - HTML
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: awcbc-assessment-rates-max-insurable-earnings
+  name: AWCBC provisional average assessment rates and maximum assessable earnings
+  name_fr: Taux de cotisation moyens provisoires et maximum des gains assurables (ACATC)
+  description: Tables of provisional average workers' compensation assessment rates and maximum assessable/insurable earnings by province and territory, multiple years.
+  url: https://awcbc.org/data-and-statistics/assessments-and-premiums/provisional-average-assessment-rates
+  docs_url: https://awcbc.org/data-and-statistics/assessments-and-premiums/maximum-assessable-insurable-earnings
+  type: dataset
+  publisher: Association of Workers' Compensation Boards of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: terms-of-use
+  openness_note: Non-government association; HTML tables without an open licence.
+  formats:
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: lmic-labour-market-dashboards
+  name: Labour Market Information Council dashboards (labour market imbalances, youth employment)
+  name_fr: Tableaux de bord du Conseil de l'information sur le marché du travail
+  description: LMIC interactive dashboards on labour market imbalances (vacancies, unemployment, participation by region and occupation) and youth employment trends.
+  url: https://dashboards.lmic-cimt.ca/
+  docs_url: https://lmic-cimt.ca/data-dashboards/
+  type: portal
+  publisher: Labour Market Information Council
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: terms-of-use
+  openness_note: Not-for-profit FPT council site; interactive dashboards with no open-licence statement found.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: lmic-canadian-job-trends-dashboard
+  name: LMIC Canadian Job Trends Dashboard (online job postings)
+  name_fr: Tableau de bord des tendances de l'emploi au Canada (CIMT)
+  description: LMIC dashboard of labour market trends from online job postings across Canada ; free account login required.
+  url: https://lmic-cimt.ca/canadian-job-trends-dashboard/
+  type: portal
+  publisher: Labour Market Information Council
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: terms-of-use
+  openness_note: Requires creating a user account; no open licence; based on third-party job postings data.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: account
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://lmic-cimt.ca/my-account/
+- id: ircc-facts-figures-2016-permanent-residents
+  name: 'Facts and Figures 2016: Immigration Overview - Permanent Residents'
+  name_fr: 'Faits et chiffres 2016 : Aperçu de l’immigration – Résidents permanents'
+  description: IRCC annual statistical tables of permanent residents by category, gender, age, source country and province, 2007-2016.
+  url: https://open.canada.ca/data/en/dataset/1d3963d6-eea9-4a4b-8e4a-5c7f2deb7f29
+  type: dataset
+  publisher: Immigration, Refugees and Citizenship Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - XLS
+    - CSV
+    - TXT
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1d3963d6-eea9-4a4b-8e4a-5c7f2deb7f29
+  metadata_modified: '2024-11-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ircc-facts-figures-2016-temporary-residents
+  name: 'Facts and Figures 2016: Immigration Overview - Temporary Residents'
+  name_fr: 'Faits et chiffres 2016 : Aperçu de l’immigration - Résidents temporaires'
+  description: IRCC annual tables of TFWP and IMP work permit holders, study permit holders and asylum claimants, 1997-2016, by country, province and occupation.
+  url: https://open.canada.ca/data/en/dataset/6609320b-ac9e-4737-8e9c-304e6e843c17
+  type: dataset
+  publisher: Immigration, Refugees and Citizenship Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - labour
+  licence: ca-ogl-lgo
+  formats:
+    - XLS
+    - CSV
+    - PDF
+    - TXT
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 6609320b-ac9e-4737-8e9c-304e6e843c17
+  metadata_modified: '2024-11-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ircc-facts-figures-2015-permanent-residents
+  name: 'Facts and Figures 2015: Immigration Overview - Permanent Residents'
+  name_fr: 'Faits et chiffres 2015 : Aperçu de l’immigration – Résidents permanents'
+  description: IRCC 2015 edition of permanent resident tables by category 1990-2015, including an archival series of permanent residents 1860-2014.
+  url: https://open.canada.ca/data/en/dataset/2fbb56bd-eae7-4582-af7d-a197d185fc93
+  type: dataset
+  publisher: Immigration, Refugees and Citizenship Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - history_and_archaeology
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - XLS
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2fbb56bd-eae7-4582-af7d-a197d185fc93
+  metadata_modified: '2026-07-10'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ircc-facts-figures-2015-temporary-residents
+  name: 'Facts and Figures 2015: Immigration Overview - Temporary Residents'
+  name_fr: 'Faits et chiffres 2015 : Aperçu de l’immigration – Résidents temporaires'
+  description: IRCC 2015 edition of work permit, study permit and refugee claimant intake and stock tables, 1994-2015.
+  url: https://open.canada.ca/data/en/dataset/052642bb-3fd9-4828-b608-c81dff7e539c
+  type: dataset
+  publisher: Immigration, Refugees and Citizenship Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - labour
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - XLS
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 052642bb-3fd9-4828-b608-c81dff7e539c
+  metadata_modified: '2024-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ircc-english-speaking-prs-quebec-2015
+  name: 'Facts and Figures 2015: English-speaking permanent residents inside Quebec'
+  name_fr: 'Faits et chiffres 2015 : Résidents permanents d’expression anglaise au Québec'
+  description: IRCC profile of English-speaking permanent residents admitted to Quebec by immigration category and characteristics, 2006-2015.
+  url: https://open.canada.ca/data/en/dataset/caa61377-f34c-4f31-89ae-a57c8a73f99d
+  type: dataset
+  publisher: Immigration, Refugees and Citizenship Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - language_and_linguistics
+  licence: ca-ogl-lgo
+  formats:
+    - XLS
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: caa61377-f34c-4f31-89ae-a57c8a73f99d
+  metadata_modified: '2024-11-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ircc-overview-quarterly-archived
+  name: '[Archived] IRCC Overview - Quarterly IRCC Updates'
+  name_fr: '[Archivé] Aperçu d’IRCC – Mises à jour trimestrielles'
+  description: 'Archived quarterly IRCC overview: PR admissions by category, work and study permit holders, PR card and citizenship application volumes.'
+  url: https://open.canada.ca/data/en/dataset/0186868b-a04d-4a0e-962e-bdfbac51bfb3
+  type: dataset
+  publisher: Immigration, Refugees and Citizenship Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - government_and_politics
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - XLS
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 0186868b-a04d-4a0e-962e-bdfbac51bfb3
+  metadata_modified: '2024-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ircc-pr-application-processing-quarterly-archived
+  name: '[Archived] Permanent Resident Application Processing - Quarterly IRCC Updates'
+  name_fr: '[Archivé] Traitement des demandes de résidence permanente – Mises à jour trimestrielles d’IRCC'
+  description: Archived quarterly IRCC tables on permanent resident applications received, finalized and in inventory, by class and source country.
+  url: https://open.canada.ca/data/en/dataset/53105221-7652-47b1-96e2-1f85715a067c
+  type: dataset
+  publisher: Immigration, Refugees and Citizenship Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - government_and_politics
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - XLS
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 53105221-7652-47b1-96e2-1f85715a067c
+  metadata_modified: '2024-11-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ircc-tr-application-processing-quarterly-archived
+  name: '[Archived] Temporary Resident Application Processing - Quarterly IRCC Updates'
+  name_fr: '[Archivé] Traitement des demandes de résidence temporaire – Mises à jour trimestrielles d’IRCC'
+  description: Archived quarterly IRCC tables on visitor visa, study permit and work permit applications received and approved, by source country.
+  url: https://open.canada.ca/data/en/dataset/63858380-265e-4948-8e96-ca50fceca2d7
+  type: dataset
+  publisher: Immigration, Refugees and Citizenship Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - government_and_politics
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - XLS
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 63858380-265e-4948-8e96-ca50fceca2d7
+  metadata_modified: '2024-11-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ircc-international-adoptions-quarterly-archived
+  name: '[Archived] Adoptions - Quarterly IRCC Updates'
+  name_fr: '[Archivé] Adoptions – Mises à jour trimestrielles d’IRCC'
+  description: Archived IRCC counts of international adoptions processed through the citizenship grant route or through permanent residence.
+  url: https://open.canada.ca/data/en/dataset/d8317a5e-9371-4141-b766-443ced6cc1d1
+  type: dataset
+  publisher: Immigration, Refugees and Citizenship Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - XLS
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d8317a5e-9371-4141-b766-443ced6cc1d1
+  metadata_modified: '2024-11-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ircc-business-glossaries
+  name: IRCC business glossaries (Citizenship and Visitors programs)
+  name_fr: Glossaires d’Immigration, Réfugiés et Citoyenneté Canada
+  description: IRCC glossaries of business terms and definitions for the Citizenship and Visitors programs, to interpret IRCC data and statistics.
+  url: https://open.canada.ca/data/en/dataset/17f69360-123a-4bd2-8eef-bba94468071f
+  type: dataset
+  publisher: Immigration, Refugees and Citizenship Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - form_descriptors
+    - persons
+    - information_and_communications
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 17f69360-123a-4bd2-8eef-bba94468071f
+  metadata_modified: '2024-12-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ircc-express-entry-year-end-reports
+  name: Express Entry mid-year and year-end reports
+  name_fr: Rapports d’Entrée express
+  description: IRCC reports on Express Entry profiles, invitations, CRS scores, occupations and admissions, from the 2015 mid-year report onward.
+  url: https://open.canada.ca/data/en/dataset/5d2253ed-26ef-4e84-9675-3d4f794bee1a
+  type: dataset
+  publisher: Immigration, Refugees and Citizenship Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - labour
+    - economics_and_industry
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 5d2253ed-26ef-4e84-9675-3d4f794bee1a
+  metadata_modified: '2024-11-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cbsa-travellers-conveyances-annual
+  name: CBSA volume of travellers and conveyances by region
+  name_fr: Volume des voyageurs et de moyens de transport
+  description: CBSA annual totals of travellers and conveyances arriving in Canada by CBSA region and mode.
+  url: https://open.canada.ca/data/en/dataset/fae0ec36-c1ab-4ee6-a65e-4d26cf3671bc
+  type: dataset
+  publisher: Canada Border Services Agency
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - persons
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: fae0ec36-c1ab-4ee6-a65e-4d26cf3671bc
+  metadata_modified: '2021-12-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ircc-non-compliant-employers
+  name: Employers found non-compliant (TFWP and International Mobility Program)
+  name_fr: Employeurs reconnus non conformes
+  description: IRCC list of employers found non-compliant after TFWP/IMP inspections, with address, reason, penalty, ban and decision date (JSON feed).
+  url: https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/employers-non-compliant.html
+  docs_url: https://www.canada.ca/content/dam/ircc/documents/json/non_compliant.json
+  type: api
+  publisher: Immigration, Refugees and Citizenship Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - law
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  openness_note: Canada.ca web page under the Government of Canada terms and conditions; not released under the OGL.
+  formats:
+    - JSON
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ircc-asylum-claimants-by-office
+  name: Asylum claimants processed by CBSA and IRCC offices, and RCMP interceptions
+  name_fr: Demandeurs d'asile traités par les bureaux de l'ASFC et d'IRCC
+  description: Yearly IRCC pages (2011-2025) of asylum claimants by province and office type (air, land, marine, inland) plus monthly RCMP interceptions.
+  url: https://www.canada.ca/en/immigration-refugees-citizenship/services/refugees/asylum-claims.html
+  type: dataset
+  publisher: Immigration, Refugees and Citizenship Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - law
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  openness_note: Canada.ca web page under the Government of Canada terms and conditions; not released under the OGL.
+  formats:
+    - HTML
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ircc-annual-report-parliament-immigration-2026
+  name: 2026 Annual Report to Parliament on Immigration
+  name_fr: Rapport annuel au Parlement sur l’immigration 2026
+  description: IRCC statutory annual report with tables on 2025 permanent and temporary admissions, study and work permits, TRPs and the next levels plan.
+  url: https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/annual-report-parliament-immigration-2026.html
+  type: dataset
+  publisher: Immigration, Refugees and Citizenship Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  openness_note: Canada.ca web page under the Government of Canada terms and conditions; not released under the OGL.
+  formats:
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ircc-immigration-levels-plan-2027-2029
+  name: Supplementary information for the 2027-2029 Immigration Levels Plan
+  name_fr: Renseignements supplémentaires sur le Plan des niveaux d’immigration 2027-2029
+  description: IRCC targets and ranges for permanent resident admissions by category and temporary resident arrivals (IMP, TFWP, students), 2027-2029.
+  url: https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2027-2029.html
+  type: dataset
+  publisher: Immigration, Refugees and Citizenship Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  openness_note: Canada.ca web page under the Government of Canada terms and conditions; not released under the OGL.
+  formats:
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ircc-newcomer-services-finder
+  name: Find free newcomer services near you (IRCC settlement service locator)
+  name_fr: Trouver des services gratuits pour les nouveaux arrivants près de chez vous
+  description: IRCC search tool locating IRCC-funded settlement service providers (language, employment, orientation) by postal code and service type.
+  url: https://ircc.canada.ca/english/newcomers/services/index.asp
+  type: portal
+  publisher: Immigration, Refugees and Citizenship Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  openness_note: Interactive lookup only; no bulk download or open licence published.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cbsa-removal-statistics
+  name: CBSA immigration removal statistics (monthly and annual)
+  name_fr: Statistiques sur les renvois de l'ASFC
+  description: CBSA enforced removals by region, inadmissibility type, removal order type, escort status and top citizenships, 2020 to current year by month.
+  url: https://www.cbsa-asfc.gc.ca/agency-agence/reports-rapports/security-securite/removals-renvois-eng.html
+  type: dataset
+  publisher: Canada Border Services Agency
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - persons
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  openness_note: CBSA web page under Government of Canada terms; not released under the OGL.
+  formats:
+    - HTML
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: irb-national-documentation-packages
+  name: IRB National Documentation Packages (country of origin information)
+  name_fr: Cartables nationaux de documentation de la CISR
+  description: IRB country-by-country packages of public documents on human rights and country conditions used as evidence in refugee claim decisions.
+  url: https://irb.gc.ca/en/country-information/ndp/Pages/index.aspx
+  type: portal
+  publisher: Immigration and Refugee Board of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://irb.gc.ca/en/terms-conditions/Pages/index.aspx
+  openness_note: IRB website content; documents include third-party publications with their own copyright.
+  formats:
+    - HTML
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: irb-responses-to-information-requests
+  name: IRB Responses to Information Requests (RIR) database
+  name_fr: Réponses aux demandes d'information de la CISR
+  description: Searchable IRB research responses on country conditions (e.g. state protection, documents, treatment of groups) cited in refugee determinations.
+  url: https://irb.gc.ca/en/country-information/rir/Pages/index.aspx
+  type: portal
+  publisher: Immigration and Refugee Board of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://irb.gc.ca/en/terms-conditions/Pages/index.aspx
+  openness_note: IRB website content under Government of Canada terms; no open licence stated.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: lac-citizenship-immigration-statistics-1966-1996
+  name: Citizenship and Immigration statistics archives, 1966 to 1996
+  name_fr: Archives des statistiques sur la citoyenneté et l’immigration, 1966 à 1996
+  description: Archived annual Citizenship and Immigration statistics publications 1966-1996, preserved by Library and Archives Canada and linked from IRCC.
+  url: https://epe.lac-bac.gc.ca/100/202/301/immigration_statistics-ef/index.html
+  type: bulk
+  publisher: Library and Archives Canada (for IRCC)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - persons
+  licence: terms-of-use
+  openness_note: Archived web content in the LAC electronic collection; no open licence stated.
+  formats:
+    - HTML
+    - PDF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://epe.lac-bac.gc.ca/disclaimer/index.html?dest=/100/202/301/immigration_statistics-ef/index.html
+- id: statcan-npr-july1-age-gender
+  name: Estimates of the number of non-permanent residents on July 1, by age and gender (17-10-0158-01)
+  name_fr: Estimations du nombre de résidents non permanents au 1er juillet, par âge et genre (17-10-0158-01)
+  description: Annual July 1 estimates of non-permanent residents (permit holders, asylum claimants) by age group and gender, Canada and provinces, from 2021.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710015801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-imdb-income-years-since-admission
+  name: Immigrant income by admission year and years since admission, Canada and provinces (43-10-0009-01)
+  name_fr: Revenu des immigrants selon l'année d'admission et le nombre d'années écoulées depuis l'admission, Canada et provinces (43-10-0009-01)
+  description: IMDB income of immigrant taxfilers by admission year, years since admission, age at admission and admission category, 1980-2016.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4310000901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-imdb-income-admission-category
+  name: Immigrant income by admission year and immigrant admission category, Canada and provinces (43-10-0010-01)
+  name_fr: Revenu des immigrants selon l'année d'admission et catégorie d'admission d'immigrant, Canada et provinces (43-10-0010-01)
+  description: IMDB income of immigrant taxfilers by admission category and pre-admission experience, by years since admission, 1980-2016.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4310001001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-imdb-income-pre-admission
+  name: Immigrant income by admission year and pre-admission experience, Canada and provinces (43-10-0011-01)
+  name_fr: Revenu des immigrants selon l'année d'admission et l'expérience avant l’admission, Canada et provinces (43-10-0011-01)
+  description: IMDB income of immigrants by pre-admission experience, world area, admission category and official-language ability, 1980-2016.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4310001101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-imdb-mobility-provinces
+  name: Mobility of immigrant tax filers, Canada and provinces (43-10-0012-01)
+  name_fr: Mobilité des immigrants déclarants, Canada et provinces (43-10-0012-01)
+  description: IMDB retention and mobility of immigrant taxfilers by province of admission, admission category and pre-admission experience, 1996-2016.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4310001201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-imdb-mobility-income-birth-area
+  name: Mobility and income of immigrant taxfilers by birth area and admission year (43-10-0015-01)
+  name_fr: Mobilité et revenu des immigrants déclarants selon la région de naissance et l'année d'admission (43-10-0015-01)
+  description: IMDB mobility and income of immigrant taxfilers by birth area, admission category and years since admission, 2006-2015.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4310001501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-imdb-economic-outcomes-cma-2023
+  name: Immigrant taxfilers by economic outcomes and tax year, Canada, provinces and census metropolitan areas, 2023 constant dollars (43-10-0030-01)
+  name_fr: Immigrants déclarants selon les résultats économiques et l'année d'imposition, Canada, provinces et régions métropolitaines de recensement, dollars constants de 2023 (43-10-0030-01)
+  description: IMDB employment and income outcomes of immigrant taxfilers by admission year, category, language and pre-admission experience, to tax year 2023.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4310003001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-imdb-child-immigrants-outcomes-2022
+  name: Economic outcomes of taxfiling immigrants admitted as children compared to Canadian taxfilers by age at taxation in 2022 (43-10-0075-01)
+  name_fr: Résultats économiques des déclarants immigrants admis en tant qu'enfant en comparaison aux déclarants canadiens selon l'âge à l'imposition en 2022 (43-10-0075-01)
+  description: IMDB comparison of income and low-income outcomes of immigrants admitted as children with Canadian-born taxfilers, by age at taxation 2022.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4310007501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-lfs-immigrants-3mma
+  name: Labour force characteristics of immigrants, three-month moving average, unadjusted for seasonality (14-10-0471-01)
+  name_fr: Caractéristiques de la population active des immigrants, moyennes mobiles de trois mois, données non désaisonnalisées (14-10-0471-01)
+  description: Monthly LFS three-month moving averages of employment, unemployment and participation of immigrants by country of birth, gender and age.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410047101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-lfs-immigrants-education-3mma
+  name: Labour force characteristics of immigrants by educational attainment, three-month moving average, unadjusted for seasonality (14-10-0086-01)
+  name_fr: Caractéristiques de la population active chez les immigrants selon le niveau de scolarité atteint, moyennes mobiles de trois mois, données non désaisonnalisées (14-10-0086-01)
+  description: Monthly LFS three-month moving averages of immigrant labour force status by educational attainment, gender and age group.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410008601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-csbc-tfwp-hiring-2023
+  name: Business or organization hired workers from another country through the Temporary Foreign Worker Program in the last 12 months, Q2 2023 (33-10-0678-01)
+  name_fr: Travailleurs d’un autre pays embauchés par l’entreprise ou l’organisme par l’intermédiaire du Programme des travailleurs étrangers temporaires au cours des 12 derniers mois, deuxième trimestre de 2023
+  description: Canadian Survey on Business Conditions share of businesses that hired workers through the TFWP in the previous 12 months, by business characteristics.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310067801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-tfw-agriculture-jobs
+  name: Jobs filled by temporary foreign workers in the agriculture sector, and agricultural operations with at least one temporary foreign worker (32-10-0219-01)
+  name_fr: Emplois pourvus par des travailleurs étrangers temporaires agricoles et d’exploitations employant au moins un travailleur par province (32-10-0219-01)
+  description: Number of agricultural jobs filled by temporary foreign workers and farms employing at least one TFW, by province, 2016-2018.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3210021901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - agriculture
+    - labour
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-tfw-agriculture-farm-revenue
+  name: Temporary foreign workers in the agriculture sector, by category of farm revenue (32-10-0220-01)
+  name_fr: Travailleurs étrangers temporaires agricoles par catégorie de revenu d'exploitation agricole (32-10-0220-01)
+  description: Temporary foreign workers on farms by industry and farm revenue class, Canada and provinces, 2016 to 2024.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3210022001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - agriculture
+    - labour
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-psis-graduates-citizenship
+  name: Postsecondary graduates, by status of student in Canada, country of citizenship and CIP, STEM and BHASE groupings (37-10-0185-01)
+  name_fr: Diplômés postsecondaires, selon le statut de l'étudiant au Canada, le pays de citoyenneté et la Classification des programmes d'enseignement, regroupements STIM et SACHES (37-10-0185-01)
+  description: PSIS counts of postsecondary graduates by international or domestic status, country of citizenship, institution type and field of study.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3710018501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - education_and_training
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-census-2021-admission-language
+  name: Period of immigration by first official language spoken, place of birth, admission category, and pre-admission experience, 2021 Census (98-10-0372-01)
+  name_fr: 'Période d''immigration selon la première langue officielle parlée, le lieu de naissance, la catégorie d''admission, et l''expérience avant l''admission : Canada, provinces et territoires et régions métrop'
+  description: 2021 Census immigrants by period of immigration, place of birth, admission category and applicant type, pre-admission experience and language.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810037201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - language_and_linguistics
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-census-2021-occupation-admission
+  name: Occupation by highest level of education, period of immigration and admission category, 2021 Census (98-10-0316-01)
+  name_fr: 'Profession selon le plus haut niveau de scolarité, la période d''immigration et la catégorie d''admission : Canada, provinces et territoires (98-10-0316-01)'
+  description: 2021 Census immigrants' occupation (NOC 2021 unit group) by admission category, applicant type, period of immigration and education.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810031601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-census-2021-lfs-admission-location-study
+  name: Labour force status by period of immigration, admission category, highest level of education and location of study, 2021 Census (98-10-0441-01)
+  name_fr: 'Situation d’activité, selon la période d’immigration, la catégorie d’admission, le plus haut niveau de scolarité et le lieu des études, pour les immigrants arrivés au Canada en 1980 ou après : Canada,'
+  description: 2021 Census labour force status of immigrants since 1980 by admission category, education level and Canadian or foreign location of study.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810044101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-census-2021-class-worker-admission
+  name: Class of worker including job permanency by industry groups, immigrant status, period of immigration and admission category, 2021 Census (98-10-0600-01)
+  name_fr: Catégorie de travailleur incluant la permanence de l'emploi selon les groupes d'industries, le statut d’immigrant et la période d’immigration, la catégorie d'admission et le type de demandeur, l’âge e
+  description: 2021 Census class of worker and job permanency by NAICS industry group, immigrant status, period of immigration and admission category.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810060001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-census-2021-health-professionals-immigrant
+  name: Immigrant status and place of birth of healthcare professionals, by occupation and first official language spoken, 2021 Census (98-10-0660-01)
+  name_fr: 'Statut d’immigrant et lieu de naissance des professionnels de la santé, selon la profession et la première langue officielle parlée : Canada, Québec, Nouveau-Brunswick, Canada hors Québec et Nouveau-B'
+  description: 2021 Census counts of healthcare professionals by health occupation, immigrant status, place of birth and first official language.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810066001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-enterprises-immigrant-owner
+  name: Number of enterprises in Canada, by geography and immigrant status of owner (33-10-0840-01)
+  name_fr: Nombre d’entreprises au Canada, selon la région géographique et le statut d’immigrant du propriétaire (33-10-0840-01)
+  description: CEEDD-based counts of enterprises by immigrant status of owner, employer status and revenue threshold, Canada and provinces, 2019-2021.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310084001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-fols-immigrant-1971-2021
+  name: Population by first official language spoken, immigrant status, period of immigration and geography, 1971 to 2021 (15-10-0036-01)
+  name_fr: Population selon la première langue officielle parlée, le statut d'immigrant, la période d'immigration et la géographie, 1971 à 2021 (15-10-0036-01)
+  description: Census series 1971-2021 of population by first official language spoken and immigrant status / period of immigration.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1510003601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - language_and_linguistics
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-immigrants-last-residence-archived
+  name: Immigrants to Canada, by country of last permanent residence (archived) (17-10-0010-01)
+  name_fr: Immigrants au Canada, selon le pays de dernière résidence permanente (17-10-0010-01)
+  description: Archived quarterly counts of immigrants to Canada by country of last permanent residence, 1955 to 2013.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710001001
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - history_and_archaeology
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-immigrants-destination-archived
+  name: Immigrants to Canada, by province or territory of destination (archived) (17-10-0011-01)
+  name_fr: Immigrants au Canada, selon la province ou territoire de la destination (17-10-0011-01)
+  description: Archived quarterly counts of immigrants to Canada by province or territory of destination, 1946 to 2004.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710001101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - history_and_archaeology
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-emigrants-archived
+  name: Total emigrants from Canada, by province or territory of origin (archived) (17-10-0012-01)
+  name_fr: Émigrants totaux du Canada, selon la province ou territoire d'origine (17-10-0012-01)
+  description: Archived quarterly estimates of total emigrants from Canada by province or territory of origin, 1951 to 2004.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710001201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - persons
+    - history_and_archaeology
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds

@@ -2796,3 +2796,92 @@
     code: 200
     via: http
     final_url: https://data.winnipeg.ca/Recreation/LeisureONLINE-Activity-Charges/92vb-ibgb
+- id: mb-winnipeg-zoning-parcels
+  name: Zoning By-law Parcels and Zoning Information (Winnipeg)
+  description: Parcel-based zoning designations for all Winnipeg properties under Zoning By-law 200/2006 and Downtown Zoning By-law 100/2004; updated weekly.
+  url: https://data.winnipeg.ca/d/dxrp-w6re
+  type: dataset
+  publisher: City of Winnipeg (Planning, Property and Development)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: dxrp-w6re
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/City-Planning/City-of-Winnipeg-Zoning-By-law-Parcels-and-Zoning-/dxrp-w6re
+- id: mb-winnipeg-development-permit-counts
+  name: Development Permits Application Counts (Winnipeg)
+  description: Daily aggregate counts of Winnipeg development permit applications since 2023 by category and application type.
+  url: https://data.winnipeg.ca/d/wbyv-ks6y
+  type: dataset
+  publisher: City of Winnipeg (Planning, Property and Development)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: wbyv-ks6y
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Development-Approvals-Building-Permits-Inspections/Development-permits-application-counts/wbyv-ks6y
+- id: mb-winnipeg-compensation-disclosure
+  name: City of Winnipeg Compensation Disclosure
+  description: City of Winnipeg annual list of employees and council members paid above the Public Sector Compensation Disclosure Act threshold, in descending order of compensation.
+  url: https://legacy.winnipeg.ca/cao/reports/2024-Compensation-Disclosure.pdf
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - labour
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://www.winnipeg.ca/
+  openness_note: Annual PDF report under Manitoba's Public Sector Compensation Disclosure Act; URL is one year's edition, no landing page found.
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

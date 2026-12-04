@@ -1693,3 +1693,123 @@
     status: ok
     code: 200
     via: http
+- id: sk-ort-decisions
+  name: Office of Residential Tenancies decisions, Saskatchewan (CanLII SKORT)
+  description: Saskatchewan Office of Residential Tenancies hearing decisions published on CanLII (SKORT collection) for tenancy law research.
+  url: https://www.canlii.org/en/sk/skort/
+  docs_url: https://www.saskatchewan.ca/government/government-structure/boards-commissions-and-agencies/office-of-residential-tenancies
+  type: portal
+  publisher: Office of Residential Tenancies (Saskatchewan)
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - law
+    - society_and_culture
+  licence: terms-of-use
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: blocked
+    code: 403
+    via: http
+- id: sk-worksafe-industry-statistics
+  name: WorkSafe Saskatchewan industry injury and fatality statistics
+  description: WorkSafe Saskatchewan yearly workplace injury and fatality statistics sheets by industry (agriculture, construction, health care, mining, oil and gas, etc.).
+  url: https://www.worksafesask.ca/worksafe-statistics/
+  type: dataset
+  publisher: WorkSafe Saskatchewan (Saskatchewan WCB and Ministry of Labour Relations and Workplace Safety)
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - labour
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://www.worksafesask.ca/
+  openness_note: Statistics sheets on the WorkSafe website; no open licence stated.
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-lrb-decisions
+  name: Saskatchewan Labour Relations Board decisions
+  description: Saskatchewan Labour Relations Board reasons for decision by year, plus adjudicator decisions on employment standards, OHS and wage assessment appeals.
+  url: https://www.sasklabourrelationsboard.com/decisions
+  type: portal
+  publisher: Saskatchewan Labour Relations Board
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - labour
+    - law
+  licence: terms-of-use
+  licence_url: https://www.sasklabourrelationsboard.com/
+  openness_note: Decisions on the Board website; no open licence stated.
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-lrb-certification-orders
+  name: Saskatchewan Labour Relations Board certification orders
+  description: Searchable PDF of all certified bargaining relationships between employers and unions in Saskatchewan, with amendments and rescissions.
+  url: https://www.sasklabourrelationsboard.com/decisions/certification-orders
+  type: dataset
+  publisher: Saskatchewan Labour Relations Board
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - labour
+    - law
+  licence: terms-of-use
+  licence_url: https://www.sasklabourrelationsboard.com/
+  openness_note: Single searchable PDF on the Board website; no open licence stated.
+  formats:
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-sinp-processing-statistics
+  name: Saskatchewan Immigrant Nominee Program (SINP) processing statistics
+  description: Quarterly SINP processing times by category and pathway, employer position assessments, second reviews and sector nomination caps.
+  url: https://www.saskatchewan.ca/residents/moving-to-saskatchewan/live-in-saskatchewan/by-immigrating/saskatchewan-immigrant-nominee-program/sinp-processing-statistics
+  type: dataset
+  publisher: Government of Saskatchewan (Immigration and Career Training)
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - persons
+    - labour
+  licence: terms-of-use
+  licence_url: https://www.saskatchewan.ca/terms-of-use
+  openness_note: Web page; no open licence stated.
+  formats:
+    - HTML
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

@@ -920,3 +920,99 @@
     status: ok
     code: 200
     via: http
+- id: nl-public-sector-compensation-disclosure
+  name: Newfoundland and Labrador public sector compensation disclosure (Public Sector Compensation Transparency Act)
+  description: Annual NL lists of public sector employees paid over $100,000, for the core public service and public bodies (health, Memorial University, CNA, etc.).
+  url: https://www.gov.nl.ca/exec/tbs/home/publications/compensation-disclosure/compensation-disclosure-2025/
+  type: dataset
+  publisher: Government of Newfoundland and Labrador (Treasury Board Secretariat)
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - labour
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://www.gov.nl.ca/copyright/
+  openness_note: Lists published as documents on gov.nl.ca; no open licence stated.
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nl-occupation-projections
+  name: Newfoundland and Labrador Occupation Projections
+  description: NL projections of demand, attrition and job openings for 187 occupational groups to 2035, with job-prospect ratings; Excel and PDF tables.
+  url: https://www.gov.nl.ca/fin/economics/occ-default/
+  type: dataset
+  publisher: Government of Newfoundland and Labrador (Department of Finance, Economics Division)
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.gov.nl.ca/copyright/
+  openness_note: Downloadable Excel/PDF under gov.nl.ca terms; no open licence stated.
+  formats:
+    - XLSX
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nl-labour-market-dashboard
+  name: Newfoundland and Labrador Labour Market Dashboard
+  description: NL Labour Market Information dashboard with recent employment and workforce indicators and links to occupational forecast reports.
+  url: https://www.gov.nl.ca/labourmarketinformation/insights-2/
+  type: portal
+  publisher: Government of Newfoundland and Labrador
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - labour
+  licence: terms-of-use
+  licence_url: https://www.gov.nl.ca/copyright/
+  openness_note: Dashboard on gov.nl.ca; no bulk download or open licence seen.
+  formats:
+    - HTML
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nl-pnp-aip-invitations-to-apply
+  name: Newfoundland and Labrador PNP and AIP Invitations to Apply (ITA) updates
+  description: Dates and counts of Invitations to Apply issued under NL's Expression of Interest model, split between NLPNP and Atlantic Immigration Program.
+  url: https://www.gov.nl.ca/immigration/invitations-to-apply-updates/
+  type: dataset
+  publisher: Government of Newfoundland and Labrador (Office of Immigration and Multiculturalism)
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - persons
+    - labour
+  licence: terms-of-use
+  licence_url: https://www.gov.nl.ca/disclaimer/
+  openness_note: Web page; no open licence stated.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

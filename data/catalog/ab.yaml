@@ -24,8 +24,8 @@
     fq: type:opendata
   verified:
     date: '2026-12-03'
-    status: broken
-    code: 502
+    status: ok
+    code: 200
     via: http
 - id: ab-511-api
   name: 511 Alberta developer API
@@ -456,8 +456,8 @@
     endpoint: https://osmdatacatalog.alberta.ca/api/3/action
   verified:
     date: '2026-12-03'
-    status: broken
-    code: 520
+    status: ok
+    code: 200
     via: http
 - id: ab-water-wells
   name: Alberta Water Well Information Database
@@ -1958,7 +1958,7 @@
     platform: ckan
     endpoint: https://open.alberta.ca/api/3/action
     id: municipal-financial-and-statistical-data
-  metadata_modified: '2026-11-27'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -2016,8 +2016,8 @@
   metadata_modified: '2026-10-15'
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: ab-elections-financial-disclosure
   name: Elections Alberta Financial Disclosure
@@ -2317,8 +2317,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: ab-visitor-profiles
   name: Alberta visitor profiles
@@ -3425,7 +3425,7 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.albertalobbyistregistry.ca/apex/f?p=171:CMS:13717441638283::::CMS_SITE%2CCMS_PAGE:ABLBY%2CHOME
+    final_url: https://www.albertalobbyistregistry.ca/apex/f?p=171:CMS:8597106829595::::CMS_SITE%2CCMS_PAGE:ABLBY%2CHOME
 - id: ab-purchasing-connection
   name: Alberta Purchasing Connection
   description: Alberta's public tendering portal for government, MASH-sector and agency opportunities, with addenda and award information.
@@ -4536,9 +4536,10 @@
   metadata_modified: '2026-08-11'
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
+    final_url: https://open.alberta.ca/opendata/alberta-annual-births-totals
 - id: ab-annual-deaths-totals
   name: Alberta annual deaths totals
   description: Total number of deaths occurring in Alberta, by year, from Vital Statistics.
@@ -4675,8 +4676,8 @@
   metadata_modified: '2026-04-20'
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: ab-vehicle-registrations-fuel-type
   name: Motorized vehicle registrations by fuel type, Alberta
@@ -6411,8 +6412,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: ab-provincial-dem
   name: Alberta Provincial Digital Elevation Model
@@ -6459,8 +6460,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: error
-    code: null
+    status: broken
+    code: 500
     via: http
 - id: ab-alberta-on-record
   name: Alberta On Record (provincial archival descriptions database)
@@ -6824,6 +6825,536 @@
     endpoint: https://open.alberta.ca/api/3/action
     id: alberta-non-profit-listing
   metadata_modified: '2026-11-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-average-rent-by-municipality
+  name: Average rent by municipality, Alberta
+  description: Average rents by municipality, year and unit type (bachelor to 3-bedroom) in non-subsidized buildings of 3+ units, from the Regional Dashboard.
+  url: https://open.alberta.ca/opendata/average-rents-by-municipality
+  type: dataset
+  publisher: Government of Alberta (Jobs, Economy and Northern Development)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ab-ogla
+  formats:
+    - CSV
+    - XLSX
+    - JSON
+    - XML
+    - URI
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: average-rents-by-municipality
+  metadata_modified: '2023-06-08'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-rtdrs-annual-report
+  name: Residential Tenancy Dispute Resolution Service (RTDRS) annual report, Alberta
+  description: 'Annual reports of Alberta''s landlord-tenant tribunal: applications, hearings, outcomes and communities served.'
+  url: https://open.alberta.ca/publications/rtdrs-annual-report
+  type: dataset
+  publisher: Government of Alberta (Service Alberta and Red Tape Reduction)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - law
+    - society_and_culture
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-housing-market-notes
+  name: Housing Market Notes, Alberta
+  description: 'Quarterly Alberta Treasury Board and Finance analysis of housing market data (CREA, CMHC, StatCan): sales, prices, starts, rents.'
+  url: https://open.alberta.ca/publications/housing-market-notes
+  type: dataset
+  publisher: Government of Alberta (Treasury Board and Finance)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-apprenticeship-labour-force-statistics
+  name: Apprenticeship and Provincial Labour Force Statistics (Alberta)
+  description: Alberta apprenticeship total and new registrations alongside labour force, employed, unemployed and unemployment rate for the last six calendar years, with per cent change.
+  url: https://open.alberta.ca/opendata/apprenticeship-and-provincial-labour-force-statistics
+  type: dataset
+  publisher: Government of Alberta (Advanced Education)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - labour
+    - education_and_training
+  licence: ab-ogla
+  formats:
+    - CSV
+    - XLS
+    - XML
+    - JSON
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 6d6ded6f-22ca-4888-aba5-e18b9def94b2
+  metadata_modified: '2026-05-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-apprentices-by-branch
+  name: Total and New Apprentices Registered by Branch (Alberta)
+  description: Total and new apprentices registered in the most recent calendar year in each branch of Alberta trades that have branches.
+  url: https://open.alberta.ca/opendata/total-and-new-apprentices-registered-by-branch
+  type: dataset
+  publisher: Government of Alberta (Advanced Education)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - labour
+    - education_and_training
+  licence: ab-ogla
+  formats:
+    - XLS
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 69902171-5064-4ff0-b7d9-dbabe5e46448
+  metadata_modified: '2026-05-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-labour-force-by-economic-region
+  name: Labour Force Statistics by Economic Region (Alberta)
+  description: Monthly labour force, employment and unemployment statistics for Alberta's economic regions (CSV).
+  url: https://open.alberta.ca/opendata/labour-force-statistics-by-economic-region
+  type: dataset
+  publisher: Government of Alberta (Jobs, Economy, Trade and Immigration)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - labour
+  licence: ab-ogla
+  formats:
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 72403128-3e98-47e2-a196-5e9aebd5955e
+  metadata_modified: '2026-04-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-job-vacancies
+  name: Job Vacancies (Alberta)
+  description: Alberta job vacancies, payroll employees and vacancy rates by industry and region, using Statistics Canada's definition of a vacant position.
+  url: https://open.alberta.ca/opendata/job-vacancies
+  type: dataset
+  publisher: Government of Alberta (Jobs, Economy, Trade and Immigration)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - XLS
+    - CSV
+    - XML
+    - JSON
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 446cc4d9-6a1a-4a3e-8864-dc3fc202a16d
+  metadata_modified: '2026-03-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-short-term-employment-forecast
+  name: Alberta's short-term employment forecast (data)
+  description: Alberta government short-term employment forecast data by occupation/industry, published as an Excel workbook on Alberta's Open Government Program.
+  url: https://open.alberta.ca/opendata/alberta-short-term-employment-forecast-data
+  type: dataset
+  publisher: Government of Alberta (Jobs, Economy and Trade)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 5aa1e993-61bf-42a1-9237-d61aee6d6e86
+  metadata_modified: '2026-06-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-occupational-outlook-equity-groups
+  name: 'Alberta''s occupational outlook: Indigenous, visible minorities and people with disabilities (data)'
+  description: Occupational outlook data for Alberta broken out for Indigenous people, visible minorities and people with disabilities, supporting equity-focused workforce planning.
+  url: https://open.alberta.ca/opendata/albertas-occupational-outlook-indigenous-visible-minorities-and-people-with-disabilities-data
+  type: dataset
+  publisher: Government of Alberta (Jobs, Economy and Trade)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - labour
+    - society_and_culture
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: e176111c-3fe2-4e11-aca7-94544e734c7f
+  metadata_modified: '2026-04-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-public-service-profile
+  name: Profile of the Alberta Public Service and employee distribution
+  description: Alberta Public Service employee distribution by age, salary, ministry, type of employment and work location.
+  url: https://open.alberta.ca/opendata/profile-of-the-alberta-public-service-employee-distribution
+  type: dataset
+  publisher: Government of Alberta (Service Alberta)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - labour
+    - government_and_politics
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 55e53f09-fc01-4b10-9673-b31ea30f3837
+  metadata_modified: '2026-06-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-ohs-survey-2018-19
+  name: 2018-19 Occupational Health and Safety survey (Alberta)
+  description: Microdata/results of Alberta's first population survey on occupational health and safety, providing baseline data on workplace safety perceptions and practices.
+  url: https://open.alberta.ca/opendata/2018-19-ohs-survey
+  type: dataset
+  publisher: Government of Alberta (Jobs, Economy and Trade)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - labour
+    - health_and_safety
+  licence: ab-ogla
+  formats:
+    - URI
+    - CSV
+    - XLSX
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 61b9e084-d8ae-4c50-a085-6e68e4caa08c
+  metadata_modified: '2025-11-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-workplace-incident-fatalities-wcb
+  name: Workplace incident fatalities accepted by the Workers' Compensation Board (Alberta annual reports)
+  description: Annual summaries of workplace incident fatalities accepted by WCB-Alberta, by industry sector and calendar year.
+  url: https://open.alberta.ca/publications/6539952
+  type: dataset
+  publisher: Government of Alberta (Jobs, Economy, Trade and Immigration)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - labour
+    - health_and_safety
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 9e1c554c-4c3e-453a-aaed-51be3af4c82a
+  metadata_modified: '2026-03-31'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-occupational-disease-fatalities-wcb
+  name: Occupational disease fatalities accepted by the Workers' Compensation Board (Alberta annual reports)
+  description: Annual summaries of occupational disease fatalities accepted by WCB-Alberta, by industry sector, for occupational disease surveillance.
+  url: https://open.alberta.ca/publications/6539248
+  type: dataset
+  publisher: Government of Alberta (Labour)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - labour
+    - health_and_safety
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 286c8506-ff36-467e-bce6-20e54b33e8b8
+  metadata_modified: '2026-06-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-minimum-wage-profile
+  name: Alberta minimum wage profile
+  description: Annual profile of Albertans whose average hourly earnings are at or below minimum wage, by demographic and job characteristics.
+  url: https://open.alberta.ca/publications/2292-9223
+  type: dataset
+  publisher: Government of Alberta (Jobs, Economy and Trade)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - labour
+    - society_and_culture
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 3027b65e-16f4-4442-bfa4-0ea73a73ec49
+  metadata_modified: '2026-03-31'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-wcb-premium-rates-history
+  name: WCB-Alberta premium rates from previous years
+  description: WCB-Alberta premium rate guides, highlights and premium rates by sector, rate group and industry for each year, showing industry claims-cost trends.
+  url: https://www.wcb.ab.ca/insurance-and-premiums/how-premiums-are-set/rate-setting/rates-from-previous-years.html
+  type: dataset
+  publisher: Workers' Compensation Board - Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - labour
+    - health_and_safety
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.wcb.ab.ca/
+  openness_note: Published as PDFs on the WCB-Alberta website; no open licence stated.
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-ait-data-research
+  name: Alberta Apprenticeship and Industry Training data and research library
+  description: Tradesecrets library of AIT Registrar's Reports and statistical overviews, AIT statistical profiles and apprenticeship education survey reports for Alberta.
+  url: https://tradesecrets.alberta.ca/regulation-resources/data/
+  type: dataset
+  publisher: Government of Alberta (Apprenticeship and Industry Training)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - labour
+    - education_and_training
+  licence: terms-of-use
+  licence_url: https://tradesecrets.alberta.ca/
+  openness_note: Reports on the Tradesecrets website; some editions are also on open.alberta.ca under OGL-Alberta.
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-collective-agreements-cbas
+  name: Alberta collective bargaining agreements online (Collective Bargaining Information Services)
+  description: Online search of collective agreements filed in Alberta, maintained by Alberta Labour's Collective Bargaining Information Services (mediation services site).
+  url: https://mediationservices.labour.alberta.ca/cbas/
+  docs_url: https://www.alrb.gov.ab.ca/collectiveagreements.html
+  type: portal
+  publisher: Government of Alberta (Collective Bargaining Information Services)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - labour
+    - law
+  licence: terms-of-use
+  licence_url: https://www.alberta.ca/disclaimer
+  openness_note: Search interface only; no open licence or bulk download stated.
+  formats:
+    - HTML
+    - PDF
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-alrb-decisions
+  name: Alberta Labour Relations Board decisions and index
+  description: Alberta Labour Relations Board decisions by year (2001-2026) under the Labour Relations Code, PSERA, OHS Act and Employment Standards Code, with an Excel index of decisions.
+  url: https://www.alrb.gov.ab.ca/decisions/decisions.html
+  docs_url: https://www.alrb.gov.ab.ca/decisions/ALRB_IndextoDecisions.xlsx
+  type: portal
+  publisher: Alberta Labour Relations Board
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - labour
+    - law
+  licence: terms-of-use
+  licence_url: https://www.alrb.gov.ab.ca/
+  openness_note: Decisions on the Board website and CanLII; no open licence stated.
+  formats:
+    - HTML
+    - PDF
+    - XLSX
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-immigrant-population-age-sex-2011
+  name: Distribution of the immigrant population by age and sex, Alberta (2011)
+  description: Alberta Official Statistic on the age and sex distribution of Alberta's immigrant population from the 2011 National Household Survey.
+  url: https://open.alberta.ca/opendata/distribution-of-the-immigrant-population-by-age-and-sex-alberta
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - persons
+    - society_and_culture
+  licence: ab-ogla
+  formats:
+    - CSV
+    - PDF
+  frequency: not_planned
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/5b7070f5-88e9-4027-9590-1079df2f3ac4
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-proportion-immigrants-economic-regions
+  name: Proportion of immigrants, Alberta economic regions (2011)
+  description: Alberta Official Statistic on the share of immigrants living in each of Alberta's eight economic regions, from the 2011 National Household Survey.
+  url: https://open.alberta.ca/opendata/proportion-of-immigrants-alberta-economic-regions
+  type: dataset
+  publisher: Government of Alberta
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - persons
+    - society_and_culture
+  licence: ab-ogla
+  formats:
+    - CSV
+    - PDF
+  frequency: not_planned
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/eb96616f-648e-4448-be4f-881dd8fdc26f
   verified:
     date: '2026-12-03'
     status: ok

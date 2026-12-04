@@ -2187,3 +2187,157 @@
     code: 200
     via: http
     final_url: https://gnb.socrata.com/GeoNB/Pipelines/ab8j-dc35
+- id: nb-work-stoppages
+  name: Work stoppages in New Brunswick
+  name_fr: Arrêts de travail au Nouveau-Brunswick
+  description: Strikes and lockouts in New Brunswick (work stoppages) published on the GNB open data portal.
+  url: https://gnb.socrata.com/d/cmus-qsns
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - labour
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: unknown
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://gnb.socrata.com
+    id: cmus-qsns
+  metadata_modified: '2023-06-28'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Business-and-Industry/Work-stoppages-in-New-Brunswick-Arr-ts-de-travail-/cmus-qsns
+- id: nb-apprenticeship-registrations
+  name: Number of apprenticeship program registrations in New Brunswick
+  name_fr: Nombre d'inscriptions à un programme d'apprentissage au Nouveau-Brunswick
+  description: Counts of apprenticeship program registrations in New Brunswick, bilingual table on the GNB open data portal.
+  url: https://gnb.socrata.com/d/xbn3-niqw
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - labour
+    - education_and_training
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: unknown
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://gnb.socrata.com
+    id: xbn3-niqw
+  metadata_modified: '2020-01-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Education-Post-Secondary-and-Skills-Training/Number-of-apprenticeship-program-registrations-in-/xbn3-niqw
+- id: nb-employee-wages-by-occupation
+  name: Employee wages by occupation, annual, 2014-2019, New Brunswick
+  name_fr: Salaires des employés par profession, annuel, 2014-2019, N.-B.
+  description: New Brunswick employee wages by occupation and sex, 2014-2019, showing the gender wage gap within the same occupations.
+  url: https://gnb.socrata.com/d/7rs5-bfs2
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - labour
+    - society_and_culture
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://gnb.socrata.com
+    id: 7rs5-bfs2
+  metadata_modified: '2020-08-11'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Economic-Participation-and-Prosperity/Employee-wages-by-occupation-annual-2014-2019-N-B-/7rs5-bfs2
+- id: nb-components-demographic-growth
+  name: Annual estimates of the components of demographic growth, New Brunswick, 1972 to present
+  name_fr: Estimations annuelles des composantes de la croissance démographique, Nouveau-Brunswick
+  description: New Brunswick population change from births, deaths, immigrants, emigrants, net non-permanent residents and interprovincial migration since 1972.
+  url: https://gnb.socrata.com/d/85wn-fcgu
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - persons
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://gnb.socrata.com
+    id: 85wn-fcgu
+  metadata_modified: '2026-10-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Population-and-Demographics/Annual-Estimates-of-the-Components-of-Demographic-/85wn-fcgu
+- id: nb-immigration-citizenship-by-sex-2016
+  name: Immigration and citizenship, by sex, 2016, New Brunswick
+  name_fr: Immigration et citoyenneté, selon le sexe, 2016, N.-B.
+  description: 2016 Census table of New Brunswick citizenship, immigrant status and period of immigration by sex.
+  url: https://gnb.socrata.com/d/e8ta-an7w
+  type: dataset
+  publisher: Government of New Brunswick
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - persons
+    - society_and_culture
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://gnb.socrata.com
+    id: e8ta-an7w
+  metadata_modified: '2019-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Gender-Diversity/Immigration-and-Citizenship-by-Sex-2016-N-B-Immigr/e8ta-an7w

@@ -4481,7 +4481,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: 4v8s-3kss
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -7581,3 +7581,419 @@
     status: ok
     code: 200
     via: http
+- id: ab-calgary-assessments-by-community
+  name: Assessments by Community (Calgary)
+  description: Number of property assessment accounts and assessed value by Calgary community, for comparing property values across neighbourhoods.
+  url: https://data.calgary.ca/d/p84b-7zbi
+  type: dataset
+  publisher: City of Calgary (Assessment)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: p84b-7zbi
+  metadata_modified: '2026-09-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Government/Assessments-by-Community/p84b-7zbi
+- id: ab-calgary-assessment-review-board-complaints
+  name: Assessment Review Board Complaints (Calgary)
+  description: Calgary Assessment Review Board decisions, mutual agreements, withdrawals and assessment amendments on property assessment complaints.
+  url: https://data.calgary.ca/d/myiv-ju9n
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - economics_and_industry
+    - law
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: myiv-ju9n
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Government/Assessment-Review-Board-Complaints/myiv-ju9n
+- id: ab-calgary-sdab-decisions
+  name: Subdivision and Development Appeal Board Decisions (Calgary)
+  description: Calgary SDAB decisions since 2014 on appeals of development permits and subdivision decisions.
+  url: https://data.calgary.ca/d/m84u-n3rp
+  type: dataset
+  publisher: City of Calgary (City Clerk)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - law
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: m84u-n3rp
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Government/Subdivision-and-Development-Appeal-Board-SDAB-Deci/m84u-n3rp
+- id: ab-calgary-development-permit-public-notices
+  name: Development Permit Public Notices (Calgary)
+  description: Development permits currently advertised for public notice in Calgary (published for two weeks as required by law), for appeals and community review.
+  url: https://data.calgary.ca/d/8rd9-gix2
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: 8rd9-gix2
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Government/Development-Permit-Public-Notices/8rd9-gix2
+- id: ab-calgary-building-inspection-results
+  name: Building Inspections Results (Calgary)
+  description: Results of inspections on Calgary building permits, including outstanding building code deficiencies; updated daily.
+  url: https://data.calgary.ca/d/8ced-xbvn
+  type: dataset
+  publisher: City of Calgary (Building Services)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - economics_and_industry
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: 8ced-xbvn
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Health-and-Safety/Building-Inspections-Results/8ced-xbvn
+- id: ab-edmonton-property-information
+  name: Property Information (Current Calendar Year), Edmonton
+  description: Property details (zoning, lot size, building characteristics) collected for Edmonton assessment interpretation; updated weekly.
+  url: https://data.edmonton.ca/d/dkk9-cj3x
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: dkk9-cj3x
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/City-Administration/Property-Information-Current-Calendar-Year-/dkk9-cj3x
+- id: ab-edmonton-zoning-bylaw
+  name: Zoning Bylaw Geographical Data (Edmonton)
+  description: Zone codes for all properties under Edmonton Zoning Bylaw, as mappable geometry; updated weekly.
+  url: https://data.edmonton.ca/d/fixa-tstc
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: fixa-tstc
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Thematic-Features/Zoning-Bylaw-Geographical-Data/fixa-tstc
+- id: ab-edmonton-risc-statistics
+  name: Residential Inspection Safety Compliance Team (RISC) Statistics, Edmonton
+  description: Sites and inspections by Edmonton RISC team on residential safety compliance in neighbourhoods since 2018; updated daily.
+  url: https://data.edmonton.ca/d/neti-4pt8
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: neti-4pt8
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Community-Development/Residential-Inspection-Safety-Compliance-Team-RISC/neti-4pt8
+- id: ab-edmonton-building-permit-processing-times
+  name: Building Permit Application and Inspection Processing Times (Edmonton)
+  description: Current processing times for Edmonton building permit applications and inspections, refreshed several times a day.
+  url: https://data.edmonton.ca/d/tdhd-tsk6
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: continual
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: tdhd-tsk6
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/dataset/Building-Permit-Application-and-Inspection-Process/tdhd-tsk6
+- id: ab-edmonton-public-job-opportunities
+  name: City of Edmonton Public Job Opportunities
+  description: City of Edmonton job postings open to the general public, refreshed four times daily, for labour demand and municipal hiring analysis.
+  url: https://data.edmonton.ca/d/7kmt-35ac
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - labour
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: 7kmt-35ac
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/City-Administration/Public-Job-Opportunities/7kmt-35ac
+- id: ab-calgary-census-2016-immigrant-country-of-birth
+  name: 2016 Census of Canada - Country of birth of immigrants (Calgary)
+  description: 2016 Census counts of Calgary immigrants by country of birth (private households), from Statistics Canada data published by the City.
+  url: https://data.calgary.ca/d/sebe-fds7
+  type: dataset
+  publisher: The City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - persons
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa/
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: sebe-fds7
+  metadata_modified: '2022-09-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Demographics/2016-Census-of-Canada-Country-of-birth-of-immigran/sebe-fds7
+- id: ab-calgary-census-2016-immigrant-continent-of-birth
+  name: 2016 Census of Canada - Continent of birth of immigrants (Calgary)
+  description: 2016 Census counts of Calgary immigrants by continent of birth (private households).
+  url: https://data.calgary.ca/d/t7pc-8wsh
+  type: dataset
+  publisher: The City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - persons
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa/
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: t7pc-8wsh
+  metadata_modified: '2022-09-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Demographics/2016-Census-of-Canada-Continent-of-birth-of-immigr/t7pc-8wsh
+- id: ab-calgary-population-components-2021
+  name: Calgary population components (2021 boundaries)
+  description: Components of Calgary population change (natural increase and net migration) on 2021 boundaries.
+  url: https://data.calgary.ca/d/sa58-i5tt
+  type: dataset
+  publisher: The City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - persons
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa/
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: irregular
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: sa58-i5tt
+  metadata_modified: '2024-06-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Demographics/Calgary-Population-Components-2021-boundaries-/sa58-i5tt

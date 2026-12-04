@@ -3802,7 +3802,7 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do;jsessionid=FA6BCDF2EF77FBB004A4470872EBB020?methode=afficher
+    final_url: https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do;jsessionid=7ADD9B52BF388B5FA7EF6F9D2C3AB01C?methode=afficher
 - id: qc-mcc-classified-heritage-buildings
   name: Heritage buildings classified by the Québec Minister of Culture
   name_fr: Immeubles patrimoniaux classés par le ministre de la Culture et des Communications
@@ -9672,6 +9672,390 @@
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: adultes-beneficiant-d-une-mesure-de-protection-selon-la-region-sociosanitaire-et-le-genre
   metadata_modified: '2026-05-07'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-densite-occupation-residentielle
+  name: Densité d'occupation résidentielle du territoire (Québec)
+  name_fr: Densité d'occupation résidentielle du territoire
+  description: Gridded estimate of residents per km2 across Quebec (50 m sampling), from census data, every five years since 2006.
+  url: https://www.donneesquebec.ca/recherche/dataset/densite-d-occupation-residentielle-du-territoire
+  type: dataset
+  publisher: Ministère des Affaires municipales et de l'Habitation du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: cc-by-sa-4.0
+  formats:
+    - ZIP
+    - PDF
+  frequency: P5Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: densite-d-occupation-residentielle-du-territoire
+  metadata_modified: '2024-08-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-shq-tableaux-de-bord
+  name: Tableaux de bord de la Société d'habitation du Québec
+  name_fr: Tableaux de bord de la Société d'habitation du Québec
+  description: SHQ dashboards on housing built through SHQ programs (units, average cost by stage) and condition of the HLM public housing stock.
+  url: https://www.quebec.ca/gouvernement/ministeres-organismes/societe-habitation/publications/tableaux-de-bord-shq
+  type: portal
+  publisher: Société d'habitation du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - society_and_culture
+    - government_and_politics
+  licence: terms-of-use
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-isq-mises-en-chantier
+  name: Mises en chantier (housing starts), Institut de la statistique du Québec
+  name_fr: Mises en chantier
+  description: ISQ monthly summary of Quebec housing starts (SAAR) adapted from CMHC, with Excel tables and comparison to Canada.
+  url: https://statistique.quebec.ca/fr/produit/publication/mises-chantier
+  type: dataset
+  publisher: Institut de la statistique du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  formats:
+    - HTML
+    - XLSX
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-tal-decisions
+  name: Tribunal administratif du logement decisions (via SOQUIJ)
+  name_fr: Décisions du Tribunal administratif du logement
+  description: Free access to Quebec housing tribunal (TAL) decisions on SOQUIJ, plus thematic decision summaries, for landlord-tenant research.
+  url: https://www.tal.gouv.qc.ca/en/decision/search-for-a-decision
+  type: portal
+  publisher: Tribunal administratif du logement
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - law
+    - society_and_culture
+  licence: terms-of-use
+  licence_url: https://soquij.qc.ca/a/en/conditions-of-use
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-effectif-fonction-publique
+  name: Effectif de la fonction publique du Québec
+  name_fr: Effectif de la fonction publique
+  description: Characteristics of Québec public service staff for one year and their five-year evolution (headcount, category, etc.), from the Secrétariat du Conseil du trésor.
+  url: https://www.donneesquebec.ca/recherche/dataset/effectif-de-la-fonction-publique
+  type: dataset
+  publisher: Secrétariat du Conseil du trésor (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - labour
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 89c01d07-8da6-4a20-972e-5306351a3f7f
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sante-personnes-au-travail-fonction-publique
+  name: Portrait statistique en santé des personnes au travail (fonction publique du Québec)
+  name_fr: Portrait statistique en santé des personnes au travail
+  description: Québec public service workplace health statistics covering prevention management, conflict and psychological harassment management, and related workforce health indicators.
+  url: https://www.donneesquebec.ca/recherche/dataset/portrait-statistique-en-sante-des-personnes-au-travail
+  type: dataset
+  publisher: Secrétariat du Conseil du trésor (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - labour
+    - health_and_safety
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: e970e5b8-646a-49a5-8545-9aaf5b77ffe3
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-spe-entreprises-organismes
+  name: Services publics d'emploi (SPE-EO) - entreprises et organismes
+  name_fr: 'Services publics d''emploi (SPE-EO) : entreprises et organismes'
+  description: Statistics on businesses and organizations taking part in Québec Public Employment Services (Services Québec) interventions, by selected characteristics.
+  url: https://www.donneesquebec.ca/recherche/dataset/services-publics-d-emploi-spe-eo-entreprises-et-organismes
+  type: dataset
+  publisher: Ministère de l'Emploi et de la Solidarité sociale (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: df94553f-7724-4a7d-a516-49fa18ba1917
+  metadata_modified: '2026-08-11'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-explorer-metiers-professions
+  name: Explorer des métiers et des professions (Québec labour market information by occupation)
+  name_fr: Explorer des métiers et des professions
+  description: Québec government occupation explorer (successor to IMT en ligne) with job descriptions, education levels and labour market outlooks by occupation, filterable by study level and discipline.
+  url: https://www.quebec.ca/emploi/informer-metier-profession/explorer-metiers-professions
+  type: portal
+  publisher: Gouvernement du Québec (Ministère de l'Emploi et de la Solidarité sociale)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - labour
+    - education_and_training
+  licence: terms-of-use
+  licence_url: https://www.quebec.ca/droit-auteur
+  openness_note: Web explorer under Québec.ca terms; bulk outlook data is published separately on Données Québec (qc-employment-outlook-occupation).
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-pstq-pool-occupations
+  name: Programme de sélection des travailleurs qualifiés – BDI – professions
+  name_fr: Programme de sélection des travailleurs qualifiés – BDI – professions
+  description: Main occupation of candidates holding an active Arrima expression of interest in Québec's skilled worker selection program (PSTQ).
+  url: https://www.donneesquebec.ca/recherche/dataset/programme-regulier-des-travailleurs-qualifies-professions
+  type: dataset
+  publisher: Ministère de l’Immigration, de la Francisation et de l’Intégration du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - persons
+    - labour
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: e1f949c8-4bd5-454f-bb33-b6fe10a433de
+  metadata_modified: '2026-11-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-pstq-pool-citizenship
+  name: Programme de sélection des travailleurs qualifiés – BDI – pays de citoyenneté
+  name_fr: Programme de sélection des travailleurs qualifiés – BDI – pays de citoyenneté
+  description: Country of citizenship of candidates with an active Arrima expression of interest in Québec's skilled worker selection program.
+  url: https://www.donneesquebec.ca/recherche/dataset/programme-regulier-des-travailleurs-qualifies-pays-de-residence
+  type: dataset
+  publisher: Ministère de l’Immigration, de la Francisation et de l’Intégration du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - persons
+    - labour
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: bc88b7c2-d6be-43ab-be5c-6ccee1c7f709
+  metadata_modified: '2026-11-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-pstq-invitations-occupations
+  name: Programme de sélection des travailleurs qualifiés – invitations – professions
+  name_fr: Programme de sélection des travailleurs qualifiés – invitations – professions
+  description: Main occupation of candidates invited to apply for permanent selection under Québec's PSTQ, by year and quarter.
+  url: https://www.donneesquebec.ca/recherche/dataset/programme-regulier-des-travailleurs-qualifies-invitations-professions
+  type: dataset
+  publisher: Ministère de l’Immigration, de la Francisation et de l’Intégration du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - persons
+    - labour
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: ea9c792e-fd42-42fa-8b87-afa5ea3e125d
+  metadata_modified: '2026-11-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-pstq-invitations-citizenship
+  name: Programme de sélection des travailleurs qualifiés – invitations – pays de citoyenneté
+  name_fr: Programme de sélection des travailleurs qualifiés – invitations – pays de citoyenneté
+  description: Country of citizenship of candidates invited to apply for permanent selection under Québec's PSTQ, by year and quarter.
+  url: https://www.donneesquebec.ca/recherche/dataset/programme-regulier-des-travailleurs-qualifies-invitations-pays-de-residence
+  type: dataset
+  publisher: Ministère de l’Immigration, de la Francisation et de l’Intégration du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - persons
+    - labour
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 13d7bc66-b703-4bec-b91d-a6b1d5e93371
+  metadata_modified: '2026-11-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-immigration-planning-2020-2022
+  name: Planification des admissions des personnes immigrantes au Québec 2020-2022
+  name_fr: Planification des admissions des personnes immigrantes au Québec 2020-2022
+  description: Planned immigrant admissions to Québec under the 2020-2022 multi-year plan and the annual immigration plans for 2020, 2021 and 2022.
+  url: https://www.donneesquebec.ca/recherche/dataset/planification-admissions-quebec
+  type: dataset
+  publisher: Ministère de l’Immigration, de la Francisation et de l’Intégration du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - persons
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: ece60285-c5fc-4235-8e0f-0adee6623516
+  metadata_modified: '2024-11-18'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-immigration-plan-2023
+  name: Plan d'immigration du Québec 2023
+  name_fr: Plan d'immigration du Québec 2023
+  description: Number of admissions planned in Québec's 2023 annual immigration plan, by immigration category.
+  url: https://www.donneesquebec.ca/recherche/dataset/plan-d-immigration-du-quebec-2023
+  type: dataset
+  publisher: Ministère de l’Immigration, de la Francisation et de l’Intégration du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - persons
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 3f428f7d-d9f9-4f3f-9541-e2470b2b6af5
+  metadata_modified: '2023-06-26'
   verified:
     date: '2026-12-03'
     status: ok

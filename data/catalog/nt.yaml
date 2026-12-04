@@ -850,3 +850,190 @@
     status: ok
     code: 200
     via: http
+- id: nt-housing-problems-core-need-by-community
+  name: Historical Housing Problems and Core Need by Community, NWT (2009-2019)
+  description: NWT Community Survey shares of households with housing problems and in core housing need, by community, 2009-2019.
+  url: https://opendata.gov.nt.ca/dataset/historical-housing-problems-and-core-need-by-community-2009-2019
+  docs_url: https://www.statsnwt.ca/Housing/housing-conditions/
+  type: dataset
+  publisher: Government of the Northwest Territories (NWT Bureau of Statistics)
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - society_and_culture
+  licence: nwt-tno
+  formats:
+    - HTML (links to files)
+  frequency: P5Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://opendata.gov.nt.ca/api/3/action
+    id: historical-housing-problems-and-core-need-by-community-2009-2019
+  metadata_modified: '2023-01-12'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-home-ownership-by-community
+  name: Home Ownership by Community, NWT (1981-2019)
+  description: Long-run home ownership rates by NWT community from census and NWT housing surveys, 1981-2019.
+  url: https://opendata.gov.nt.ca/dataset/home-ownership-by-community-1981-2019
+  docs_url: https://www.statsnwt.ca/Housing/housing-conditions/
+  type: dataset
+  publisher: Government of the Northwest Territories (NWT Bureau of Statistics)
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - society_and_culture
+  licence: nwt-tno
+  formats:
+    - HTML (links to files)
+  frequency: P5Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://opendata.gov.nt.ca/api/3/action
+    id: home-ownership-by-community-1981-2019
+  metadata_modified: '2023-01-12'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-homes-needing-major-repairs
+  name: Homes Needing Major Repairs by Community, NWT (1981-2019)
+  description: Share of dwellings needing major repairs by NWT community, 1981-2019.
+  url: https://opendata.gov.nt.ca/dataset/homes-needing-major-repairs-by-community-1981-2019
+  docs_url: https://www.statsnwt.ca/Housing/housing-conditions/
+  type: dataset
+  publisher: Government of the Northwest Territories (NWT Bureau of Statistics)
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - society_and_culture
+  licence: nwt-tno
+  formats:
+    - HTML (links to files)
+  frequency: P5Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://opendata.gov.nt.ca/api/3/action
+    id: homes-needing-major-repairs-by-community-1981-2019
+  metadata_modified: '2023-01-12'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-labour-force-activity
+  name: NWT labour force characteristics and activity (NWT Bureau of Statistics)
+  description: NWT labour force characteristics monthly and annually (2001-2021+) by sex, age, ethnicity, region, industry, occupation and class of worker, plus community labour force activity.
+  url: https://opendata.gov.nt.ca/dataset/labour-force-characteristics-monthly-nwt
+  docs_url: https://www.statsnwt.ca/labour-income/labour-force-activity/
+  type: dataset
+  publisher: Government of the Northwest Territories (Bureau of Statistics)
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - labour
+  licence: nwt-tno
+  formats:
+    - HTML (links to files)
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://opendata.gov.nt.ca/api/3/action
+    id: ed616e49-86a9-47b1-ae39-f4f93ffb0095
+  metadata_modified: '2023-01-13'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-earnings-and-wages
+  name: Historical NWT wage distribution (NWT Bureau of Statistics earnings and wages)
+  description: NWT employee wage distribution over time and by selected characteristics, from NWT Bureau of Statistics earnings and wages tables.
+  url: https://opendata.gov.nt.ca/dataset/historical-nwt-wage-distribution
+  docs_url: https://www.statsnwt.ca/labour-income/earnings-and-wages/
+  type: dataset
+  publisher: Government of the Northwest Territories (Bureau of Statistics)
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - labour
+  licence: nwt-tno
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://opendata.gov.nt.ca/api/3/action
+    id: 8bbbe908-5471-4cc0-a98b-c191e346d62c
+  metadata_modified: '2023-01-12'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-apprentices-by-trade
+  name: Apprentices by Type of Trade and by Gender, Canada and NWT
+  description: Registered apprentices by trade group and gender for the NWT compared with Canada, 2010 onward, from the NWT Bureau of Statistics.
+  url: https://opendata.gov.nt.ca/dataset/apprentices-by-type-of-trade-and-by-gender-canada-and-nwt-2010-to-2021
+  type: dataset
+  publisher: Government of the Northwest Territories (Bureau of Statistics)
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - labour
+    - education_and_training
+  licence: nwt-tno
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://opendata.gov.nt.ca/api/3/action
+    id: f29ef518-276a-4218-9968-a348bee344b2
+  metadata_modified: '2023-03-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-wscc-employer-rates
+  name: WSCC NWT and Nunavut employer assessment rates and maximum insurable remuneration
+  description: Workers' Safety and Compensation Commission assessment rate setting, average provisional rate and year's maximum insurable remuneration (YMIR) history for NWT and Nunavut.
+  url: https://wscc.nt.ca/employer-services/employer-rates
+  type: dataset
+  publisher: Workers' Safety and Compensation Commission (NWT and Nunavut)
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - labour
+    - health_and_safety
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://wscc.nt.ca/
+  openness_note: Rates page on WSCC website; class/subclass rate tables are in WSCC Connect; no open licence stated.
+  formats:
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
