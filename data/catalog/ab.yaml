@@ -3425,7 +3425,7 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.albertalobbyistregistry.ca/apex/f?p=171:CMS:8597106829595::::CMS_SITE%2CCMS_PAGE:ABLBY%2CHOME
+    final_url: https://www.albertalobbyistregistry.ca/apex/f?p=171:CMS:12905132089504::::CMS_SITE%2CCMS_PAGE:ABLBY%2CHOME
 - id: ab-purchasing-connection
   name: Alberta Purchasing Connection
   description: Alberta's public tendering portal for government, MASH-sector and agency opportunities, with addenda and award information.
@@ -5180,8 +5180,8 @@
   metadata_modified: '2026-05-07'
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: ab-agricultural-moisture-update
   name: Alberta agricultural moisture situation update
@@ -7355,6 +7355,229 @@
   auth: none
   also_listed_at:
     - https://open.canada.ca/data/en/dataset/eb96616f-648e-4448-be4f-881dd8fdc26f
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-traffic-collision-casualties
+  name: Traffic Collision Casualties, Alberta
+  description: Alberta Official Statistic on motor vehicle injuries and fatalities per year (2001-2014), from the annual traffic collision statistics.
+  url: https://open.alberta.ca/opendata/traffic-collision-casualties-alberta
+  type: dataset
+  publisher: Alberta Transportation
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - transport
+    - health_and_safety
+  licence: ab-ogla
+  formats:
+    - CSV
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 637075cb-e3f9-4d05-af19-ea2dc532eed3
+  metadata_modified: '2026-05-08'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-mvac-personal-injury-claims
+  name: Motor Vehicle Accident Claims (MVAC) personal injury claims, Alberta
+  description: Claims paid for personal injury under Alberta’s Motor Vehicle Accident Claims program (uninsured/hit-and-run), with amounts and recoverability.
+  url: https://open.alberta.ca/opendata/motor-vehicle-accident-claims-mvac-personal-injury-claims-2016-2017
+  type: dataset
+  publisher: Alberta Justice
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - health_and_safety
+    - transport
+    - law
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 3246d960-e325-4900-85bf-fe5cc5b627e7
+  metadata_modified: '2026-06-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-visits-expenditures-by-origin
+  name: Visits and expenditures by visitor origin, Alberta
+  description: 'Alberta Official Statistic: person-visits and tourism expenditures in Alberta by visitor origin, based on StatCan travel surveys.'
+  url: https://open.alberta.ca/opendata/visits-and-expenditures-by-visitor-origin
+  type: dataset
+  publisher: Government of Alberta (Economic Development, Trade and Tourism)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - CSV
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: visits-and-expenditures-by-visitor-origin
+  metadata_modified: '2026-06-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-all-season-resort-areas
+  name: Alberta all-season resort area designations
+  description: Maps of designated all-season resort areas on Alberta Crown land (e.g. Castle, Fortress, Nakiska) under the All-Season Resorts Act.
+  url: https://open.alberta.ca/opendata/designated-all-season-resort-areas-map
+  type: dataset
+  publisher: Government of Alberta (Tourism and Sport)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: designated-all-season-resort-areas-map
+  metadata_modified: '2026-09-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-calgary-yyc-passenger-statistics
+  name: Calgary International Airport (YYC) passenger statistics
+  description: Monthly enplaned and deplaned (E&D) passenger statistics for Calgary International Airport, published as a PDF on the YYC facts page.
+  url: https://www.yyc.com/en-us/about-us/facts-figures
+  type: dataset
+  publisher: Calgary Airport Authority
+  jurisdiction:
+    level: public-institution
+    region: AB
+  subjects:
+    - transport
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.yyc.com/en-us/terms-of-use
+  openness_note: Airport authority website PDF; no open licence stated.
+  formats:
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-afa-funding-summary
+  name: Alberta Foundation for the Arts funding summary
+  description: AFA funding distributed per fiscal year by funding opportunity (grant program), one XLSX per year.
+  url: https://open.alberta.ca/opendata/afa-funding-summary
+  type: dataset
+  publisher: Government of Alberta (Arts, Culture and Status of Women)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - arts_music_literature
+    - government_and_politics
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-afa-funding-by-region
+  name: Alberta Foundation for the Arts funding summary by region
+  description: AFA grants distributed per fiscal year broken down by Alberta region, one XLSX per year.
+  url: https://open.alberta.ca/opendata/alberta-foundation-for-the-arts-funding-by-region
+  type: dataset
+  publisher: Government of Alberta (Arts, Culture and Status of Women)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - arts_music_literature
+    - government_and_politics
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-public-library-statistics
+  name: Alberta public library statistics
+  description: Annual revenues, expenditures and service output measures of Alberta public libraries and library systems, plus local appropriation data.
+  url: https://open.alberta.ca/opendata/public-library-statistics
+  type: dataset
+  publisher: Government of Alberta (Municipal Affairs, Public Library Services)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - arts_music_literature
+    - government_and_politics
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-attendance-in-the-arts
+  name: Attendance in the arts by sex, Alberta
+  description: Alberta Official Statistic on adult attendance and participation in arts activities and events, 2005-06 to 2014-15, from an annual survey of 1,000 adults.
+  url: https://open.alberta.ca/opendata/attendance-andor-participation-in-the-arts-by-sex-alberta
+  type: dataset
+  publisher: Government of Alberta (Culture, Multiculturalism and Status of Women)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: ab-ogla
+  formats:
+    - CSV
+    - PDF
+  frequency: not_planned
+  auth: none
   verified:
     date: '2026-12-03'
     status: ok

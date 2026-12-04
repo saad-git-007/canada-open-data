@@ -3138,7 +3138,7 @@
   verified:
     date: '2026-12-03'
     status: blocked
-    code: 200
+    code: 403
     via: http
 - id: on-rpra-resource-recovery-reports
   name: RPRA Resource Recovery Reports (Blue Box, batteries, electronics, tires, HSP)
@@ -8304,8 +8304,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: on-dmg-gtha-cordon-count
   name: GTHA cordon count data (Durham, Halton, Hamilton, Peel, Toronto, York)
@@ -8327,8 +8327,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: on-vehicle-population
   name: Ontario registered vehicle population data
@@ -12528,6 +12528,383 @@
     endpoint: https://data.ontario.ca/api/3/action
     id: 07d10385-557a-42e7-8f63-5ebf79ae3324
   metadata_modified: '2021-01-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-inbound-visits
+  name: Ontario inbound visits by origin
+  name_fr: Visites d’entrée en Ontario
+  description: Annual number of visits to Ontario by origin (Ontario, other Canada, United States, overseas), from the Ministry of Tourism historical statistics.
+  url: https://data.ontario.ca/dataset/inbound-visits
+  type: dataset
+  publisher: Government of Ontario (Ministry of Tourism, Culture and Gaming)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: inbound-visits
+  metadata_modified: '2025-09-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-inbound-visits-by-country
+  name: Ontario inbound visits by overseas country
+  name_fr: Visites d’entrée par pays
+  description: Annual visits to Ontario from selected overseas countries, for international market analysis.
+  url: https://data.ontario.ca/dataset/inbound-visits-by-country
+  type: dataset
+  publisher: Government of Ontario (Ministry of Tourism, Culture and Gaming)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: inbound-visits-by-country
+  metadata_modified: '2025-09-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-inbound-visits-by-us-region
+  name: Ontario inbound visits by U.S. region
+  name_fr: Visites d’entrée en provenance de régions américaines
+  description: Annual visits to Ontario from selected U.S. regions, for U.S. market tracking.
+  url: https://data.ontario.ca/dataset/inbound-visits-by-us-state
+  type: dataset
+  publisher: Government of Ontario (Ministry of Tourism, Culture and Gaming)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: inbound-visits-by-us-state
+  metadata_modified: '2025-09-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-inbound-visitor-spending
+  name: Ontario inbound visitor spending by origin
+  name_fr: Dépenses des visiteurs d’entrée
+  description: Annual visitor spending in Ontario by origin (Ontario, other Canada, U.S., overseas).
+  url: https://data.ontario.ca/dataset/inbound-visitor-spending
+  type: dataset
+  publisher: Government of Ontario (Ministry of Tourism, Culture and Gaming)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: inbound-visitor-spending
+  metadata_modified: '2025-09-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-overnight-visits
+  name: Ontario overnight visits by origin
+  name_fr: Visites nocturnes
+  description: 'Annual overnight (one or more nights) visits to Ontario by origin: Ontario, other Canada, United States and overseas.'
+  url: https://data.ontario.ca/dataset/overnight-visits
+  type: dataset
+  publisher: Government of Ontario (Ministry of Tourism, Culture and Gaming)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: overnight-visits
+  metadata_modified: '2025-09-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-overnight-visits-by-country
+  name: Ontario overnight visits by overseas country
+  name_fr: Visites nocturnes par pays
+  description: Annual overnight visits to Ontario from selected overseas countries.
+  url: https://data.ontario.ca/dataset/overnight-visits-by-country
+  type: dataset
+  publisher: Government of Ontario (Ministry of Tourism, Culture and Gaming)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: overnight-visits-by-country
+  metadata_modified: '2025-09-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-overnight-visitor-spending-by-country
+  name: Ontario overnight visitor spending by overseas country
+  name_fr: Dépenses des visiteurs avec nuitée par pays
+  description: Annual spending in Ontario by overnight visitors from selected overseas countries.
+  url: https://data.ontario.ca/dataset/overnight-visitor-spending-by-country
+  type: dataset
+  publisher: Government of Ontario (Ministry of Tourism, Culture and Gaming)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: overnight-visitor-spending-by-country
+  metadata_modified: '2025-09-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-outbound-visitor-spending
+  name: Ontario outbound visitor spending by destination
+  name_fr: Dépenses des visiteurs de sortie
+  description: Annual travel spending by Ontario residents outside the province, by destination.
+  url: https://data.ontario.ca/dataset/outbound-visitor-spending
+  type: dataset
+  publisher: Government of Ontario (Ministry of Tourism, Culture and Gaming)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: outbound-visitor-spending
+  metadata_modified: '2025-09-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-outbound-visits-by-country
+  name: Ontario outbound visits by overseas country
+  name_fr: Visites de sortie par pays
+  description: Annual outbound visits by Ontario residents to selected overseas countries.
+  url: https://data.ontario.ca/dataset/outbound-visits-by-country
+  type: dataset
+  publisher: Government of Ontario (Ministry of Tourism, Culture and Gaming)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: outbound-visits-by-country
+  metadata_modified: '2026-06-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-outbound-overnight-visits
+  name: Ontario outbound overnight visits by destination
+  name_fr: Visites de sortie de nuit
+  description: Annual outbound overnight visits by Ontario residents to selected destinations.
+  url: https://data.ontario.ca/dataset/outbound-overnight-visits
+  type: dataset
+  publisher: Government of Ontario (Ministry of Tourism, Culture and Gaming)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: outbound-overnight-visits
+  metadata_modified: '2025-09-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-tourism-regions
+  name: Ontario tourism regions and regional tourism organizations
+  name_fr: Régions touristiques
+  description: List of Ontario's 13 tourism regions and their regional tourism organizations (CSV), to join tourism statistics to regions.
+  url: https://data.ontario.ca/dataset/tourism-regions
+  type: dataset
+  publisher: Government of Ontario (Ministry of Tourism, Culture and Gaming)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: tourism-regions
+  metadata_modified: '2023-11-15'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-mtc-tourism-current-performance
+  name: Ontario tourism current performance indicators (border crossings and visitors)
+  name_fr: Nombre de visiteurs aux passages frontaliers internationaux (Ontario)
+  description: Ontario Ministry of Tourism dashboard of inbound and outbound border crossings by province, length of stay and month, from 1972 to present.
+  url: https://data.ontario.ca/dataset/number-of-visitors-at-international-border-crossings
+  docs_url: https://www.mtc-currentperformance.com/Home.aspx
+  type: dataset
+  publisher: Government of Ontario (Ministry of Tourism, Culture and Gaming)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - economics_and_industry
+    - transport
+  licence: terms-of-use
+  licence_url: https://www.ontario.ca/page/terms-use
+  openness_note: Catalogued on data.ontario.ca under ontario.ca terms of use (not OGL); data served through an external web application.
+  formats:
+    - HTML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: number-of-visitors-at-international-border-crossings
+  metadata_modified: '2026-06-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-oac-grants-open-data
+  name: Ontario Arts Council grants lists (open data)
+  name_fr: Conseil des arts de l'Ontario - listes des subventions (données ouvertes)
+  description: Ontario Arts Council grants lists as CSV, one per fiscal year 2015-16 to 2025-26, with data dictionaries and a mapping of census divisions to OAC regions.
+  url: https://www.arts.on.ca/arts-in-your-community/open-data/
+  type: dataset
+  publisher: Ontario Arts Council
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - arts_music_literature
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://www.arts.on.ca/arts-in-your-community/open-data/
+  openness_note: Published under Ontario's Digital and Data Directive in machine-readable CSV; no licence named on the page.
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ontario-creates-tax-credit-statistics
+  name: Ontario Creates tax credit statistics
+  name_fr: Ontario Créatif - statistiques sur les crédits d'impôt
+  description: Applications received, certificates issued, estimated credit value and project value for Ontario's six cultural media tax credits (OFTTC, OPSTC, OIDMTC etc.), 2005-06 on.
+  url: https://www.ontariocreates.ca/research/statistics/open-data-1
+  type: dataset
+  publisher: Ontario Creates
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: on-oglo
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
   verified:
     date: '2026-12-03'
     status: ok

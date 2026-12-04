@@ -1770,7 +1770,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: fe104145-55ca-4c50-87fd-1436d55074f7
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -15844,7 +15844,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: toronto-s-dashboard-key-indicators
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -18646,6 +18646,2171 @@
     - GeoJSON
     - SHP
     - ArcGIS REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-area-speed-limit-reductions
+  name: Toronto area speed limit reductions (30 km/h)
+  description: Local roads and laneways where Toronto has reduced the area speed limit to 30 km/h under the Vision Zero speed management strategy.
+  url: https://open.toronto.ca/dataset/area-speed-limit-reductions/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: area-speed-limit-reductions
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-mobile-wysp-speed-summary
+  name: Toronto Mobile Watch Your Speed Program speed summary
+  description: Per-location summary of vehicle speeds observed by Toronto's mobile Watch Your Speed driver-feedback signs, for speeding analysis.
+  url: https://open.toronto.ca/dataset/mobile-watch-your-speed-program-speed-summary/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: mobile-watch-your-speed-program-speed-summary
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-safety-zone-wysp-monthly-summary
+  name: Toronto Safety Zone Watch Your Speed Program monthly summary
+  description: Monthly summary of observed vehicle speeds at each Toronto Safety Zone Watch Your Speed Program sign location.
+  url: https://open.toronto.ca/dataset/safety-zone-watch-your-speed-program-monthly-summary/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: safety-zone-watch-your-speed-program-monthly-summary
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-school-safety-zone-wysp-speed-counts
+  name: Toronto School Safety Zone Watch Your Speed Program detailed speed counts
+  description: Hourly counts of vehicle speeds in 5 km/h bins at Toronto School Safety Zone Watch Your Speed sign locations.
+  url: https://open.toronto.ca/dataset/school-safety-zone-watch-your-speed-program-detailed-speed-counts/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+    - ZIP
+    - CSV
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: school-safety-zone-watch-your-speed-program-detailed-speed-counts
+  metadata_modified: '2026-11-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-traffic-calming-database
+  name: Toronto traffic calming database
+  description: 'Vision Zero database of installed traffic calming measures in Toronto: traffic islands, speed cushions and speed humps.'
+  url: https://open.toronto.ca/dataset/traffic-calming-database/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: traffic-calming-database
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-traffic-parking-bylaw-schedules
+  name: Toronto traffic and parking by-law schedules (Chapter 950)
+  description: Machine-readable schedules of Toronto Municipal Code Chapter 950 (Traffic and Parking), incl. speed limits, prohibited turns, reserved lanes, no stopping.
+  url: https://open.toronto.ca/dataset/traffic-and-parking-by-law-schedules/
+  type: dataset
+  publisher: City of Toronto (Transportation Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - JSON
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: traffic-and-parking-by-law-schedules
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ttc-lrt-delay-data
+  name: TTC LRT delay data
+  description: Timing, location and cause of TTC LRT service delays, published monthly; complements the TTC subway, bus and streetcar delay datasets.
+  url: https://open.toronto.ca/dataset/ttc-lrt-delay-data/
+  type: dataset
+  publisher: Toronto Transit Commission
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+    - CSV
+    - XML
+    - JSON
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: ttc-lrt-delay-data
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-ase-camera-violations
+  name: Ottawa automated speed enforcement camera violations
+  description: Monthly automated speed enforcement camera violation counts by camera location in Ottawa; one layer per year (2020-2025) before cameras were switched off.
+  url: https://open.ottawa.ca/datasets/6cbbf9791c1e4e0aaacceba6df8fdfd2_0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - transport
+    - law
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-red-light-camera-violations
+  name: Ottawa red light camera violations
+  description: Monthly red light camera violation counts per intersection approach in Ottawa, published as one layer per year (2015-2026).
+  url: https://open.ottawa.ca/datasets/78db4678c5704ceb8293f8e1929d225b_0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - transport
+    - law
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-ase-camera-speed-data
+  name: Ottawa automated speed enforcement camera speed data
+  description: Monthly average speed, 85th percentile speed and speed limit compliance at each Ottawa automated speed enforcement camera location.
+  url: https://open.ottawa.ca/datasets/432723dbabc64909a075956eccd4ee03_0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-ase-removal-speed-monitoring
+  name: Ottawa speed monitoring after automated speed camera removal
+  description: Monthly average and 85th percentile speeds and compliance at Ottawa's eight original ASE pilot sites after cameras were deactivated on 13 Nov 2025.
+  url: https://open.ottawa.ca/datasets/52f34797978c44c1820b8b2d7a4ae3ed_0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-tabular-collision-data
+  name: Ottawa tabular transportation collision data
+  description: Record-level Ottawa collision data with date, time, location, classification (fatal, injury, PDO) and conditions; one layer per year (2013-2020).
+  url: https://open.ottawa.ca/datasets/bf701649829642d28fa2e400a7136bdd_0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-pedestrian-crossovers
+  name: Ottawa pedestrian crossover locations
+  description: Locations of pedestrian crossovers (PXOs) in Ottawa, where drivers must yield to crossing pedestrians (2019 inventory).
+  url: https://open.ottawa.ca/datasets/7ca6b8a8e36d4bada0bd166755c147cb_0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-school-crossing-guards
+  name: Ottawa adult school crossing guard locations
+  description: Locations of crossings staffed by Ottawa's Adult School Crossing Guard program, which helps children cross roads to and from school (2019).
+  url: https://open.ottawa.ca/datasets/eff64cda60674495af42e8fd95262ca8_0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-oc-transpo-safety-indicators
+  name: OC Transpo safety indicators
+  name_fr: Indicateurs de sécurité d'OC Transpo
+  description: 'Monthly OC Transpo safety KPIs reported to Transit Committee: customer injury rate, preventable collision frequency and employee injury occurrences.'
+  url: https://open.ottawa.ca/documents/69a9c427b4334d53864eb437ac677afa/about
+  type: dataset
+  publisher: City of Ottawa (OC Transpo)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.ottawa.ca/pages/open-data-licence
+  formats:
+    - XLSX
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-traffic-collisions
+  name: Hamilton traffic collisions
+  description: Hamilton reported traffic collisions 2008-2026 by year, month and location, with severity, pedestrian/cyclist involvement, light, surface and driver actions.
+  url: https://open.hamilton.ca/datasets/017c8bdcc3a342308ab68bd2ba0e2758_0
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-neighbourhood-speed-reduction-zones
+  name: Hamilton neighbourhood speed reduction zones
+  description: Vision Zero neighbourhood speed limit reductions in Hamilton (40 km/h residential, 30 km/h school zones) with completion year and status.
+  url: https://open.hamilton.ca/datasets/13528527370844de905ace56b21cb406_0
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-school-crossing-guards
+  name: Hamilton school crossing guard locations
+  description: School crossing guard locations in Hamilton with intersection type (e.g. 3-way, 4-way, mid-block, push button) and school board served.
+  url: https://open.hamilton.ca/datasets/6c403bff98b74f749c5626aa26528198_16
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-hsr-preventable-collisions
+  name: HSR bus distance travelled between preventable collisions
+  description: Kilometres Hamilton Street Railway (HSR) buses travel between preventable collisions, a transit safety performance measure.
+  url: https://open.hamilton.ca/datasets/7c778d48099243a0a319b0528baba931_2
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-speed-humps
+  name: Hamilton traffic speed humps
+  description: Locations of traffic speed humps installed on Hamilton streets for traffic calming.
+  url: https://open.hamilton.ca/datasets/8039f04fc6e340be8157efc59d9135a9_12
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-red-light-cameras
+  name: Hamilton red light cameras
+  description: Locations of red light cameras operated by the City of Hamilton at signalized intersections.
+  url: https://open.hamilton.ca/datasets/d880b4ad9b5c4e44b073d6d007e4df68_3
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - transport
+    - law
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-pedestrian-crossovers
+  name: Hamilton pedestrian crossovers
+  description: 'Locations of pedestrian crossovers (PXOs) in Hamilton by type: roadside signs, flashing lights and overhead signs.'
+  url: https://open.hamilton.ca/datasets/de2e122dcd824fcdacb8672b140f528b_2
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-community-safety-zones
+  name: Hamilton community safety zones
+  description: Hamilton road stretches signed as provincially legislated Community Safety Zones, where speeding fines are doubled.
+  url: https://open.hamilton.ca/datasets/dfba9620153b4f04a1b75de416830a6e_2
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - transport
+    - law
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-traffic-signals
+  name: Hamilton traffic signals
+  description: Locations of traffic signals in Hamilton, for road safety, signal and network analysis.
+  url: https://open.hamilton.ca/datasets/02880dcefded4a2ba5591d648d848ba5_4
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-road-patrol-compliance
+  name: Hamilton road patrol compliance
+  description: Monthly percent of Hamilton roads patrolled for defects to minimum maintenance standards (MMS), with patrol frequency set by road class.
+  url: https://open.hamilton.ca/datasets/39572f66755e4b74a2d69aaa8525730f_17
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-pothole-repair
+  name: Hamilton pothole repair performance
+  description: Monthly percent of reported potholes repaired within minimum maintenance standards (MMS) timelines in Hamilton.
+  url: https://open.hamilton.ca/datasets/0a3ace3c08c74d5094405fb2608f0c4e_16
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-york-vision-zero-countermeasures
+  name: York Region Vision Zero Traveller Safety Plan countermeasures
+  description: Completed and planned road safety countermeasures on York Region roads under the Vision Zero Traveller Safety Plan, with type and emphasis area.
+  url: https://insights-york.opendata.arcgis.com/datasets/0ab5db5ec0194db1ba3c47679d7418e5_0
+  type: dataset
+  publisher: Regional Municipality of York
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://insights-york.opendata.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-york-senior-safety-zones
+  name: York Region senior safety zones
+  description: Sections of York Region regional roads designated as Senior Safety Zones, maintained by the Region's Traffic Safety team.
+  url: https://insights-york.opendata.arcgis.com/datasets/0b9b413de25e40f5bf01c0268d1564c4_2
+  type: dataset
+  publisher: Regional Municipality of York
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://insights-york.opendata.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-brampton-community-safety-zones
+  name: Brampton community safety zones
+  description: Brampton Community Safety Zone road lines where speeding fines are increased, paired with the City's automated speed enforcement program.
+  url: https://geohub.brampton.ca/datasets/e4d6e469cb3d488387351490b3a6ee10_1
+  type: dataset
+  publisher: City of Brampton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Brampton
+  subjects:
+    - transport
+    - law
+  licence: cc-by-4.0
+  licence_url: https://geohub.brampton.ca/pages/terms-of-use
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-london-school-crossings
+  name: London school crossings
+  description: Designated school crossing locations in London, Ontario where school-aged children cross streets on their way to and from school.
+  url: https://opendata.london.ca/datasets/11e0b88ae41d481ca00201e2a55a837e_13
+  type: dataset
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://opendata.london.ca/pages/terms-of-use
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-london-traffic-signs
+  name: London traffic signs
+  description: Inventory of selected regulatory traffic signs owned and maintained by the City of London within the public road allowance.
+  url: https://opendata.london.ca/datasets/51b53a163cf64681a057c397208637d6_5
+  type: dataset
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata.london.ca/pages/terms-of-use
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-crossing-guards
+  name: Kitchener traffic crossing guard locations
+  description: Inventory of school crossing guard locations in Kitchener, maintained by Transportation Services and refreshed daily.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/2de3214e17fd49a6a79758f42934f41c_0
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.kitchener.ca/en/council-and-city-administration/open-data-licence.aspx
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-waterloo-region-former-speed-cameras
+  name: Region of Waterloo former speed enforcement cameras
+  description: Approximate locations of the Region of Waterloo's former municipal speed cameras in school zones on regional and area municipal roads.
+  url: https://rowopendata-rmw.opendata.arcgis.com/datasets/47ee6f5099494d43ac87a9fa40d1538d_67
+  type: dataset
+  publisher: Region of Waterloo
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Waterloo Region
+  subjects:
+    - transport
+    - law
+  licence: municipal-ogl
+  licence_url: https://rowopendata-rmw.opendata.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-niagara-falls-community-safety-zones
+  name: Niagara Falls community safety zones
+  description: Community Safety Zone road segments in the City of Niagara Falls with zone ID, street name, description and length.
+  url: https://open.niagarafalls.ca/datasets/06e64f742b41400687459465e83d674d_0
+  type: dataset
+  publisher: City of Niagara Falls
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Niagara Falls
+  subjects:
+    - transport
+    - law
+  licence: terms-of-use
+  licence_url: https://open.niagarafalls.ca/pages/terms-of-use
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-niagara-falls-crossing-guards
+  name: Niagara Falls crossing guard locations
+  description: Point locations of school crossing guards in the City of Niagara Falls, Ontario.
+  url: https://open.niagarafalls.ca/datasets/ad5eafeb9f194c298597c40327e1b38c_0
+  type: dataset
+  publisher: City of Niagara Falls
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Niagara Falls
+  subjects:
+    - transport
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://open.niagarafalls.ca/pages/terms-of-use
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ajax-traffic-calming
+  name: Ajax traffic calming
+  description: Point locations of all traffic calming measures in the Town of Ajax.
+  url: https://opendata.ajax.ca/datasets/a84feaca2d5c4eeaa688334a66fc6c78_24
+  type: dataset
+  publisher: Town of Ajax
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ajax
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: http://townofajax.maps.arcgis.com/sharing/rest/content/items/22e2d8e248724d7cb0310dc2db675abd/data
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-doors-open-2019
+  name: Doors Open Toronto 2019 buildings
+  description: Buildings open to the public in Doors Open Toronto 2019 (over 150 architecturally, historically and culturally significant sites), in JSON.
+  url: https://open.toronto.ca/dataset/doors-open-toronto-2019/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - JSON
+    - DOCX
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: doors-open-toronto-2019
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-nathan-phillips-square-events
+  name: Events at Nathan Phillips Square
+  description: Approved community and special events at Nathan Phillips Square, Toronto's civic square hosting about 1.8 million visitors a year.
+  url: https://open.toronto.ca/dataset/events-at-nathan-phillips-square/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: events-at-nathan-phillips-square
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-music-venues
+  name: Toronto music venues, spaces, studios and stores
+  description: Locations and details of Toronto music venues, rehearsal spaces, studios, retailers and supporting organizations (CSV, GeoJSON, SHP, GPKG).
+  url: https://open.toronto.ca/dataset/music-venues-spaces-studios-stores/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: music-venues-spaces-studios-stores
+  metadata_modified: '2026-11-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-musician-directory
+  name: Toronto Musician Directory
+  description: Directory of Toronto-based musicians available for live music events, with genres, for bookers and music-sector analysis.
+  url: https://open.toronto.ca/dataset/musician-directory/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: musician-directory
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-cultural-heritage-evaluation-opa-720
+  name: Toronto properties requiring a Cultural Heritage Evaluation Report (OPA 720)
+  description: Properties with potential cultural heritage value (incl. formerly listed after Bill 23) that require a Cultural Heritage Evaluation Report under OPA 720.
+  url: https://open.toronto.ca/dataset/properties-requiring-a-cultural-heritage-evaluation-report-under-opa-720/
+  type: dataset
+  publisher: City of Toronto
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: properties-requiring-a-cultural-heritage-evaluation-report-under-opa-720
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-mississauga-approved-culture-grants
+  name: Mississauga approved culture grants (2013-2018)
+  description: Culture grants approved by the City of Mississauga to arts and cultural organizations; one dataset per year 2013-2018 (2018 linked).
+  url: https://data.mississauga.ca/datasets/09da78ec06e84a7cbb695fcbbc370e87_0
+  docs_url: https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/Open_Data_Grants_2018/FeatureServer
+  type: dataset
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - arts_music_literature
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.mississauga.ca/pages/terms-of-use
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-mississauga-film-permits
+  name: Mississauga approved film permits (2015-2018)
+  description: Film permits approved by the City of Mississauga for productions shot in the city; yearly datasets 2015-2018 (2018 linked).
+  url: https://data.mississauga.ca/datasets/bf98747d74f6437db755aefbf11fc99d_0
+  docs_url: https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/Film_Report_2018/FeatureServer
+  type: dataset
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://data.mississauga.ca/pages/terms-of-use
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-mississauga-public-art-temporary
+  name: Mississauga Public Art Locations - Temporary
+  description: Temporary public art installations in Mississauga with type, location, media and acquisition details.
+  url: https://data.mississauga.ca/datasets/12bfcb2f4a9044949c4b47b0639c86d7_0
+  docs_url: https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/Open_Data_Public_Art_Temporary/FeatureServer
+  type: dataset
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://data.mississauga.ca/pages/terms-of-use
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-mississauga-library-count-week
+  name: Mississauga Library System annual activity (Count Week summary)
+  description: 'Mississauga Library annual activity: service hours, circulation, visits, workstation and wireless use, reference questions; yearly 2015-2018.'
+  url: https://data.mississauga.ca/datasets/449976645bac4457ac6cbb818077647f_0
+  docs_url: https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/Count_Week_Summary_2018/FeatureServer
+  type: dataset
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.mississauga.ca/pages/terms-of-use
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-mississauga-library-board-financials
+  name: Mississauga Public Library Board Statement of Operations (2012-2025)
+  description: Annual revenues, expenses and surplus/deficit of the Mississauga Public Library Board, 2012 to 2025; Statement of Financial Position also published.
+  url: https://data.mississauga.ca/datasets/d7f807e4ea1e47d9a108a058ab65ab22
+  type: dataset
+  publisher: City of Mississauga
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Mississauga
+  subjects:
+    - information_and_communications
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://data.mississauga.ca/pages/terms-of-use
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-london-live-music-venues
+  name: London (Ontario) Live Music Venues
+  description: Names and point locations of live music venues in London, Ontario.
+  url: https://opendata.london.ca/datasets/4165357c57ab44b0ac671fff0884d696_10
+  docs_url: https://maps.london.ca/server/rest/services/OpenData/OpenData_Community/MapServer/10
+  type: dataset
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://opendata.london.ca/pages/terms-of-use
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-london-heritage-conservation-districts
+  name: London (Ontario) Heritage Conservation Districts
+  description: Boundaries of heritage conservation districts designated under the Ontario Heritage Act in London, Ontario.
+  url: https://opendata.london.ca/datasets/accdfc5946194f1cad7507ca322e5c7a_6
+  docs_url: https://maps.london.ca/server/rest/services/OpenData/OpenData_Community/MapServer/6
+  type: dataset
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata.london.ca/pages/terms-of-use
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-london-libraries
+  name: London (Ontario) Libraries
+  description: Point locations of public libraries in London, Ontario, with owner, name and address.
+  url: https://opendata.london.ca/datasets/bc16dc17fb75479fa7588aa162fb8e22_3
+  docs_url: https://maps.london.ca/server/rest/services/OpenData/OpenData_Community/MapServer/3
+  type: dataset
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata.london.ca/pages/terms-of-use
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-public-art-industrial-artifacts
+  name: Kitchener Public Art and Industrial Artifacts
+  description: Inventory of public art and industrial artifacts in Kitchener, updated daily.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/3d76adf22ded4c738273eabac222c50b_0
+  docs_url: https://services1.arcgis.com/qAo1OsXi67t7XgmS/arcgis/rest/services/Public_Art_and_Industrial_Artifacts/FeatureServer
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - arts_music_literature
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://www.kitchener.ca/en/council-and-city-administration/open-data-licence.aspx
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-museums
+  name: Kitchener Museums
+  description: Inventory of museums in Kitchener.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/737cebec98414635bb45cf0621977d0d_0
+  docs_url: https://services1.arcgis.com/qAo1OsXi67t7XgmS/arcgis/rest/services/Museums/FeatureServer
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - arts_music_literature
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://www.kitchener.ca/en/council-and-city-administration/open-data-licence.aspx
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-public-libraries
+  name: Kitchener Public Library branches
+  description: Locations of Kitchener Public Library (KPL) branches.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/413adeea9c9543b68a0fb8d3b6a059c8_0
+  docs_url: https://services1.arcgis.com/qAo1OsXi67t7XgmS/arcgis/rest/services/Libraries/FeatureServer
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.kitchener.ca/en/council-and-city-administration/open-data-licence.aspx
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-little-libraries
+  name: Kitchener Little Libraries
+  description: Locations of little free libraries around the City of Kitchener.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/cc9cc665e24a468eaf35b7356c297b3f_0
+  docs_url: https://services1.arcgis.com/qAo1OsXi67t7XgmS/arcgis/rest/services/Little_Libraries/FeatureServer
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.kitchener.ca/en/council-and-city-administration/open-data-licence.aspx
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-landmark-venues
+  name: Kitchener Landmark Venue Information
+  description: Kitchener landmark venues with amenities and hours of operation, as used on the City website.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/e73143c7d50f4735bc84d5e604d4c58f_1
+  docs_url: https://services1.arcgis.com/qAo1OsXi67t7XgmS/arcgis/rest/services/Landmark_Venue_Information/FeatureServer
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - society_and_culture
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://www.kitchener.ca/en/council-and-city-administration/open-data-licence.aspx
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-heritage-conservation-districts
+  name: Kitchener Heritage Conservation Districts
+  description: Boundaries of Kitchener's heritage conservation districts.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/3ed6bb7c8460499e9b32ac4fee29cf2b_0
+  docs_url: https://services1.arcgis.com/qAo1OsXi67t7XgmS/arcgis/rest/services/Heritage_District/FeatureServer
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.kitchener.ca/en/council-and-city-administration/open-data-licence.aspx
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-waterloo-public-art
+  name: Waterloo (Ontario) Public Art
+  description: Locations of public art installations in the City of Waterloo, Ontario.
+  url: https://www.arcgis.com/home/item.html?id=d285c811e8a845c7904b15e711471f9c
+  docs_url: https://services.arcgis.com/ZpeBVw5o1kjit7LT/arcgis/rest/services/PublicArt/FeatureServer
+  type: dataset
+  publisher: City of Waterloo
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Waterloo
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://opendata-city-of-waterloo.opendata.arcgis.com/pages/open-data-licence
+  openness_note: Licence field blank on the ArcGIS item; City of Waterloo open data licence assumed from its portal.
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-waterloo-cultural-heritage-landscapes
+  name: Waterloo (Ontario) Cultural Heritage Landscapes
+  description: Inventory of Cultural Heritage Landscapes in the City of Waterloo, prepared in consultation with Archaeological Research Inc.
+  url: https://www.arcgis.com/home/item.html?id=8a346f548ec04e58922e9352c7ae10a3
+  docs_url: https://services.arcgis.com/ZpeBVw5o1kjit7LT/arcgis/rest/services/CulturalHeritageLandscapes/FeatureServer
+  type: dataset
+  publisher: City of Waterloo
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Waterloo
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata-city-of-waterloo.opendata.arcgis.com/pages/open-data-licence
+  openness_note: Licence field blank on the ArcGIS item; City of Waterloo open data licence assumed from its portal.
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-waterloo-historical-streets
+  name: Waterloo (Ontario) Historical Streets
+  description: Centrelines of historical roads in Waterloo where street alignment or name changed significantly, digitized from historical imagery and plans.
+  url: https://www.arcgis.com/home/item.html?id=11de2af24fe84c3e82a788ead6c9151c
+  docs_url: https://services.arcgis.com/ZpeBVw5o1kjit7LT/arcgis/rest/services/HistoricalStreets/FeatureServer
+  type: dataset
+  publisher: City of Waterloo
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Waterloo
+  subjects:
+    - history_and_archaeology
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata-city-of-waterloo.opendata.arcgis.com/pages/open-data-licence
+  openness_note: Licence field blank on the ArcGIS item; City of Waterloo open data licence assumed from its portal.
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-cambridge-museums
+  name: Cambridge (Ontario) Museums
+  description: Locations of museums in the City of Cambridge, Ontario.
+  url: https://www.arcgis.com/home/item.html?id=c49496d868814cffb6499265c331f720
+  docs_url: https://maps.cambridge.ca/arcgispub03/rest/services/OpenData2/MapServer/8
+  type: dataset
+  publisher: City of Cambridge
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Cambridge
+  subjects:
+    - arts_music_literature
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://www.cambridge.ca/mayor-city-council-government/open-data/
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-barrie-cultural-heritage
+  name: Barrie Cultural Heritage points
+  description: Cultural heritage points in the City of Barrie with type, location and description.
+  url: https://opendata.barrie.ca/datasets/8bd5c5bc1baa443684adcd687cac8ccc_0
+  docs_url: https://gispublic.barrie.ca/arcgis/rest/services/Open_Data/FacilitiesStreets/MapServer/0
+  type: dataset
+  publisher: City of Barrie
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Barrie
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: terms-of-use
+  openness_note: Item licence text is a City of Barrie copyright/disclaimer notice, not an open licence.
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-public-art
+  name: Kingston Public Art (Arts Walk)
+  description: Public art locations in Kingston supporting the City's Arts Walk story map.
+  url: https://opendatakingston.cityofkingston.ca/datasets/055aa20048fe42f2beb43208e3dcfacf_0
+  docs_url: https://services1.arcgis.com/5GRYvurYYUwAecLQ/arcgis/rest/services/kingstonartswalk/FeatureServer
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-museums
+  name: Kingston Museums
+  description: Locations of museums within the City of Kingston.
+  url: https://opendatakingston.cityofkingston.ca/datasets/c26c7ff633b640c79eb7fe0856ee4a70_1
+  docs_url: https://services1.arcgis.com/5GRYvurYYUwAecLQ/arcgis/rest/services/Museums/FeatureServer
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - arts_music_literature
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-theatres
+  name: Kingston Theatres
+  description: Locations of theatres in Kingston (from the City points-of-interest layer).
+  url: https://opendatakingston.cityofkingston.ca/datasets/2e538c7d77a6450d9193fc6aff99b3e1_75
+  docs_url: https://services1.arcgis.com/5GRYvurYYUwAecLQ/arcgis/rest/services/Theatres/FeatureServer
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-libraries
+  name: Kingston Libraries
+  description: Locations of libraries within the City of Kingston.
+  url: https://opendatakingston.cityofkingston.ca/datasets/bb0a33f3a90e45f086cf62d0663398fb_62
+  docs_url: https://services1.arcgis.com/5GRYvurYYUwAecLQ/arcgis/rest/services/Libraries/FeatureServer
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-historic-monuments
+  name: Kingston Municipal Historic Monuments
+  description: Locations of historic monuments within the City of Kingston.
+  url: https://opendatakingston.cityofkingston.ca/datasets/b87d76ed26d849a1bb8af71c547e20fb_1
+  docs_url: https://services1.arcgis.com/5GRYvurYYUwAecLQ/arcgis/rest/services/Historic_Monuments/FeatureServer
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - history_and_archaeology
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-unesco-world-heritage-site
+  name: Kingston UNESCO World Heritage Site properties
+  description: UNESCO World Heritage Site properties as identified in the City of Kingston Heritage Property Register.
+  url: https://opendatakingston.cityofkingston.ca/datasets/54c6751343314f5f83216d0bbf61b434_6
+  docs_url: https://api.cityofkingston.ca/gis_unfed/rest/services/Planning/UNESCO/FeatureServer
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-heritage-conservation-districts
+  name: Kingston Heritage Conservation Districts
+  description: 'Kingston''s three heritage conservation districts: Barriefield, Market Square and Old Sydenham.'
+  url: https://opendatakingston.cityofkingston.ca/datasets/1c3e1df8da3a427cbea660cd6ba3d056_0
+  docs_url: https://utility.arcgis.com/usrsvcs/servers/1c3e1df8da3a427cbea660cd6ba3d056/rest/services/Heritage_District/FeatureServer/0
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-listed-heritage-properties
+  name: Kingston Listed Heritage Properties
+  description: Listed (non-designated) heritage properties in the City of Kingston Heritage Property Register.
+  url: https://opendatakingston.cityofkingston.ca/datasets/a767803392a64d21b6f86cf840fcadee_5
+  docs_url: https://api.cityofkingston.ca/gis_unfed/rest/services/Planning/ListedHeritageProperty/FeatureServer
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-public-art-historical
+  name: Ottawa Public Art (historical cultural map)
+  description: Public art records gathered for Ottawa's cultural mapping project under the Renewed Action Plan for Arts, Heritage and Culture (2012-2018).
+  url: https://open.ottawa.ca/datasets/3e80b4906c6649f0aae45b6ec44f5767
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://open.ottawa.ca/pages/open-data-licence
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-festivals-events-historical
+  name: Ottawa Festivals and Events (historical cultural map)
+  description: Festivals and events records from Ottawa's cultural mapping project (Renewed Action Plan for Arts, Heritage and Culture, 2012-2018).
+  url: https://open.ottawa.ca/datasets/2b5139bebb0342948e7b2ce1cf4004de
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.ottawa.ca/pages/open-data-licence
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-cultural-umbrella-organizations
+  name: Ottawa umbrella and service organizations in the cultural sector (historical)
+  description: Umbrella and service organizations in Ottawa's cultural sector, from the City's cultural mapping project.
+  url: https://open.ottawa.ca/datasets/67f9855a027941c8a12c82a5644ce2f0
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.ottawa.ca/pages/open-data-licence
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-library-service-areas
+  name: Ottawa Public Library branch service areas
+  description: Boundaries of Ottawa Public Library branch service areas.
+  url: https://open.ottawa.ca/datasets/498363118607495091997b7f5c7779e5_0
+  docs_url: https://services.arcgis.com/G6F8XLCl5KtAlZ2G/arcgis/rest/services/Ottawa_Public_Library_Service_Areas/FeatureServer
+  type: dataset
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.ottawa.ca/pages/open-data-licence
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-public-art-monuments
+  name: Hamilton Public Art and Monuments
+  description: Public art and monuments installed in the City of Hamilton.
+  url: https://www.arcgis.com/home/item.html?id=f3cb93217f524fdead9529ec71a7fe1a
+  docs_url: https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Public_Art_and_Monuments/FeatureServer
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - arts_music_literature
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  openness_note: Public ArcGIS Online item owned by the City's open data account; the open.hamilton.ca hub page for this item returned 404, so it may no longer be featured on the portal.
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-film-permits
+  name: Hamilton Film Permits
+  description: Film permits issued by the City of Hamilton; companion item gives annual counts of film and TV permits.
+  url: https://www.arcgis.com/home/item.html?id=0ceab7f97b1540eab0658feabe9125a8
+  docs_url: https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Film_Permits_OD/FeatureServer
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  openness_note: Public ArcGIS Online item owned by the City's open data account; the open.hamilton.ca hub page for this item returned 404, so it may no longer be featured on the portal.
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-live-music-venues
+  name: Hamilton Live Music Venues
+  description: Hamilton live music venues (bars, restaurants, performance spaces), compiled by View Magazine and updated by the Music & Film Office.
+  url: https://www.arcgis.com/home/item.html?id=6cc4f04882dc4c65b11f47079fbc47f3
+  docs_url: https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Live_Music_Venues/FeatureServer
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  openness_note: Public ArcGIS Online item owned by the City's open data account; the open.hamilton.ca hub page for this item returned 404, so it may no longer be featured on the portal.
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-museums-galleries
+  name: Hamilton Museums and Galleries
+  description: Locations of museums and galleries in Hamilton.
+  url: https://www.arcgis.com/home/item.html?id=665039f179a5494cad5fdb86d0ddc2e3
+  docs_url: https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Museums_and_Galleries/FeatureServer
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - arts_music_literature
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  openness_note: Public ArcGIS Online item owned by the City's open data account; the open.hamilton.ca hub page for this item returned 404, so it may no longer be featured on the portal.
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-outdoor-events-city-property
+  name: Hamilton outdoor events on City property
+  description: List of outdoor events held on City of Hamilton property.
+  url: https://www.arcgis.com/home/item.html?id=492205bd5d6f43288625357fbb36abcb
+  docs_url: https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Outdoor_Events_on_City_Property/FeatureServer
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - society_and_culture
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  openness_note: Public ArcGIS Online item owned by the City's open data account; the open.hamilton.ca hub page for this item returned 404, so it may no longer be featured on the portal.
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: on-hamilton-heritage-property-grant-recipients
+  name: Hamilton Heritage Property Grant Program recipients
+  description: Recipients of Hamilton heritage property grants for conservation/restoration of heritage features; a Heritage Conservation Grant recipients layer is also published.
+  url: https://www.arcgis.com/home/item.html?id=09107d9c287d470c9e86d21b0112e00d
+  docs_url: https://services.arcgis.com/rYz782eMbySr2srL/arcgis/rest/services/Hamilton_Heritage_Property_Grant_Program_Recipients/FeatureServer
+  type: dataset
+  publisher: City of Hamilton
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Hamilton
+  subjects:
+    - history_and_archaeology
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions
+  openness_note: Public ArcGIS Online item owned by the City's open data account; the open.hamilton.ca hub page for this item returned 404, so it may no longer be featured on the portal.
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
   frequency: irregular
   auth: none
   verified:

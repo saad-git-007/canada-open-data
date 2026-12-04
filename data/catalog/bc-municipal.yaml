@@ -4771,3 +4771,447 @@
     status: ok
     code: 200
     via: http
+- id: bc-surrey-traffic-calming
+  name: Surrey traffic calming devices
+  description: Point locations of Surrey traffic calming devices such as speed humps, speed tables, raised intersections and traffic circles.
+  url: https://opendata-surrey.hub.arcgis.com/datasets/9dd77c3dbf544a1989ca0f95371b6da1_0
+  type: dataset
+  publisher: City of Surrey
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Surrey
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://opendata-surrey.hub.arcgis.com/pages/55089a19491a4fe59a41e059fd8af708
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-speed-zones
+  name: Victoria speed zones
+  description: Traffic speed zones giving maximum speed limits on City of Victoria streets, copied automatically from Transportation department data.
+  url: https://opendata.victoria.ca/datasets/0fdb4d09af474a21938dedd5542185f1_10
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-traffic-speed
+  name: Victoria traffic speed counts
+  description: 24-hour traffic speed counts at locations around Victoria, collected each year (typically summer) by the Transportation department.
+  url: https://opendata.victoria.ca/datasets/7a3741177bf14ac68ca747c931bcd202_29
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-traffic-calming
+  name: Victoria traffic calming
+  description: 'Victoria traffic calming infrastructure: closures, curb extensions, diverters, speed humps, speed reader boards and similar measures.'
+  url: https://opendata.victoria.ca/datasets/cab39c919a42488ca8c0df6cc1a7507e_30
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-burnaby-traffic-calming
+  name: Burnaby traffic calming features
+  description: Road design measures installed in Burnaby to slow vehicles and improve safety for motorists, pedestrians and cyclists.
+  url: https://data.burnaby.ca/datasets/9a05f91c9d2c41b1826998f1bb5ceb00_3
+  type: dataset
+  publisher: City of Burnaby
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Burnaby
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.burnaby.ca/pages/open-government-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-kelowna-speed-humps
+  name: Kelowna speed humps
+  description: Locations of speed humps installed for traffic calming throughout the City of Kelowna.
+  url: https://opendata.kelowna.ca/datasets/52f28b5db52a4efeb61f0177f72548a3_9
+  type: dataset
+  publisher: City of Kelowna
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Kelowna
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://opendata.kelowna.ca/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-surrey-public-art
+  name: Surrey Public Art
+  description: Artworks in Surrey's Public Art Program (mosaics, murals, sculptures, illuminated works) in parks, pathways and civic spaces.
+  url: https://opendata-surrey.hub.arcgis.com/datasets/ec27b49273754e9296ee5f86326e8a4a_0
+  docs_url: https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/public%20art/FeatureServer
+  type: dataset
+  publisher: City of Surrey
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Surrey
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://opendata-surrey.hub.arcgis.com/pages/55089a19491a4fe59a41e059fd8af708
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-surrey-heritage-routes
+  name: Surrey Heritage Routes
+  description: Roads identified as having heritage status in the City of Surrey.
+  url: https://opendata-surrey.hub.arcgis.com/datasets/79023141ec674ea18992d56c51b8101f_0
+  docs_url: https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Heritage%20Routes/FeatureServer
+  type: dataset
+  publisher: City of Surrey
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Surrey
+  subjects:
+    - history_and_archaeology
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata-surrey.hub.arcgis.com/pages/55089a19491a4fe59a41e059fd8af708
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-archives-reports-1927-2012
+  name: 'Victoria City Archives: reports by and about the city, 1927-2012'
+  description: Listing of reports by and about the City of Victoria held by the City of Victoria Archives, 1927-2012.
+  url: https://opendata.victoria.ca/datasets/d48c47f300b04f09928bb5b96b205978
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - history_and_archaeology
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-archives-acquisitions
+  name: Victoria City Archives acquisitions (2012-2014)
+  description: Records acquired by the City of Victoria Archives in 2012-13 and 2013-14.
+  url: https://opendata.victoria.ca/datasets/87b3a8f933ce4e02930fbe5541938af8
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-prominent-heritage-sites
+  name: Victoria Prominent Heritage Sites (OCP)
+  description: Prominent heritage sites mapped in the City of Victoria Official Community Plan.
+  url: https://opendata.victoria.ca/datasets/814e9da1fe2a4be29f949273be25e90d_8
+  docs_url: https://maps.victoria.ca/server/rest/services/OpenData/OpenData_PlanningAndDevelopment/MapServer/8
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-heritage-conservation-areas
+  name: Victoria Heritage Conservation Areas (OCP)
+  description: Heritage Conservation Areas designated in the City of Victoria Official Community Plan.
+  url: https://opendata.victoria.ca/datasets/e0eead18307042ebbd3a1bc117e7f7d0_14
+  docs_url: https://maps.victoria.ca/server/rest/services/OpenData/OpenData_PlanningAndDevelopment/MapServer/14
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-burnaby-heritage-buildings
+  name: Burnaby Heritage Buildings
+  description: Locations of designated, protected and inventoried heritage buildings in Burnaby.
+  url: https://data.burnaby.ca/datasets/8b9b0b7b2ed142b6856a92feeb7e7e8b_2
+  docs_url: https://gis.burnaby.ca/arcgis/rest/services/OpenData/OpenData1/MapServer/2
+  type: dataset
+  publisher: City of Burnaby
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Burnaby
+  subjects:
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://data.burnaby.ca/pages/open-government-licence
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-vancouver-public-art-artists
+  name: Vancouver public art - artists
+  description: Artists associated with works in Vancouver's public art inventory; joins to the Public art dataset.
+  url: https://opendata.vancouver.ca/explore/dataset/public-art-artists/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: P1W
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: public-art-artists
+  metadata_modified: '2026-11-16'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/public-art-artists/
+- id: bc-vancouver-libraries
+  name: Vancouver Public Library branches
+  description: Name, address and coordinates of Vancouver Public Library branches.
+  url: https://opendata.vancouver.ca/explore/dataset/libraries/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: libraries
+  metadata_modified: '2020-11-19'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/libraries/
+- id: bc-vancouver-film-office-work-areas
+  name: Vancouver Film Office work areas
+  description: Neighbourhood groupings used by Vancouver's Film and Special Event Office to track and monitor filming and special-event activity.
+  url: https://opendata.vancouver.ca/explore/dataset/film-office-work-areas/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: irregular
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: film-office-work-areas
+  metadata_modified: '2021-09-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/film-office-work-areas/

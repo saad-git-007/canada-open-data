@@ -114,7 +114,7 @@
     platform: socrata
     endpoint: https://data.winnipeg.ca
     id: yg42-q284
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -207,7 +207,7 @@
     platform: socrata
     endpoint: https://data.winnipeg.ca
     id: vrzk-mj7v
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -1519,7 +1519,7 @@
     platform: socrata
     endpoint: https://data.winnipeg.ca
     id: u7f6-5326
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -1795,7 +1795,7 @@
     platform: socrata
     endpoint: https://data.winnipeg.ca
     id: f9mn-vti8
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -2014,7 +2014,7 @@
     platform: socrata
     endpoint: https://data.winnipeg.ca
     id: fxq5-ign2
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -2885,3 +2885,161 @@
     status: ok
     code: 200
     via: http
+- id: mb-winnipeg-school-zone-signage
+  name: Winnipeg school zone signage
+  description: Locations of road signs marking reduced speed limit school zones in Winnipeg, with school, sign type and year installed.
+  url: https://data.winnipeg.ca/d/5298-dhjx
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: irregular
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: 5298-dhjx
+  metadata_modified: '2021-12-10'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Education-and-Training/School-Zone-Signage/5298-dhjx
+- id: mb-winnipeg-traffic-signal-malfunctions
+  name: Winnipeg traffic signal malfunctions
+  description: One-time export of Winnipeg traffic signal malfunction reports by date and signal location, with report codes.
+  url: https://data.winnipeg.ca/d/er6v-aifz
+  type: dataset
+  publisher: City of Winnipeg (Public Works)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: er6v-aifz
+  metadata_modified: '2019-03-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Transportation-Planning-Traffic-Management/Traffic-Signal-Malfunctions/er6v-aifz
+- id: mb-winnipeg-traffic-signal-damage
+  name: Winnipeg traffic signal damage
+  description: One-time export of damaged Winnipeg traffic signal poles and cabinets by date and signal location.
+  url: https://data.winnipeg.ca/d/rfk8-6wx8
+  type: dataset
+  publisher: City of Winnipeg (Public Works)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: rfk8-6wx8
+  metadata_modified: '2019-03-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Transportation-Planning-Traffic-Management/Traffic-Signal-Damage/rfk8-6wx8
+- id: mb-winnipeg-community-safety-hours-on-bus
+  name: Winnipeg Community Safety Team hours on buses
+  description: Monthly person-hours that Winnipeg's Community Safety Team spends riding transit buses, updated quarterly.
+  url: https://data.winnipeg.ca/d/m6bj-a684
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P3M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: m6bj-a684
+  metadata_modified: '2026-10-31'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/dataset/Community-Safety-Officer-Hours-on-the-Bus/m6bj-a684
+- id: mb-winnipeg-community-safety-safe-rides
+  name: Winnipeg Community Safety Team safe rides
+  description: Monthly count of safe rides given by Winnipeg's Community Safety Team, updated quarterly.
+  url: https://data.winnipeg.ca/d/7cnx-xkb7
+  type: dataset
+  publisher: City of Winnipeg
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P3M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: 7cnx-xkb7
+  metadata_modified: '2026-10-31'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/dataset/Community-Safety-Safe-Rides/7cnx-xkb7

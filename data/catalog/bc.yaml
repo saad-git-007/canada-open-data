@@ -198,7 +198,7 @@
     platform: ckan
     endpoint: https://catalogue.data.gov.bc.ca/api/3/action
     id: bc-wildfire-fire-perimeters-current
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -586,7 +586,7 @@
     platform: ckan
     endpoint: https://catalogue.data.gov.bc.ca/api/3/action
     id: bc-wildfire-fire-locations-current
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -5268,7 +5268,7 @@
     platform: ckan
     endpoint: https://catalogue.data.gov.bc.ca/api/3/action
     id: protected-lands-access-restrictions
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -5299,7 +5299,7 @@
     platform: ckan
     endpoint: https://catalogue.data.gov.bc.ca/api/3/action
     id: recreation-sites-and-trails-rstbc-status
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -11219,6 +11219,631 @@
     endpoint: https://catalogue.data.gov.bc.ca/api/3/action
     id: 9663306f-7ea6-49f4-96e2-e51edbdb505d
   metadata_modified: '2026-07-16'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-intersection-safety-camera-tickets
+  name: BC Intersection Safety Camera violation tickets by location
+  description: Speeding and red-light violation tickets issued by BC intersection safety cameras, by intersection location and year, from 2019.
+  url: https://catalogue.data.gov.bc.ca/dataset/intersection-safety-camera-violation-tickets-by-location
+  type: dataset
+  publisher: RoadSafetyBC (BC Ministry of Public Safety and Solicitor General)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+    - law
+    - health_and_safety
+  licence: bc-oglbc
+  licence_url: https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-vehicle-impoundments
+  name: BC vehicle impoundments
+  description: Vehicle impoundments for alcohol and non-alcohol driving offences in BC by offence type, impoundment length, month and year.
+  url: https://catalogue.data.gov.bc.ca/dataset/vehicle-impoundments
+  type: dataset
+  publisher: RoadSafetyBC (BC Ministry of Public Safety and Solicitor General)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+    - law
+  licence: bc-oglbc
+  licence_url: https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-vehicle-impoundment-reviews
+  name: BC vehicle impoundment reviews
+  description: Reviews of vehicle impoundment decisions in BC (applications and outcomes), from RoadSafetyBC.
+  url: https://catalogue.data.gov.bc.ca/dataset/vehicle-impoundment-reviews
+  type: dataset
+  publisher: RoadSafetyBC (BC Ministry of Public Safety and Solicitor General)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+    - law
+  licence: bc-oglbc
+  licence_url: https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-mv-fatalities-by-role
+  name: BC motor vehicle fatalities by road user type
+  description: Police-reported motor vehicle fatalities in BC by road user type (driver, passenger, pedestrian, cyclist, motorcyclist), annual.
+  url: https://catalogue.data.gov.bc.ca/dataset/motor-vehicle-fatalities-by-role
+  type: dataset
+  publisher: RoadSafetyBC (BC Ministry of Public Safety and Solicitor General)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+    - health_and_safety
+  licence: bc-oglbc
+  licence_url: https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-mv-fatalities-by-region
+  name: BC motor vehicle fatalities by region
+  description: Police-reported motor vehicle fatalities in BC by region, annual, for regional road safety comparisons.
+  url: https://catalogue.data.gov.bc.ca/dataset/motor-vehicle-fatalities-by-region
+  type: dataset
+  publisher: RoadSafetyBC (BC Ministry of Public Safety and Solicitor General)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+    - health_and_safety
+  licence: bc-oglbc
+  licence_url: https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-mv-fatalities-by-month
+  name: BC motor vehicle fatalities by month
+  description: Police-reported motor vehicle fatalities in BC by month and year, for seasonal road safety analysis.
+  url: https://catalogue.data.gov.bc.ca/dataset/motor-vehicle-fatalities-by-month
+  type: dataset
+  publisher: RoadSafetyBC (BC Ministry of Public Safety and Solicitor General)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+    - health_and_safety
+  licence: bc-oglbc
+  licence_url: https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-mv-fatalities-with-alcohol-drug
+  name: BC motor vehicle fatalities with alcohol and/or drug involvement
+  description: Motor vehicle fatalities in BC where alcohol and/or drugs were a contributing factor, annual.
+  url: https://catalogue.data.gov.bc.ca/dataset/motor-vehicle-fatalities-with-alcohol-and-or-drug-involvement
+  type: dataset
+  publisher: RoadSafetyBC (BC Ministry of Public Safety and Solicitor General)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+    - health_and_safety
+  licence: bc-oglbc
+  licence_url: https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-mv-fatalities-with-distraction
+  name: BC motor vehicle fatalities with distraction involvement
+  description: Motor vehicle fatalities in BC where driver distraction was a contributing factor, annual.
+  url: https://catalogue.data.gov.bc.ca/dataset/motor-vehicle-fatalities-with-distraction-involvement
+  type: dataset
+  publisher: RoadSafetyBC (BC Ministry of Public Safety and Solicitor General)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+    - health_and_safety
+  licence: bc-oglbc
+  licence_url: https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-mv-serious-injuries-by-role
+  name: BC motor vehicle serious injuries by road user type
+  description: Police-attended crash victims in BC expected to need over 24 hours in hospital, by road user type, annual.
+  url: https://catalogue.data.gov.bc.ca/dataset/motor-vehicle-serious-injuries-by-role
+  type: dataset
+  publisher: RoadSafetyBC (BC Ministry of Public Safety and Solicitor General)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+    - health_and_safety
+  licence: bc-oglbc
+  licence_url: https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-mv-serious-injuries-by-region
+  name: BC motor vehicle serious injuries by region
+  description: Seriously injured victims of police-attended motor vehicle crashes in BC by region, annual.
+  url: https://catalogue.data.gov.bc.ca/dataset/motor-vehicle-serious-injuries-by-region
+  type: dataset
+  publisher: RoadSafetyBC (BC Ministry of Public Safety and Solicitor General)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+    - health_and_safety
+  licence: bc-oglbc
+  licence_url: https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-mv-serious-injuries-with-alcohol-drug
+  name: BC motor vehicle serious injuries with alcohol and/or drug involvement
+  description: Serious injuries in BC motor vehicle crashes where alcohol and/or drugs were a contributing factor, annual.
+  url: https://catalogue.data.gov.bc.ca/dataset/motor-vehicle-serious-injuries-with-alcohol-and-or-drug-involvement
+  type: dataset
+  publisher: RoadSafetyBC (BC Ministry of Public Safety and Solicitor General)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+    - health_and_safety
+  licence: bc-oglbc
+  licence_url: https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-mv-serious-injuries-with-speeding
+  name: BC motor vehicle serious injuries with speeding involvement
+  description: Serious injuries in BC motor vehicle crashes where speeding was a contributing factor, annual.
+  url: https://catalogue.data.gov.bc.ca/dataset/motor-vehicle-serious-injuries-with-speeding-involvement
+  type: dataset
+  publisher: RoadSafetyBC (BC Ministry of Public Safety and Solicitor General)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+    - health_and_safety
+  licence: bc-oglbc
+  licence_url: https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-mv-serious-injuries-with-distraction
+  name: BC motor vehicle serious injuries with distraction involvement
+  description: Serious injuries in BC motor vehicle crashes where distraction was a contributing factor, annual.
+  url: https://catalogue.data.gov.bc.ca/dataset/motor-vehicle-serious-injuries-with-distraction-involvement
+  type: dataset
+  publisher: RoadSafetyBC (BC Ministry of Public Safety and Solicitor General)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+    - health_and_safety
+  licence: bc-oglbc
+  licence_url: https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-mv-hospitalizations-by-role
+  name: BC motor vehicle hospitalizations by road user type
+  description: Hospitalizations from motor vehicle crashes in BC by road user type, annual, for injury burden analysis.
+  url: https://catalogue.data.gov.bc.ca/dataset/motor-vehicle-hospitalizations-by-role
+  type: dataset
+  publisher: RoadSafetyBC (BC Ministry of Public Safety and Solicitor General)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+    - health_and_safety
+  licence: bc-oglbc
+  licence_url: https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-mot-railroad-crossings
+  name: BC Ministry of Transportation railroad crossings
+  description: Point locations where BC Ministry of Transportation roads cross railways, including overpasses and underpasses, for crossing safety mapping.
+  url: https://catalogue.data.gov.bc.ca/dataset/ministry-of-transportation-mot-railroad-crossing
+  type: dataset
+  publisher: BC Ministry of Transportation and Transit
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+  licence: bc-oglbc
+  licence_url: https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61
+  formats:
+    - WMS
+    - KML
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-mrdt-room-revenue
+  name: BC tourism room revenue and property counts subject to MRDT by jurisdiction
+  description: Monthly accommodation room revenue and active property counts subject to the Municipal and Regional District Tax (MRDT), by participating jurisdiction.
+  url: https://catalogue.data.gov.bc.ca/dataset/tourism-room-revenue-and-property-counts-subject-to-mrdt-by-jurisdiction
+  type: dataset
+  publisher: BC Stats
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: bc-oglbc
+  formats:
+    - XLSX
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: tourism-room-revenue-and-property-counts-subject-to-mrdt-by-jurisdiction
+  metadata_modified: '2026-11-10'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-golf-courses
+  name: BC golf courses
+  description: Point locations of golf courses in British Columbia from the BC Geographic Warehouse, for recreation and tourism mapping.
+  url: https://catalogue.data.gov.bc.ca/dataset/golf-courses
+  type: dataset
+  publisher: GeoBC
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: golf-courses
+  metadata_modified: '2026-11-11'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-coastal-campsites
+  name: Coastal BC campsites (legacy)
+  description: Locations of coastal British Columbia overnight campsites and campgrounds (circa 2004 legacy data, not maintained).
+  url: https://catalogue.data.gov.bc.ca/dataset/coastal-bc-campsites
+  type: dataset
+  publisher: GeoBC
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: coastal-bc-campsites
+  metadata_modified: '2025-05-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-coastal-kayaking-destinations
+  name: Coastal BC marine kayaking destinations (legacy)
+  description: Point locations of coastal BC marine kayaking destinations and overnight kayak campsites (circa 2004 legacy data).
+  url: https://catalogue.data.gov.bc.ca/dataset/coastal-bc-marine-kayaking-destinations
+  type: dataset
+  publisher: GeoBC
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: coastal-bc-marine-kayaking-destinations
+  metadata_modified: '2025-05-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-visitor-centre-network-stats-2012
+  name: BC Visitor Centre Network statistics, year-over-year report 2012
+  description: Visitor counts for BC's community and provincial Visitor Centres in the Visitor Centre Network Statistics Program, 2012 year-over-year report.
+  url: https://catalogue.data.gov.bc.ca/dataset/visitor-centre-network-statistics-program-year-over-year-report-2012
+  type: dataset
+  publisher: Destination BC (Visitor Services)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - XLS
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: visitor-centre-network-statistics-program-year-over-year-report-2012
+  metadata_modified: '2022-04-06'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-tourism-regions
+  name: BC tourism regions
+  description: Polygon boundaries of British Columbia's tourism regions from the BC Geographic Warehouse (WMS and KML), for regional tourism analysis.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-tourism-regions
+  type: dataset
+  publisher: Government of British Columbia (Tourism Branch)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://www2.gov.bc.ca/gov/content/home/copyright
+  openness_note: Listed as Access Only in the BC Data Catalogue (no open licence); view and WMS access only.
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-tourism-regions
+  metadata_modified: '2023-06-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-destination-bc-research
+  name: Destination BC research and insights (industry performance, market and regional research)
+  description: 'Destination BC research hub: industry performance, market research, regional and resident research reports and tools for BC tourism.'
+  url: https://www.destinationbc.ca/research-insights/
+  type: portal
+  publisher: Destination BC
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  openness_note: Reports published by a Crown corporation under website terms; not an open data licence.
+  formats:
+    - PDF
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-yvr-facts-and-stats
+  name: Vancouver International Airport (YVR) facts and stats
+  description: YVR facts and statistics page with monthly enplaned and deplaned passenger counts and annual traffic figures.
+  url: https://www.yvr.ca/en/business/facts-and-stats
+  type: dataset
+  publisher: Vancouver Airport Authority
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - transport
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.yvr.ca/en/legal
+  openness_note: Airport authority website content; no open licence. Page returns 403 to automated clients.
+  formats:
+    - HTML
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: blocked
+    code: 403
+    via: http
+- id: bc-arts-council-recipients
+  name: BC Arts Council grant recipients lists
+  description: Full lists of BC Arts Council grant recipients per fiscal year (2018-19 to 2025-26); older years in annual reports and BC Data Catalogue awards listings 2007-2012.
+  url: https://www.bcartscouncil.ca/funding/recipients/
+  type: dataset
+  publisher: BC Arts Council
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - arts_music_literature
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://www.bcartscouncil.ca/funding/recipients/
+  openness_note: Recent lists are PDF with no open licence; 2007-2012 award listings are CSV/XLS in the BC Data Catalogue.
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: bc-film-commission-production-statistics
+  name: British Columbia Film Commission production statistics
+  description: Annual aggregate counts and budgets of domestic and foreign film and TV productions in British Columbia, 2004-2011.
+  url: https://catalogue.data.gov.bc.ca/dataset/british-columbia-film-commission-production-statistics
+  type: dataset
+  publisher: Government of British Columbia (Creative BC / BC Film Commission)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - XLS
+  frequency: not_planned
+  auth: none
   verified:
     date: '2026-12-03'
     status: ok

@@ -1008,7 +1008,7 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: blocked
+    status: ok
     code: 200
     via: http
 - id: pe-irac-petroleum-prices
@@ -1370,6 +1370,33 @@
     - PDF
   frequency: irregular
   auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pe-impaired-driving-convictions
+  name: PEI impaired driving convictions from 1980 (OD0012)
+  description: Annual Criminal Code convictions in PEI for impaired driving, failing and refusing the breathalyzer, since 1980.
+  url: https://data.princeedwardisland.ca/datasets/42222737582c4af9920acbfa8798b4ca_0
+  type: dataset
+  publisher: Government of Prince Edward Island
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - transport
+    - law
+    - health_and_safety
+  licence: pei-oglpei
+  formats:
+    - CSV
+    - GeoJSON
+    - Esri REST
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/27b2b10e-22e2-63d9-73db-5feb9c7b2e3f
   verified:
     date: '2026-12-03'
     status: ok

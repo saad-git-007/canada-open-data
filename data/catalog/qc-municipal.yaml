@@ -1313,7 +1313,7 @@
     platform: ckan
     endpoint: https://donnees.montreal.ca/api/3/action
     id: stationnement-sur-rue-signalisation-courant
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -2165,7 +2165,7 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: vmtl-avis-alertes
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -2572,7 +2572,7 @@
     platform: ckan
     endpoint: https://donnees.montreal.ca/api/3/action
     id: 69282c2b-52da-4e63-97d8-7890cdf5c217
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -3057,7 +3057,7 @@
     platform: ckan
     endpoint: https://donnees.montreal.ca/api/3/action
     id: evenements-publics
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -5307,7 +5307,7 @@
     platform: ckan
     endpoint: https://donnees.montreal.ca/api/3/action
     id: stationnements-municipaux-tarifes-sur-rue-et-hors-rue
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -5583,7 +5583,7 @@
     platform: ckan
     endpoint: https://donnees.montreal.ca/api/3/action
     id: panneaux-de-signalisation
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -5915,7 +5915,7 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: vmtl-incidents-du-reseau-du-metro
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -8357,7 +8357,7 @@
     platform: ckan
     endpoint: https://donnees.montreal.ca/api/3/action
     id: programmes-subventions-destines-population
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -8388,7 +8388,7 @@
     platform: ckan
     endpoint: https://donnees.montreal.ca/api/3/action
     id: lieux-batiments-vocation-publique
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -8420,7 +8420,7 @@
     platform: ckan
     endpoint: https://donnees.montreal.ca/api/3/action
     id: lieux-publics-climatises
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -9386,6 +9386,1242 @@
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: 07a2b329-90db-410d-91d4-287c3d4a79d9
   metadata_modified: '2025-03-11'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-accessible-pedestrian-signals
+  name: Montréal accessible pedestrian signals (audible signals)
+  name_fr: Feux de circulation – Signaux sonores pour malvoyants
+  description: Montréal-managed traffic signals where at least one crossing has an audible signal for people with visual impairments.
+  url: https://donnees.montreal.ca/dataset/feux-malvoyants
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+    - health_and_safety
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: feux-malvoyants
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-pedestrian-signals
+  name: Montréal pedestrian signals
+  name_fr: Feux de circulation – feux pour piétons
+  description: Montréal-managed traffic signals where at least one crossing has a pedestrian signal, with intersection number, streets and coordinates.
+  url: https://donnees.montreal.ca/dataset/feux-pietons
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+    - health_and_safety
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - PDF
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: feux-pietons
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-guardrails-impact-attenuators
+  name: Montréal guardrails and impact attenuators inventory
+  name_fr: Inventaire des glissières de sécurité et des atténuateurs d'impact
+  description: Inventory of road safety barriers (guardrails) and impact attenuators managed by the Ville de Montréal road network service.
+  url: https://donnees.montreal.ca/dataset/glissiere-attenuateur
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - transport
+    - health_and_safety
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - GPKG
+    - GEOJSON
+    - KML
+    - CSV
+    - FGDB
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: glissiere-attenuateur
+  metadata_modified: '2026-08-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-road-signs
+  name: Laval road signs
+  name_fr: Signalisation routière
+  description: 'Laval traffic sign inventory: regulatory and warning signs, guide signs, cycling route signs and tourist signs.'
+  url: https://www.donneesquebec.ca/recherche/dataset/signalisation-routiere
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 97c9fa51-fdf4-4485-bf3d-21d40b4fd788
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-speed-limits-2014
+  name: Laval regulated speed limits (by-law L-12036, 2014)
+  name_fr: Limites de vitesse en 2014 (règlement L-12036)
+  description: Laval street segments with speed limits regulated by by-law L-12036, as last adopted in 2014.
+  url: https://www.donneesquebec.ca/recherche/dataset/limites-de-vitesse-en-2014-reglement-l-12036
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - transport
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - JSON
+    - SHP
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: ff709bf0-0936-4312-bee0-4221c8efb15b
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-repentigny-pedestrian-signals
+  name: Repentigny pedestrian signals
+  name_fr: Feu pour piétons
+  description: Locations of traffic signals for pedestrians in the Ville de Repentigny.
+  url: https://www.donneesquebec.ca/recherche/dataset/feu-pieton
+  type: dataset
+  publisher: Ville de Repentigny
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Repentigny
+  subjects:
+    - transport
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - SHP
+    - KML
+    - JSON
+    - GEOJSON
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: a4e2ca4a-0d44-480a-bc40-099924c9e93b
+  metadata_modified: '2026-11-28'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sherbrooke-public-safety-incidents
+  name: Sherbrooke public safety incidents
+  name_fr: Incidents de sécurité publique
+  description: Sherbrooke police incidents over the last three years, incl. injury and fatal road accidents and impaired driving, plus theft and assault.
+  url: https://www.donneesquebec.ca/recherche/dataset/64d19d62f0804f5896e4b24c32aea49d_0
+  type: dataset
+  publisher: Ville de Sherbrooke
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Sherbrooke
+  subjects:
+    - health_and_safety
+    - transport
+    - law
+  licence: qc-cc-by
+  formats:
+    - ESRIREST
+    - GEOJSON
+    - CSV
+    - KML
+    - ZIP
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 64d19d62f0804f5896e4b24c32aea49d_0
+  metadata_modified: '2026-06-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-longueuil-events
+  name: Longueuil events
+  name_fr: Évènements (Ville de Longueuil)
+  description: Outings and major events in Longueuil (festivals, shows, exhibitions, sports, public consultations) with dates and locations.
+  url: https://www.donneesquebec.ca/recherche/dataset/evenements
+  type: dataset
+  publisher: Ville de Longueuil
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Longueuil
+  subjects:
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: evenements
+  metadata_modified: '2024-07-18'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-saguenay-cultural-events
+  name: Saguenay cultural events
+  name_fr: Événements culturels (Ville de Saguenay)
+  description: List of cultural events in Saguenay-Lac-Saint-Jean published by Ville de Saguenay, with metadata file.
+  url: https://www.donneesquebec.ca/recherche/dataset/sag_evenements-culturels
+  type: dataset
+  publisher: Ville de Saguenay
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Saguenay
+  subjects:
+    - society_and_culture
+    - arts_music_literature
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: sag_evenements-culturels
+  metadata_modified: '2026-10-16'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-film-permits
+  name: Montréal film shoot permits and authorizations
+  name_fr: Permis et autorisations de tournage
+  description: Film and TV shoot permit requests and protocols handled by the Bureau du cinéma et de la télévision de Montréal, with productions and public-domain shoot locations.
+  url: https://donnees.montreal.ca/dataset/permis-et-autorisations-de-tournage
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: permis-et-autorisations-de-tournage
+  metadata_modified: '2026-10-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-subsidized-murals
+  name: Montréal subsidized murals
+  name_fr: Murales subventionnées
+  description: Outdoor murals funded by Ville de Montréal programs (Programme d'art mural since 2016), with location, artists and year.
+  url: https://donnees.montreal.ca/dataset/murales
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: murales
+  metadata_modified: '2026-11-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-culture-grants-artists-organizations
+  name: Montréal support for artists, cultural organizations and boroughs
+  name_fr: Soutien aux artistes, organismes culturels et arrondissements
+  description: Projects funded through Service de la culture support programs, plus prizes and grants awarded to artists and cultural organizations in Montréal.
+  url: https://donnees.montreal.ca/dataset/soutien-artistes-organismes-culturels
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - arts_music_literature
+    - government_and_politics
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - XLS
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: soutien-artistes-organismes-culturels
+  metadata_modified: '2026-04-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-cultural-leisure-network-members
+  name: Montréal cultural leisure network member organizations (2014)
+  name_fr: Répertoire des organismes membres du réseau du loisir culturel de Montréal
+  description: Member organizations of the Réseau du loisir culturel de Montréal with contact details and artistic disciplines, as of 25 June 2014.
+  url: https://donnees.montreal.ca/dataset/membres-rlcm
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: membres-rlcm
+  metadata_modified: '2026-04-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-livres-dans-la-rue
+  name: Montréal Livres dans la rue reading program meeting points
+  name_fr: Points de rencontre pour Livres dans la rue
+  description: Meeting points of Livres dans la rue, a street reading-animation program for children aged 4-12 in Montréal neighbourhoods.
+  url: https://donnees.montreal.ca/dataset/points-rencontres-livres-dans-la-rue
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - arts_music_literature
+    - education_and_training
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - XLS
+    - CSV
+    - ODS
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: points-rencontres-livres-dans-la-rue
+  metadata_modified: '2025-02-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-375th-program-activities
+  name: Montréal 375th anniversary program activities (2017)
+  name_fr: Activités de la programmation du 375e (2017)
+  description: Activities of the 2017 programme for Montréal's 375th anniversary festivities, produced by the Société des célébrations du 375e anniversaire.
+  url: https://donnees.montreal.ca/dataset/activites-programmation-375e
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - society_and_culture
+    - arts_music_literature
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - WEB
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: activites-programmation-375e
+  metadata_modified: '2025-05-12'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-amateur-arts-practice-diagnostic
+  name: Montréal amateur arts practice diagnostic
+  name_fr: Diagnostic de la pratique artistique amateur à Montréal
+  description: Statistics on amateur artistic activity offerings in Montréal by borough, organization, discipline and age group.
+  url: https://donnees.montreal.ca/dataset/diagnostic-de-la-pratique-artistique-amateur-a-montreal
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - ZIP
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: diagnostic-de-la-pratique-artistique-amateur-a-montreal
+  metadata_modified: '2026-04-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-engagee-pour-la-culture
+  name: 'Montréal engagée pour la culture: cultural projects and favourites (2014)'
+  name_fr: Coups de coeur et projets culturels de l'événement « Montréal engagée pour la culture »
+  description: '252 entries: the 60 cultural projects presented on 23 Sept 2014 and participants'' favourites from the Montréal engagée pour la culture event.'
+  url: https://donnees.montreal.ca/dataset/coups-de-coeur-et-projets-culturels-de-l-evenement-montreal-engagee-pour-la-culture
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - arts_music_literature
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - XLS
+    - ODS
+    - CSV
+    - KML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: coups-de-coeur-et-projets-culturels-de-l-evenement-montreal-engagee-pour-la-culture
+  metadata_modified: '2026-04-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-library-fines
+  name: Montréal library fines paid and unpaid by branch (2007-2014)
+  name_fr: Montant des amendes payées et impayées par bibliothèque
+  description: Unpaid fines by Montréal library branch (June 2007-Nov 2014) and fines paid in 2012, 2013 and 2014.
+  url: https://donnees.montreal.ca/dataset/montant-des-amendes-payees-et-impayees-par-bibliotheque
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - WEB
+    - XLS
+    - CSV
+    - ODS
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: montant-des-amendes-payees-et-impayees-par-bibliotheque
+  metadata_modified: '2026-04-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-heritage-building-elements
+  name: 'Montréal heritage buildings: building elements'
+  name_fr: Éléments des édifices patrimoniaux
+  description: Supplementary data on Montréal heritage buildings (architectural elements) linked to the city's built-heritage directory; archived parent list also published.
+  url: https://donnees.montreal.ca/dataset/elements_patrimoine
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: elements_patrimoine
+  metadata_modified: '2026-07-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-pignon-sur-rue
+  name: 'Pignon sur rue: Montréal neighbourhoods booklet collection'
+  name_fr: 'Pignon sur rue : Les quartiers de Montréal'
+  description: Digitized Pignon sur rue neighbourhood heritage booklets (Archives de Montréal) with links and the areas each covers.
+  url: https://donnees.montreal.ca/dataset/pignon-sur-rue-quartiers-montreal
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - history_and_archaeology
+    - arts_music_literature
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - GPKG
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: pignon-sur-rue-quartiers-montreal
+  metadata_modified: '2026-07-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-outremont-bisson-inventory
+  name: 'Outremont architectural heritage: Bisson inventory building sheets'
+  name_fr: Patrimoine architectural de l'arrondissement Outremont - Fiches d'immeubles de l'inventaire Bisson
+  description: Category 1 and 2 buildings from the 1992 Outremont heritage inventory by Pierre-Richard Bisson, with links to PDF building sheets.
+  url: https://donnees.montreal.ca/dataset/patrimoine-architectural-outremont-fiches-immeubles-inventaire-bisson
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - history_and_archaeology
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: patrimoine-architectural-outremont-fiches-immeubles-inventaire-bisson
+  metadata_modified: '2026-02-13'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-sad-heritage-landscape
+  name: 'Montréal land-use plan (SAD): heritage and landscape layers'
+  name_fr: Schéma d'aménagement et de développement - Patrimoine et paysage
+  description: Heritage and landscape layers from section 2.3 of the Montréal agglomeration land-use and development plan (heritage sites, views, scenic routes).
+  url: https://donnees.montreal.ca/dataset/schema-patrimoine-paysage
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - SHP
+    - GEOJSON
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: schema-patrimoine-paysage
+  metadata_modified: '2025-02-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-prix-paul-buissonneau
+  name: Prix Paul-Buissonneau recipients (Montréal amateur theatre)
+  name_fr: Récipiendaires du prix Paul-Buissonneau
+  description: Recipients since 2005 of the Prix Paul-Buissonneau, recognizing contributions to Montréal amateur theatre (archived).
+  url: https://donnees.montreal.ca/dataset/recipiendaires-du-prix-paul-buissonneau
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - arts_music_literature
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: recipiendaires-du-prix-paul-buissonneau
+  metadata_modified: '2026-04-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-cultural-programming-vas-2020
+  name: Montréal cultural programming along active safe routes (2020-2021)
+  name_fr: Programmation culturelle 2020-2021
+  description: Cultural programming locations along Montréal's Voies actives sécuritaires (VAS) pandemic circuit, 2020-2021.
+  url: https://donnees.montreal.ca/dataset/programmation-culturelle-vas
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: programmation-culturelle-vas
+  metadata_modified: '2026-04-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-heritage-preinventory-2015
+  name: Laval architectural heritage pre-inventory (2015)
+  name_fr: Préinventaire du patrimoine architectural - 2015
+  description: Pre-inventory confirming heritage buildings and structures (incl. wayside crosses) on Île Jésus listed in Laval's history and architecture study.
+  url: https://www.donneesquebec.ca/recherche/dataset/preinventaire-du-patrimoine-architectural-2015
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - history_and_archaeology
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: preinventaire-du-patrimoine-architectural-2015
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-heritage-trails
+  name: Laval heritage trails
+  name_fr: Parcours patrimoniaux
+  description: Geolocated heritage routes describing Laval heritage places and the people who shaped their history.
+  url: https://www.donneesquebec.ca/recherche/dataset/parcours-patrimoniaux
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - JSON
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: parcours-patrimoniaux
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-cultural-heritage-register-buildings
+  name: Laval buildings on the cultural heritage register
+  name_fr: Localisation des bâtiments inscrits au registre du patrimoine culturel
+  description: Locations of Laval buildings listed in the Québec cultural heritage register, from the revised land-use and development plan.
+  url: https://www.donneesquebec.ca/recherche/dataset/sad-batiments-au-registre-du-patrimoine-culturel
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - history_and_archaeology
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: sad-batiments-au-registre-du-patrimoine-culturel
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-heritage-interest-buildings-cdu
+  name: Laval buildings of heritage interest (urban planning code)
+  name_fr: Bâtiment d’intérêt patrimonial du CDU
+  description: Buildings and structures of heritage interest mapped in Laval's urban planning code (CDU).
+  url: https://www.donneesquebec.ca/recherche/dataset/cdu-batiment-interet-patrimonial
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - history_and_archaeology
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: cdu-batiment-interet-patrimonial
+  metadata_modified: '2024-07-10'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-cultural-events-survey-2014
+  name: Laval cultural events satisfaction survey (2014)
+  name_fr: Sondage sur les événements culturels - 2014
+  description: Results of a 2014 survey of Laval residents' satisfaction with cultural events in Laval.
+  url: https://www.donneesquebec.ca/recherche/dataset/sondage-sur-les-evenements-culturels-2014
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - XLSX
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: sondage-sur-les-evenements-culturels-2014
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-library-technology-services
+  name: Laval library technology services
+  name_fr: Services technologique en bibliothèque
+  description: Technology services offered in Laval public libraries, with details of each service by location.
+  url: https://www.donneesquebec.ca/recherche/dataset/services-technologique-en-bibliotheque
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - JSON
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: services-technologique-en-bibliotheque
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-longueuil-libraries
+  name: Longueuil libraries
+  name_fr: Bibliothèques
+  description: Map layer of public library locations in the Ville de Longueuil.
+  url: https://www.donneesquebec.ca/recherche/dataset/bi
+  type: dataset
+  publisher: Ville de Longueuil
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Longueuil
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+    - KMZ
+    - SHP
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: bi
+  metadata_modified: '2026-02-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-repentigny-libraries
+  name: Repentigny libraries and Biblio-Mobile stops
+  name_fr: Bibliothèques
+  description: Locations of Repentigny libraries and of stops visited by the Biblio-Mobile.
+  url: https://www.donneesquebec.ca/recherche/dataset/bibliotheque
+  type: dataset
+  publisher: Ville de Repentigny
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Repentigny
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - SHP
+    - KML
+    - JSON
+    - GEOJSON
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: bibliotheque
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-repentigny-places-of-interest
+  name: Repentigny places of cultural and historical interest
+  name_fr: Places d'intérêt
+  description: Locations of places of cultural and historical interest in Repentigny.
+  url: https://www.donneesquebec.ca/recherche/dataset/places-interet
+  type: dataset
+  publisher: Ville de Repentigny
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Repentigny
+  subjects:
+    - society_and_culture
+    - history_and_archaeology
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - SHP
+    - KML
+    - JSON
+    - GEOJSON
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: places-interet
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-rimouski-public-art
+  name: Rimouski public art
+  name_fr: Art_Public
+  description: Locations and descriptions of public artworks in Rimouski.
+  url: https://www.donneesquebec.ca/recherche/dataset/art-public
+  type: dataset
+  publisher: Ville de Rimouski
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Rimouski
+  subjects:
+    - arts_music_literature
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+    - SHP
+    - CSV
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: art-public
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-rimouski-heritage-sites
+  name: Rimouski heritage sites
+  name_fr: Sites du patrimoine
+  description: Heritage sites of the Ville de Rimouski.
+  url: https://www.donneesquebec.ca/recherche/dataset/sites-patrimoine
+  type: dataset
+  publisher: Ville de Rimouski
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Rimouski
+  subjects:
+    - history_and_archaeology
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: sites-patrimoine
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-shawinigan-heritage-buildings
+  name: Shawinigan heritage buildings inventory
+  name_fr: Bâtiments patrimoniaux - Ville de Shawinigan
+  description: Polygon layer of Shawinigan's built-heritage inventory (surveys by PatriArch, 2010, 2014, 2021).
+  url: https://www.donneesquebec.ca/recherche/dataset/shawi-batiment-patrimonial
+  type: dataset
+  publisher: Ville de Shawinigan
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Shawinigan
+  subjects:
+    - history_and_archaeology
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: shawi-batiment-patrimonial
+  metadata_modified: '2026-10-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sherbrooke-events-calendar
+  name: Sherbrooke real-time events calendar
+  name_fr: Calendrier des événements en temps réel
+  description: Outings and events in Sherbrooke, updated in real time from the City portal by boroughs and the communications service.
+  url: https://www.donneesquebec.ca/recherche/dataset/calendrier-des-evenements-en-temps-reel
+  type: dataset
+  publisher: Ville de Sherbrooke
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Sherbrooke
+  subjects:
+    - society_and_culture
+    - arts_music_literature
+  licence: qc-cc-by
+  formats:
+    - HTML (links to files)
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: calendrier-des-evenements-en-temps-reel
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sherbrooke-graffiti-walls
+  name: Sherbrooke dedicated graffiti walls
+  name_fr: Murs dédiés aux graffitis temporaires et permanents
+  description: Locations of Sherbrooke's walls dedicated to temporary and permanent graffiti art, inaugurated 13 August 2012.
+  url: https://www.donneesquebec.ca/recherche/dataset/murs-dedies-aux-graffitis-temporaires-et-permanents
+  type: dataset
+  publisher: Ville de Sherbrooke
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Sherbrooke
+  subjects:
+    - arts_music_literature
+  licence: qc-cc-by
+  formats:
+    - KML
+    - CSV
+    - XLS
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: murs-dedies-aux-graffitis-temporaires-et-permanents
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-trois-rivieres-heritage-sheets
+  name: Trois-Rivières heritage property sheets
+  name_fr: Fiche patrimoniale
+  description: Heritage inventory sheets for buildings in Trois-Rivières, mapped with PDF fiches.
+  url: https://www.donneesquebec.ca/recherche/dataset/fiche-patrimoniale-v3r
+  type: dataset
+  publisher: Ville de Trois-Rivières
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Trois-Rivières
+  subjects:
+    - history_and_archaeology
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - CSV
+    - GEOJSON
+    - PDF
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: fiche-patrimoniale-v3r
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-saint-hyacinthe-official-street-names
+  name: Saint-Hyacinthe official street names
+  name_fr: Table des noms de rues officiels - Saint-Hyacinthe
+  description: Table of Saint-Hyacinthe's official street names (odonyms), checked against the Commission de toponymie du Québec.
+  url: https://www.donneesquebec.ca/recherche/dataset/366ebf08187f4e758a14b47be21a4e18
+  type: dataset
+  publisher: Ville de Saint-Hyacinthe
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Saint-Hyacinthe
+  subjects:
+    - society_and_culture
+    - language_and_linguistics
+  licence: qc-cc-by
+  formats:
+    - ESRIREST
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 366ebf08187f4e758a14b47be21a4e18
+  metadata_modified: '2025-09-30'
   verified:
     date: '2026-12-03'
     status: ok

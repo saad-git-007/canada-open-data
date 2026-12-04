@@ -2513,7 +2513,7 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: condition-routiere-hivernale-du-reseau-routier-mtq
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -2546,7 +2546,7 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: avertissement-routier
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -2699,7 +2699,7 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: rscq-donnees-meteorologiques-horaires-recentes
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -3802,7 +3802,7 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do;jsessionid=7ADD9B52BF388B5FA7EF6F9D2C3AB01C?methode=afficher
+    final_url: https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do;jsessionid=8B44F6C866AC2D7EF122C3289C714E95?methode=afficher
 - id: qc-mcc-classified-heritage-buildings
   name: Heritage buildings classified by the Québec Minister of Culture
   name_fr: Immeubles patrimoniaux classés par le ministre de la Culture et des Communications
@@ -5911,7 +5911,7 @@
     platform: opendatasoft
     endpoint: https://donnees.hydroquebec.com
     id: evenements-pointe
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -10056,6 +10056,649 @@
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: 3f428f7d-d9f9-4f3f-9541-e2470b2b6af5
   metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mtmd-photo-radar-locations
+  name: Québec photo radar and red-light camera locations
+  name_fr: Radar photo
+  description: Locations of Québec fixed and mobile photo radars and red-light cameras (MTMD), as CSV, GeoJSON, SHP and WFS/WMS services.
+  url: https://www.donneesquebec.ca/recherche/dataset/radar-photo
+  type: api
+  publisher: Ministère des Transports et de la Mobilité durable du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - transport
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - GPKG
+    - WMS
+    - WFS
+    - PDF
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 8f8766ba-47da-4043-804d-629c445da97d
+  metadata_modified: '2026-09-10'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-saaq-injury-compensation
+  name: SAAQ injury compensation claims (injuries of accident victims)
+  name_fr: Blessures indemnisation
+  description: Detailed injuries of road accident victims with accepted SAAQ compensation claims, by calendar year (CSV, 2017-2022).
+  url: https://www.donneesquebec.ca/recherche/dataset/blessures-indemnisation
+  type: dataset
+  publisher: Société de l'assurance automobile du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - transport
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: b42dfae7-a823-4a09-9fcb-ec479c83b0e9
+  metadata_modified: '2023-12-18'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sit-congres-affaires
+  name: Conventions and business tourism - Québec Tourism Information System (SIT Québec)
+  name_fr: Congrès et tourisme d’affaires - Système d’information touristique Québec (SIT Québec)
+  description: Business centres, convention and exhibition centres, meeting and reception venues in Québec from the SIT Québec tourism database (Tourinsoft feed).
+  url: https://www.donneesquebec.ca/recherche/dataset/sit-quebec-congres-et-tourisme-d-affaires
+  type: dataset
+  publisher: Ministère du Tourisme du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - JSON
+    - XML
+    - CSV
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: sit-quebec-congres-et-tourisme-d-affaires
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sit-organismes
+  name: Tourism organizations - Québec Tourism Information System (SIT Québec)
+  name_fr: Organismes touristiques - Système d’information touristique Québec (SIT Québec)
+  description: Directory of tourism, cultural, sports, regulatory and accreditation organizations in Québec from SIT Québec, updated daily.
+  url: https://www.donneesquebec.ca/recherche/dataset/sit-quebec-organismes
+  type: dataset
+  publisher: Ministère du Tourisme du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - JSON
+    - XML
+    - CSV
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: sit-quebec-organismes
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sit-services-connexes
+  name: Related tourism services - Québec Tourism Information System (SIT Québec)
+  name_fr: Services connexes - Système d’information touristique Québec (SIT Québec)
+  description: Travel agencies, currency exchange, tourist information offices, event organizers, cruise services and other tourism services in Québec (SIT Québec).
+  url: https://www.donneesquebec.ca/recherche/dataset/sit-quebec-services-connexes
+  type: dataset
+  publisher: Ministère du Tourisme du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - JSON
+    - XML
+    - CSV
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: sit-quebec-services-connexes
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sit-transport
+  name: Transport - Québec Tourism Information System (SIT Québec)
+  name_fr: Transports - Système d’information touristique Québec (SIT Québec)
+  description: Airports, stations, ferries, vehicle rental, shuttles, carriers and parking listed for visitors in SIT Québec, updated daily.
+  url: https://www.donneesquebec.ca/recherche/dataset/sit-quebec-transport
+  type: dataset
+  publisher: Ministère du Tourisme du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - JSON
+    - XML
+    - CSV
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: sit-quebec-transport
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-calq-supported-artists-organizations
+  name: CALQ grants and bursaries awarded (artists and organizations supported)
+  name_fr: CALQ - artistes et organismes soutenus
+  description: Quarterly-updated Excel lists of every bursary and grant awarded by the Conseil des arts et des lettres du Québec, fiscal 2018-19 to 2026-27, with summary tables.
+  url: https://www.calq.gouv.qc.ca/a-propos/politique-plans-daction-et-ethique/listes-artistes-et-organismes-soutenus
+  type: dataset
+  publisher: Conseil des arts et des lettres du Québec (CALQ)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - arts_music_literature
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://www.calq.gouv.qc.ca/a-propos/politique-plans-daction-et-ethique/listes-artistes-et-organismes-soutenus
+  openness_note: No open licence stated on the page.
+  formats:
+    - XLSX
+    - PDF
+  frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-isq-culture-media-statistics
+  name: ISQ Observatoire de la culture et des communications statistics (culture and media)
+  name_fr: Statistiques de la culture et des médias - Observatoire de la culture et des communications (ISQ)
+  description: 'Québec culture statistics by theme: performing arts, visual arts, cinema, book and libraries, museums, music, heritage, culture spending and culture workers.'
+  url: https://statistique.quebec.ca/fr/statistiques/par-themes/culture-et-medias
+  type: portal
+  publisher: Institut de la statistique du Québec (Observatoire de la culture et des communications)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.quebec.ca/droit-auteur
+  openness_note: Tables and publications under Government of Québec copyright terms.
+  formats:
+    - HTML
+    - XLSX
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mcc-regional-culture-councils
+  name: Regional culture councils supported by Québec's Ministry of Culture
+  name_fr: Conseils régionaux de la culture soutenus au fonctionnement
+  description: List and geolocation of Québec's regional culture councils (conseils régionaux de la culture) funded by the MCC operating-support program.
+  url: https://www.donneesquebec.ca/recherche/dataset/conseils-regionaux-de-la-culture-soutenus-au-fonctionnement
+  type: dataset
+  publisher: Ministère de la Culture et des Communications du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - arts_music_literature
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GeoJSON
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mcq-exhibitions-list
+  name: Musée de la civilisation list of exhibitions
+  name_fr: 'Musée de la civilisation : liste des expositions'
+  description: All exhibitions presented since opening at the Musée de la civilisation and its sister museums (Amérique francophone, Place-Royale), with poster images.
+  url: https://www.donneesquebec.ca/recherche/dataset/musee-de-la-civilisation-liste-des-expositions
+  type: dataset
+  publisher: Musée de la civilisation
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - history_and_archaeology
+    - arts_music_literature
+  licence: qc-cc-by
+  formats:
+    - JSON
+    - XML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sodec-dubbed-productions
+  name: SODEC dubbed film and television productions
+  name_fr: Productions doublées
+  description: Annual lists of film and TV productions dubbed in Québec, from the refundable film-dubbing tax credit administered by SODEC (no budget data).
+  url: https://www.donneesquebec.ca/recherche/dataset/productions-doublees
+  type: dataset
+  publisher: Société de développement des entreprises culturelles (SODEC)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - arts_music_literature
+    - language_and_linguistics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mcc-film-classification
+  name: Classification of feature films shown in Québec
+  name_fr: Classement des long-métrages diffusés sur le territoire québécois
+  description: Classifications assigned under Québec's Cinema Act to all feature films shown in Québec, for film and content research.
+  url: https://www.donneesquebec.ca/recherche/dataset/classement-des-long-metrages-diffuses-sur-le-territoire-quebecois
+  type: dataset
+  publisher: Ministère de la Culture et des Communications du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - arts_music_literature
+    - law
+  licence: cc0-1.0
+  formats:
+    - CSV
+    - XLSX
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-cinematheque-film-video-works
+  name: Cinémathèque québécoise film and video works
+  name_fr: Œuvres cinématographiques et vidéographiques de la Cinémathèque québécoise
+  description: Canadian film and video works documented in the Cinémathèque québécoise collections database.
+  url: https://www.donneesquebec.ca/recherche/dataset/oeuvres-cinematographiques-cinematheque-quebecoise
+  type: dataset
+  publisher: Cinémathèque québécoise
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - arts_music_literature
+    - history_and_archaeology
+  licence: cc-by-sa-4.0
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-cinematheque-linked-data-catalogue
+  name: Cinémathèque québécoise catalogue linked data
+  name_fr: Données liées du catalogue de la Cinémathèque québécoise
+  description: 'Linked-data (RDF) description of 104,392 films in the Cinémathèque québécoise catalogue: direction, year, cast, credits and running time.'
+  url: https://www.donneesquebec.ca/recherche/dataset/donnees-liees-du-catalogue-de-la-cinematheque-quebecoise
+  type: bulk
+  publisher: Cinémathèque québécoise
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - arts_music_literature
+    - information_and_communications
+  licence: qc-cc-by
+  formats:
+    - RDF/XML
+    - ZIP
+    - TXT
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-cinematheque-film-apparatus
+  name: Cinémathèque québécoise film apparatus collection
+  name_fr: Appareils cinématographiques de la Cinémathèque québécoise
+  description: List of cinema apparatus held in the Cinémathèque québécoise collections.
+  url: https://www.donneesquebec.ca/recherche/dataset/appareils-cinematographiques-cinematheque-quebecoise
+  type: dataset
+  publisher: Cinémathèque québécoise
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - history_and_archaeology
+    - science_and_technology
+  licence: cc-by-sa-4.0
+  formats:
+    - CSV
+    - JSON
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-cinematheque-indigenous-cinema-docs
+  name: Cinémathèque québécoise documentation on Indigenous cinema
+  name_fr: Documentation sur le cinéma autochtone (Cinémathèque québécoise)
+  description: Media-library documentation on film and TV made by Indigenous directors, held by the Cinémathèque québécoise (sample based on NFB Indigenous filmmakers list).
+  url: https://www.donneesquebec.ca/recherche/dataset/documentation-de-la-cinematheque-quebecoise-sur-le-cinema-autochtone
+  type: dataset
+  publisher: Cinémathèque québécoise
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-cinematheque-av-consultation-documents
+  name: Cinémathèque québécoise audiovisual documents for public consultation
+  name_fr: Documents audiovisuels de consultation de la Cinémathèque québécoise
+  description: Audiovisual documents on physical media available for public consultation at the Cinémathèque's Médiathèque Guy-L.-Coté.
+  url: https://www.donneesquebec.ca/recherche/dataset/documents-audiovisuels-de-consultation-de-la-cinematheque-quebecoise
+  type: dataset
+  publisher: Cinémathèque québécoise
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - arts_music_literature
+    - information_and_communications
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-rcaaq-artist-run-centres
+  name: Artist-run centres of Québec
+  name_fr: Centres d'artistes autogérés du Québec
+  description: Contact details and geolocation of artist-run centres that are members of the Regroupement des centres d'artistes autogérés du Québec.
+  url: https://www.donneesquebec.ca/recherche/dataset/centres-artistes-autogeres-quebec
+  type: dataset
+  publisher: Regroupement des centres d'artistes autogérés du Québec (RCAAQ)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: cc0-1.0
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-grand-theatre-cultural-agenda
+  name: Grand Théâtre de Québec cultural agenda
+  name_fr: Agenda culturel du Grand Théâtre de Québec
+  description: Programming of cultural activities at the Grand Théâtre de Québec with title, date, time and hall, for event listings and apps.
+  url: https://www.donneesquebec.ca/recherche/dataset/agenda-culturel-du-grand-theatre-de-quebec
+  type: dataset
+  publisher: Société du Grand Théâtre de Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mediafilm-film-adaptations
+  name: Film adaptations shown in Québec (Mediafilm)
+  name_fr: Adaptations cinématographiques
+  description: Inventory from the Mediafilm database of film adaptations of literary works shown in Québec over more than a century.
+  url: https://www.donneesquebec.ca/recherche/dataset/adaptations-cinematographiques
+  type: dataset
+  publisher: Mediafilm
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - arts_music_literature
+  licence: cc-by-nc-4.0
+  openness_note: Non-commercial licence (CC BY-NC 4.0).
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-musee-joliette-public-domain-works
+  name: Musée d'art de Joliette public-domain collection works
+  name_fr: 'Musée d''art de Joliette : œuvres de la collection permanente relevant du domaine public'
+  description: Records of public-domain paintings, sculptures, prints, photographs and objects in the Musée d'art de Joliette permanent collection.
+  url: https://www.donneesquebec.ca/recherche/dataset/musee-d-art-de-joliette-oeuvres-de-la-collection-permanente-relevant-du-domaine-public
+  type: dataset
+  publisher: Musée d'art de Joliette
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - arts_music_literature
+    - history_and_archaeology
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mac-lau-collection
+  name: Musée d'art contemporain des Laurentides collection
+  name_fr: Collection du Musée d'art contemporain des Laurentides (MAC LAU)
+  description: List of works in the collection of the Musée d'art contemporain des Laurentides (MAC LAU).
+  url: https://www.donneesquebec.ca/recherche/dataset/collection-du-musee-d-art-contemporain-des-laurentides-mac-lau
+  type: dataset
+  publisher: Musée d'art contemporain des Laurentides (MAC LAU)
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - arts_music_literature
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: migmaq-online-talking-dictionary
+  name: Mi'gmaq/Mi'kmaq Online Talking Dictionary
+  description: Mi'gmaq-English talking dictionary with 7,000+ headwords recorded by several Listuguj and Unama'ki speakers, plus the Pacifique dictionary manuscripts.
+  url: https://mikmaqonline.org/
+  type: dataset
+  publisher: Mi'gmaq/Mi'kmaq Online (Listuguj)
+  jurisdiction:
+    level: indigenous
+    region: QC
+  subjects:
+    - language_and_linguistics
+    - society_and_culture
+  licence: cc-by-nc-4.0
+  openness_note: CC BY-NC 4.0 (non-commercial); web search, no bulk download found.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-mbas-collection
+  name: Musée des beaux-arts de Sherbrooke permanent and educational collection
+  name_fr: Collection permanente et éducative du Musée des beaux-arts de Sherbrooke
+  description: Works in the permanent and educational collection of the Musée des beaux-arts de Sherbrooke.
+  url: https://www.donneesquebec.ca/recherche/dataset/collection-permanente-du-musee-des-beaux-arts-de-sherbrooke
+  type: dataset
+  publisher: Musée des beaux-arts de Sherbrooke
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - arts_music_literature
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - XLSX
+  frequency: P2Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: collection-permanente-du-musee-des-beaux-arts-de-sherbrooke
+  metadata_modified: '2026-03-26'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: qc-ma-rouyn-noranda-collection
+  name: Musée d'art de Rouyn-Noranda collection (regionality)
+  name_fr: Régionalité de la collection, Musée d'art de Rouyn-Noranda
+  description: Part of the collection data of the Musée d'art de Rouyn-Noranda (1,400+ works), focused on the regional origin of works and artists.
+  url: https://www.donneesquebec.ca/recherche/dataset/regionalite-de-la-collection-musee-d-art-de-rouyn-noranda
+  type: dataset
+  publisher: Musée d’art de Rouyn-Noranda
+  jurisdiction:
+    level: public-institution
+    region: QC
+  subjects:
+    - arts_music_literature
+  licence: qc-cc-by
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: regionalite-de-la-collection-musee-d-art-de-rouyn-noranda
+  metadata_modified: '2023-07-04'
   verified:
     date: '2026-12-03'
     status: ok

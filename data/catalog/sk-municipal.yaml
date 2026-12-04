@@ -328,3 +328,105 @@
     status: ok
     code: 200
     via: http
+- id: sk-regina-street-where-you-live
+  name: Regina 'The Street Where You Live' street and park name origins
+  description: Origins of Regina street and park names in use or approved, updating the Regina Public Library book The Street Where You Live.
+  url: https://openregina.ca/dataset/street-where-you-live-list
+  type: dataset
+  publisher: City of Regina
+  jurisdiction:
+    level: municipal
+    region: SK
+    place: Regina
+  subjects:
+    - history_and_archaeology
+    - language_and_linguistics
+  licence: municipal-ogl
+  licence_url: https://www.regina.ca/city-government/open-data/open-government-licence/
+  formats:
+    - XLS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-regina-approved-unused-street-park-names
+  name: Regina approved but unused street and park names
+  description: Names approved by Regina's Civic Naming Committee but not yet used, with reasons, biographies of honourees and reserving corporations.
+  url: https://openregina.ca/dataset/city-street-or-park-names-approved-and-unused
+  type: dataset
+  publisher: City of Regina
+  jurisdiction:
+    level: municipal
+    region: SK
+    place: Regina
+  subjects:
+    - history_and_archaeology
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://www.regina.ca/city-government/open-data/open-government-licence/
+  formats:
+    - XLSX
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-regina-heritage-property-register
+  name: Regina Heritage Property Register
+  description: Regina heritage-designated properties with designation bylaw, reasons for designation and legal land description.
+  url: https://openregina.ca/dataset/heritage-property-register
+  type: dataset
+  publisher: City of Regina
+  jurisdiction:
+    level: municipal
+    region: SK
+    place: Regina
+  subjects:
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://www.regina.ca/city-government/open-data/open-government-licence/
+  formats:
+    - XLS
+    - JSON
+    - KML
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-regina-heritage-property-inventory
+  name: Regina Heritage Property Inventory
+  description: Regina properties that can be considered for placement on the Heritage Property Register.
+  url: https://openregina.ca/dataset/heritage-inventory
+  type: dataset
+  publisher: City of Regina
+  jurisdiction:
+    level: municipal
+    region: SK
+    place: Regina
+  subjects:
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://www.regina.ca/city-government/open-data/open-government-licence/
+  formats:
+    - XLSX
+    - JSON
+    - KML
+    - SHP
+    - Esri REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

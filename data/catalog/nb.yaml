@@ -2341,3 +2341,34 @@
     code: 200
     via: http
     final_url: https://gnb.socrata.com/Gender-Diversity/Immigration-and-Citizenship-by-Sex-2016-N-B-Immigr/e8ta-an7w
+- id: nb-motor-vehicle-rebuild-stations
+  name: New Brunswick motor vehicle rebuild stations
+  name_fr: Stations de remise en état de véhicules du Nouveau-Brunswick
+  description: Licensed New Brunswick facilities authorized to repair and rebuild damaged or salvaged vehicles, with locations.
+  url: https://gnb.socrata.com/d/pasu-uu8y
+  type: dataset
+  publisher: New Brunswick Department of Justice and Public Safety
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - transport
+    - health_and_safety
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: irregular
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://gnb.socrata.com
+    id: pasu-uu8y
+  metadata_modified: '2026-09-11'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/Roads-Driving-and-Transport/New-Brunswick-Motor-Vehicle-Rebuild-Stations-Stati/pasu-uu8y

@@ -7455,3 +7455,359 @@
     code: 200
     via: http
     final_url: https://data.novascotia.ca/Immigration-and-Migration/2019-Q1-Immigration-Phone-Survey-Results/5hrm-2nyt
+- id: ns-tourism-engagement-survey
+  name: Nova Scotians engagement in the tourism industry (resident survey)
+  description: Annual questionnaire results on Nova Scotians' opinions about the provincial tourism industry (resident sentiment).
+  url: https://data.novascotia.ca/d/2ur5-nrja
+  type: dataset
+  publisher: Government of Nova Scotia (Tourism Nova Scotia)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 2ur5-nrja
+  metadata_modified: '2026-06-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/Nova-Scotians-Engagement-in-Tourism-Industry/2ur5-nrja
+- id: ns-visitor-exit-survey-outdoor-activities
+  name: 'Tourism Nova Scotia Visitor Exit Survey: outdoor activities'
+  description: Share of non-resident overnight visitors to Nova Scotia whose travel party took part in specific outdoor activities.
+  url: https://data.novascotia.ca/d/5cxg-9fsm
+  type: dataset
+  publisher: Government of Nova Scotia (Tourism Nova Scotia)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P2Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 5cxg-9fsm
+  metadata_modified: '2024-10-10'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/Tourism-Nova-Scotia-Visitor-Exit-Survey-Outdoor-Ac/5cxg-9fsm
+- id: ns-visitor-exit-survey-alcohol-producers
+  name: 'Tourism Nova Scotia Visitor Exit Survey: alcohol producers visited'
+  description: Share of non-resident overnight visitors who visited wineries, breweries, distilleries or cideries while in Nova Scotia.
+  url: https://data.novascotia.ca/d/ai9d-axj8
+  type: dataset
+  publisher: Government of Nova Scotia (Tourism Nova Scotia)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P2Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: ai9d-axj8
+  metadata_modified: '2024-10-10'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/Tourism-Nova-Scotia-Visitor-Exit-Survey-Alcohol-Pr/ai9d-axj8
+- id: ns-visitor-exit-survey-explorer-quotient
+  name: 'Tourism Nova Scotia Visitor Exit Survey: Explorer Quotient segments'
+  description: Non-resident overnight visitors to Nova Scotia sorted into Explorer Quotient traveller segments by travel activities and motivations.
+  url: https://data.novascotia.ca/d/hngh-njkz
+  type: dataset
+  publisher: Government of Nova Scotia (Tourism Nova Scotia)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P2Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: hngh-njkz
+  metadata_modified: '2024-10-10'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/Tourism-Nova-Scotia-Visitor-Exit-Survey-Explorer-Q/hngh-njkz
+- id: ns-visitor-exit-survey-demographics
+  name: 'Tourism Nova Scotia Visitor Exit Survey: respondent demographics'
+  description: Demographic characteristics (age, etc.) of respondents to the Nova Scotia Visitor Exit Survey of non-resident overnight visitors.
+  url: https://data.novascotia.ca/d/y6gi-ntkn
+  type: dataset
+  publisher: Government of Nova Scotia (Tourism Nova Scotia)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P2Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: y6gi-ntkn
+  metadata_modified: '2024-10-11'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Population-and-Demographics/Tourism-Nova-Scotia-Visitor-Exit-Survey-Respondent/y6gi-ntkn
+- id: ns-tourism-road-visits-entry-point
+  name: Tourism Nova Scotia road visits by entry point (archived)
+  description: Archived monthly estimates of non-resident road visitors to Nova Scotia by border entry point; retained for research.
+  url: https://data.novascotia.ca/d/xvem-mfin
+  type: dataset
+  publisher: Government of Nova Scotia (Tourism Nova Scotia)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+    - transport
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: xvem-mfin
+  metadata_modified: '2026-04-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/-ARCHIVED-Tourism-Nova-Scotia-Road-Visits-by-Entry/xvem-mfin
+- id: ns-tourism-visitation-archived
+  name: Tourism Nova Scotia visitation (archived)
+  description: Archived counts of non-resident overnight visitors to Nova Scotia by month and origin; superseded, kept for research.
+  url: https://data.novascotia.ca/d/n783-4gmh
+  type: dataset
+  publisher: Government of Nova Scotia (Tourism Nova Scotia)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: n783-4gmh
+  metadata_modified: '2026-04-22'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/-ARCHIVED-Tourism-Nova-Scotia-Visitation/n783-4gmh
+- id: ns-tourism-accommodations-tax-rebate
+  name: Nova Scotia Tourism Accommodations Real Property Tax Rebate Program (TARPTR) recipients
+  description: Recipients of the 2020-21 Tourism Accommodations Real Property Tax Rebate, a 25 per cent commercial property tax rebate for roofed accommodations.
+  url: https://data.novascotia.ca/d/czwu-7ix5
+  type: dataset
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://novascotia.ca/terms/
+  openness_note: No licence set on the Socrata record; treat as published under Nova Scotia website terms until confirmed.
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: czwu-7ix5
+  metadata_modified: '2022-01-21'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/Tourism-Accommodations-Real-Property-Tax-Rebate-Pr/czwu-7ix5
+- id: ns-arts-nova-scotia-financial-report
+  name: Arts Nova Scotia annual financial report
+  description: Arts Nova Scotia grants/awards, program costs and totals by program and fiscal year.
+  url: https://data.novascotia.ca/d/hx5e-irmi
+  type: dataset
+  publisher: Arts Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - arts_music_literature
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Arts-Culture-and-History/Arts-Nova-Scotia-Annual-Financial-Report/hx5e-irmi
+- id: ns-art-bank-collection
+  name: Nova Scotia Art Bank collection
+  description: 'Works in the Nova Scotia provincial Art Bank: accession number, title, date, artist, size and medium.'
+  url: https://data.novascotia.ca/d/3jyx-m8te
+  type: dataset
+  publisher: Government of Nova Scotia (Communities, Culture, Tourism and Heritage)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - arts_music_literature
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Communities-and-Social-Services/Art-Bank-Collection/3jyx-m8te
+- id: ns-film-tv-production-incentive-fund
+  name: Nova Scotia Film and Television Production Incentive Fund activity
+  description: 'Productions funded by the Nova Scotia Film and Television Production Incentive Fund: company, production, type, amount committed and fiscal year.'
+  url: https://data.novascotia.ca/d/upw3-yx9z
+  type: dataset
+  publisher: Screen Nova Scotia / Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Business-and-Industry/Film-and-Television-Production-Incentive-Fund-Acti/upw3-yx9z
+- id: ns-film-industry-tax-credit
+  name: Nova Scotia Film Industry Tax Credit approved credits
+  description: 'Approved Part A and Part B Film Industry Tax Credit applications: company, parent, production title, credit amount and approval date.'
+  url: https://data.novascotia.ca/d/qstp-6hr4
+  type: dataset
+  publisher: Government of Nova Scotia (Finance and Treasury Board)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Financial-Services/Film-Industry-Tax-Credit-Approved-Tax-Credits/qstp-6hr4
+- id: ns-gaelic-courses-offered
+  name: Gaelic courses offered in Nova Scotia schools
+  description: List of Gaelic courses offered in Nova Scotia public schools by year, course code and title.
+  url: https://data.novascotia.ca/d/dfrt-tihs
+  type: dataset
+  publisher: Nova Scotia Department of Education and Early Childhood Development
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - language_and_linguistics
+    - education_and_training
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Education-Primary-to-Grade-12/Gaelic-Courses-Offered/dfrt-tihs

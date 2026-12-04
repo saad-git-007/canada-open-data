@@ -1705,3 +1705,166 @@
     status: blocked
     code: 403
     via: http
+- id: yt-annual-tourism-indicator-reports
+  name: Yukon annual tourism indicator (year-end) reports
+  description: 'Year-end Yukon tourism reports: border crossings, Whitehorse airport passengers, visitor information centre visits and outlook.'
+  url: https://open.canada.ca/data/en/dataset/95cb044e-d015-426a-b1f6-7112559c39f0
+  type: dataset
+  publisher: Government of Yukon (Tourism and Culture)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: yk-oglyk
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 95cb044e-d015-426a-b1f6-7112559c39f0
+  metadata_modified: '2026-11-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: yt-resident-perceptions-tourism
+  name: Yukon resident perceptions of tourism survey
+  description: Biennial Yukon Bureau of Statistics survey (since 2019) of resident support for and perceptions of tourism, with reports in English and French.
+  url: https://open.canada.ca/data/en/dataset/39a7dea2-5728-473a-8729-7e2482adddfd
+  type: dataset
+  publisher: Government of Yukon (Tourism and Culture)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: yk-oglyk
+  formats:
+    - PDF
+  frequency: P2Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 39a7dea2-5728-473a-8729-7e2482adddfd
+  metadata_modified: '2026-11-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: yt-visitor-tracking-program-2012
+  name: Yukon Visitor Tracking Program 2012-2013
+  description: Visitor exit survey reports (summer, winter, segmentation, pathways) on who visits Yukon, how they plan and travel and what they spend.
+  url: https://open.canada.ca/data/en/dataset/70542a51-b967-4d20-badb-56706edde00f
+  type: dataset
+  publisher: Government of Yukon (Tourism and Culture)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: yk-oglyk
+  formats:
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 70542a51-b967-4d20-badb-56706edde00f
+  metadata_modified: '2026-11-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: yt-wilderness-tourism-activities
+  name: Yukon wilderness tourism activities
+  description: Locations of wilderness and recreation tourism activities in Yukon (fishing, rafting, dog mushing, flightseeing, wildlife viewing, etc.).
+  url: https://open.canada.ca/data/en/dataset/5b9694f1-0e82-4dd2-a857-8391969772aa
+  type: dataset
+  publisher: Government of Yukon (Tourism and Culture)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+    - society_and_culture
+  licence: yk-oglyk
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 5b9694f1-0e82-4dd2-a857-8391969772aa
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: yt-wilderness-tourism-trails
+  name: Yukon wilderness tourism trails
+  description: Line locations of wilderness tourism trails in Yukon from GeoYukon (noted as incomplete and not up to date).
+  url: https://open.canada.ca/data/en/dataset/62b69753-b0a3-4908-9ed0-9efad4634492
+  type: dataset
+  publisher: Government of Yukon (Tourism and Culture)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - economics_and_industry
+    - nature_and_environment
+  licence: yk-oglyk
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 62b69753-b0a3-4908-9ed0-9efad4634492
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: yt-film-sound-incentive-reports
+  name: Yukon Film and Sound Incentive Program annual reports
+  description: Annual summaries of funding recipients and projects supported by the Government of Yukon Film and Sound Incentive Program.
+  url: https://open.canada.ca/data/en/dataset/566c9577-5c57-4a8f-a6ce-cbd1af5c51f4
+  type: dataset
+  publisher: Government of Yukon (Economic Development)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: yk-oglyk
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 566c9577-5c57-4a8f-a6ce-cbd1af5c51f4
+  metadata_modified: '2026-11-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

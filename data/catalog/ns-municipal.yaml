@@ -1439,3 +1439,166 @@
     status: ok
     code: 200
     via: http
+- id: ns-halifax-neighbourhood-speed-limits
+  name: Halifax neighbourhood speed limit reductions
+  description: Status of local streets under review for neighbourhood speed limit reduction in the Halifax Regional Municipality.
+  url: https://data-hrm.hub.arcgis.com/datasets/1bbee08f88ad439d950ef450afbcdaf5_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-collisions-involved-vehicles
+  name: 'Halifax traffic collisions: involved vehicles'
+  description: Vehicle details for Halifax traffic collisions, joinable to the HRM Traffic Collisions layer on COLLISION_SK (Road Safety Framework).
+  url: https://data-hrm.hub.arcgis.com/datasets/39d3a317cb3049c78d67742c16266d5d_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-collisions-involved-pedestrians
+  name: 'Halifax traffic collisions: involved pedestrians'
+  description: Pedestrian details for Halifax traffic collisions, joinable to the HRM Traffic Collisions layer on COLLISION_SK (Road Safety Framework).
+  url: https://data-hrm.hub.arcgis.com/datasets/c587851cfdda47a78f103fcae56278e7_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-traffic-calming-assessments
+  name: Halifax traffic calming assessments
+  description: Streets assessed after traffic calming requests in Halifax (speeding on residential streets and school zones), with assessment status.
+  url: https://data-hrm.hub.arcgis.com/datasets/5c616bd60c7f4414985d31f81c699c4a_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-school-crossing-guards
+  name: Halifax school crossing guards
+  description: Elementary school crossing guard locations in the Halifax Regional Municipality with staffing times.
+  url: https://data-hrm.hub.arcgis.com/datasets/b39584145326488b90b1754433e0368d_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-heritage-contributing-resources
+  name: Halifax Heritage Contributing Resources
+  description: Parcels in approved Halifax heritage conservation districts identified as heritage contributing resources.
+  url: https://data-hrm.hub.arcgis.com/datasets/6aad2f18e11a4710bcdb6f1ab0231cf4_0
+  docs_url: https://services2.arcgis.com/11XBiaBYA9Ep0yNJ/arcgis/rest/services/Heritage_Contributing_Resources/FeatureServer
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

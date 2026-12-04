@@ -320,8 +320,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: msc-datamart
   name: MSC Datamart
@@ -367,8 +367,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: climate-normals
   name: Canadian Climate Normals
@@ -388,8 +388,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: hydat
   name: National Water Data Archive (HYDAT)
@@ -5544,8 +5544,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: gac-project-browser
   name: Global Affairs Canada Project Browser (International Assistance)
@@ -5952,8 +5952,8 @@
   auth: free-key
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: ogp-crtc-cmr-quarterly
   name: CRTC Communications Market Reports – Quarterly Trends
@@ -6192,8 +6192,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: broken
-    code: 504
+    status: ok
+    code: 200
     via: http
 - id: eccc-ghg-inventory
   name: Canada's Official Greenhouse Gas Inventory
@@ -6220,6 +6220,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: eccc-long-term-water-quality
   name: National Long-term Water Quality Monitoring Data
   description: Freshwater quality measurements (nutrients, metals, physical parameters) from federal and federal-provincial river monitoring sites; for water research.
@@ -6238,8 +6239,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: broken
-    code: 504
+    status: ok
+    code: 200
     via: http
 - id: eccc-cesi
   name: Canadian Environmental Sustainability Indicators (CESI)
@@ -6334,8 +6335,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: ogp-chs-nonna-bathymetry
   name: CHS Non-Navigational (NONNA) Bathymetric Data
@@ -6433,8 +6434,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: ogp-cgc-grain-statistics-weekly
   name: Canadian Grain Commission – Grain Statistics Weekly
@@ -6773,8 +6774,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: frdr-federated-research-data-repository
   name: Federated Research Data Repository (FRDR)
@@ -8830,7 +8831,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 0b7bf4b3-423a-45d0-a92b-e69be0b81ce4
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -8857,7 +8858,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: d832ac69-b953-4246-84bc-38cb9dccaff2
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -8886,7 +8887,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 43c4a4ea-6da8-4b02-8f07-986caafd9223
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -9328,8 +9329,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: cnsc-radionuclide-release-datasets
   name: CNSC Radionuclide Release Datasets
@@ -12565,8 +12566,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: aafc-cansis
   name: Canadian Soil Information Service (CanSIS) and National Soil Database
@@ -12643,8 +12644,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: cfia-plants-novel-traits
   name: Plants with Novel Traits (PNT) and Novel Feeds from Plant Sources Approved in Canada
@@ -24354,8 +24355,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: pspc-por-data-extracts
   name: Data Extracts from Annual Reports on Government of Canada Public Opinion Research Activities
@@ -33750,7 +33751,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: ircc-cuaet-key-figures
   name: 'Canada-Ukraine authorization for emergency travel (CUAET): key figures'
   description: IRCC figures on CUAET applications received and approved and Ukrainian arrivals to Canada; page no longer updated, kept for reference.
@@ -33826,7 +33826,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: sic-canadian-anti-doping-registry
   name: Canadian Anti-Doping Registry (sanctioned athletes and support personnel)
   name_fr: Registre canadien antidopage
@@ -34694,8 +34693,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: cfia-class-1-recalls-recalling-firm
   name: CFIA Class I recalls with public warnings listing recalling firm (2018-2021)
@@ -45325,7 +45324,6 @@
   name_fr: Système régional de prévision d'ensemble (SRPE)
   description: ECCC 20-member regional ensemble weather forecasts out to 3 days as GRIB2 on MSC Datamart, for probabilistic short-range forecasting.
   url: https://open.canada.ca/data/en/dataset/13e27861-bf00-599b-9b24-9a50dbfed7ed
-  docs_url: https://dd.weather.gc.ca/today/ensemble/reps/
   type: api
   publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
   jurisdiction:
@@ -46258,7 +46256,6 @@
   name_fr: Système régional de prévision déterministe de vague (SRPDV) - National
   description: 48-hour WAVEWATCH III wave forecasts for Canadian coastal waters and the Great Lakes driven by HRDPS winds, as GRIB2 on Datamart and GeoMet WMS.
   url: https://open.canada.ca/data/en/dataset/9a6594f9-ad0e-4421-ba9d-16338e5a9cbe
-  docs_url: https://dd.weather.gc.ca/today/model_rdwps/national/
   type: api
   publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
   jurisdiction:
@@ -46318,7 +46315,6 @@
   name_fr: Système de prévision côtier océan-glace - Côte Est (SPCOG-Est)
   description: 48-hour ocean and sea-ice forecasts at 1/36 degree for Canada's east coast four times daily, as NetCDF on MSC Datamart and GeoMet WMS.
   url: https://open.canada.ca/data/en/dataset/bfe44cce-a9c4-467f-9172-c8800b32e4ec
-  docs_url: https://dd.meteo.gc.ca/today/model_ciops/east
   type: api
   publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
   jurisdiction:
@@ -50785,9 +50781,10 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: blocked
+    status: ok
     code: 200
     via: http
+    final_url: https://www.sedarplus.ca/home/
 - id: csa-national-registration-search
   name: CSA National Registration Search
   name_fr: Recherche nationale des inscrits (ACVM)
@@ -54507,8 +54504,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: aafc-farm-income-forecast
   name: AAFC Farm Income Forecast
@@ -54532,8 +54529,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: aafc-agpal
   name: AgPal Program and Service Finder
@@ -54634,7 +54631,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: cfia-registered-livestock-feeds
   name: List of Registered Livestock Feeds in Canada
   description: CFIA searchable list of livestock feeds registered under the Feeds Regulations by product name; companion to CFIA's list of approved feed ingredients.
@@ -54656,8 +54652,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: cfia-reportable-terrestrial-diseases-current
   name: Federally reportable diseases for terrestrial animals in Canada (current counts)
@@ -56203,8 +56199,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: blocked
+    code: 429
     via: http
 - id: statcan-he-ip-management
   name: Experimental estimates for intellectual property, IP outputs and IP management in Canadian higher education, by institution type (27-10-0406-01)
@@ -59279,7 +59275,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: cmi-pier21-ship-arrival-database
   name: Pier 21 Ship Arrival Database (Halifax, 1928-1971)
   description: Searchable scheduled arrivals of passenger ships at Pier 21 in Halifax, 1928-1971, for immigration and family history research.
@@ -59526,8 +59521,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: broken
+    code: 500
     via: http
 - id: odesi-census-1871-sample
   name: Census of Canada, 1871 sample (Canadian Historical Mobility Project)
@@ -59709,8 +59704,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: statcan-census-2021-religion-gender-age-pt
   name: 'Religion by gender and age: Canada, provinces and territories, 2021 Census (98-10-0353-01)'
@@ -60736,8 +60731,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 500
     via: http
 - id: statcan-census-2001-religions-in-canada-tabulations
   name: 'Census of Population 2001: Topic-based Tabulations, Religions in Canada [B2020]'
@@ -60760,8 +60755,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: timeout
-    code: null
+    status: broken
+    code: 500
     via: http
 - id: statcan-gss-2013-social-identity-pumf
   name: 'General Social Survey 2013, Cycle 27: Social Identity (PUMF)'
@@ -65604,6 +65599,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: awcbc-key-statistical-measures
   name: AWCBC Key Statistical Measures (KSM) for workers' compensation
   name_fr: Mesures statistiques clés de l'ACATC
@@ -66158,6 +66154,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: ircc-newcomer-services-finder
   name: Find free newcomer services near you (IRCC settlement service locator)
   name_fr: Trouver des services gratuits pour les nouveaux arrivants près de chez vous
@@ -66873,6 +66870,2388 @@
   subjects:
     - persons
     - history_and_archaeology
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: tc-vehicle-recalls-last-60-days
+  name: Transport Canada Vehicle Recalls - Last 60 Days
+  name_fr: Rappels de véhicules - 60 derniers jours
+  description: Daily-refreshed extract of vehicle, tire and child car seat safety recalls issued in the last 60 days, for recall alerts and monitoring feeds.
+  url: https://open.canada.ca/data/en/dataset/1991fef6-9dfe-40e2-a0c6-19c60ddf4a02
+  type: dataset
+  publisher: Transport Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - TXT
+    - XML
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1991fef6-9dfe-40e2-a0c6-19c60ddf4a02
+  metadata_modified: '2024-12-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: tc-tdg-enforcement-actions-2020
+  name: Transportation of Dangerous Goods enforcement actions summary 2020
+  name_fr: Sommaire des mesures d’application de la loi 2020 (TMD)
+  description: Transport Canada enforcement actions (tickets, notices, prosecutions) issued for non-compliance with the Transportation of Dangerous Goods Act, 1992, in 2020.
+  url: https://open.canada.ca/data/en/dataset/cd3ed966-aa43-4a53-a804-09dbd678e585
+  type: dataset
+  publisher: Transport Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - law
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: cd3ed966-aa43-4a53-a804-09dbd678e585
+  metadata_modified: '2021-10-27'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-vehicle-emission-notices-of-defect
+  name: Notices of Defect (vehicle and engine emission defects)
+  name_fr: Avis de défaut
+  description: ECCC list of notices of defect and other company notifications on vehicle and engine emission-control defects, by manufacturer and model.
+  url: https://open.canada.ca/data/en/dataset/86d91f04-c564-4f53-8150-2ce95952eebe
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - XLSX
+    - TXT
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 86d91f04-c564-4f53-8150-2ce95952eebe
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: tsb-monthly-aviation-occurrence-statistics
+  name: TSB monthly aviation occurrence statistics
+  name_fr: Statistiques mensuelles sur les événements aviation
+  description: Transportation Safety Board monthly statistical summaries of accidents and incidents reported to the TSB, with year-to-date comparisons.
+  url: https://open.canada.ca/data/en/dataset/08132980-c6b8-45e5-a9e0-9a88f9808c8a
+  type: dataset
+  publisher: Transportation Safety Board of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 08132980-c6b8-45e5-a9e0-9a88f9808c8a
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: tsb-monthly-marine-occurrence-statistics
+  name: TSB monthly marine occurrence statistics
+  name_fr: Statistiques mensuelles sur les événements maritime
+  description: Transportation Safety Board monthly statistical summaries of commercial-vessel accidents and incidents, with year-to-date comparisons.
+  url: https://open.canada.ca/data/en/dataset/e5c5625c-2143-4b31-b050-33e0aa083395
+  type: dataset
+  publisher: Transportation Safety Board of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e5c5625c-2143-4b31-b050-33e0aa083395
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: tsb-monthly-pipeline-occurrence-statistics
+  name: TSB monthly pipeline occurrence statistics
+  name_fr: Statistiques mensuelles sur les événements de pipeline
+  description: Transportation Safety Board monthly statistical summaries of federally regulated pipeline occurrences, with year-to-date comparisons.
+  url: https://open.canada.ca/data/en/dataset/e12aeb59-f0d0-4d90-bb5f-e667a194fb56
+  type: dataset
+  publisher: Transportation Safety Board of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e12aeb59-f0d0-4d90-bb5f-e667a194fb56
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: tsb-annual-air-occurrence-statistics
+  name: TSB annual air transportation occurrence statistics
+  name_fr: Statistiques annuelles sur les événements de transport aéronautiques
+  description: Transportation Safety Board annual statistical summary of air transportation accidents, incidents, fatalities and injuries (latest five years).
+  url: https://open.canada.ca/data/en/dataset/5977fef4-ab62-4e22-aee3-0c2949f42318
+  type: dataset
+  publisher: Transportation Safety Board of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 5977fef4-ab62-4e22-aee3-0c2949f42318
+  metadata_modified: '2026-07-31'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: tsb-annual-marine-occurrence-statistics
+  name: TSB annual marine transportation occurrence statistics
+  name_fr: Statistiques annuelles sur les événements de transport maritimes
+  description: Transportation Safety Board annual statistical summary of marine transportation accidents, incidents, fatalities and injuries (latest five years).
+  url: https://open.canada.ca/data/en/dataset/3bd6b4ac-0050-4cb3-b427-020813a5a8b0
+  type: dataset
+  publisher: Transportation Safety Board of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3bd6b4ac-0050-4cb3-b427-020813a5a8b0
+  metadata_modified: '2026-07-31'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: tsb-annual-rail-occurrence-statistics
+  name: TSB annual rail transportation occurrence statistics
+  name_fr: Statistiques annuelles sur les événements de transport ferroviaires
+  description: Transportation Safety Board annual statistical summary of rail transportation accidents, incidents, fatalities and injuries (latest five years).
+  url: https://open.canada.ca/data/en/dataset/3fe9e5ce-12ab-432e-b74a-aa3c5f82b402
+  type: dataset
+  publisher: Transportation Safety Board of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3fe9e5ce-12ab-432e-b74a-aa3c5f82b402
+  metadata_modified: '2026-07-31'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: tsb-annual-pipeline-occurrence-statistics
+  name: TSB annual pipeline transportation occurrence statistics
+  name_fr: Statistiques annuelles sur les événements de transport de pipeline
+  description: Transportation Safety Board annual statistical summary of pipeline transportation accidents, incidents, fatalities and injuries (latest five years).
+  url: https://open.canada.ca/data/en/dataset/d68abeb3-b4b4-4f5c-874a-6b6ac0231d02
+  type: dataset
+  publisher: Transportation Safety Board of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d68abeb3-b4b4-4f5c-874a-6b6ac0231d02
+  metadata_modified: '2026-07-31'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: tc-canadian-motor-vehicle-traffic-collision-statistics
+  name: Canadian Motor Vehicle Traffic Collision Statistics (annual)
+  name_fr: Statistiques sur les collisions de la route au Canada
+  description: Annual national and provincial road fatalities, injuries and rates from the National Collision Database, compiled with CCMTA; series T45-3.
+  url: https://publications.gc.ca/site/eng/9.511830/publication.html
+  docs_url: https://tc.canada.ca/en/road-transportation/statistics-data
+  type: dataset
+  publisher: Transport Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - health_and_safety
+  licence: ca-ogl-lgo
+  openness_note: Publication tables (PDF/HTML), not machine-readable; licence assumed from Government of Canada publications.
+  formats:
+    - PDF
+    - HTML
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-tc-dg-38100252
+  name: Total number of dangerous goods accidents during transport recorded by mode, Transport Canada (38-10-0252)
+  name_fr: Nombre total d'accidents enregistrés par mode pendant le transport des marchandises dangereuses, Transports Canada (38-10-0252)
+  description: Annual totals of dangerous goods accidents during transport by mode (road, rail, air, marine, facility), from Transport Canada data.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810025201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/110c7ba2-69fb-40f8-8472-984bc85ca685
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-tc-dg-38100254
+  name: Number of reportable dangerous goods accidents, by mode, deaths, injuries and accident severity, Transport Canada (38-10-0254)
+  name_fr: Nombre d'accidents concernant des marchandises dangereuses à déclarer, selon le mode, décès, blessés et la gravité de l'accident, Transports Canada (38-10-0254)
+  description: Reportable dangerous goods accidents by mode with deaths, injuries and severity, for transport hazmat risk analysis.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810025401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/191070fe-936c-4496-9e6b-a1e0b6eba68b
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-tc-dg-38100255
+  name: Number of reportable dangerous goods accidents, by facility, Transport Canada (38-10-0255)
+  name_fr: Nombre d'accidents à déclarer concernant des marchandises dangereuses selon les établissements, Transports Canada (38-10-0255)
+  description: Reportable dangerous goods accidents at facilities (loading, unloading, storage) by facility type.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810025501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/2e7ad1bb-c974-4ebc-ade6-9a63e724a570
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-tc-dg-38100129
+  name: Number of reportable dangerous goods accidents, by month and mode, Transport Canada (38-10-0129)
+  name_fr: Nombre d'accidents concernant des marchandises dangereuses à déclarer, par mois et selon le mode, Transports Canada (38-10-0129)
+  description: Reportable dangerous goods accidents by month and transport mode, for seasonality of hazmat incidents.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810012901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/34c0f282-00ca-44f1-9617-543d168c4553
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-tc-dg-38100256
+  name: Dangerous goods commodities involving reportable accidents by class, release location, damage and containment type, Transport Canada (38-10-0256)
+  name_fr: Nombre d'accidents à déclarer concernant des marchandises dangereuses par classes, emplacement du rejet, dommages au confinement, types de confinement, personnel d'intervention d'urgence, étapes du tr
+  description: Dangerous goods commodities in reportable accidents by hazard class, release location, damage and containment type.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810025601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/4be3a664-950f-45e2-8f3b-38b0c2ab3d2e
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-tc-dg-38100257
+  name: Total accident rankings for top commodities, package types and initiating events, Transport Canada (38-10-0257)
+  name_fr: Classement du nombre total d'accidents pour les principaux produits, types d'emballages et événements déclencheurs, Transports Canada (38-10-0257)
+  description: Rankings of dangerous goods accidents by top commodities, package types and initiating events, all modes.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810025701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/7a8a18bd-bbfb-49bf-90f2-1f0034c3b8d0
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-tc-dg-38100258
+  name: Road accident rankings for top commodities, package types and initiating events, Transport Canada (38-10-0258)
+  name_fr: Classement du nombre d'accidents routiers pour les principaux produits, types d'emballages et événements déclencheurs, Transports Canada (38-10-0258)
+  description: Rankings of road dangerous goods accidents by top commodities, package types and initiating events.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810025801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/d8d2e62d-04be-4ee3-b32d-29414ce29a38
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-tc-dg-38100259
+  name: Rail accident rankings for top commodities, package types and initiating events, Transport Canada (38-10-0259)
+  name_fr: Classement du nombre d'accidents ferroviaires pour les principaux produits, types d'emballages et événements déclencheurs, Transports Canada (38-10-0259)
+  description: Rankings of rail dangerous goods accidents by top commodities, package types and initiating events.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810025901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/6166d0b4-db98-422f-8fca-92e42b2e7a7b
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-tc-dg-38100127
+  name: Total accidents involving petroleum where a release occurred, Transport Canada (38-10-0127)
+  name_fr: Nombre total d'accidents concernant des produits pétroliers où un rejet s'est produit, Transports Canada (38-10-0127)
+  description: Dangerous goods accidents involving petroleum products where a release occurred, by mode.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810012701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/f98ff4e2-3d74-4054-b5b6-dd3aa10fb4f1
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-tc-multimodal-oversight-indicators
+  name: Multimodal Safety and Security Programs Oversight Delivery Indicators, by fiscal quarter, Transport Canada (23-10-0268)
+  name_fr: Indicateurs de prestation de la surveillance dans le cadre des programmes de sécurité et sûreté multimodaux, par trimestre de l'exercice financier du gouvernement fédéral, Transports Ca (23-10-0268)
+  description: Quarterly counts of completed Transport Canada safety and security inspections by program, activity and region since 2017-18.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310026801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P3M
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/a7c7fc46-a1d8-4840-b6a7-e0339d969313
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-deaths-external-causes
+  name: 'Deaths, by cause, Chapter XX: External causes of morbidity and mortality (V01 to Y89) (13-10-0156)'
+  name_fr: 'Décès, selon la cause, Chapitre XX : Causes externes de morbidité et de mortalité (V01 à Y89) (13-10-0156)'
+  description: Annual deaths by external cause, including transport accidents (V01-V99) by mode, by age and sex; core source for road death trends.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310015601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-vehicles-entering-canada-land
+  name: Vehicles entering Canada by land, by vehicle type and licence plate (24-10-0052-01)
+  name_fr: Véhicules entrant au Canada par voie terrestre, selon le type de véhicule et la plaque d’immatriculation (24-10-0052-01)
+  description: 'Frontier Counts: monthly vehicles entering Canada by land by vehicle type and licence plate (Canadian, US, other), by province, since 1972.'
+  url: https://open.canada.ca/data/en/dataset/f70271d1-cbf6-481b-af8e-a04d0b8c9992
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410005201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f70271d1-cbf6-481b-af8e-a04d0b8c9992
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-international-travellers-sa
+  name: International travellers entering or returning to Canada, by type of transportation and traveller type, seasonally-adjusted (24-10-0054-01)
+  name_fr: Voyageurs internationaux entrant ou revenant au Canada selon le type de transport et le type de voyageur, données désaisonnalisées (24-10-0054-01)
+  description: 'Frontier Counts: seasonally adjusted monthly international travellers entering or returning to Canada by transport type and traveller type, since 2010.'
+  url: https://open.canada.ca/data/en/dataset/a7e0986b-1b17-4e89-b088-15bdd300c0c8
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410005401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a7e0986b-1b17-4e89-b088-15bdd300c0c8
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nonresident-visitors-country-sa
+  name: Non-resident visitors entering Canada, by country of residence, seasonally-adjusted (24-10-0051-01)
+  name_fr: Visiteurs non-résidents entrant au Canada selon le pays de résidence, données désaisonnalisées (24-10-0051-01)
+  description: 'Frontier Counts: seasonally adjusted monthly non-resident visitors entering Canada by country of residence, since 2010; for trend analysis of inbound markets.'
+  url: https://open.canada.ca/data/en/dataset/0f86ccba-bb9d-4b47-a098-f0e5b2fc97a4
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410005101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 0f86ccba-bb9d-4b47-a098-f0e5b2fc97a4
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-leading-indicator-vehicles-land
+  name: Leading indicator, Vehicles entering Canada by land, by vehicle type and licence plate (24-10-0058-01)
+  name_fr: Indicateur avancé, Véhicules entrant au Canada par voie terrestre, selon le type de véhicule et la plaque d’immatriculation (24-10-0058-01)
+  description: 'Frontier Counts leading indicator: vehicles entering Canada by land by vehicle type and licence plate, daily-level reference periods since 2017.'
+  url: https://open.canada.ca/data/en/dataset/4e414765-29de-4189-b1ed-21de1adb2b33
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410005801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4e414765-29de-4189-b1ed-21de1adb2b33
+  metadata_modified: '2026-11-12'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-leading-indicator-trucks-drivers
+  name: Leading indicator, Trucks and drivers entering or returning to Canada, by vehicle licence plate (24-10-0059-01)
+  name_fr: Indicateur avancé, Camions et camionneurs entrant ou revenant au Canada, selon la plaque d’immatriculation du véhicule (24-10-0059-01)
+  description: 'Frontier Counts leading indicator: trucks and truck drivers entering or returning to Canada by vehicle licence plate, since 2019.'
+  url: https://open.canada.ca/data/en/dataset/b0abb94e-c90f-4598-9725-de2789574119
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410005901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b0abb94e-c90f-4598-9725-de2789574119
+  metadata_modified: '2026-11-12'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nts-visits-by-origin-duration
+  name: Visits, nights and expenditures of Canadian residents by geography of visit, province of trip origin and visit duration (24-10-0071-01)
+  name_fr: Visites, nuitées et dépenses pour les résidents canadiens voyageant au Canada et à l'étranger selon la géographie de visite, la province d'origine du voyage et la durée de visite (24-10-0071-01)
+  description: 'National Travel Survey: quarterly visits, nights and spending by Canadian residents by destination, province of origin and same-day vs overnight.'
+  url: https://open.canada.ca/data/en/dataset/9de9d2e1-4037-43c8-90e9-53fd3444172c
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410007101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9de9d2e1-4037-43c8-90e9-53fd3444172c
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nts-visits-by-origin-purpose
+  name: Visits, nights and expenditures of Canadian residents by geography of visit, province of trip origin and main trip purpose (24-10-0072-01)
+  name_fr: Visites, nuitées et dépenses pour les résidents canadiens voyageant au Canada et à l'étranger selon la géographie de la visite, la province d'origine du voyage et le motif principal du (24-10-0072-01)
+  description: 'National Travel Survey: quarterly visits, nights and spending by Canadian residents by destination, province of trip origin and main trip purpose.'
+  url: https://open.canada.ca/data/en/dataset/3b1a6398-43d6-45ec-8cb8-247bfd84209b
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410007201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3b1a6398-43d6-45ec-8cb8-247bfd84209b
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nts-expenditures-by-category
+  name: Total expenditures of Canadian resident travellers by geography, main trip purpose, visit duration and expenditure category (24-10-0073-01)
+  name_fr: Dépenses totales pour les résidents canadiens voyageant au Canada et à l'étranger selon la géographie des dépenses, le motif principal du voyage, la durée de visite et la catégorie de (24-10-0073-01)
+  description: 'National Travel Survey: quarterly traveller spending by expenditure category (transport, accommodation, food, etc.), trip purpose and visit duration.'
+  url: https://open.canada.ca/data/en/dataset/51eb10fe-b524-4b23-aa4a-db669d3da2a5
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410007301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 51eb10fe-b524-4b23-aa4a-db669d3da2a5
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nts-expenditures-by-origin-purpose
+  name: Total expenditures of Canadian resident travellers by geography, province of trip origin, main trip purpose and expenditure category (24-10-0075-01)
+  name_fr: Dépenses totales pour les résidents canadiens voyageant au Canada et à l'étranger selon la géographie des dépenses, la province d'origine du voyage, le motif principal du voyage et la (24-10-0075-01)
+  description: 'National Travel Survey: quarterly traveller spending by province of trip origin, main trip purpose and expenditure category.'
+  url: https://open.canada.ca/data/en/dataset/f4e3a283-44bc-4a88-8e69-92893848ff6b
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410007501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f4e3a283-44bc-4a88-8e69-92893848ff6b
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nts-abroad-by-country-origin
+  name: Visits, nights and expenditures of Canadian residents travelling abroad by country of visit and province of trip origin (24-10-0081-01)
+  name_fr: Visites, nuitées et dépenses des résidents canadiens voyageant à l'étranger, selon le pays de visite et la province d'origine du voyage (24-10-0081-01)
+  description: 'National Travel Survey: quarterly outbound visits, nights and spending by Canadian residents by country visited and province of trip origin.'
+  url: https://open.canada.ca/data/en/dataset/a0f88d13-16c4-4cad-b74e-11817f9b965e
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410008101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a0f88d13-16c4-4cad-b74e-11817f9b965e
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nunavut-visitors-commercial-air
+  name: Visits, nights and expenditures of non-Nunavut residents visiting Nunavut by commercial air (24-10-0077-01)
+  name_fr: Visites, nuitées et dépenses des non-résidents du Nunavut visitant le Nunavut par voie aérienne commerciale selon la géographie de visite, la zone de résidence et le motif principal du (24-10-0077-01)
+  description: 'Nunavut Visitor Survey: visits, nights and spending of non-residents arriving in Nunavut by commercial air, by community region, origin and trip purpose.'
+  url: https://open.canada.ca/data/en/dataset/14854de5-3f88-4b7f-ab6c-9bf789ffec26
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410007701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 14854de5-3f88-4b7f-ab6c-9bf789ffec26
+  metadata_modified: '2026-07-08'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nunavut-visitors-cruise
+  name: Visits and expenditures of non-Nunavut residents visiting Nunavut by cruise (24-10-0078-01)
+  name_fr: Visites et dépenses des non-résidents du Nunavut visitant le Nunavut en croisière selon la géographie de visite et la zone de résidence (24-10-0078-01)
+  description: 'Nunavut Visitor Survey: visits and spending of cruise passengers visiting Nunavut, by geography of visit and area of residence (2024-2025 season).'
+  url: https://open.canada.ca/data/en/dataset/6e1ad037-341f-4ce0-928b-7e55b080996e
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410007801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - transport
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 6e1ad037-341f-4ce0-928b-7e55b080996e
+  metadata_modified: '2026-07-08'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-foreign-spending-tourism-region
+  name: Spending by foreign residents travelling in Canada by country of residence, tourism region and spending category, inactive (24-10-0047-01)
+  name_fr: Dépenses des résidents étrangers voyageant au Canada par pays de résidence, région touristique et catégorie de dépenses, inactif (24-10-0047-01)
+  description: Archived quarterly estimates (2018-2023) of foreign visitor spending by tourism region, country of residence and spending category.
+  url: https://open.canada.ca/data/en/dataset/4e570e37-584c-42ec-8c35-e999ce8a0961
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410004701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4e570e37-584c-42ec-8c35-e999ce8a0961
+  metadata_modified: '2024-08-28'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-canadian-tourism-activity-tracker
+  name: Canadian Tourism Activity Tracker and Grouped Data Sources, inactive (24-10-0049-01)
+  name_fr: Mesure du niveau d'activité lié au tourisme canadien et sources de données regroupées, inactif (24-10-0049-01)
+  description: Archived monthly composite index of tourism activity (2019-2022) by province, built from grouped data sources; useful for pandemic-era tourism analysis.
+  url: https://open.canada.ca/data/en/dataset/d9bc1fef-1d04-427b-acfb-1e561ca317c6
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2410004901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d9bc1fef-1d04-427b-acfb-1e561ca317c6
+  metadata_modified: '2026-01-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-nti-tourism-demand-price-indexes
+  name: Tourism demand, implicit price indexes, seasonally adjusted (36-10-0233-01)
+  name_fr: Demande touristique, indices implicites de prix, désaisonnalisées (36-10-0233-01)
+  description: 'National Tourism Indicators: quarterly seasonally adjusted implicit price indexes for tourism demand, since 1986.'
+  url: https://open.canada.ca/data/en/dataset/49f9a20d-b36a-44bc-aee2-f2aeda499a56
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610023301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 49f9a20d-b36a-44bc-aee2-f2aeda499a56
+  metadata_modified: '2026-09-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-tourism-government-revenue-by-level
+  name: Government revenue attributable to tourism, by level of government (36-10-0462-01)
+  name_fr: Recettes des administrations publiques attribuables au tourisme, selon le palier d'administration publique (36-10-0462-01)
+  description: Annual government revenue attributable to tourism (federal, provincial/territorial, municipal), since 2012, from the Tourism Satellite Account.
+  url: https://open.canada.ca/data/en/dataset/28378e39-ba96-4454-90a6-336233ea9adb
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610046201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 28378e39-ba96-4454-90a6-336233ea9adb
+  metadata_modified: '2026-09-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-tourism-government-revenue-by-source
+  name: Government revenue attributable to tourism, by source of revenue (36-10-0463-01)
+  name_fr: Recettes des administrations publiques attribuables au tourisme, selon la source (36-10-0463-01)
+  description: Annual government revenue attributable to tourism by revenue source (taxes on products, income taxes, etc.), since 2012.
+  url: https://open.canada.ca/data/en/dataset/dcba0fa3-1d8d-45c4-8825-c5a800a28820
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610046301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: dcba0fa3-1d8d-45c4-8825-c5a800a28820
+  metadata_modified: '2026-09-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-tourism-government-revenue-by-industry
+  name: Government revenue attributable to tourism, by industry (36-10-0465-01)
+  name_fr: Recettes des administrations publiques attribuables au tourisme, par industrie (36-10-0465-01)
+  description: Annual government revenue attributable to tourism by tourism industry (accommodation, air transport, food services, etc.), since 2012.
+  url: https://open.canada.ca/data/en/dataset/d24cd0fe-0f47-4ee2-acd0-ea481bd5f05c
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610046501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - government_and_politics
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d24cd0fe-0f47-4ee2-acd0-ea481bd5f05c
+  metadata_modified: '2026-09-25'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-tourism-hrm-immigrant-status
+  name: Jobs, hours worked and income in tourism industries, by gender, age group and immigrant status (36-10-0701-01)
+  name_fr: Emplois, heures travaillées et revenus dans les industries du tourisme, selon le genre, le groupe d'âge et le statut d'immigrant (36-10-0701-01)
+  description: 'Human Resource Module of the Tourism Satellite Account: jobs, hours and income in tourism industries by gender, age group and immigrant status.'
+  url: https://open.canada.ca/data/en/dataset/b2fa8f54-a568-4d78-bb4d-b81f441ae612
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610070101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b2fa8f54-a568-4d78-bb4d-b81f441ae612
+  metadata_modified: '2024-09-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-tourism-hrm-education
+  name: Jobs, hours worked and income in tourism industries, by gender, age group and education level (36-10-0702-01)
+  name_fr: Emplois, heures travaillées et revenus dans les industries du tourisme, selon le genre, le groupe d'âge et le niveau d'éducation (36-10-0702-01)
+  description: 'Human Resource Module of the Tourism Satellite Account: jobs, hours and income in tourism industries by gender, age group and education level.'
+  url: https://open.canada.ca/data/en/dataset/c16065a1-c04a-4fa2-9971-a8b7a568527b
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610070201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c16065a1-c04a-4fa2-9971-a8b7a568527b
+  metadata_modified: '2024-09-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-tourism-hrm-occupation
+  name: Jobs, hours worked and income in tourism industries, by gender, age group and occupation (36-10-0704-01)
+  name_fr: Emplois, heures travaillées et revenus dans les industries du tourisme, selon le genre, le groupe d'âge et la profession (36-10-0704-01)
+  description: 'Human Resource Module of the Tourism Satellite Account: jobs, hours and income in tourism industries by gender, age group and occupation.'
+  url: https://open.canada.ca/data/en/dataset/3be8ecb5-f17a-4671-b89e-8474a343d2e0
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610070401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - labour
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3be8ecb5-f17a-4671-b89e-8474a343d2e0
+  metadata_modified: '2024-09-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-accommodation-industry-expenditures
+  name: Accommodation services, industry expenditures (33-10-0103-01)
+  name_fr: Services d'hébergement, dépenses de l'industrie (33-10-0103-01)
+  description: 'Annual Survey of Service Industries: accommodation services (NAICS 721) operating expenditures by type, Canada and provinces, since 2013.'
+  url: https://open.canada.ca/data/en/dataset/7bbf52a8-e880-4430-83cd-400905656959
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310010301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 7bbf52a8-e880-4430-83cd-400905656959
+  metadata_modified: '2025-12-08'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-accommodation-sales-by-client
+  name: Accommodation services, sales by type of client (21-10-0252-01)
+  name_fr: Services d'hébergement, ventes selon le type de client (21-10-0252-01)
+  description: Annual accommodation services sales by type of client (households, businesses, government, non-residents), by NAICS and province, since 2017.
+  url: https://open.canada.ca/data/en/dataset/4d991687-46e4-4218-a298-e67e652ce3f2
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110025201
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4d991687-46e4-4218-a298-e67e652ce3f2
+  metadata_modified: '2025-12-08'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-accommodation-sales-by-service
+  name: Accommodation services, distribution of sales by type of service provided (21-10-0237-01)
+  name_fr: Services d'hébergement, répartition des ventes selon le genre de service fourni (21-10-0237-01)
+  description: Annual accommodation services sales distribution by type of service provided (rooms, food, beverages, etc.), by NAICS and province, since 2014.
+  url: https://open.canada.ca/data/en/dataset/272e48a7-1eba-4326-aeef-6ab7e3938942
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110023701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 272e48a7-1eba-4326-aeef-6ab7e3938942
+  metadata_modified: '2025-12-08'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-accommodation-ecommerce-sales
+  name: Accommodation services, e-commerce sales (21-10-0239-01)
+  name_fr: Services d'hébergement, ventes provenant du commerce électronique (21-10-0239-01)
+  description: Annual accommodation services e-commerce sales by NAICS and province, since 2016.
+  url: https://open.canada.ca/data/en/dataset/bc653aa5-7617-47c6-9dff-9ce59907891a
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110023901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - information_and_communications
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: bc653aa5-7617-47c6-9dff-9ce59907891a
+  metadata_modified: '2025-12-08'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-travel-arrangement-sales-by-client
+  name: Travel arrangement services, sales by type of client (21-10-0236-01)
+  name_fr: Services de préparation de voyages, ventes selon le type de client (21-10-0236-01)
+  description: Annual travel agency and tour operator sales by type of client, by NAICS and province, since 2014.
+  url: https://open.canada.ca/data/en/dataset/9ad028d5-f8ce-4c83-8d01-16d84dc3d586
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110023601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9ad028d5-f8ce-4c83-8d01-16d84dc3d586
+  metadata_modified: '2026-10-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-travel-arrangement-revenue-destination
+  name: Travel arrangement services, distribution of revenue by destination (21-10-0257-01)
+  name_fr: Services de préparation de voyages, répartition des ventes selon la destination (21-10-0257-01)
+  description: Annual travel arrangement services revenue distribution by destination (domestic, US, other international), by NAICS, since 2016.
+  url: https://open.canada.ca/data/en/dataset/eb103a5f-7a9f-48cd-83e6-f2d163ff066a
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110025701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: eb103a5f-7a9f-48cd-83e6-f2d163ff066a
+  metadata_modified: '2026-10-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-travel-arrangement-expenditures
+  name: Travel arrangement services, industry expenditures (21-10-0004-01)
+  name_fr: Services de préparation de voyages, dépenses de l'industrie (21-10-0004-01)
+  description: Annual travel arrangement and reservation services operating expenditures by type, Canada and provinces, since 2013.
+  url: https://open.canada.ca/data/en/dataset/b64b68c4-ce98-40a5-b17e-08cd0a5740ff
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110000401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b64b68c4-ce98-40a5-b17e-08cd0a5740ff
+  metadata_modified: '2026-10-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-traveller-accommodation-price-index
+  name: Traveller accommodation services price index, monthly (18-10-0249-01)
+  name_fr: Indice des prix des services d'hébergement des voyageurs, mensuel (18-10-0249-01)
+  description: Monthly traveller accommodation services price index by client group (business, leisure), Canada and provinces, 2000-2019 (latest release Feb 2020).
+  url: https://open.canada.ca/data/en/dataset/2586f3fc-d3da-40a2-add5-a664f0c656c7
+  docs_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810024901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2586f3fc-d3da-40a2-add5-a664f0c656c7
+  metadata_modified: '2023-01-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pc-interest-points
+  name: Parks Canada interest points
+  name_fr: Points d'intérêt (Parcs Canada)
+  description: Points of interest in Parks Canada places for visitors and staff that are not mapped as facilities; updated weekly, with CSV, GeoJSON, KML and SHP.
+  url: https://open.canada.ca/data/en/dataset/cf5c266c-3a6a-4a3b-aed1-2ddd6e49d5e6
+  type: dataset
+  publisher: Parks Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - ESRI REST
+    - GEOJSON
+    - KML
+    - CSV
+    - SHP
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: cf5c266c-3a6a-4a3b-aed1-2ddd6e49d5e6
+  metadata_modified: '2026-07-17'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pc-performance-support
+  name: 'Parks Canada performance data: Canadians'' support for Parks Canada''s mandate 2025-26'
+  name_fr: Mesure de rendement à Parcs Canada (soutien) 2025-26
+  description: Annual Parks Canada performance measure of Canadians' level of support for its mandate, with data dictionary (CSV).
+  url: https://open.canada.ca/data/en/dataset/6a4c198a-b227-4e96-9cfd-16d92912cc74
+  type: dataset
+  publisher: Parks Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - government_and_politics
+    - society_and_culture
+    - history_and_archaeology
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - TXT
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 6a4c198a-b227-4e96-9cfd-16d92912cc74
+  metadata_modified: '2026-04-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: dc-canadian-tourism-data-collective
+  name: Canadian Tourism Data Collective (Destination Canada)
+  name_fr: Consortium de données touristiques canadiennes
+  description: 'Destination Canada''s national tourism data platform: dashboards and reports on arrivals, spending, outlook, lodging, traveller research.'
+  url: https://www.tourismdatacollective.ca/
+  type: portal
+  publisher: Destination Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.tourismdatacollective.ca/terms-and-conditions
+  openness_note: Destination Canada terms allow download for personal and non-commercial use only; not an open licence. Some products (e.g. LASR) are subscription services.
+  formats:
+    - HTML
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: dc-tourismscapes
+  name: 'TourismScapes: community tourism profiles map (Destination Canada)'
+  description: 'Interactive ArcGIS map profiling the tourism sector of 5,000+ Canadian communities: seasonality, tourism jobs, accommodation supply, business mix.'
+  url: https://www.tourismdatacollective.ca/tourismscapes/dashboard
+  docs_url: https://www.tourismdatacollective.ca/tourismscapes
+  type: dataset
+  publisher: Destination Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.tourismdatacollective.ca/terms-and-conditions
+  openness_note: Destination Canada terms allow download for personal and non-commercial use only; not an open licence.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: dc-tourism-performance-indicators
+  name: Destination Canada tourism performance indicators (monthly overnight arrivals, quarterly snapshot)
+  description: Monthly international overnight arrivals infographics, quarterly tourism snapshot, year-in-review and resident sentiment reports (PDF).
+  url: https://www.tourismdatacollective.ca/tourism-performance-indicators
+  type: dataset
+  publisher: Destination Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.tourismdatacollective.ca/terms-and-conditions
+  openness_note: Destination Canada terms allow download for personal and non-commercial use only; not an open licence.
+  formats:
+    - PDF
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: dc-wealth-wellbeing-index
+  name: Tourism Wealth and Wellbeing Index (Destination Canada)
+  description: Index of tourism's economic, social and environmental contribution in Canada, aligned with the UN Measuring Sustainability in Tourism framework.
+  url: https://www.tourismdatacollective.ca/wealth-wellbeing
+  type: dataset
+  publisher: Destination Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+    - society_and_culture
+  licence: terms-of-use
+  licence_url: https://www.tourismdatacollective.ca/terms-and-conditions
+  openness_note: Destination Canada terms allow download for personal and non-commercial use only; not an open licence.
+  formats:
+    - HTML
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: dc-lodging-aligned-spend-reporting
+  name: Lodging Aligned Spend Reporting (LASR) visitor spending model (Destination Canada)
+  description: Monthly modelled estimates of in-destination visitor spending across 1,600+ FSAs by origin market, with six-month projections; subscription product.
+  url: https://www.tourismdatacollective.ca/lodging-aligned-spend-reporting
+  type: dataset
+  publisher: Destination Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - economics_and_industry
+  licence: restricted
+  openness_note: Subscription service for DMOs and partners (page lists current subscribers); product description page is public.
+  formats:
+    - HTML
+  frequency: P1M
+  auth: account
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cmf-funded-projects-database
+  name: Canada Media Fund funded projects database
+  name_fr: Base de données des projets financés du Fonds des médias du Canada
+  description: Database of audiovisual and digital media projects funded through Canada Media Fund programs, searchable online with results exportable to XLSX for analysis.
+  url: https://cmf-fmc.ca/funded-projects/
+  type: dataset
+  publisher: Canada Media Fund
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - information_and_communications
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://cmf-fmc.ca/funded-projects/
+  openness_note: Published by CMF for research use; no open licence stated on the page.
+  formats:
+    - HTML
+    - XLSX
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: telefilm-coproduction-statistics
+  name: Telefilm Canada annual statistics on audiovisual coproduction
+  name_fr: Téléfilm Canada - statistiques annuelles sur la coproduction
+  description: Yearly Telefilm reports on official treaty audiovisual coproductions in Canada, 2017 to fiscal 2025-26.
+  url: https://telefilm.ca/en/we-finance-and-support/coproductions/statistics-on-coproduction
+  type: dataset
+  publisher: Telefilm Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://telefilm.ca/en/we-finance-and-support/coproductions/statistics-on-coproduction
+  openness_note: PDF reports; site states all rights reserved.
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: cadac-explore-our-data
+  name: CADAC Explore Our Data (Canadian Arts Data aggregate reports)
+  name_fr: CADAC - Explorez nos données (Données sur les arts au Canada)
+  description: Aggregate Power BI reports built from financial and statistical data of 1,800+ arts organizations that report to Canadian public arts funders through CADAC.
+  url: https://www.cadac.ca/disclaimeren.html
+  docs_url: https://www.cadac.ca/
+  type: dataset
+  publisher: CADAC (Canadian Arts Data / Données sur les arts au Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://www.cadac.ca/disclaimeren.html
+  openness_note: Interactive aggregate reports behind a disclaimer page; no open licence.
+  formats:
+    - HTML (Power BI)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: musicaction-accepted-projects
+  name: Musicaction accepted projects (Canada Music Fund, francophone)
+  name_fr: Musicaction - projets acceptés
+  description: Search of projects funded by Musicaction (francophone Canada Music Fund administrator) by profile, activity type and program.
+  url: https://musicaction.ca/projets-acceptes/
+  type: dataset
+  publisher: Musicaction
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: terms-of-use
+  licence_url: https://musicaction.ca/projets-acceptes/
+  openness_note: Web search interface only; no open licence or bulk download.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pch-cavco-tax-credit-performance-results
+  name: CAVCO film and video tax credits performance results
+  name_fr: Résultats de rendement - crédits d'impôt pour film et vidéo (BCPAC)
+  description: CAVCO monthly performance results for applications under the Canadian Film or Video Production Tax Credit (CPTC) and Production Services Tax Credit (PSTC).
+  url: https://open.canada.ca/data/en/dataset/937ec241-f198-4f18-96c2-ddac7c08d365
+  docs_url: https://www.canada.ca/en/canadian-heritage/services/funding/cavco-tax-credits/canadian-film-video-production/performance-results.html
+  type: dataset
+  publisher: Canadian Heritage (Canadian Audio-Visual Certification Office)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - government_and_politics
+    - society_and_culture
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 937ec241-f198-4f18-96c2-ddac7c08d365
+  metadata_modified: '2019-03-04'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: pch-bcah-performance-results
+  name: Building Communities through Arts and Heritage performance results
+  name_fr: Mesures de rendement - Développement des communautés par le biais des arts et du patrimoine
+  description: Yearly counts of performers, volunteers and attendance for local arts and heritage projects funded by Canadian Heritage's BCAH sub-program.
+  url: https://open.canada.ca/data/en/dataset/b718f685-0a59-47eb-a781-0657b9c921c4
+  type: dataset
+  publisher: Canadian Heritage
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b718f685-0a59-47eb-a781-0657b9c921c4
+  metadata_modified: '2024-11-20'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: crtc-commercial-tv-financial-summaries
+  name: CRTC conventional (commercial) television statistical and financial summaries
+  name_fr: CRTC - Télévision traditionnelle, relevés statistiques et financiers
+  description: Summary statistical and financial data from annual returns of Canadian conventional TV stations (CRTC 'TV Books'), 2013 and 2014 editions.
+  url: https://open.canada.ca/data/en/dataset/1e5cb345-e993-4e68-ae4b-5b112070c73c
+  type: dataset
+  publisher: Canadian Radio-television and Telecommunications Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - arts_music_literature
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - XLS
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1e5cb345-e993-4e68-ae4b-5b112070c73c
+  metadata_modified: '2018-08-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: crtc-commercial-radio-financial-summaries
+  name: CRTC commercial radio statistical and financial summaries
+  name_fr: CRTC - Radio commerciale, relevés statistiques et financiers
+  description: Statistical and financial information on the Canadian commercial radio industry as reported by licensees in their annual returns (2015 edition).
+  url: https://open.canada.ca/data/en/dataset/92ee0c84-ae93-48b4-87f8-3353cdf88f22
+  type: dataset
+  publisher: Canadian Radio-television and Telecommunications Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - arts_music_literature
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - XLS
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 92ee0c84-ae93-48b4-87f8-3353cdf88f22
+  metadata_modified: '2017-10-31'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: crtc-non-commercial-radio-summaries
+  name: CRTC non-commercial radio statistical and financial summaries
+  name_fr: CRTC - Radio non commerciale, relevés statistiques et financiers
+  description: Five-year comparative statistical and financial data from annual returns of non-commercial radio stations, broadcast years to 31 August 2020.
+  url: https://open.canada.ca/data/en/dataset/4e558a98-d9ab-49d2-a493-1a1c7f8bb0d1
+  type: dataset
+  publisher: Canadian Radio-television and Telecommunications Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - arts_music_literature
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - TXT
+    - PDF
+    - XLSX
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4e558a98-d9ab-49d2-a493-1a1c7f8bb0d1
+  metadata_modified: '2021-09-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: crtc-tv-viewing-ownership-2014
+  name: CRTC television viewing and ownership statistics (CMR 2014)
+  name_fr: CRTC - Visionnement de la télévision et statistiques sur la propriété
+  description: Summary of television viewing and ownership data published in the CRTC 2014 Communications Monitoring Report.
+  url: https://open.canada.ca/data/en/dataset/dad149be-5795-4b98-ad85-40e1fdba0e65
+  type: dataset
+  publisher: Canadian Radio-television and Telecommunications Commission
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - arts_music_literature
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - TXT
+    - XLS
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: dad149be-5795-4b98-ad85-40e1fdba0e65
+  metadata_modified: '2025-05-07'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: chin-artefacts-canada
+  name: Artefacts Canada (CHIN national museum collections database)
+  name_fr: Artefacts Canada (base de données nationale des collections muséales du RCIP)
+  description: Canadian Heritage Information Network search of museum object records contributed by Canadian museums (humanities application).
+  url: https://app.pch.gc.ca/application/artefacts_hum/indice_index.app
+  type: portal
+  publisher: Canadian Heritage (Canadian Heritage Information Network)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - history_and_archaeology
+    - arts_music_literature
+    - society_and_culture
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  openness_note: Search interface; records contributed by museums with their own reuse terms.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: blocked
+    code: 403
+    via: http
+- id: ngc-collection-search
+  name: National Gallery of Canada collection search
+  name_fr: Musée des beaux-arts du Canada - recherche dans la collection
+  description: Online search of the National Gallery of Canada art collection.
+  url: https://www.gallery.ca/collection/search-the-collection
+  type: portal
+  publisher: National Gallery of Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - history_and_archaeology
+  licence: terms-of-use
+  licence_url: https://www.gallery.ca/
+  openness_note: Collection search site; images and records under gallery terms; no open data licence found.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: blocked
+    code: 403
+    via: http
+- id: statcan-film-tv-post-production-summary
+  name: Film, television and video post-production, summary statistics (21-10-0066-01)
+  name_fr: Postproduction cinématographique, télévisuelle et vidéo, statistiques sommaires (21-10-0066-01)
+  description: Operating revenue, expenses, salaries and profit margin of Canadian film, TV and video post-production firms by province; biennial.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110006601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P2Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-film-video-distribution-summary
+  name: Film and video distribution, summary statistics (21-10-0068-01)
+  name_fr: Distribution de productions cinématographiques et de vidéos, statistiques sommaires (21-10-0068-01)
+  description: Operating revenue, expenses, salaries and profit margin of Canadian film and video distributors by province; biennial.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110006801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P2Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-motion-picture-theatres-summary
+  name: Motion picture theatres, summary statistics (21-10-0178-01)
+  name_fr: Cinémas, statistiques sommaires (21-10-0178-01)
+  description: Operating revenue, expenses, salaries and profit margin of Canadian motion picture theatres by province; biennial.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110017801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P2Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-film-tv-production-revenue-by-type
+  name: Film, television and video production, production revenue by type of production (21-10-0078-01)
+  name_fr: Production cinématographique, télévisuelle et vidéo, revenus de production selon le type de production (21-10-0078-01)
+  description: 'Production revenue of Canadian film, TV and video producers by type: feature films, TV, commercials, digital media and other.'
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110007801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P2Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-performing-arts-performances-attendance
+  name: Performing arts, performances and attendance, not-for-profit (21-10-0186-01)
+  name_fr: Arts de la scène, représentations et assistance, à but non lucratif (21-10-0186-01)
+  description: Number of performances and attendance of not-for-profit theatre, dance, music and other performing arts companies by province.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110018601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P2Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-performing-arts-public-grants
+  name: Performing arts, sources of public sector grants, not-for-profit (21-10-0189-01)
+  name_fr: Arts de la scène, sources des subventions du secteur public, à but non lucratif (21-10-0189-01)
+  description: Federal, provincial and municipal grants received by not-for-profit performing arts companies by province.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110018901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - government_and_politics
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P2Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-book-publishers-sales-author-nationality
+  name: Book publishers, sales by nationality of authors (21-10-0204-01)
+  name_fr: Éditeurs de livres, ventes selon la nationalité des auteurs (21-10-0204-01)
+  description: Sales of Canadian book publishers split between Canadian-authored and foreign-authored titles, by province.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110020401
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P2Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-book-publishers-new-titles
+  name: Book publishers, new titles published by commercial category, authorship breakdown (21-10-0207-01)
+  name_fr: Éditeurs de livres, nouveaux ouvrages édités selon la catégorie commerciale et l'origine des auteurs (21-10-0207-01)
+  description: New titles published by Canadian book publishers by category (textbooks, children's, trade, other) and Canadian vs foreign authors.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110020701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P2Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-sound-recording-sales-artist-nationality
+  name: Sound recording and music publishing, total sales of recordings based on nationality of artists (21-10-0083-01)
+  name_fr: Enregistrement sonore et édition de musique, ventes totales d'enregistrements selon la nationalité des artistes (21-10-0083-01)
+  description: Sales of sound recordings by Canadian labels split by Canadian versus foreign artists.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110008301
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P2Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-music-publishing-royalties-rights
+  name: Sound recording and music publishing, royalties and rights for musical works and sound recordings (21-10-0271-01)
+  name_fr: Enregistrement sonore et édition de musique, redevances et droits d'œuvres musicales et d'enregistrements sonores (21-10-0271-01)
+  description: 'Licensing and royalty revenue for musical works and sound recordings: performing, reproduction, print, lyric and other rights.'
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110027101
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P2Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-radio-broadcasting-by-broadcaster-type
+  name: Radio broadcasting industry, by type of broadcaster (22-10-0006-01)
+  name_fr: Industries de la radiodiffusion, selon le type de diffuseur (22-10-0006-01)
+  description: Revenue, air-time sales, expenses and profit of private radio broadcasters by AM/FM and English/French/other language.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2210000601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - information_and_communications
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-culture-sport-trade-by-partner
+  name: International trade of culture and sport products, by domain and sub-domain, and trading partner (12-10-0117-01)
+  name_fr: Commerce international de produits de la culture et du sport par domaine et sous-domaine, et partenaire commercial (12-10-0117-01)
+  description: Exports and imports of culture and sport products (Culture Satellite Account domains) by trading partner country.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210011701
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-participation-cultural-activities-2016
+  name: Participation in cultural activities in the past 12 months by age group, sex, employment status and perceived health (13-10-0108-01)
+  name_fr: Participation à des activités culturelles au cours des 12 derniers mois, selon le groupe d'âge, le sexe, la situation d'emploi et la santé perçue (13-10-0108-01)
+  description: Canadians 15+ who made music, did theatre, dance, visual arts, crafts, writing etc. in 2016, by age, sex, employment and perceived health.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310010801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-fols-arts-culture-occupations
+  name: First Official Language spoken of workers by selected arts and culture occupations, 2011 and 2016 (15-10-0016-01)
+  name_fr: Première langue officielle parlée des travailleurs selon certaines professions des arts et de la culture, 2011 et 2016 (15-10-0016-01)
+  description: Workers in arts and culture occupations by first official language spoken; part of a series (15-10-0016 to 0020) on language use in culture jobs.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1510001601
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - language_and_linguistics
+    - labour
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-government-expenditures-culture-2003-2009
+  name: Federal, provincial and territorial government expenditures on culture, by culture activity (37-10-0068-01)
+  name_fr: Dépenses des administrations fédérales, provinciales et territoriales au titre de la culture, selon l'activité culturelle (37-10-0068-01)
+  description: Historical federal and provincial/territorial spending on libraries, museums, archives, heritage, arts education, literary arts etc., 2003-2009.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3710006801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - arts_music_literature
+    - government_and_politics
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-aps-indigenous-cultural-activities-2017
+  name: Involvement in community and activity in Indigenous organizations, social events or cultural activities (APS 2017) (41-10-0055-01)
+  name_fr: Participation dans la communauté et activité dans les organisations, activités sociales ou culturelles autochtones (EAPA 2017) (41-10-0055-01)
+  description: First Nations, Métis and Inuit participation in Indigenous organizations, social events and cultural activities, from the 2017 Aboriginal Peoples Survey.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4110005501
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - persons
   licence: statcan-ol
   formats:
     - CSV

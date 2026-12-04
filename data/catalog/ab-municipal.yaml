@@ -83,7 +83,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: 35ra-9556
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -391,7 +391,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: 7hsn-idqi
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -1117,7 +1117,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: aeb8-fh2w
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -3003,7 +3003,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: gkc9-wx88
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -3034,7 +3034,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: u7r4-acwa
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -3654,7 +3654,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: 6zvc-wgqp
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-03'
   verified:
     date: '2026-12-03'
     status: ok
@@ -3812,7 +3812,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: k4mi-dkvi
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -4736,7 +4736,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: w2gh-mefg
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -5362,7 +5362,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: tcwg-fcae
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -5862,7 +5862,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: 8mci-3bzr
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -6017,7 +6017,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: vq44-ni9f
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -6110,7 +6110,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: k4tx-5k8p
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -7862,7 +7862,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: tdhd-tsk6
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -7894,7 +7894,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: 7kmt-35ac
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-03'
     status: ok
@@ -7997,3 +7997,567 @@
     code: 200
     via: http
     final_url: https://data.calgary.ca/Demographics/Calgary-Population-Components-2021-boundaries-/sa58-i5tt
+- id: ab-calgary-playground-zones
+  name: Calgary playground zones
+  description: All active playground zones in Calgary as road line segments, with location, number of signs and quadrant.
+  url: https://data.calgary.ca/d/bhnd-tp2r
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: bhnd-tp2r
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Health-and-Safety/Playground-Zones/bhnd-tp2r
+- id: ab-calgary-traffic-signs
+  name: Calgary traffic signs
+  description: Daily-updated inventory of Calgary traffic signs and sign posts with sign text, facing direction, blade type and install date.
+  url: https://data.calgary.ca/d/u6ce-yibw
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: u6ce-yibw
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Transportation-Transit/Traffic-Signs/u6ce-yibw
+- id: ab-calgary-collector-speed-limit-review
+  name: Calgary collector speed limit reviewed roads
+  description: Calgary collector road segments reviewed for the 50 to 40 km/h Collector Speed Limit Reduction Initiative, with review outcome.
+  url: https://data.calgary.ca/d/b29t-upva
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: irregular
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: b29t-upva
+  metadata_modified: '2026-09-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Transportation-Transit/Collector-Speed-Limit-Reviewed-Roads/b29t-upva
+- id: ab-edmonton-speed-zones
+  name: Edmonton speed zones
+  description: Edmonton posted speed zones by street segment, with speed, from/to streets, effective time, direction and jurisdiction.
+  url: https://data.edmonton.ca/d/6vjs-shqe
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: 6vjs-shqe
+  metadata_modified: '2024-09-09'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Transportation-Infrastructure/Speed-Zones/6vjs-shqe
+- id: ab-edmonton-intersection-safety-device-locations
+  name: Edmonton intersection safety device locations
+  description: Intersections, approach lanes and enforcement direction of Edmonton Intersection Safety Devices (red light cameras), with activation date and reasons.
+  url: https://data.edmonton.ca/d/7fnd-72gr
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+    - law
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: 7fnd-72gr
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Transportation/Intersection-Safety-Device-Locations/7fnd-72gr
+- id: ab-edmonton-scheduled-photo-enforcement-zones
+  name: Edmonton scheduled photo enforcement zones
+  description: Zones where Edmonton photo radar enforcement is currently scheduled, with location, speed limit and reason; updated weekly.
+  url: https://data.edmonton.ca/d/39my-9n5c
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+    - law
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: 39my-9n5c
+  metadata_modified: '2025-10-14'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/dataset/Scheduled-Photo-Enforcement-Zones/39my-9n5c
+- id: ab-edmonton-photo-enforcement-zone-history
+  name: Edmonton scheduled photo enforcement zones history
+  description: Historic photo radar enforcement zones in Edmonton with scheduled from/to dates, site ID, speed limit and reason codes.
+  url: https://data.edmonton.ca/d/mbyc-ffgt
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+    - law
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: mbyc-ffgt
+  metadata_modified: '2025-10-13'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Transportation/Scheduled-Photo-Enforcement-Zones-History/mbyc-ffgt
+- id: ab-edmonton-speed-survey-data-2018
+  name: Edmonton speed survey data 2018
+  description: Binned vehicle speed counts from Edmonton speed survey equipment by site, lane and time interval, flagged when over the speed limit (2018).
+  url: https://data.edmonton.ca/d/r2jj-3sq9
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: r2jj-3sq9
+  metadata_modified: '2018-12-07'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Vehicle-Speed/Speed-Survey-Data-2018/r2jj-3sq9
+- id: ab-edmonton-speed-check-sign-locations
+  name: Edmonton speed check sign locations
+  description: Master list of Edmonton Speed Check Sign (driver feedback) units with location, direction, speed limit and links to each sign's data.
+  url: https://data.edmonton.ca/d/u5kr-rbif
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: u5kr-rbif
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Vehicle-Speed/Speed-Check-Sign-Locations/u5kr-rbif
+- id: ab-edmonton-mobile-photo-enforcement-zones
+  name: Edmonton mobile automated photo enforcement ticket zones
+  description: Road segments where Edmonton mobile automated photo enforcement operates; companion to the monthly tickets-issued dataset.
+  url: https://data.edmonton.ca/d/x6it-tefe
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+    - law
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: x6it-tefe
+  metadata_modified: '2025-08-11'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Vehicle-Speed/Mobile-Automated-Photo-Enforcement-Ticket-Zones/x6it-tefe
+- id: ab-edmonton-collision-causes
+  name: 'Edmonton annual collision report: collision cause'
+  description: Annual counts of Edmonton collisions by main cause, such as following too closely, failing to yield or stop sign violation.
+  url: https://data.edmonton.ca/d/5p44-if3k
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: 5p44-if3k
+  metadata_modified: '2024-09-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/dataset/Annual-Collision-Report-Collision-Cause/5p44-if3k
+- id: ab-edmonton-collision-injuries
+  name: 'Edmonton annual collision report: fatalities and injuries'
+  description: Edmonton collision injuries and fatalities by year, severity, age group, gender, traffic control and travel mode.
+  url: https://data.edmonton.ca/d/brx6-rwhf
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: brx6-rwhf
+  metadata_modified: '2024-09-24'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/dataset/Annual-Collision-Report-Fatalities-and-Injuries/brx6-rwhf
+- id: ab-st-albert-photo-enforcement-sites
+  name: St. Albert automated traffic enforcement sites
+  description: Automated traffic enforcement (mobile photo radar) camera sites in the City of St. Albert, with the speed limit in each zone.
+  url: https://data.stalbert.ca/datasets/6f2ca1b545844065b719483d562d553e_0
+  type: dataset
+  publisher: City of St. Albert
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: St. Albert
+  subjects:
+    - transport
+    - law
+  licence: municipal-ogl
+  licence_url: https://data.stalbert.ca/pages/licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-st-albert-intersection-safety-cameras
+  name: St. Albert intersection safety camera locations
+  description: Locations of intersection safety device (photo enforcement) cameras in the City of St. Albert.
+  url: https://data.stalbert.ca/datasets/95c7e00bb03d444491ed38bc2b1f6827_0
+  type: dataset
+  publisher: City of St. Albert
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: St. Albert
+  subjects:
+    - transport
+    - law
+  licence: municipal-ogl
+  licence_url: https://data.stalbert.ca/pages/licence
+  formats:
+    - ESRI REST
+    - CSV
+    - GeoJSON
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: ab-edmonton-attractions
+  name: Edmonton attractions
+  description: List of attractions owned by the City of Edmonton, including recreation facilities, outdoor pools, arenas and general attractions.
+  url: https://data.edmonton.ca/d/7yt8-7467
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: 7yt8-7467
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Facilities-and-Structures/Attractions/7yt8-7467
+- id: ab-edmonton-library-holiday-closures
+  name: Edmonton Public Library holiday closures
+  description: Edmonton public library branches and their holiday closure dates.
+  url: https://data.edmonton.ca/d/jpf5-5wik
+  type: dataset
+  publisher: City of Edmonton (Edmonton Public Library)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: jpf5-5wik
+  metadata_modified: '2026-10-07'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Community-Services/Public-Library-Holiday-Closures/jpf5-5wik
+- id: ab-edmonton-library-rooms-for-rent
+  name: Edmonton Public Library rooms for rent
+  description: Program and meeting rooms available for rental at Edmonton Public Library branches, with capacity and contact information.
+  url: https://data.edmonton.ca/d/pftn-eqhn
+  type: dataset
+  publisher: City of Edmonton (Edmonton Public Library)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: pftn-eqhn
+  metadata_modified: '2016-09-02'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Community-Centres/Edmonton-Public-Library-Rooms-for-Rent/pftn-eqhn
+- id: ab-edmonton-public-grants-2010-2012
+  name: Edmonton public grants to non-profits (2010-2012)
+  description: City of Edmonton Community Services grants awarded 2010-2012 to non-profits in multicultural, recreation/amateur sport and social service sectors.
+  url: https://data.edmonton.ca/d/59j9-dv23
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - government_and_politics
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: 59j9-dv23
+  metadata_modified: '2013-03-05'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Community-Services/Public-Grants-2010-2012-/59j9-dv23

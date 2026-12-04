@@ -67,10 +67,9 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 504
     via: http
-    final_url: https://www.geomatics.gov.nt.ca/en
 - id: nt-discovery-portal
   name: NWT Discovery Portal
   description: GNWT catalogue of environmental monitoring data, reports and traditional knowledge for the NWT, incl. all NWT CIMP project results.
@@ -300,8 +299,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: ok
-    code: 200
+    status: broken
+    code: 504
     via: http
 - id: nt-fire-history
   name: NWT Fire History
@@ -402,8 +401,8 @@
   auth: none
   verified:
     date: '2026-12-03'
-    status: broken
-    code: 504
+    status: ok
+    code: 200
     via: http
 - id: nt-established-protected-conservation-areas
   name: NWT Established Protected and Conservation Areas
@@ -1032,6 +1031,87 @@
     - HTML
   frequency: P1Y
   auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-collision-data-ncdb
+  name: NWT collision data (NCDB format)
+  description: Northwest Territories police-reported collision records in National Collision Database (NCDB) format, one Excel file per year, with data dictionary.
+  url: https://opendata.gov.nt.ca/dataset/collision-data
+  type: dataset
+  publisher: Government of the Northwest Territories (Infrastructure)
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - transport
+    - health_and_safety
+  licence: nwt-tno
+  formats:
+    - XLS
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://opendata.gov.nt.ca/api/3/action
+    id: 89c8e57d-bc3c-4f70-b19e-202bf431f000
+  metadata_modified: '2024-07-03'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-collisions-involving-alcohol
+  name: NWT collisions and victims involving alcohol, 1989 to 2020
+  description: NWT Bureau of Statistics table of motor vehicle collisions and victims involving alcohol, 1989-2020.
+  url: https://opendata.gov.nt.ca/dataset/number-of-collisions-and-victims-involving-alcohol-1989-to-2020
+  type: dataset
+  publisher: NWT Bureau of Statistics
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - transport
+    - health_and_safety
+  licence: nwt-tno
+  formats:
+    - HTML (links to files)
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://opendata.gov.nt.ca/api/3/action
+    id: ae7405f5-cf60-4a89-9092-ea60625a7039
+  metadata_modified: '2023-03-29'
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nt-reported-collisions-injuries-fatalities
+  name: NWT reported collisions, injuries and fatalities by year, 1989 to 2020
+  description: NWT Bureau of Statistics annual counts of reported motor vehicle collisions, injuries and fatalities, 1989-2020.
+  url: https://opendata.gov.nt.ca/dataset/reported-collisions-injuries-and-fatalities-by-year-1989-to-2020
+  type: dataset
+  publisher: NWT Bureau of Statistics
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - transport
+    - health_and_safety
+  licence: nwt-tno
+  formats:
+    - HTML (links to files)
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://opendata.gov.nt.ca/api/3/action
+    id: db275348-1502-445f-a173-ae65b56a348c
+  metadata_modified: '2023-01-13'
   verified:
     date: '2026-12-03'
     status: ok

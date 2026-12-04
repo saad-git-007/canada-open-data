@@ -1008,3 +1008,217 @@
     status: ok
     code: 200
     via: http
+- id: nb-saint-john-museums
+  name: Saint John Museums
+  description: Point locations of museums in Saint John, New Brunswick.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/45746252619b44859bb13957e404f595_0
+  docs_url: https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Museums/FeatureServer
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - arts_music_literature
+    - history_and_archaeology
+  licence: municipal-ogl
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-art-galleries
+  name: Saint John Art Galleries
+  description: Point locations of art galleries in Saint John, New Brunswick.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/52d175fa001e49a69c21b63ff4dfbb77_1
+  docs_url: https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Art_Galleries/FeatureServer
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-theatres
+  name: Saint John Theatres
+  description: Point locations of theatres and performance venues in Saint John, New Brunswick.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/5d5537a071ca4a6ab037e0772a68cba8_0
+  docs_url: https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Theatres/FeatureServer
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-libraries
+  name: Saint John Libraries
+  description: Point locations of public libraries in Saint John, New Brunswick.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/abd73ed477f74ef9a86000f53894a207_0
+  docs_url: https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Librairies/FeatureServer
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - information_and_communications
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-heritage-conservation-areas
+  name: Saint John Heritage Conservation Areas
+  description: Boundaries of Saint John's heritage conservation areas, used for heritage permits and planning.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/70e6f69e6951404895cea00fb1b5b86e_0
+  docs_url: https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Heritage_Conservation_Areas/FeatureServer
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - history_and_archaeology
+    - society_and_culture
+  licence: municipal-ogl
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-national-historic-sites
+  name: Saint John National Historic Sites
+  description: Locations of National Historic Sites within Saint John, New Brunswick.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/dc4dbfec30a249e3b40d588178c46d32_0
+  docs_url: https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/National_Historic_Sites/FeatureServer
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - history_and_archaeology
+  licence: municipal-ogl
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nb-greater-moncton-cultural-assets
+  name: Greater Moncton Cultural Assets
+  description: Inventory of cultural enterprises, organizations, facilities, festival and event sites and natural heritage sites in Moncton, Dieppe and Riverview.
+  url: https://open.moncton.ca/datasets/4676b60c204542449c4a17af073040fe_0
+  docs_url: https://services1.arcgis.com/E26PuSoie2Y7bbyI/arcgis/rest/services/Cultural_Assets/FeatureServer
+  type: dataset
+  publisher: City of Moncton
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Moncton
+  subjects:
+    - arts_music_literature
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://open.moncton.ca/pages/terms-of-use
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: nb-moncton-public-art
+  name: Moncton Public Art
+  description: Public art pieces such as murals and sculptures in Moncton.
+  url: https://open.moncton.ca/datasets/d7507530a06643d986963af4907f55a9_0
+  docs_url: https://services1.arcgis.com/E26PuSoie2Y7bbyI/arcgis/rest/services/Public_Art/FeatureServer
+  type: dataset
+  publisher: City of Moncton
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Moncton
+  subjects:
+    - arts_music_literature
+  licence: municipal-ogl
+  licence_url: https://open.moncton.ca/pages/terms-of-use
+  formats:
+    - Esri REST
+    - GeoJSON
+    - CSV
+    - SHP
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

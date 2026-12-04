@@ -1912,3 +1912,54 @@
     status: ok
     code: 200
     via: http
+- id: mb-mpi-collision-dashboard
+  name: Manitoba Collision Dashboard and Traffic Collision Statistics Reports (MPI)
+  description: Manitoba Public Insurance interactive collision dashboard (Power BI) plus annual Traffic Collision Statistics Reports, 2012-2022.
+  url: https://www.mpi.mb.ca/manitoba-collision-dashboard/
+  type: dataset
+  publisher: Manitoba Public Insurance
+  jurisdiction:
+    level: public-institution
+    region: MB
+  subjects:
+    - transport
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://www.mpi.mb.ca/
+  openness_note: Published dashboard and PDF reports; no open licence or bulk download seen.
+  formats:
+    - HTML
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: mb-arts-council-grant-results
+  name: Manitoba Arts Council grant results
+  name_fr: Conseil des arts du Manitoba - résultats des concours de subventions
+  description: Searchable awards made by the Manitoba Arts Council since late 2018 by deadline, fiscal year, recipient, program, amount and discipline; CSV download, updated daily.
+  url: https://artscouncil.mb.ca/grants/grant-results/
+  type: dataset
+  publisher: Manitoba Arts Council
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - arts_music_literature
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://artscouncil.mb.ca/grants/grant-results/
+  openness_note: No open licence stated.
+  formats:
+    - HTML
+    - CSV
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http

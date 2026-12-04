@@ -1813,3 +1813,51 @@
     status: ok
     code: 200
     via: http
+- id: sk-sgi-traffic-collision-statistics-report
+  name: SGI Saskatchewan Traffic Collision Statistics Report (TAIS)
+  description: 'SGI annual statistical report from the Traffic Accident Information System: collisions, casualties and contributing factors in Saskatchewan.'
+  url: https://sgi.sk.ca/documents/37148/3755838/5087%20-%20SGI%202023%20TSP%20TAIS%20Report_FINAL_SECURED.pdf
+  type: dataset
+  publisher: Saskatchewan Government Insurance (SGI)
+  jurisdiction:
+    level: public-institution
+    region: SK
+  subjects:
+    - transport
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://sgi.sk.ca/
+  openness_note: PDF report only; no open licence stated; landing page for the series not found (URL is the 2023 edition).
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
+- id: sk-arts-past-grant-recipients
+  name: SK Arts past grant recipients
+  description: Searchable listing of grants awarded by SK Arts (Saskatchewan Arts Board) since 2020 by organization, discipline, year and community.
+  url: https://sk-arts.ca/past-grant-recipients/
+  type: dataset
+  publisher: SK Arts
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - arts_music_literature
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://sk-arts.ca/past-grant-recipients/
+  openness_note: Web listing only; no download or licence.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-03'
+    status: ok
+    code: 200
+    via: http
