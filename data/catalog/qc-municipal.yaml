@@ -51,7 +51,7 @@
     platform: ckan
     endpoint: https://donnees.montreal.ca/api/3/action
     id: actes-criminels
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -1433,7 +1433,7 @@
     platform: ckan
     endpoint: https://donnees.montreal.ca/api/3/action
     id: rsma-qualite-de-l-eau-en-rive-qualo
-  metadata_modified: '2026-11-30'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -4267,7 +4267,7 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: sag_collectematieresresiduelles
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -10710,6 +10710,499 @@
     endpoint: https://donnees.montreal.ca/api/3/action
     id: 0b2ad978-e690-4c7c-a7f7-1a8a7ef55592
   metadata_modified: '2026-12-04'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-quebec-city-regulated-flood-zones
+  name: Zones inondables réglementées (Ville de Québec)
+  name_fr: Zones inondables réglementées
+  description: Regulated flood zones mapped in Québec City's land-use plan (SAD), in addition to the St. Lawrence flood zone; for permits and flood risk checks.
+  url: https://www.donneesquebec.ca/recherche/dataset/vque_77
+  type: dataset
+  publisher: Ville de Québec
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Québec
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: vque_77
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-gatineau-flood-zones
+  name: Zones inondables normé v1 (Ville de Gatineau)
+  name_fr: Zones inondables normé v1
+  description: Gatineau's standardised flood zone polygons along the Ottawa and Gatineau rivers, as GeoJSON.
+  url: https://www.donneesquebec.ca/recherche/dataset/vgat-zones-inondables-norme-v1
+  type: dataset
+  publisher: Ville de Gatineau
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Gatineau
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: vgat-zones-inondables-norme-v1
+  metadata_modified: '2025-04-24'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-trois-rivieres-landslide-zones
+  name: Zones de glissement de terrain (Ville de Trois-Rivières)
+  name_fr: Zones de glissement de terrain
+  description: Landslide-prone zones in Trois-Rivières as CSV, GeoJSON, SHP and PDF map; for planning and slope hazard awareness.
+  url: https://www.donneesquebec.ca/recherche/dataset/zone-glissement-terrain-v3r
+  type: dataset
+  publisher: Ville de Trois-Rivières
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Trois-Rivières
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - CSV
+    - GEOJSON
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: zone-glissement-terrain-v3r
+  metadata_modified: '2023-11-24'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-sherbrooke-landslide-zones
+  name: Zones potentiellement exposées aux glissements de terrain (Ville de Sherbrooke)
+  name_fr: Zones potentiellement exposées aux glissements de terrain
+  description: Sherbrooke's areas potentially exposed to landslides and their protection strips, via ArcGIS FeatureServer, CSV, GeoJSON and KML.
+  url: https://donneesouvertes-sherbrooke.opendata.arcgis.com/maps/6b8d3adf5f4a43209862aa061fdf0c8c_0
+  type: dataset
+  publisher: Ville de Sherbrooke
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Sherbrooke
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GeoJSON
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://www.donneesquebec.ca/recherche/dataset/6b8d3adf5f4a43209862aa061fdf0c8c_0
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-fire-stations
+  name: Montréal fire stations (SIM)
+  name_fr: Casernes de pompiers sur l’île de Montréal
+  description: Locations and details of Service de sécurité incendie de Montréal fire stations across the island of Montréal.
+  url: https://donnees.montreal.ca/dataset/casernes-pompiers
+  type: dataset
+  publisher: Ville de Montréal (Service de sécurité incendie de Montréal)
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - health_and_safety
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - CSV
+    - SHP
+    - GEOJSON
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: c69e78c6-e454-4bd9-9778-e4b0eaf8105b
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-fire-station-territories
+  name: Montréal fire station administrative territories
+  name_fr: Territoires administratifs des casernes
+  description: Polygons of the administrative territory served by each SIM fire station on the island of Montréal.
+  url: https://donnees.montreal.ca/dataset/territoires-administratifs-des-casernes
+  type: dataset
+  publisher: Ville de Montréal (Service de sécurité incendie de Montréal)
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - health_and_safety
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - SHP
+    - CSV
+    - GEOJSON
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: 49af1f40-6a69-494f-8fa3-b84b532a7dd6
+  metadata_modified: '2025-02-27'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-montreal-fire-hydrants
+  name: Montréal fire hydrants
+  name_fr: Bornes d’incendie
+  description: Weekly-updated point locations of fire hydrants on the island of Montréal, for fire protection and water network planning.
+  url: https://donnees.montreal.ca/dataset/geolocalisation-des-bornes-fontaines
+  type: dataset
+  publisher: Ville de Montréal
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Montréal
+  subjects:
+    - health_and_safety
+  licence: cc-by-4.0
+  licence_url: https://donnees.montreal.ca/pages/licence-dutilisation
+  formats:
+    - JSON
+    - FGDB
+    - CSV
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://donnees.montreal.ca/api/3/action
+    id: cb4de65e-138b-4936-9d5c-2d9a0bc9b4ce
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-quebec-fire-hydrants
+  name: Québec City fire hydrants
+  name_fr: Bornes-fontaines (Ville de Québec)
+  description: Weekly-updated map layer of fire hydrants in Québec City, for fire protection and water network work.
+  url: https://www.donneesquebec.ca/recherche/dataset/vque_28
+  type: dataset
+  publisher: Ville de Québec
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Québec
+  subjects:
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: e7e90f77-6a1b-4b9e-bc3f-650f8fd30ab8
+  metadata_modified: '2026-11-29'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-gatineau-fire-hydrants
+  name: Gatineau fire hydrants
+  name_fr: Bornes-fontaines (Ville de Gatineau)
+  description: Point locations of fire hydrants in Gatineau, for fire protection planning and mapping.
+  url: https://www.donneesquebec.ca/recherche/dataset/vgat_1393014283
+  type: dataset
+  publisher: Ville de Gatineau
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Gatineau
+  subjects:
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: eb04d8ab-0cff-4ae7-b63b-4ed6c6133be0
+  metadata_modified: '2025-04-25'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-longueuil-fire-stations
+  name: Longueuil agglomeration fire stations
+  name_fr: Casernes d’incendie (agglomération de Longueuil)
+  description: Locations of fire stations of the Longueuil agglomeration fire service.
+  url: https://www.donneesquebec.ca/recherche/dataset/casernes-d-incendie
+  type: dataset
+  publisher: Ville de Longueuil
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Longueuil
+  subjects:
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+    - KMZ
+    - SHP
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 9efd70e6-157a-43c8-861e-b6faecf6a33f
+  metadata_modified: '2026-02-09'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-longueuil-fire-hydrants
+  name: Longueuil fire hydrants
+  name_fr: Bornes d’incendie (Ville de Longueuil)
+  description: Inventory and positions of fire hydrants in the City of Longueuil.
+  url: https://www.donneesquebec.ca/recherche/dataset/bornes-d-incendie
+  type: dataset
+  publisher: Ville de Longueuil
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Longueuil
+  subjects:
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+    - KMZ
+    - SHP
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 98ffb80c-422f-433f-ba97-8ad4edce0faf
+  metadata_modified: '2026-02-09'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-levis-fire-hydrants
+  name: Lévis fire hydrants
+  name_fr: Bornes d’incendie (Ville de Lévis)
+  description: Fire hydrant locations on the territory of the City of Lévis.
+  url: https://www.donneesquebec.ca/recherche/dataset/borne-incendie-levis
+  type: dataset
+  publisher: Ville de Lévis
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Lévis
+  subjects:
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+    - SHP
+    - CSV
+  frequency: P6M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 527944ae-893d-41ac-8255-340fb1c2c83b
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-trois-rivieres-fire-hydrants
+  name: Trois-Rivières fire hydrants
+  name_fr: Poteaux d’incendie (Ville de Trois-Rivières)
+  description: Weekly-updated fire hydrant locations in the City of Trois-Rivières.
+  url: https://www.donneesquebec.ca/recherche/dataset/poteaux-incendie-v3r
+  type: dataset
+  publisher: Ville de Trois-Rivières
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Trois-Rivières
+  subjects:
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - CSV
+    - GEOJSON
+  frequency: P1W
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 1fdb895a-d8ea-4b5f-af2f-e060e48af530
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-saguenay-fire-hydrants
+  name: Saguenay fire hydrants
+  name_fr: Bornes d’incendie (Ville de Saguenay)
+  description: All fire hydrants covering the territory of the City of Saguenay.
+  url: https://www.donneesquebec.ca/recherche/dataset/sag_bornes-incendie
+  type: dataset
+  publisher: Ville de Saguenay
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Saguenay
+  subjects:
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - PDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: c5dc2e13-78c5-4eff-9361-a52b003bd69e
+  metadata_modified: '2025-11-25'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-repentigny-police-fire-stations
+  name: Repentigny police stations and fire stations
+  name_fr: Postes de police et casernes de pompiers (Repentigny)
+  description: Locations of police stations and fire stations in the City of Repentigny.
+  url: https://www.donneesquebec.ca/recherche/dataset/postes-de-police-et-casernes-de-pompiers
+  type: dataset
+  publisher: Ville de Repentigny
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Repentigny
+  subjects:
+    - law
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - SHP
+    - KML
+    - JSON
+    - GEOJSON
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 1122db0f-97f1-4ed1-9d17-ba7a1895e593
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-laval-environmental-emergency-sites
+  name: Laval sites subject to the Environmental Emergency Regulations
+  name_fr: Localisation des sites assujettis au règlement sur les urgences environnementales (Laval)
+  description: Laval land-use constraint layer locating sites subject to the federal Environmental Emergency Regulations, for risk and emergency planning.
+  url: https://www.donneesquebec.ca/recherche/dataset/localisation-des-sites-assujettis-au-reglement-sur-les-urgences-environnementales
+  type: dataset
+  publisher: Ville de Laval
+  jurisdiction:
+    level: municipal
+    region: QC
+    place: Laval
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - KML
+    - SHP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: d834e1c2-cccd-4ef7-a3ba-cf8d4bf00cda
+  metadata_modified: '2023-06-26'
   verified:
     date: '2026-12-04'
     status: ok

@@ -1569,3 +1569,180 @@
     status: ok
     code: 200
     via: http
+- id: nb-saint-john-fire-stations
+  name: Saint John fire stations
+  description: Point locations of Saint John Fire Department stations.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/SaintJohn::fire-stations
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-fire-response-zones
+  name: Saint John fire response zones
+  description: Polygons of fire response zone boundaries in the City of Saint John.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/SaintJohn::fire-response-zones
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-police-stations
+  name: Saint John police stations
+  description: Point locations of Saint John Police Force stations.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/SaintJohn::police-stations
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - law
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-emergency-management-units
+  name: Saint John emergency management units
+  description: Polygons of the emergency management unit boundaries used by the City of Saint John for emergency planning.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/SaintJohn::emergency-management-units
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-evacuation-routes
+  name: Saint John emergency evacuation routes
+  description: Line features of designated emergency evacuation routes in Saint John.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/SaintJohn::evacuation-routes
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - health_and_safety
+    - transport
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-aeds
+  name: Saint John automated external defibrillator locations
+  description: Locations of public automated external defibrillators (AEDs) in Saint John.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/SaintJohn::automated-external-defibrillators
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nb-saint-john-2019-flood-evacuation-areas
+  name: Saint John recommended voluntary evacuation areas (2019 flood)
+  description: Areas recommended for voluntary evacuation during the April 2019 Saint John River flood, as of 22 April 2019.
+  url: https://catalogue-saintjohn.opendata.arcgis.com/datasets/SaintJohn::recommended-voluntary-evacuation-areas-april-22-2019
+  type: dataset
+  publisher: City of Saint John
+  jurisdiction:
+    level: municipal
+    region: NB
+    place: Saint John
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http

@@ -1402,3 +1402,61 @@
     status: ok
     code: 200
     via: http
+- id: pe-road-weather-network
+  name: Prince Edward Island Road Weather Network (RWIS)
+  name_fr: Île-du-Prince-Édouard – Ministère des Transports et Infrastructure, Réseau météorologique routier
+  description: PEI Department of Transportation and Infrastructure road weather stations, with observations shared through the MSC Datamart (partners/pe-rwin).
+  url: https://open.canada.ca/data/en/dataset/6c14ecb0-cc60-442e-b9fc-2d8d2ecbb33d
+  docs_url: https://dd.weather.gc.ca/today/observations/swob-ml/partners/pe-rwin/
+  type: dataset
+  publisher: PEI Department of Transportation and Infrastructure (record by ECCC Meteorological Service of Canada)
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - transport
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 6c14ecb0-cc60-442e-b9fc-2d8d2ecbb33d
+  metadata_modified: '2026-05-20'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: pe-agricultural-weather-network
+  name: Prince Edward Island Agricultural Weather Network
+  name_fr: Île-du-Prince-Édouard – Ministère de l’Agriculture, Réseau météorologique agricole
+  description: 13 seasonal (March-November) automated agricultural weather stations of PEI Agriculture, viewable through a Campbell Cloud station map.
+  url: https://open.canada.ca/data/en/dataset/10ee2cbf-85f5-4894-969e-33b33939b2fe
+  docs_url: https://campbellcloud.io/map_index.php
+  type: dataset
+  publisher: PEI Department of Agriculture (record by ECCC Meteorological Service of Canada)
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 10ee2cbf-85f5-4894-969e-33b33939b2fe
+  metadata_modified: '2026-05-19'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http

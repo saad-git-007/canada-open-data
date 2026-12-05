@@ -2434,3 +2434,150 @@
     code: 200
     via: http
     final_url: https://gnb.socrata.com/Lands-Forests-and-Wildlife/Crown-Lands-Terres-de-la-Couronne-provinciale/su5g-fr6f
+- id: nb-fire-weather-network
+  name: New Brunswick Fire Weather Network
+  name_fr: Nouveau-Brunswick – Ministère des Ressources naturelles, Réseau de stations de météorologie forestière
+  description: New Brunswick Department of Natural Resources forest fire weather stations, shared in real time as SWOB-ML on the MSC Datamart partner feed.
+  url: https://open.canada.ca/data/en/dataset/f4d593bd-546d-4d1c-9851-0f052844b0a6
+  docs_url: https://dd.weather.gc.ca/today/observations/swob-ml/partners/nb-firewx/
+  type: dataset
+  publisher: New Brunswick Department of Natural Resources (record by ECCC Meteorological Service of Canada)
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f4d593bd-546d-4d1c-9851-0f052844b0a6
+  metadata_modified: '2026-05-20'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nb-road-weather-network
+  name: New Brunswick Road Weather Network (RWIS)
+  name_fr: Nouveau-Brunswick – Ministère des Transports et de l’Infrastructure, Réseau météorologique routier
+  description: Road weather information stations of the NB Department of Transportation and Infrastructure, with observations shared through the MSC Datamart (partners/nb-rwin).
+  url: https://open.canada.ca/data/en/dataset/79fd67b8-ed2e-4a16-9016-b675ab40a84f
+  docs_url: https://dd.weather.gc.ca/today/observations/swob-ml/partners/nb-rwin/
+  type: dataset
+  publisher: New Brunswick Department of Transportation and Infrastructure (record by ECCC Meteorological Service of Canada)
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - transport
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 79fd67b8-ed2e-4a16-9016-b675ab40a84f
+  metadata_modified: '2026-05-19'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nb-ag-weather-network
+  name: New Brunswick Ag-Weather Network
+  name_fr: Nouveau-Brunswick – Ministère de l’Agriculture, de l’Aquaculture et des Pêches, Réseau de stations agrométéorologiques
+  description: 34 automated agricultural weather stations (temperature, humidity, wind, radiation, soil, precipitation) run by NB Agriculture, Aquaculture and Fisheries.
+  url: https://open.canada.ca/data/en/dataset/9fec8018-9e51-42bc-b3cd-09dbcf22d3c4
+  docs_url: https://agri.gnb.ca/010-001/Index.aspx?lang=en
+  type: dataset
+  publisher: New Brunswick Department of Agriculture, Aquaculture and Fisheries (record by ECCC Meteorological Service of Canada)
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - agriculture
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9fec8018-9e51-42bc-b3cd-09dbcf22d3c4
+  metadata_modified: '2026-05-19'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nb-snow-survey-network
+  name: New Brunswick Snow Survey Network
+  name_fr: Nouveau-Brunswick – Ministère de l’Environnement et des Gouvernements locaux, Réseau de stations nivométriques
+  description: Snow survey stations of the NB Department of Environment and Local Government measuring snowpack for spring flood forecasting; record by ECCC MSC.
+  url: https://open.canada.ca/data/en/dataset/56d4c479-f06d-4be3-943c-2e89460cef92
+  type: dataset
+  publisher: New Brunswick Department of Environment and Local Government (record by ECCC Meteorological Service of Canada)
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 56d4c479-f06d-4be3-943c-2e89460cef92
+  metadata_modified: '2026-05-19'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nb-flood-risk-areas-historical-floods
+  name: Flood Risk Areas and Historical Floods (New Brunswick)
+  name_fr: Zones inondables
+  description: Extents of known historical flood events and flood-probable areas in New Brunswick, with event descriptions and typical causes.
+  url: https://gnb.socrata.com/d/9fna-z6ae
+  type: dataset
+  publisher: Government of New Brunswick (Environment and Local Government)
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: nb-oglnb
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: unknown
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/d3a95098-7eb3-85f4-9a2a-9c173830d562
+  source:
+    platform: socrata
+    endpoint: https://gnb.socrata.com
+    id: 9fna-z6ae
+  metadata_modified: '2024-04-17'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://gnb.socrata.com/GeoNB/Flood-Risk-Areas-and-Historical-Floods-Zones-inond/9fna-z6ae

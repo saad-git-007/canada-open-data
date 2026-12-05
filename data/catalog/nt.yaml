@@ -1117,3 +1117,166 @@
     status: ok
     code: 200
     via: http
+- id: nt-climate-monitoring-network
+  name: Northwest Territories Climate Monitoring Network
+  name_fr: Territoires du Nord-Ouest – Réseau de surveillance du climat du Ministère de l'environnement et du changement climatique
+  description: GNWT Environment and Climate Change climate stations, shared in real time as SWOB-ML on the MSC Datamart partner feed (partners/nt-water).
+  url: https://open.canada.ca/data/en/dataset/3f0cc9c9-b69c-477a-81be-62be89094026
+  docs_url: https://dd.weather.gc.ca/today/observations/swob-ml/partners/nt-water/
+  type: dataset
+  publisher: Government of the Northwest Territories, Environment and Climate Change (record by ECCC Meteorological Service of Canada)
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3f0cc9c9-b69c-477a-81be-62be89094026
+  metadata_modified: '2026-08-06'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nt-fire-weather-network
+  name: Northwest Territories Fire Weather Network
+  name_fr: Territoires du Nord-Ouest – Réseau de stations de météorologie forestière du Ministère de l'environnement et du changement climatique
+  description: GNWT fire weather stations used for wildfire danger rating, with observations shared on the MSC Datamart partner feed (partners/nt-forestry).
+  url: https://open.canada.ca/data/en/dataset/58fa6bbf-eda4-4750-8871-5b8cf13611ff
+  docs_url: https://dd.weather.gc.ca/today/observations/swob-ml/partners/nt-forestry/
+  type: dataset
+  publisher: Government of the Northwest Territories, Environment and Climate Change (record by ECCC Meteorological Service of Canada)
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 58fa6bbf-eda4-4750-8871-5b8cf13611ff
+  metadata_modified: '2026-05-19'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nt-snow-survey-network
+  name: Northwest Territories Snow Survey Network
+  name_fr: Territoires du Nord-Ouest – Réseau de relevés nivométriques du Ministère de l'environnement et du changement climatique
+  description: GNWT Environment and Climate Change snow survey sites measuring snow depth and water equivalent; network record from ECCC MSC.
+  url: https://open.canada.ca/data/en/dataset/45e3ef9e-c299-4144-8b0a-5987f317f7b3
+  type: dataset
+  publisher: Government of the Northwest Territories, Environment and Climate Change (record by ECCC Meteorological Service of Canada)
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 45e3ef9e-c299-4144-8b0a-5987f317f7b3
+  metadata_modified: '2026-08-06'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nt-police-incidents-by-detachment
+  name: NWT police-reported incidents and rates by RCMP detachment, 1998-2021
+  description: Number and rate of police-reported criminal incidents by RCMP detachment in the Northwest Territories, 1998-2021 (tables hosted by NWT Bureau of Statistics).
+  url: https://opendata.gov.nt.ca/dataset/number-and-rates-of-s-by-detachment-1998-2021
+  type: dataset
+  publisher: NWT Bureau of Statistics
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - law
+  licence: nwt-tno
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://opendata.gov.nt.ca/api/3/action
+    id: bd320b29-075a-4bbd-b422-945777c8a0d7
+  metadata_modified: '2023-07-20'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nt-police-incidents-by-offence-type
+  name: NWT police-reported incidents by detailed type of offence, 2009-2021
+  description: Number and rate of police-reported incidents in the Northwest Territories by detailed type of offence, 2009-2021.
+  url: https://opendata.gov.nt.ca/dataset/number-and-rates-of-s-by-detailed-type-of-offense-2009-2021
+  type: dataset
+  publisher: NWT Bureau of Statistics
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - law
+  licence: nwt-tno
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://opendata.gov.nt.ca/api/3/action
+    id: 78844830-47c2-4777-882f-fdfb57e52abd
+  metadata_modified: '2023-07-20'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nt-911-calls
+  name: NWT 9-1-1 call volumes by region
+  description: Number of calls to NWT 9-1-1 by region for the 2021-2022 fiscal year.
+  url: https://opendata.gov.nt.ca/dataset/total-nwt-9-1-1-calls-2021-2022-fiscal-year
+  type: dataset
+  publisher: GNWT Municipal and Community Affairs
+  jurisdiction:
+    level: territorial
+    region: NT
+  subjects:
+    - health_and_safety
+    - information_and_communications
+  licence: nwt-tno
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://opendata.gov.nt.ca/api/3/action
+    id: 3b9810cf-6282-4777-9122-6ec14368538f
+  metadata_modified: '2023-01-18'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http

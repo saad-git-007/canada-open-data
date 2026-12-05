@@ -1887,3 +1887,59 @@
     status: ok
     code: 200
     via: http
+- id: sk-spsa-fire-weather-network
+  name: Saskatchewan Public Safety Agency Fire Weather Network
+  name_fr: Saskatchewan – l’Agence de la sécurité publique de la Saskatchewan, Réseau de stations de météorologie forestière
+  description: SPSA wildfire weather stations, shared in real time as SWOB-ML on the MSC Datamart partner feed (partners/sk-forestry).
+  url: https://open.canada.ca/data/en/dataset/e0a36ea8-de0d-4f75-92fd-0f075577008a
+  docs_url: https://dd.weather.gc.ca/today/observations/swob-ml/partners/sk-forestry/
+  type: dataset
+  publisher: Saskatchewan Public Safety Agency (record by ECCC Meteorological Service of Canada)
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e0a36ea8-de0d-4f75-92fd-0f075577008a
+  metadata_modified: '2026-08-06'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: sk-src-climate-reference-stations
+  name: Saskatchewan Research Council Climate Reference Station Network
+  name_fr: Saskatchewan – Conseil de la recherche de la Saskatchewan, Réseau de stations de référence climatique (SRC)
+  description: SRC climate reference stations reporting temperature, precipitation, snow depth, wind, radiation, soil temperature and soil moisture in real time.
+  url: https://open.canada.ca/data/en/dataset/8cc15f4a-6824-4d55-8667-e9b68c063256
+  type: dataset
+  publisher: Saskatchewan Research Council (record by ECCC Meteorological Service of Canada)
+  jurisdiction:
+    level: public-institution
+    region: SK
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8cc15f4a-6824-4d55-8667-e9b68c063256
+  metadata_modified: '2026-08-06'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http

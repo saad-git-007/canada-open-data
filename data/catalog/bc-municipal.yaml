@@ -5264,3 +5264,202 @@
     status: ok
     code: 200
     via: http
+- id: bc-crd-meteorological-network
+  name: Capital Regional District Meteorological Network (BC)
+  name_fr: Colombie-Britannique – District régional de la capitale, Réseau de stations météorologiques
+  description: Automated weather stations run by the Capital Regional District (Victoria area), shared in real time as SWOB-ML through the MSC Datamart partner feed.
+  url: https://open.canada.ca/data/en/dataset/99c9c84a-0f0c-47e4-b87a-08b7a80684c6
+  docs_url: https://dd.weather.gc.ca/today/observations/swob-ml/partners/bc-crd/
+  type: dataset
+  publisher: Capital Regional District (record by ECCC Meteorological Service of Canada)
+  jurisdiction:
+    level: regional
+    region: BC
+    place: Capital Regional District
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 99c9c84a-0f0c-47e4-b87a-08b7a80684c6
+  metadata_modified: '2026-05-19'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-vancouver-fire-halls
+  name: Vancouver fire halls
+  description: Locations and addresses of Vancouver Fire Rescue Services fire halls.
+  url: https://opendata.vancouver.ca/explore/dataset/fire-halls/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: fire-halls
+  metadata_modified: '2026-05-23'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/fire-halls/
+- id: bc-vancouver-dfps-water-mains
+  name: Vancouver Dedicated Fire Protection System (DFPS) water mains
+  description: Mains of Vancouver’s seismically resilient Dedicated Fire Protection System, a separate firefighting water network for post-earthquake use.
+  url: https://opendata.vancouver.ca/explore/dataset/dedicated-fire-protection-systems-dfps-water-mains/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: irregular
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: dedicated-fire-protection-systems-dfps-water-mains
+  metadata_modified: '2024-01-15'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/dedicated-fire-protection-systems-dfps-water-mains/
+- id: bc-victoria-fire-dispatch-areas
+  name: Victoria fire dispatch areas
+  description: Drive-time based run-order areas determining which of Victoria’s three fire halls is dispatched first to a location.
+  url: https://opendata.victoria.ca/datasets/VicMap::fire-dispatch-areas
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-emergency-helipads
+  name: Victoria emergency helipads
+  description: Helipads and areas in Victoria where a helicopter can land in an emergency.
+  url: https://opendata.victoria.ca/datasets/VicMap::emergency-helipads
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-victoria-tsunami-hazard-zone
+  name: Victoria tsunami hazard zone (2021 model)
+  description: City of Victoria tsunami hazard zone from 2021 modelling of Cascadia, Alaska-Aleutian and local fault sources, for emergency planning.
+  url: https://opendata.victoria.ca/datasets/VicMap::tsunami-hazard-zone-2021-model
+  type: dataset
+  publisher: City of Victoria
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Victoria
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://opendata.victoria.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-kelowna-wildfire-dpa
+  name: Kelowna wildfire development permit areas (2040 OCP)
+  description: Kelowna 2040 OCP wildfire interface development permit areas, where development must address wildfire hazard.
+  url: https://opendata.kelowna.ca/datasets/kelowna::2040-ocp-development-permit-area-wildfire
+  type: dataset
+  publisher: City of Kelowna
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Kelowna
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: municipal-ogl
+  licence_url: https://opendata.kelowna.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http

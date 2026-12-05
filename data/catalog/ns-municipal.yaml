@@ -1680,3 +1680,132 @@
     status: ok
     code: 200
     via: http
+- id: ns-halifax-hrfe-incidents
+  name: Halifax Regional Fire and Emergency (HRFE) incident initial response
+  description: Halifax Regional Fire and Emergency incidents with type, date and initial response, published for transparency on incident number, type and frequency.
+  url: https://data-hrm.hub.arcgis.com/datasets/60335557a750440db720c2b791a4b2a4_0
+  type: dataset
+  publisher: Halifax Regional Municipality (Halifax Regional Fire and Emergency)
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-floodplain-overlay-zones
+  name: Halifax Floodplain Overlay Zones and Modified Floodproofing
+  description: Floodway overlay and modified floodproofing areas along the Sackville and Little Sackville rivers from a 2024 floodplain study, used with zoning.
+  url: https://data-hrm.hub.arcgis.com/datasets/25c0ce34060e40cdaef79191bb3b365f_0
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - nature_and_environment
+    - law
+  licence: municipal-ogl
+  licence_url: https://data-hrm.hub.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - ESRI REST
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-fire-cause-origin
+  name: Halifax Regional Fire and Emergency fire cause and origin investigations
+  description: Halifax Regional Fire and Emergency fire investigation records with cause and origin, published for public education and transparency.
+  url: https://data-hrm.hub.arcgis.com/datasets/HRM::hrfe-fire-cause-and-origin
+  type: dataset
+  publisher: Halifax Regional Municipality (Halifax Regional Fire and Emergency)
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.halifax.ca/home/open-data/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-fire-response-zones
+  name: Halifax fire response zones
+  description: Polygons of fire station coverage (response zones) across the Halifax Regional Municipality, created by Halifax Regional Fire.
+  url: https://data-hrm.hub.arcgis.com/datasets/HRM::fire-response-zones
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.halifax.ca/home/open-data/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-dry-hydrants
+  name: Halifax dry hydrants and firefighting cisterns
+  description: Water sources for Halifax fire services outside the Halifax Water hydrant network, including dry hydrants and cisterns.
+  url: https://data-hrm.hub.arcgis.com/datasets/HRM::dry-hydrants
+  type: dataset
+  publisher: Halifax Regional Municipality
+  jurisdiction:
+    level: municipal
+    region: NS
+    place: Halifax
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.halifax.ca/home/open-data/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http

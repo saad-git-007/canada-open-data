@@ -2243,7 +2243,7 @@
     platform: ckan
     endpoint: https://www.donneesquebec.ca/recherche/api/3/action
     id: a2073e4a-9426-4946-95b5-c560d43c216e
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -3802,7 +3802,7 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do;jsessionid=58908009B273B70083EE8DCA5FE95FB5?methode=afficher
+    final_url: https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do?methode=afficher
 - id: qc-mcc-classified-heritage-buildings
   name: Heritage buildings classified by the Québec Minister of Culture
   name_fr: Immeubles patrimoniaux classés par le ministre de la Culture et des Communications
@@ -10908,3 +10908,521 @@
     status: ok
     code: 200
     via: http
+- id: qc-melccfp-snow-course-network
+  name: Quebec MELCCFP Climate Monitoring Snow Course Stations Network
+  name_fr: Québec – Ministère de l’Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs, Réseau de surveillance du climat et stations nivométriques
+  description: 107 staffed snow course stations measuring snow depth and water equivalent every two weeks in season, run by Quebec's environment ministry.
+  url: https://open.canada.ca/data/en/dataset/65a5108f-8b9d-477f-a4e2-59252c79c37b
+  docs_url: https://www.environnement.gouv.qc.ca/climat/donnees/
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs (Québec) (record by ECCC Meteorological Service of Canada)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 65a5108f-8b9d-477f-a4e2-59252c79c37b
+  metadata_modified: '2026-05-20'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-msi-multihazard-vigilance-map
+  name: 'Québec Multi-hazard Vigilance Map: ECCC Warnings and Alerts feed'
+  name_fr: Carte de vigilance multirisque-avertissements et alertes d'Environnement et Changement climatique Canada
+  description: Continuously updated ECCC weather warnings and alerts for Québec from the public-security multi-hazard vigilance map, as WFS, GeoJSON and CSV.
+  url: https://www.donneesquebec.ca/recherche/dataset/carte-vigilance-multirisque-meteo-alerte-ec
+  type: api
+  publisher: Ministère de la Sécurité intérieure (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+    - WFS
+    - CSV
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: carte-vigilance-multirisque-meteo-alerte-ec
+  metadata_modified: '2026-11-19'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-msi-river-ice-maps
+  name: Québec River Ice Maps from Satellite Radar (Cartes de glace)
+  name_fr: Cartes de glace
+  description: River ice maps derived from RADARSAT Constellation and Sentinel-1 radar imagery for ice-jam flood prevention and spring breakup monitoring, as GeoJSON index, WMS and WCS.
+  url: https://www.donneesquebec.ca/recherche/dataset/carte-de-glace-image-satellite-radarsat-2
+  type: api
+  publisher: Ministère de la Sécurité intérieure (Québec)
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - WMS
+    - WCS
+    - GEOJSON
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: carte-de-glace-image-satellite-radarsat-2
+  metadata_modified: '2026-04-23'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-bdzi-flood-risk-zones
+  name: Base de données des zones à risque d'inondation (BDZI)
+  name_fr: Base de données des zones à risque d'inondation (BDZI)
+  description: Province-wide database of mapped flood zones in Québec from the Canada-Québec program, PDCC and CEHQ studies; for land-use planning and flood risk analysis.
+  url: https://www.donneesquebec.ca/recherche/dataset/base-de-donnees-des-zones-inondables
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - FGDB
+    - PDF
+    - SQLITE
+    - WMS
+    - GPKG
+    - ESRIREST
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: base-de-donnees-des-zones-inondables
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-forest-fire-preventive-measures
+  name: Mesures préventives en lien avec les feux de forêt (open-fire bans, forest access restrictions)
+  name_fr: Mesures préventives en lien avec les feux de forêt
+  description: Areas under Québec open-air burning bans, forest circulation bans and forest work restrictions during wildfire season, as WFS/WMS and downloads.
+  url: https://www.donneesquebec.ca/recherche/dataset/mesures_preventives_feux_foret
+  type: dataset
+  publisher: Ministère de la Sécurité intérieure du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - GEOJSON
+    - WMS
+    - WFS
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: mesures_preventives_feux_foret
+  metadata_modified: '2026-08-17'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-forest-fire-intensity-spread-potential
+  name: Potentiel d'intensité et de propagation des feux de forêt
+  name_fr: Potentiel d'intensité et de propagation des feux de forêt
+  description: Annual raster of forest fire intensity and spread potential across Québec derived from forest fuel distribution in the ecoforest map; for wildfire risk planning.
+  url: https://www.donneesquebec.ca/recherche/dataset/potentiel-d-intensite-et-de-propagation-des-feux-de-foret
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - GEOTIFF
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: potentiel-d-intensite-et-de-propagation-des-feux-de-foret
+  metadata_modified: '2025-07-14'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-hydrological-forecasts
+  name: Prévisions hydrologiques des débits et niveaux de cours d'eau du Québec méridional
+  name_fr: Prévisions hydrologiques des débits et niveaux de cours d'eau du Québec méridional
+  description: Hourly-updated river flow and water level forecasts for forecast sites in southern Québec, as CSV and GeoJSON; for flood and low-water anticipation.
+  url: https://www.donneesquebec.ca/recherche/dataset/previsions-hydrologiques
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Protection de la biodiversité, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+  frequency: realtime
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: previsions-hydrologiques
+  metadata_modified: '2026-12-04'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-spring-flood-mapping
+  name: Cartographie des inondations du printemps (MSI, annual series 2017-2026)
+  name_fr: Cartographie des inondations du printemps 2026
+  description: Observed flooded areas and affected municipalities recorded during Québec spring floods, as WFS/WMS, GeoJSON and SHP; annual datasets exist for 2017, 2019, 2020, 2023 and 2026.
+  url: https://www.donneesquebec.ca/recherche/dataset/cartographie-des-inondations-du-printemps-2026
+  type: dataset
+  publisher: Ministère de la Sécurité intérieure du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - GEOJSON
+    - WMS
+    - WFS
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: cartographie-des-inondations-du-printemps-2026
+  metadata_modified: '2026-12-04'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-flooded-beyond-mapping
+  name: Zones inondées au-delà de la cartographie établie
+  name_fr: Zones inondées au-delà de la cartographie établie
+  description: Areas flooded during events that fall outside established flood-zone maps (e.g. Lac-Saint-Jean and Saint-Maurice 2022), as SHP and PDF maps.
+  url: https://www.donneesquebec.ca/recherche/dataset/zones-inondees-au-dela-de-la-cartographie-etablie
+  type: dataset
+  publisher: Ministère des Ressources naturelles et des Forêts
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - PDF
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: zones-inondees-au-dela-de-la-cartographie-etablie
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-flood-protection-works-registry
+  name: Ouvrages de protection contre les inondations (OPI) - public registry
+  name_fr: Ouvrages de protection contre les inondations (OPI)
+  description: Registry of flood protection works in Québec such as earth dikes and flood walls, with map services; for flood risk and infrastructure planning.
+  url: https://www.donneesquebec.ca/recherche/dataset/ouvrages-de-protection-contre-les-inondations-opi
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - WMS
+    - ESRIREST
+    - PDF
+    - GEOJSON
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: ouvrages-de-protection-contre-les-inondations-opi
+  metadata_modified: '2026-10-19'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-flooded-territory-2017-2019
+  name: Territoire inondé en 2017 et 2019
+  name_fr: Territoire inondé en 2017 et 2019
+  description: Territory flooded in Québec's exceptional 2017 and 2019 spring floods (decree 814-2019 annex), still referenced by flood-zone regulation.
+  url: https://www.donneesquebec.ca/recherche/dataset/territoire-inonde-en-2017-et-2019
+  type: dataset
+  publisher: Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - law
+  licence: qc-cc-by
+  formats:
+    - FGDB
+    - GPKG
+    - GEOJSON
+    - WMS
+    - ESRIREST
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: territoire-inonde-en-2017-et-2019
+  metadata_modified: '2023-06-26'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-coastal-erosion-ground-movement-zones
+  name: Zones de contraintes relatives à l'érosion côtière et aux mouvements de terrain (ZEMT)
+  name_fr: Les zones de contraintes relatives à l'érosion côtière et aux mouvements de terrain (ZEMT)
+  description: Regulatory constraint zones for coastal erosion and ground movement along Québec's coasts where provincial land-use norms apply.
+  url: https://www.donneesquebec.ca/recherche/dataset/zones-contraintes-erosion-et-mouvements-de-terrain-zemt
+  type: dataset
+  publisher: Ministère de la Sécurité intérieure du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - PDF
+    - GEOJSON
+    - QML
+    - SHP
+    - LYRX
+    - KML
+    - WMS
+    - WFS
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: zones-contraintes-erosion-et-mouvements-de-terrain-zemt
+  metadata_modified: '2026-09-10'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-staff-gauges
+  name: Échelles limnimétriques (publiques)
+  name_fr: Échelles limnimétriques (publiques)
+  description: Locations of public staff gauges fixed to bridges and walls that Québec municipalities read to track rising water during floods.
+  url: https://www.donneesquebec.ca/recherche/dataset/echelles-limnimetriques-publiques
+  type: dataset
+  publisher: Ministère de la Sécurité intérieure du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: qc-cc-by
+  formats:
+    - SHP
+    - GEOJSON
+    - WMS
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: echelles-limnimetriques-publiques
+  metadata_modified: '2025-11-06'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-msp-fire-stations
+  name: Casernes de pompiers du Québec (fire stations)
+  name_fr: Casernes de pompiers
+  description: Locations of all fire stations in Québec from the public safety ministry, as CSV, GeoJSON, shapefile and WMS/WFS services.
+  url: https://www.donneesquebec.ca/recherche/dataset/casernes-de-pompiers
+  type: dataset
+  publisher: Ministère de la Sécurité publique du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - form_descriptors
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - WMS
+    - WFS
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 31a13f95-e506-43ff-9e4b-219d900409ae
+  metadata_modified: '2026-12-04'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-surete-du-quebec-service-areas
+  name: Desserte Sûreté du Québec (provincial police districts, MRC posts and offices)
+  name_fr: Desserte Sûreté du Québec
+  description: 'Sûreté du Québec territories: districts, regions, MRC service centres and posts, highway patrol territory and office locations, as GeoJSON.'
+  url: https://www.donneesquebec.ca/recherche/dataset/desserte-surete-du-quebec
+  type: dataset
+  publisher: Sûreté du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - law
+    - form_descriptors
+  licence: qc-cc-by
+  formats:
+    - GEOJSON
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 777a8cfc-9d97-4959-b89a-37c07f11dd5c
+  metadata_modified: '2026-11-19'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-msp-regional-offices-civil-fire-security
+  name: Bureaux régionaux de la sécurité civile et de la sécurité incendie (Québec)
+  name_fr: Bureaux régionaux de la sécurité civile et de la sécurité incendie
+  description: Locations of the Québec public safety ministry regional civil protection and fire safety offices, with CSV, GeoJSON, SHP and WMS/WFS.
+  url: https://www.donneesquebec.ca/recherche/dataset/bureaux-regionaux-de-la-securite-civile
+  type: dataset
+  publisher: Ministère de la Sécurité publique du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - health_and_safety
+    - government_and_politics
+  licence: qc-cc-by
+  formats:
+    - CSV
+    - GEOJSON
+    - SHP
+    - WMS
+    - WFS
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://www.donneesquebec.ca/recherche/api/3/action
+    id: 80a9b8e6-6426-44df-bffa-4f02065b81e3
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: qc-msp-crime-police-statistics
+  name: Statistiques sur la police et la criminalité au Québec (MSP)
+  name_fr: Statistiques sur la police et sur la prévention de la criminalité
+  description: 'Québec public safety ministry statistical reports: crime trends, sexual offences, conjugal violence, family homicides, offences against seniors and police service profiles.'
+  url: https://www.quebec.ca/gouvernement/ministere/securite-publique/publications/statistiques-criminalite-quebec
+  type: dataset
+  publisher: Ministère de la Sécurité publique du Québec
+  jurisdiction:
+    level: provincial
+    region: QC
+  subjects:
+    - law
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://www.quebec.ca/droit-auteur
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://www.quebec.ca/gouvernement/ministeres-organismes/securite-interieure/statistiques-criminalite-quebec

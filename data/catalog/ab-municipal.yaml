@@ -52,7 +52,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: c2es-76ed
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -2715,7 +2715,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: 6933-unw5
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -2747,7 +2747,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: 33vi-ew4s
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -4481,7 +4481,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: 4v8s-3kss
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -5548,7 +5548,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: rz7i-fryz
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -5707,7 +5707,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: hxgg-rpad
-  metadata_modified: '2026-11-27'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -5986,7 +5986,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: 73zp-zcvj
-  metadata_modified: '2026-12-01'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -7194,7 +7194,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: 7pez-dhxh
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -9126,6 +9126,429 @@
     - SHP
     - Esri REST
   frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: ab-calgary-regulatory-flood-map
+  name: Calgary Regulatory Flood Map (Bylaw Flood Hazard)
+  description: Floodway, flood fringe and overland flow zones from Calgary's regulatory flood map, used for land-use and development rules.
+  url: https://data.calgary.ca/d/tp6q-x2v7
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: irregular
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: tp6q-x2v7
+  metadata_modified: '2026-09-03'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Environment/Regulatory-Flood-Map-Bylaw-Flood-Hazard-/tp6q-x2v7
+- id: ab-calgary-2013-flood-extents
+  name: Calgary flood extents from June 22, 2013
+  description: Flood extent line hand-delineated from June 22, 2013 aerial photos of the Bow and Elbow river floods in Calgary.
+  url: https://data.calgary.ca/d/sqfh-d2dp
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - nature_and_environment
+    - history_and_archaeology
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: sqfh-d2dp
+  metadata_modified: '2018-06-04'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Environment/Flood-extents-from-June-22-2013/sqfh-d2dp
+- id: ab-calgary-fire-response-time
+  name: Calgary Fire Department response time performance
+  description: Percentage of first-in Calgary Fire Department units arriving at fire scenes within seven minutes, over time.
+  url: https://data.calgary.ca/d/eaex-8bh9
+  type: dataset
+  publisher: City of Calgary (Calgary Fire Department)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: eaex-8bh9
+  metadata_modified: '2026-12-04'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Government/Fire-Response-Time/eaex-8bh9
+- id: ab-calgary-fire-flame-spread
+  name: 'Calgary fire response: flame spread containment'
+  description: Percentage of Calgary fires contained to the room or object of origin, a fire-service effectiveness measure.
+  url: https://data.calgary.ca/d/cfrr-izv5
+  type: dataset
+  publisher: City of Calgary (Calgary Fire Department)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: cfrr-izv5
+  metadata_modified: '2026-12-03'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Government/Fire-Response-Flame-Spread/cfrr-izv5
+- id: ab-calgary-fire-stations
+  name: Calgary fire stations
+  description: Locations of City of Calgary fire stations.
+  url: https://data.calgary.ca/d/cqsb-2hhg
+  type: dataset
+  publisher: City of Calgary (Calgary Fire Department)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: cqsb-2hhg
+  metadata_modified: '2026-12-04'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Health-and-Safety/Fire-Stations/cqsb-2hhg
+- id: ab-calgary-ems-stations
+  name: Calgary EMS stations
+  description: Locations of emergency medical services (ambulance) stations in Calgary.
+  url: https://data.calgary.ca/d/s6f4-ijrf
+  type: dataset
+  publisher: City of Calgary
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: irregular
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: s6f4-ijrf
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Health-and-Safety/EMS-Stations/s6f4-ijrf
+- id: ab-calgary-fire-response-calls-daily
+  name: Calgary Fire Department daily emergency response counts
+  description: Daily count of emergencies responded to by the Calgary Fire Department, for trend and demand analysis.
+  url: https://data.calgary.ca/d/d6us-rmnf
+  type: dataset
+  publisher: City of Calgary (Calgary Fire Department)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.calgary.ca
+    id: d6us-rmnf
+  metadata_modified: '2026-12-04'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.calgary.ca/Government/Fire-Emergency-Response-Calls-Daily/d6us-rmnf
+- id: ab-edmonton-fire-stations
+  name: Edmonton fire stations
+  description: Locations of Edmonton Fire Rescue Services fire stations, updated weekly.
+  url: https://data.edmonton.ca/d/b4y7-zhnz
+  type: dataset
+  publisher: City of Edmonton (Edmonton Fire Rescue Services)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1W
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: b4y7-zhnz
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Emergency-Services/Fire-Stations/b4y7-zhnz
+- id: ab-edmonton-fire-hydrants
+  name: Edmonton fire hydrants
+  description: Listing and locations of EPCOR-owned and operated fire hydrants in Edmonton, updated annually.
+  url: https://data.edmonton.ca/d/x4n2-2ke2
+  type: dataset
+  publisher: City of Edmonton / EPCOR
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: x4n2-2ke2
+  metadata_modified: '2025-08-12'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Externally-Sourced-Datasets/Fire-Hydrants/x4n2-2ke2
+- id: ab-edmonton-bylaw-complaints
+  name: Edmonton bylaw complaint details
+  description: Daily-updated citizen-complaint and officer-initiated Edmonton bylaw investigations since 2011, by complaint type, status and neighbourhood.
+  url: https://data.edmonton.ca/d/ypje-j649
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - law
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: ypje-j649
+  metadata_modified: '2026-12-04'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Community-Services/Bylaw-Complaint-Details/ypje-j649
+- id: ab-edmonton-graffiti-audit
+  name: Edmonton graffiti vandalism audit 2015-2017
+  description: 'Capital City Clean Up graffiti vandalism audit for 2015-2017: tag counts by site, neighbourhood, target and size, with coordinates.'
+  url: https://data.edmonton.ca/d/2gxp-ymsd
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - law
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: 2gxp-ymsd
+  metadata_modified: '2021-05-27'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Environmental-Services/2015-2017-Graffiti-Audit/2gxp-ymsd
+- id: ab-edmonton-vehicle-for-hire-violations
+  name: Edmonton vehicle-for-hire bylaw violations
+  description: Monthly summary since 2018 of vehicle-for-hire (taxi, rideshare, limo) inspections and bylaw sections violated, by vehicle type.
+  url: https://data.edmonton.ca/d/8w7c-i8cm
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - law
+    - transport
+  licence: municipal-ogl
+  licence_url: https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1D
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.edmonton.ca
+    id: 8w7c-i8cm
+  metadata_modified: '2026-12-04'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.edmonton.ca/Community-Services/Vehicle-for-Hire-Bylaws-Violated-by-Month-and-Type/8w7c-i8cm
+- id: ab-calgary-police-community-safety-dashboard
+  name: Calgary Police Service Community Safety Dashboard and data download
+  description: Monthly-updated CPS dashboard of reported crime and disorder by Calgary community, with an Excel download of the data from 2020 Q3.
+  url: https://www.calgarypolice.ca/transparency-and-accountability/community-safety-dashboard---monthly-snapshot.html
+  type: dataset
+  publisher: Calgary Police Service
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - law
+  licence: terms-of-use
+  openness_note: Published on the CPS website without an open licence; reuse subject to site terms.
+  formats:
+    - XLSX
+    - HTML
+  frequency: P1M
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: ab-calgary-police-crime-statistics-reports
+  name: Calgary Police Service quarterly and annual crime statistics reports
+  description: Calgary Police quarterly statistical reports (2021 on), annual crime statistics reports and crime reporting primer, as PDFs.
+  url: https://www.calgarypolice.ca/transparency-and-accountability/community-safety-dashboard---monthly-snapshot/crime-statistics.html
+  type: dataset
+  publisher: Calgary Police Service
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Calgary
+  subjects:
+    - law
+  licence: terms-of-use
+  openness_note: PDF reports on the CPS website; no open licence stated.
+  formats:
+    - PDF
+  frequency: P3M
   auth: none
   verified:
     date: '2026-12-04'

@@ -220,7 +220,7 @@ def build_readme(cat, cov, link_date):
     L += ['<div align="center">', "",
           '<img src="docs/assets/banner.svg" alt="Canada Open Data: public data from every level of government, verified link by link" width="100%">',
           "",
-          "### A curated, verifiable catalogue of Canadian public data",
+          f"### A curated, verifiable catalogue of {len(cat):,} Canadian public data sources",
           "",
           "Portals, live APIs and the most-used datasets from federal, provincial, territorial and municipal governments.",
           "Each entry records its publisher, licence, formats, update frequency and the date its link was checked.",
@@ -239,7 +239,7 @@ def build_readme(cat, cov, link_date):
 
     L += ["## At a glance", "",
           "| | |", "|---|---|",
-          f"| **{len(cat)}** entries | {counts['portal']} portals · {counts['api']} APIs · {counts['dataset']} datasets · {counts['bulk']} bulk downloads |",
+          f"| **{len(cat):,}** entries in total | {counts['portal']} portals · {counts['api']} APIs · {counts['dataset']} datasets · {counts['bulk']} bulk downloads |",
           f"| **13 / 13** provinces and territories | plus {places} cities and regions |",
           f"| **{open_share:.0%}** openly licensed | the rest are clearly marked with their terms |",
           f"| **{status['ok']} / {len(cat)}** entry links confirmed | checked {link_date}; {status['blocked']} sit behind human-verification pages |"]

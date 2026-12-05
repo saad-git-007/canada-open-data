@@ -12272,3 +12272,553 @@
     status: ok
     code: 200
     via: http
+- id: bc-agriculture-agromet-network
+  name: BC Ministry of Agriculture and Food Agrometeorological Network
+  name_fr: Colombie-Britannique – Ministère de l'agriculture et de l'alimentation, Réseau de stations agrométéorologiques
+  description: Automated agrometeorological stations of the BC Ministry of Agriculture and Food, with data available through the PCIC BC station data portal and ECCC.
+  url: https://open.canada.ca/data/en/dataset/49ba2a50-3521-4a0b-ba10-7eb461ae6bb1
+  docs_url: https://services.pacificclimate.org/met-data-portal-pcds/app/
+  type: dataset
+  publisher: BC Ministry of Agriculture and Food (record by ECCC Meteorological Service of Canada)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - agriculture
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 49ba2a50-3521-4a0b-ba10-7eb461ae6bb1
+  metadata_modified: '2026-05-20'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-forests-ecosystems-research-network
+  name: BC Ministry of Forests Forest Ecosystems Research Network (weather stations)
+  name_fr: Colombie-Britannique – Ministère des forêts, Réseau de recherche sur les écosystèmes forestiers
+  description: Automated weather stations of the BC Ministry of Forests forest ecosystem research network, shared as SWOB-ML through the MSC Datamart partner feed.
+  url: https://open.canada.ca/data/en/dataset/d2b0509e-0e73-4380-954a-9f9febe0e975
+  docs_url: https://dd.weather.gc.ca/today/observations/swob-ml/partners/bc-forestry/
+  type: dataset
+  publisher: BC Ministry of Forests (record by ECCC Meteorological Service of Canada)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d2b0509e-0e73-4380-954a-9f9febe0e975
+  metadata_modified: '2026-05-19'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-climate-indicator-temperature-precipitation
+  name: 'BC Climate Indicator: Long-term Change in Air Temperature and Precipitation'
+  description: Tabular results behind BC's climate change indicators for long-term temperature and precipitation change since 1900, by region and season.
+  url: https://catalogue.data.gov.bc.ca/dataset/indicator-summary-data-long-term-change-in-air-temperature-and-precipitation-in-bc
+  type: dataset
+  publisher: BC Ministry of Environment and Parks
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 86f93096-8d3d-4b68-ab63-175cc68257e6
+  metadata_modified: '2018-07-12'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-climate-indicator-snow-depth-swe
+  name: 'BC Climate Indicator: Change in Snow Depth and Snow Water Content (1950-2014)'
+  description: Trend results for snow depth and snow water equivalent at BC snow survey stations and by ecoprovince, 1950-2014, as CSV.
+  url: https://catalogue.data.gov.bc.ca/dataset/indicator-summary-data-change-in-snow-depth-and-snow-water-content-in-bc-1950-2014-
+  type: dataset
+  publisher: BC Ministry of Environment and Parks
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 86526746-40dd-41d2-82c0-fbee3a2e93a2
+  metadata_modified: '2018-07-12'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-climate-indicator-degree-days
+  name: 'BC Climate Indicator: Long-term Change in Growing, Heating and Cooling Degree Days'
+  description: Long-term (1900-2013) change in growing degree days and heating/cooling degree days across BC, behind the province's climate indicators, as CSV.
+  url: https://catalogue.data.gov.bc.ca/dataset/summary-data-long-term-change-in-growing-degree-days-and-heating-and-cooling-degree-days-in-bc
+  type: dataset
+  publisher: BC Ministry of Environment and Parks
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 8f0d304e-161d-42e6-a982-cad13e60bd8f
+  metadata_modified: '2021-06-07'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-pcic-climate-explorer
+  name: PCIC Climate Explorer (PCEX)
+  description: PCIC web app for exploring, mapping and downloading downscaled climate projections and derived climate indices for British Columbia and Canada.
+  url: https://services.pacificclimate.org/pcex/app/
+  type: portal
+  publisher: Pacific Climate Impacts Consortium (University of Victoria)
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: terms-of-use
+  openness_note: Licence terms not stated on the app page; underlying PCIC/ECCC products carry their own terms.
+  formats:
+    - NetCDF
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-pcic-plan2adapt
+  name: PCIC Plan2Adapt
+  description: PCIC interactive tool summarizing projected future climate for regions of British Columbia to support local adaptation planning.
+  url: https://services.pacificclimate.org/plan2adapt/app/
+  type: portal
+  publisher: Pacific Climate Impacts Consortium (University of Victoria)
+  jurisdiction:
+    level: public-institution
+    region: BC
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: terms-of-use
+  openness_note: Licence terms not stated on the app page; contents derived from PCIC downscaled projections.
+  formats:
+    - HTML
+    - CSV
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-rfc-flood-advisories-warnings
+  name: B.C. Flood Advisory Warnings and Notifications (River Forecast Centre)
+  description: Areas currently under River Forecast Centre high streamflow advisories, flood watches and flood warnings, with links to bulletin text.
+  url: https://catalogue.data.gov.bc.ca/dataset/b-c-flood-advisory-warnings-and-notifications
+  type: api
+  publisher: BC River Forecast Centre
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://www2.gov.bc.ca/gov/content/home/copyright
+  openness_note: BC Data Catalogue licence "Access Only" (not OGL-BC).
+  formats:
+    - ARCGIS_REST
+  frequency: realtime
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: b-c-flood-advisory-warnings-and-notifications
+  metadata_modified: '2023-02-17'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-flood-protection-works
+  name: Flood Protection Works - Structural Works (dikes and bank protection)
+  description: Crest alignment of existing dikes and bank protection in British Columbia, updated from 2019/2020 provincial dike surveys.
+  url: https://catalogue.data.gov.bc.ca/dataset/flood-protection-works-structural-works
+  type: dataset
+  publisher: BC Ministry of Water, Land and Resource Stewardship (Water Management)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: bc-oglbc
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/15d7bca1-a4ab-4188-92ad-f86de271d8fb
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: flood-protection-works-structural-works
+  metadata_modified: '2026-12-04'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-state-of-local-emergency
+  name: State of Local Emergency and Band Council Resolutions (BC)
+  description: Areas under a declared State of Local Emergency or Band Council Resolution during emergency events in British Columbia.
+  url: https://catalogue.data.gov.bc.ca/dataset/state-of-local-emergency-and-band-council-resolutions
+  type: dataset
+  publisher: Government of British Columbia (GeoBC Branch)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - health_and_safety
+    - government_and_politics
+  licence: terms-of-use
+  licence_url: https://www2.gov.bc.ca/gov/content/home/copyright
+  openness_note: BC Data Catalogue licence "Access Only" (not OGL-BC).
+  formats:
+    - MULTIPLE
+    - WMS
+    - KML
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: state-of-local-emergency-and-band-council-resolutions
+  metadata_modified: '2026-12-04'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-disaster-response-routes
+  name: Disaster Response Routes (BC)
+  description: Pre-identified critical routes for emergency responders and resources after a disaster, combining municipal, provincial and federal roads.
+  url: https://catalogue.data.gov.bc.ca/dataset/disaster-response-routes
+  type: dataset
+  publisher: Government of British Columbia (GeoBC Branch)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - transport
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://www2.gov.bc.ca/gov/content/home/copyright
+  openness_note: BC Data Catalogue licence "Access Only" (not OGL-BC).
+  formats:
+    - MULTIPLE
+    - PDF
+    - WMS
+    - KML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: disaster-response-routes
+  metadata_modified: '2025-03-31'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-flood-studies
+  name: Flood Studies (BC flood hazard study inventory)
+  description: Map inventory of flood hazard studies completed in British Columbia, with links to reports; for locating existing floodplain mapping.
+  url: https://catalogue.data.gov.bc.ca/dataset/flood-studies
+  type: dataset
+  publisher: BC Ministry of Emergency Management and Climate Readiness
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://www2.gov.bc.ca/gov/content/home/copyright
+  openness_note: BC Data Catalogue licence "Access Only" (not OGL-BC).
+  formats:
+    - ARCGIS_REST
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: flood-studies
+  metadata_modified: '2026-06-26'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-wildfire-psta-fire-density
+  name: BC Wildfire PSTA Fire Density
+  description: Provincial Strategic Threat Analysis layer of historical fire start density (fires over 4 ha since 1950), used to map wildfire threat.
+  url: https://catalogue.data.gov.bc.ca/dataset/bc-wildfire-psta-fire-density
+  type: dataset
+  publisher: BC Wildfire Service
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://www2.gov.bc.ca/gov/content/home/copyright
+  openness_note: BC Data Catalogue licence "Access Only" (not OGL-BC).
+  formats:
+    - MULTIPLE
+    - FGDB
+    - WMS
+    - KML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: bc-wildfire-psta-fire-density
+  metadata_modified: '2026-08-06'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-regional-flood-frequency-analysis
+  name: Regional Flood Frequency Analysis Station (BC)
+  description: WSC and USGS gauges with flood frequency statistics used in BC's regional flood frequency analysis; for estimating design floods.
+  url: https://catalogue.data.gov.bc.ca/dataset/regional-flood-frequency-analysis-station
+  type: dataset
+  publisher: BC Ministry of Water, Land and Resource Stewardship (Water Management)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: regional-flood-frequency-analysis-station
+  metadata_modified: '2025-07-30'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-offences-cleared
+  name: BC police-reported offences cleared (total, by charge, otherwise)
+  description: Ten-year trends (2008-2018) in BC police-reported Criminal Code offences cleared, i.e. solved by charge or otherwise; companion datasets split by clearance type.
+  url: https://catalogue.data.gov.bc.ca/dataset/total-number-of-offences-cleared
+  type: dataset
+  publisher: BC Ministry of Public Safety and Solicitor General (Policing and Security Branch)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - law
+  licence: statcan-ol
+  formats:
+    - XLSX
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 268431bd-4cc1-43a8-bc55-09fe52cd6540
+  metadata_modified: '2022-05-03'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-police-perception-survey-2012
+  name: Survey of Perception of Police in BC, 2012
+  description: Respondent-level results of the 2012 survey of British Columbians' perceptions of police.
+  url: https://catalogue.data.gov.bc.ca/dataset/survey-of-perception-of-police-in-bc-2012
+  type: dataset
+  publisher: BC Ministry of Public Safety and Solicitor General (Policing and Security Branch)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - law
+    - society_and_culture
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: f1a60610-f609-4a30-be40-94f2d5422c8f
+  metadata_modified: '2022-05-03'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-licensed-security-workers
+  name: Licensed security workers in BC
+  description: Number of security worker licences issued per year by category in BC, 2010-2019.
+  url: https://catalogue.data.gov.bc.ca/dataset/licensed-security-workers-in-bc
+  type: dataset
+  publisher: BC Ministry of Public Safety and Solicitor General (Policing and Security Branch)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - law
+    - labour
+  licence: bc-oglbc
+  formats:
+    - XLSX
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 3102dd46-a0c7-4519-b854-101a5e213cdc
+  metadata_modified: '2022-05-03'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-licensed-security-businesses
+  name: Licensed security businesses in BC
+  description: Number of security business licences issued per year by category in BC, 2006-2019.
+  url: https://catalogue.data.gov.bc.ca/dataset/licensed-security-businesses-in-bc
+  type: dataset
+  publisher: BC Ministry of Public Safety and Solicitor General (Policing and Security Branch)
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - law
+    - economics_and_industry
+  licence: bc-oglbc
+  formats:
+    - XLSX
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 86786da1-44a2-4065-ae89-934488da9104
+  metadata_modified: '2022-05-03'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-civil-forfeiture-crime-prevention-grants
+  name: BC Civil Forfeiture Office community safety and crime prevention grants
+  description: Grant streams, recipients, project descriptions and amounts awarded from civil forfeiture proceeds for community safety and crime prevention.
+  url: https://catalogue.data.gov.bc.ca/dataset/community-safety-and-crime-prevention-grants
+  type: dataset
+  publisher: BC Civil Forfeiture Office
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - law
+    - government_and_politics
+  licence: bc-oglbc
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://catalogue.data.gov.bc.ca/api/3/action
+    id: 40555709-fdc8-4d4c-bffe-1d5897fdf9cb
+  metadata_modified: '2020-06-09'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-ofc-fire-statistics
+  name: BC Office of the Fire Commissioner fire statistics and annual reports
+  description: BC Office of the Fire Commissioner annual reports (2021-2025) analysing fires reported through the provincial FIRES fire incident reporting system.
+  url: https://www2.gov.bc.ca/gov/content/safety/public-safety/fire-safety/fire-reporting
+  type: dataset
+  publisher: BC Office of the Fire Commissioner
+  jurisdiction:
+    level: provincial
+    region: BC
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://www2.gov.bc.ca/gov/content/home/copyright
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http

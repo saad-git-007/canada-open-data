@@ -3425,7 +3425,7 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.albertalobbyistregistry.ca/apex/f?p=171:CMS:3429154732755::::CMS_SITE%2CCMS_PAGE:ABLBY%2CHOME
+    final_url: https://www.albertalobbyistregistry.ca/apex/f?p=171:CMS:17465756940009::::CMS_SITE%2CCMS_PAGE:ABLBY%2CHOME
 - id: ab-purchasing-connection
   name: Alberta Purchasing Connection
   description: Alberta's public tendering portal for government, MASH-sector and agency opportunities, with addenda and award information.
@@ -5066,7 +5066,7 @@
     platform: ckan
     endpoint: https://open.alberta.ca/api/3/action
     id: alberta-economy-indicators-at-a-glance-data-tables
-  metadata_modified: '2026-11-27'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -8010,6 +8010,168 @@
     - RSS
   frequency: continual
   auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: ab-historical-disaster-events-costs
+  name: Historical disaster events and cost summary (Alberta Disaster Recovery Program)
+  description: Alberta disaster events with amounts paid to date under the provincial Disaster Recovery Program; for tracking disaster recovery costs.
+  url: https://open.alberta.ca/opendata/historical-disaster-events-and-cost-summary
+  type: dataset
+  publisher: Alberta Public Safety and Emergency Services
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - health_and_safety
+    - economics_and_industry
+  licence: ab-ogla
+  formats:
+    - XLSX
+  frequency: irregular
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/e3b07471-8cc7-431d-b7e3-eb20aae80413
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: historical-disaster-events-and-cost-summary
+  metadata_modified: '2026-10-19'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: ab-drought-flood-protection-grants
+  name: Drought and Flood Protection Program grant approvals (Alberta)
+  description: Lists of approved grants under Alberta's Drought and Flood Protection Program for community projects protecting infrastructure from floods and drought.
+  url: https://open.alberta.ca/publications/drought-flood-protection-program-grant-approvals
+  type: dataset
+  publisher: Alberta Environment and Protected Areas
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - government_and_politics
+    - nature_and_environment
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: drought-flood-protection-program-grant-approvals
+  metadata_modified: '2026-05-26'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: ab-psap-map
+  name: Alberta Public Safety Answering Points (9-1-1 PSAP) map
+  description: 1:5 million map of 9-1-1 Public Safety Answering Point coverage areas across Alberta, showing which PSAP serves each local government.
+  url: https://open.alberta.ca/opendata/gda-a7552417-95d2-44f2-9db3-33f4c9296e5e
+  type: dataset
+  publisher: Alberta Public Safety and Emergency Services
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - health_and_safety
+    - information_and_communications
+  licence: ab-ogla
+  formats:
+    - XML
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: d0119bff-dfb4-45d2-b8ad-0b7b954fd63c
+  metadata_modified: '2026-10-04'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: ab-crime-justice-statistics-report
+  name: Alberta report on crime and justice statistics (Public's Right to Know)
+  description: 'Annual Alberta report on crime and justice data for five-year periods: crime rates and Crime Severity Index, courts and corrections metrics, from ministry and police data.'
+  url: https://open.alberta.ca/publications/report-on-crime-and-justice-statistics
+  type: dataset
+  publisher: Alberta Justice
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - law
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: b569d90f-b07e-4b77-824d-2a02d760966f
+  metadata_modified: '2026-11-25'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: ab-chief-firearms-office-annual-report
+  name: Alberta Chief Firearms Office annual report
+  description: Annual report on administration of the Canadian Firearms Program in Alberta, public safety initiatives and the ACFO performance metric.
+  url: https://open.alberta.ca/publications/alberta-chief-firearms-office-annual-report
+  type: dataset
+  publisher: Alberta Justice (Alberta Chief Firearms Office)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - law
+    - health_and_safety
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 43c86723-2971-4858-be75-4451066276c8
+  metadata_modified: '2026-11-19'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: ab-ofc-fire-loss-statistics
+  name: 'Alberta fire losses: Office of the Fire Commissioner select statistics (2000-2012)'
+  description: 'Office of the Fire Commissioner statistical reports on Alberta fire losses: youth fire play, apartments, garages, multifamily, vacant homes, fireworks, First Nations reserves.'
+  url: https://open.alberta.ca/publications/office-of-the-fire-commissioner-select-statistics
+  type: dataset
+  publisher: Alberta Municipal Affairs (Office of the Fire Commissioner)
+  jurisdiction:
+    level: provincial
+    region: AB
+  subjects:
+    - health_and_safety
+  licence: ab-ogla
+  formats:
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.alberta.ca/api/3/action
+    id: 5a0d23fb-9acf-4437-8fb3-af82eb5c982b
+  metadata_modified: '2026-05-26'
   verified:
     date: '2026-12-04'
     status: ok

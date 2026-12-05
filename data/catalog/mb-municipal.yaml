@@ -2663,7 +2663,7 @@
     platform: socrata
     endpoint: https://data.winnipeg.ca
     id: 6x82-bz5y
-  metadata_modified: '2026-10-31'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -3074,3 +3074,152 @@
     code: 200
     via: http
     final_url: https://data.winnipeg.ca/Recreation/Pool-Facility-Usage/j4s8-s9ap
+- id: mb-winnipeg-rainfall-program
+  name: City of Winnipeg Rainfall Program (rain gauge network)
+  name_fr: Manitoba – La ville de Winnipeg, Réseau de stations pluviométriques
+  description: Network of 37 automated City of Winnipeg rain gauges reporting minutely rainfall, with rainfall reports for drainage and flood management.
+  url: https://open.canada.ca/data/en/dataset/0b95d26c-2fad-4758-92eb-3e42990de0f2
+  docs_url: https://legacy.winnipeg.ca/waterandwaste/drainageflooding/rainfallReports/default.stm
+  type: dataset
+  publisher: City of Winnipeg (record by ECCC Meteorological Service of Canada)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 0b95d26c-2fad-4758-92eb-3e42990de0f2
+  metadata_modified: '2026-05-19'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: mb-winnipeg-vacant-property-fires
+  name: Winnipeg vacant property fires
+  description: Monthly counts of Winnipeg Fire Paramedic Service fire incidents at vacant properties, by property type and subtype.
+  url: https://data.winnipeg.ca/d/tnm5-yaem
+  type: dataset
+  publisher: City of Winnipeg (Winnipeg Fire Paramedic Service)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: tnm5-yaem
+  metadata_modified: '2025-10-31'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Fire-and-Paramedic-Service/Vacant-Property-Fires/tnm5-yaem
+- id: mb-winnipeg-vacant-building-orders
+  name: Winnipeg active Vacant Building By-law compliance orders
+  description: Monthly-updated list of active Vacant Building By-law compliance orders in Winnipeg with address, order type and issue date.
+  url: https://data.winnipeg.ca/d/qe3f-4r3j
+  type: dataset
+  publisher: City of Winnipeg (Community Services)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - law
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: qe3f-4r3j
+  metadata_modified: '2026-12-04'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Neighbourhood-Liveability-Property-Standards-Licen/Active-Vacant-Building-By-law-Compliance-Orders/qe3f-4r3j
+- id: mb-winnipeg-covid-bylaw-enforcement
+  name: Winnipeg COVID-19 by-law enforcement activities
+  description: Daily COVID-19 enforcement activities of Winnipeg by-law officers and community service ambassadors in City parks and facilities (2020-2021).
+  url: https://data.winnipeg.ca/d/ndr6-96vi
+  type: dataset
+  publisher: City of Winnipeg (Community Services)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - law
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: ndr6-96vi
+  metadata_modified: '2021-08-23'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Neighbourhood-Liveability-Property-Standards-Licen/COVID-19-By-law-Enforcement/ndr6-96vi
+- id: mb-winnipeg-police-statistical-report-hub
+  name: Winnipeg Police Service crime and calls for service statistics hub
+  description: WPS annual statistical report site with criminal code offences, calls for service, complement and demographics pages, and report data tables.
+  url: https://wps-crime-calls-for-service-wpsgis.hub.arcgis.com/
+  type: portal
+  publisher: Winnipeg Police Service
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - law
+  licence: terms-of-use
+  openness_note: Hub site carries no open data licence; data tables published as PDF reports.
+  formats:
+    - HTML
+    - PDF
+    - CSV
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http

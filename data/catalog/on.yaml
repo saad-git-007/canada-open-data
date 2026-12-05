@@ -95,8 +95,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: error
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: on-well-records
   name: Well Records
@@ -340,7 +340,7 @@
     platform: ckan
     endpoint: https://data.ontario.ca/api/3/action
     id: registered-marriage-officiants
-  metadata_modified: '2026-11-27'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -1772,7 +1772,7 @@
     platform: ckan
     endpoint: https://data.ontario.ca/api/3/action
     id: e12b6c1b-8319-429e-8440-50a7edf0d840
-  metadata_modified: '2025-12-10'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -3138,7 +3138,7 @@
   verified:
     date: '2026-12-04'
     status: blocked
-    code: 403
+    code: 200
     via: http
 - id: on-rpra-resource-recovery-reports
   name: RPRA Resource Recovery Reports (Blue Box, batteries, electronics, tires, HSP)
@@ -8435,7 +8435,7 @@
     platform: ckan
     endpoint: https://data.ontario.ca/api/3/action
     id: government-approved-driving-schools
-  metadata_modified: '2026-11-27'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -11499,8 +11499,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: error
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: on-otf-grants-since-2000
   name: Ontario Trillium Foundation grants awarded, 2000 to present
@@ -13100,6 +13100,434 @@
     - RSS
   frequency: continual
   auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-mnr-fire-weather-network
+  name: Ontario MNR Fire Weather Network
+  name_fr: Ontario – Ministère des Richesses naturelles, Réseau météo pour les incendies
+  description: Ontario Ministry of Natural Resources forest fire weather stations, shared in real time as SWOB-ML on the MSC Datamart partner feed (partners/on-firewx).
+  url: https://open.canada.ca/data/en/dataset/b7ec4dcd-4f54-4602-9231-33964e6a2d2d
+  docs_url: https://dd.weather.gc.ca/today/observations/swob-ml/partners/on-firewx/
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources (record by ECCC Meteorological Service of Canada)
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b7ec4dcd-4f54-4602-9231-33964e6a2d2d
+  metadata_modified: '2026-05-19'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-water-weather-monitoring-stations
+  name: Ontario Water and Weather Monitoring Stations
+  name_fr: Stations de surveillance des eaux et des conditions météorologiques de l’Ontario
+  description: Locations of water and weather stations used by Ontario's Surface Water Monitoring Centre to assess flood and drought conditions, as shapefile and ArcGIS REST.
+  url: https://data.ontario.ca/dataset/ontario-water-and-weather-monitoring-stations
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - SHP
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 961a461e-9c1a-4a44-adef-e327a46abcf2
+  metadata_modified: '2025-02-11'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-precipitation-gauges
+  name: Ontario Precipitation Data (hydrometric network rain gauges)
+  name_fr: Données sur les précipitations
+  description: Active precipitation gauges attached to Ontario hydrometric stations, with a station list linking to real-time SWOB partner data on the MSC Datamart.
+  url: https://data.ontario.ca/dataset/precipitation-data
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: f7130012-beca-4de8-a57d-50c03ca323d0
+  metadata_modified: '2025-06-25'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-fire-weather-sectors
+  name: Ontario Fire Weather Sectors
+  name_fr: Secteur de conditions météorologiques propices aux incendies
+  description: Boundaries of the local climatic areas Ontario uses for forest fire weather forecasting, as ArcGIS REST and downloadable GIS data.
+  url: https://data.ontario.ca/dataset/fire-weather-sector-firewthr
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 31d17951-df1b-403b-a5da-35459771a1a7
+  metadata_modified: '2025-10-22'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-tactical-flood-maps
+  name: Tactical Flood Maps (Ontario)
+  name_fr: Cartes tactiques des inondations
+  description: MNR tactical flood maps showing watersheds, monitoring stations, dams and flood-prone features for English, Rainy, Trent, Muskoka and other river systems.
+  url: https://data.ontario.ca/dataset/tactical-flood-maps
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: tactical-flood-maps
+  metadata_modified: '2025-08-11'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-flood-flow-statistics
+  name: Flood flow statistics (Ontario)
+  name_fr: Statistiques sur les débits des inondations
+  description: Flood magnitudes for 2- to 500-year recurrence intervals at Ontario streamflow stations; for floodplain delineation and hydraulic design.
+  url: https://data.ontario.ca/dataset/flood-flow-statistics
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: flood-flow-statistics
+  metadata_modified: '2025-10-22'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-fire-disturbance-point
+  name: Fire Disturbance Point (Ontario forest fire ignition points)
+  name_fr: Point de perturbation par le feu
+  description: Ignition points of Ontario forest fires smaller than 40 ha (larger fires are in Fire Disturbance Area); for fire history and occurrence analysis.
+  url: https://data.ontario.ca/dataset/fire-disturbance-point
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: fire-disturbance-point
+  metadata_modified: '2025-10-21'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-hazardous-forest-types-wildland-fire
+  name: Fire - potential hazardous forest types for wildland fire (Ontario)
+  name_fr: Types de forêts présentant un risque de feu de végétation
+  description: Forest types assessed as associated with high to extreme wildland fire risk, used to flag where wildland fire assessment is needed in land-use planning.
+  url: https://data.ontario.ca/dataset/fire-potential-hazardous-forest-types-for-wildland-fire
+  type: dataset
+  publisher: Ontario Ministry of Natural Resources
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - WEB
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: fire-potential-hazardous-forest-types-for-wildland-fire
+  metadata_modified: '2025-10-21'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-community-emergency-preparedness-grant
+  name: Community Emergency Preparedness Grant recipients (Ontario)
+  name_fr: Subvention pour les projets communautaires de protection civile
+  description: Recipients and amounts of Ontario's Community Emergency Preparedness Grant for generators, sandbag machines, training and exercises.
+  url: https://data.ontario.ca/dataset/community-emergency-preparedness-grant
+  type: dataset
+  publisher: Ontario Ministry of Emergency Preparedness and Response
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - government_and_politics
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://www.ontario.ca/page/copyright-information
+  openness_note: data.ontario.ca lists the licence as King's Printer for Ontario, not the Open Government Licence - Ontario.
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: community-emergency-preparedness-grant
+  metadata_modified: '2026-05-05'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-child-deaths-by-age
+  name: Deaths of children and youth in Ontario by age
+  name_fr: Décès d’enfants et de jeunes en Ontario par âges
+  description: Deaths of children up to 18 by age and whether the child or family was involved with a children's aid society within 12 months, reported to the Office of the Chief Coroner.
+  url: https://data.ontario.ca/dataset/deaths-of-children-and-youth-in-ontario-by-age
+  type: dataset
+  publisher: Ontario Office of the Chief Coroner
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - health_and_safety
+    - persons
+  licence: on-oglo
+  formats:
+    - CSV
+    - TXT
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: a8611424-d309-4e72-a9f2-5226ae10ac6f
+  metadata_modified: '2021-04-14'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-child-deaths-in-care
+  name: Deaths of children and youth in Ontario (in care versus not in care)
+  name_fr: Décès d’enfants et de jeunes en Ontario par statuts de prise en charge
+  description: Deaths of children up to 18 by whether the child was in the care of a children's aid society at time of death, as reported to the Office of the Chief Coroner.
+  url: https://data.ontario.ca/dataset/deaths-of-children-and-youth-in-ontario-in-care-versus-not-in-care
+  type: dataset
+  publisher: Ontario Office of the Chief Coroner
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - health_and_safety
+    - persons
+  licence: on-oglo
+  formats:
+    - CSV
+    - TXT
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 907e05b4-e80e-4d25-9ec6-4ce45fccec05
+  metadata_modified: '2021-04-14'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-police-reported-crime-by-age
+  name: Police-reported crime rates by age (Ontario MCCSS regions)
+  name_fr: Taux de criminalité déclaré par la police, selon l’âge
+  description: Criminal incidents, clearance status and persons charged by age and Ontario children and youth services region, from UCR data, with data dictionary.
+  url: https://data.ontario.ca/dataset/police-reported-crime-rates-by-age
+  type: dataset
+  publisher: Ontario Ministry of Children, Community and Social Services
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - law
+    - persons
+  licence: on-oglo
+  formats:
+    - XLSX
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 2b9b0bc8-455e-40f8-8172-64bb080ac22a
+  metadata_modified: '2022-12-05'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-community-policing-partnership-grants
+  name: Community Policing Partnership (CPP) Program grant recipients and allocations
+  name_fr: Programme de partenariat pour les services de police communautaire (PSPC)
+  description: Recipients and allocations of Ontario Community Policing Partnership grants to police services since 2016-17; program ended March 31, 2022.
+  url: https://data.ontario.ca/dataset/community-policing-partnership-program
+  type: dataset
+  publisher: Ontario Ministry of the Solicitor General
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - law
+    - government_and_politics
+  licence: on-oglo
+  formats:
+    - CSV
+    - XLSX
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: a5d68dba-a739-4361-977c-f8ae7c5f816d
+  metadata_modified: '2025-03-27'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-police-resources-historical
+  name: Police resources in Ontario (historical, Police Administration Survey)
+  name_fr: Ressources policières
+  description: Ontario police hiring, retirements, retirement eligibility, minority status and officer and civilian counts from the Police Administration Survey; no longer compiled.
+  url: https://data.ontario.ca/dataset/police-resources
+  type: dataset
+  publisher: Ontario Ministry of the Solicitor General
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - law
+    - labour
+  licence: on-oglo
+  formats:
+    - WEB
+    - CSV
+    - DOCX
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 420ec3ab-5497-420a-87b3-abdcf9748c62
+  metadata_modified: '2026-06-09'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-hta-mobile-device-charges
+  name: Charges for driving while using a mobile device (HTA s.78.1), 2010-2014
+  name_fr: Accusations pour l’utilisation d’un appareil portatif au volant
+  description: Charges laid under section 78.1 of the Highway Traffic Act (distracted driving with a mobile device), February 2010 to January 2014.
+  url: https://data.ontario.ca/dataset/charges-for-driving-while-using-a-mobile-device
+  type: dataset
+  publisher: Ontario Ministry of the Attorney General
+  jurisdiction:
+    level: provincial
+    region: 'ON'
+  subjects:
+    - transport
+    - law
+    - health_and_safety
+  licence: on-oglo
+  formats:
+    - CSV
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://data.ontario.ca/api/3/action
+    id: 3c267238-48ef-4412-b8b3-febdd8dca5c4
+  metadata_modified: '2022-12-05'
   verified:
     date: '2026-12-04'
     status: ok

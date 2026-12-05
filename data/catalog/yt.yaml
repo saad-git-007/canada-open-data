@@ -2002,3 +2002,295 @@
     status: ok
     code: 200
     via: http
+- id: yt-fire-weather-network
+  name: Yukon Fire Weather Network
+  name_fr: Yukon – Ministère des Services aux collectivités, Réseau météo pour les incendies
+  description: Yukon Community Services (Wildland Fire Management) fire weather stations, shared as SWOB-ML on the MSC Datamart partner feed (partners/yt-firewx).
+  url: https://open.canada.ca/data/en/dataset/40c5080e-da2f-4dd1-ab60-28dc2ff39e79
+  docs_url: https://dd.weather.gc.ca/today/observations/swob-ml/partners/yt-firewx/
+  type: dataset
+  publisher: Yukon Department of Community Services (record by ECCC Meteorological Service of Canada)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 40c5080e-da2f-4dd1-ab60-28dc2ff39e79
+  metadata_modified: '2026-08-06'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: yt-weather-stations-rwis
+  name: Yukon Weather Stations (Regional Weather Information System)
+  description: Locations and details of Yukon government weather stations from the Regional Weather Information System (RWIS), as an ArcGIS REST layer on GeoYukon.
+  url: https://open.canada.ca/data/en/dataset/877fa140-7197-405d-8356-ca58389ed3dd
+  type: dataset
+  publisher: Government of Yukon
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - nature_and_environment
+    - transport
+    - form_descriptors
+    - science_and_technology
+  licence: yk-oglyk
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 877fa140-7197-405d-8356-ca58389ed3dd
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: yt-ground-temperature-sensors
+  name: Yukon Temperature Sensor Points (ground and air temperature)
+  description: Locations of air and ground temperature sensor sites from permafrost and geotechnical investigations in Yukon, with time-series references, via ArcGIS REST.
+  url: https://open.canada.ca/data/en/dataset/ba4ea4c0-c755-439c-86d6-50b22a84e7b3
+  type: dataset
+  publisher: Government of Yukon (Yukon Geological Survey)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - nature_and_environment
+    - form_descriptors
+    - science_and_technology
+  licence: yk-oglyk
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: ba4ea4c0-c755-439c-86d6-50b22a84e7b3
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: yt-snow-survey-bulletins
+  name: Yukon Snow Survey Bulletins and Water Supply Forecasts
+  description: March, April and May bulletins summarizing winter weather, snow depth and snow water equivalent observations and spring water supply forecasts for Yukon.
+  url: https://open.canada.ca/data/en/dataset/3d3e676a-3a29-43a7-99f8-6a54e5757545
+  type: dataset
+  publisher: Government of Yukon (Environment)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - nature_and_environment
+  licence: yk-oglyk
+  formats:
+    - PDF
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3d3e676a-3a29-43a7-99f8-6a54e5757545
+  metadata_modified: '2026-08-26'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: yt-fire-ignition-locations
+  name: Yukon Fire Ignition Locations (1946 to present)
+  name_fr: Lieux d'allumage d'incendie
+  description: Points of wildfire ignition locations (or fire polygon centroids) in Yukon from 1946 to present; for fire occurrence and cause analysis.
+  url: https://open.canada.ca/data/en/dataset/6bfba3bc-be92-4c36-bdb6-85e154fd677d
+  type: dataset
+  publisher: Government of Yukon (Wildland Fire Management)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+    - society_and_culture
+  licence: yk-oglyk
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 6bfba3bc-be92-4c36-bdb6-85e154fd677d
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: yt-fire-management-zones
+  name: Yukon Fire Management Zones
+  name_fr: Zones de gestion des incendies
+  description: Zones guiding how Yukon wildfires are prioritized and managed, including where fire may be allowed to meet ecological objectives.
+  url: https://open.canada.ca/data/en/dataset/175fc87a-acce-4f98-a03a-32846481efc8
+  type: dataset
+  publisher: Government of Yukon (Wildland Fire Management)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+    - economics_and_industry
+  licence: yk-oglyk
+  formats:
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 175fc87a-acce-4f98-a03a-32846481efc8
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: yt-dawson-klondike-flood-hazard-maps
+  name: Dawson City/Klondike Valley flood hazard maps
+  name_fr: Cartes des risques d'inondation de Dawson City/Klondike Valley
+  description: Flood hazard mapping study (2024-2026) for Dawson City and the Klondike Valley with GIS data, PDF maps and bathymetry; part of Yukon's flood hub.
+  url: https://open.canada.ca/data/en/dataset/696ea9dd-0172-4434-b608-ba2ee5c8d49d
+  docs_url: https://floods.service.yukon.ca/pages/final-flood-maps
+  type: dataset
+  publisher: Government of Yukon (Water Resources Branch)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+    - form_descriptors
+    - science_and_technology
+  licence: yk-oglyk
+  formats:
+    - GDB
+    - PDF
+    - SHP
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 696ea9dd-0172-4434-b608-ba2ee5c8d49d
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: yt-southern-lakes-flood-hazard-maps
+  name: Southern Lakes flood hazard maps (Yukon)
+  name_fr: Cartes des risques d'inondation des lacs du Sud
+  description: Flood hazard mapping (2022-2024) for Yukon's Southern Lakes communities including Carcross and Lake Laberge, as geodatabases and PDF maps.
+  url: https://open.canada.ca/data/en/dataset/036e1b84-0093-4c4e-b255-3966bf185f85
+  docs_url: https://floods.service.yukon.ca/pages/final-flood-maps
+  type: dataset
+  publisher: Government of Yukon (Water Resources Branch)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+    - form_descriptors
+    - science_and_technology
+  licence: yk-oglyk
+  formats:
+    - FGDB/GDB
+    - PDF
+    - SHP
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 036e1b84-0093-4c4e-b255-3966bf185f85
+  metadata_modified: '2026-12-02'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: yt-wildland-fire-bulletins
+  name: Yukon Wildland fire management bulletins (annual archives 2019-2025)
+  name_fr: Bulletins sur la gestion des feux de forêt
+  description: Archived Yukon wildfire bulletins (fire activity, prescribed burns, restrictions) as PDFs, one dataset per season.
+  url: https://open.canada.ca/data/en/dataset/1c3bd405-4e15-4b2d-9054-4e23c7eacaa4
+  type: dataset
+  publisher: Government of Yukon (Wildland Fire Management)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: yk-oglyk
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1c3bd405-4e15-4b2d-9054-4e23c7eacaa4
+  metadata_modified: '2026-08-26'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: yt-flood-alerts-archive
+  name: Yukon flood alerts (2024 archive)
+  name_fr: Alertes d'inondation 2024
+  description: Archived 2024 Yukon flood alerts and evacuation alerts/rescinds (e.g. Klondike Valley, Old Crow) as PDFs.
+  url: https://open.canada.ca/data/en/dataset/989c177b-9f1c-49f7-a2b1-061fe7b1b698
+  type: dataset
+  publisher: Government of Yukon (Community Services)
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: yk-oglyk
+  formats:
+    - PDF
+  frequency: unknown
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 989c177b-9f1c-49f7-a2b1-061fe7b1b698
+  metadata_modified: '2026-10-07'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http

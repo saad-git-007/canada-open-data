@@ -345,8 +345,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: climate-historical
   name: Historical climate data
@@ -1707,7 +1707,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 0032ce54-c5dd-4b66-99a0-320a7b5e99f2
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -1910,7 +1910,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 6abd20d4-7a1c-4b38-baa2-9525d0bb2fd2
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -1940,7 +1940,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: a1acb126-9ce8-40a9-b889-5da2b1dd20cb
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -1998,7 +1998,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: f5c8a5a0-354d-455a-99ab-8276aa38032e
-  metadata_modified: '2026-10-30'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -2029,7 +2029,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: d8f85d91-7dec-4fd1-8055-483b77225d8b
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -2059,7 +2059,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 432527ab-7aac-45b5-81d6-7597107a7013
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -2114,7 +2114,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: a35cf382-690c-4221-a971-cf0fd189a46f
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -2346,7 +2346,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 2916fad5-ebcc-4c86-b0f3-4f619b29f412
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -2721,7 +2721,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: fa1c88a8-bf78-4fcb-9c1e-2a5534b92131
-  metadata_modified: '2026-09-11'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -5521,8 +5521,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: error
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: gac-travel-advisories
   name: Country Travel Advice and Advisories (JSON)
@@ -5544,8 +5544,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: gac-project-browser
   name: Global Affairs Canada Project Browser (International Assistance)
@@ -6264,7 +6264,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: eccc-species-at-risk-registry
   name: Species at Risk Public Registry
   description: Official registry of species listed under SARA with status, COSEWIC assessments, recovery documents and critical habitat; for conservation work.
@@ -6629,6 +6628,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: ogp-cafc-fraud-reports
   name: Canadian Anti-Fraud Centre Fraud Reporting System Data
   description: Fraud and identity-crime reports to the CAFC by fraud type, solicitation method, victim age/province and dollar loss; for fraud trend analysis.
@@ -7421,8 +7421,8 @@
     - https://open.canada.ca/data/en/dataset/60fcbe6c-b3eb-4c2d-a4f3-da9ab6679880
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: space-weather-canada-data
   name: Space Weather Canada data
@@ -7444,8 +7444,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: error
+    code: null
     via: http
 - id: dfo-meds-wave-data
   name: DFO MEDS wave data (buoys)
@@ -9328,8 +9328,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: cnsc-radionuclide-release-datasets
   name: CNSC Radionuclide Release Datasets
@@ -11184,8 +11184,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: nrcan-passive-control-networks
   name: Canadian passive geodetic control networks
@@ -17390,6 +17390,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: nrcan-national-forest-inventory
   name: National Forest Inventory (NFI)
   name_fr: Inventaire forestier national (IFN)
@@ -17413,8 +17414,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: kba-canada
   name: Key Biodiversity Areas of Canada
@@ -19628,7 +19629,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: cb5427f1-d101-4b79-8530-24f0cce12863
-  metadata_modified: '2026-10-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -19687,7 +19688,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: b573bbaf-a28d-437b-9966-8b8738a22095
-  metadata_modified: '2026-10-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -20054,7 +20055,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: f5f4327b-2a09-484a-a518-64ca26405386
-  metadata_modified: '2026-11-17'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -20230,7 +20231,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: f132b8a6-abad-43d6-b6ad-2301e778b1b6
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -20261,7 +20262,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 4ae27978-0931-49ab-9c17-0b119c0ba92f
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -26025,7 +26026,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 477da0bc-a3f8-4054-b7be-3a27a575f413
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -33774,6 +33775,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: ircc-welcome-afghans-key-figures
   name: '#WelcomeAfghans: key figures'
   description: IRCC key figures on Afghan refugees and vulnerable Afghans resettled by program (special immigration measures, humanitarian, extended family).
@@ -37675,7 +37677,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: ecd1a913-47da-47fc-8f96-2432be420986
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -37706,7 +37708,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 6e75f19c-d19d-48aa-984e-609c8d9bc403
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -37736,7 +37738,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 98abeb62-7c76-4dfb-a134-1551f55ede55
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -37766,7 +37768,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: ee9bd7e8-90a5-45db-9287-85c8cf3589b6
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -37795,7 +37797,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 8634f1c9-597e-416d-91f2-df24d2ffbeea
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -38025,7 +38027,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 7c03f039-3753-4093-af60-74b0f7b2385d
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -40598,7 +40600,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 933c7f9d-deb0-4367-940d-06c38f494153
-  metadata_modified: '2026-12-02'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -50590,7 +50592,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: fin-survey-private-sector-economic-forecasters
   name: Survey of Private Sector Economic Forecasters (Finance Canada)
   name_fr: Enquête auprès des économistes du secteur privé
@@ -50780,10 +50781,9 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
+    status: blocked
     code: 200
     via: http
-    final_url: https://www.sedarplus.ca/home/
 - id: csa-national-registration-search
   name: CSA National Registration Search
   name_fr: Recherche nationale des inscrits (ACVM)
@@ -55484,7 +55484,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 6234c509-b7c8-459d-8981-d897a335d395
-  metadata_modified: '2026-11-10'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -55513,7 +55513,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: d9ed24bd-82d9-406a-801c-585c28e6edb1
-  metadata_modified: '2024-11-14'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -59217,7 +59217,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 03cce5d9-27aa-488e-97a7-956ddc62be7a
-  metadata_modified: '2026-09-23'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -63533,8 +63533,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: error
-    code: null
+    status: ok
+    code: 200
     via: statcan-wds
 - id: statcan-boc-chartered-banks-mortgage-loans
   name: Chartered banks, mortgage loans report, end of period (Bank of Canada) (10-10-0134-01)
@@ -69583,6 +69583,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: pch-multisport-service-organizations-directory
   name: National Multisport Service Organizations funded by Sport Canada (directory)
   name_fr: Organismes nationaux de services multisports (répertoire)
@@ -69607,6 +69608,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: nrcan-atlas-ice-skating-participation
   name: 'Winter Sports Participation: Ice Skating Participation Rates (Atlas of Canada map)'
   name_fr: Pratique des sports d'hiver - Patinage (taux de participation)
@@ -70815,6 +70817,7 @@
     status: ok
     code: 200
     via: http
+    final_url: https://www.canada.ca/errors/404.html
 - id: gc-news-api
   name: Government of Canada news API (Canada.ca news centre feed)
   name_fr: API des nouvelles du gouvernement du Canada
@@ -71342,6 +71345,3794 @@
     - HTML
   frequency: irregular
   auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-climate-daily-observations
+  name: Daily Climate Observations (MSC GeoMet climate-daily collection)
+  name_fr: Observations climatiques quotidiennes
+  description: Daily temperature, precipitation and snow-on-ground values from ECCC climate stations, queryable through the api.weather.gc.ca climate-daily collection and Datamart CSV files.
+  url: https://open.canada.ca/data/en/dataset/5f963c2d-d4ed-5a79-8a31-c9c582ca5098
+  docs_url: https://api.weather.gc.ca/collections/climate-daily
+  type: api
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - GEOJSON
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 5f963c2d-d4ed-5a79-8a31-c9c582ca5098
+  metadata_modified: '2024-04-10'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-climate-hourly-observations
+  name: Hourly Climate Observations (MSC GeoMet climate-hourly collection)
+  name_fr: Observations climatiques horaires
+  description: Hourly surface weather observations from the National Climate Archive (temperature, humidity, wind, pressure and more), via the api.weather.gc.ca climate-hourly collection.
+  url: https://open.canada.ca/data/en/dataset/df2e6e1a-6057-4c4d-a509-94aa57705a8c
+  docs_url: https://api.weather.gc.ca/collections/climate-hourly
+  type: api
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: df2e6e1a-6057-4c4d-a509-94aa57705a8c
+  metadata_modified: '2025-10-15'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-climate-monthly-summaries
+  name: Monthly Climate Observation Summaries (MSC GeoMet climate-monthly collection)
+  name_fr: Sommaires climatologiques mensuels des observations
+  description: 'Cross-country monthly summaries of averages and extremes per climate station: precipitation totals, max/min temperatures and degree days, via OGC API and Datamart CSV.'
+  url: https://open.canada.ca/data/en/dataset/b24efb37-11b6-5d03-ab19-5759f83db546
+  docs_url: https://api.weather.gc.ca/collections/climate-monthly
+  type: api
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - GEOJSON
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b24efb37-11b6-5d03-ab19-5759f83db546
+  metadata_modified: '2024-04-04'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-climate-stations
+  name: Climate Stations (MSC GeoMet climate-stations collection)
+  name_fr: Stations climatiques
+  description: Metadata and locations of ECCC daily and hourly climate stations (identifiers, coordinates, periods of record) as GeoJSON/CSV; the station index for climate data queries.
+  url: https://open.canada.ca/data/en/dataset/bc52b7a8-46ef-4a7f-90e0-7780abac398c
+  docs_url: https://api.weather.gc.ca/collections/climate-stations
+  type: api
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - GEOJSON
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: bc52b7a8-46ef-4a7f-90e0-7780abac398c
+  metadata_modified: '2024-04-10'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-climate-normals-1981-2010-data
+  name: Climate Normals 1981-2010 (Datamart and OGC API climate-normals collection)
+  name_fr: Normales climatiques 1981-2010
+  description: Machine-readable 1981-2010 station climate normals and averages from ECCC on the MSC Datamart and api.weather.gc.ca climate-normals collection, for baselines in apps and analysis.
+  url: https://open.canada.ca/data/en/dataset/746f9469-ab78-5dcc-b165-4b51e8ab8652
+  docs_url: https://api.weather.gc.ca/collections/climate-normals
+  type: api
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 746f9469-ab78-5dcc-b165-4b51e8ab8652
+  metadata_modified: '2026-02-03'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-meteorological-station-catalogue
+  name: Meteorological Station Catalogue (WMO Volume A - Canada)
+  name_fr: Catalogue des données météorologiques
+  description: List of Canadian surface and upper-air stations providing synoptic reports, with their operational activities and station details (WMO Volume A report for Canada).
+  url: https://open.canada.ca/data/en/dataset/9764d6c6-3044-450c-ac5a-383cedbfef17
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9764d6c6-3044-450c-ac5a-383cedbfef17
+  metadata_modified: '2021-09-02'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-adjusted-daily-rainfall-snowfall
+  name: Adjusted Daily Rainfall and Snowfall Dataset for Canada (AdjDlyRS)
+  name_fr: Ensemble des données quotidiennes ajustées de pluie et neige pour le Canada
+  description: Adjusted daily rainfall and snowfall for all Canadian stations with adjustment metadata, quality-controlled for gauge undercatch and trace amounts; for precipitation climatology.
+  url: https://open.canada.ca/data/en/dataset/d8616c52-a812-44ad-8754-7bcc0d8de305
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - DOCX
+    - XLSX
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d8616c52-a812-44ad-8754-7bcc0d8de305
+  metadata_modified: '2026-11-27'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-canadjautop-hourly
+  name: Hourly Wind-Bias-Adjusted Precipitation from ECCC Automated Stations (CanAdjAutoP hly)
+  name_fr: Données horaires sur les précipitations ajustées en fonction du biais lié au vent provenant du réseau d’observations en surface automatisé d’ECCC (CanAdjAutoP hly)
+  description: Hourly precipitation from the ECCC automated surface network adjusted for wind-induced gauge undercatch, for hydrology, flood forecasting and model verification.
+  url: https://open.canada.ca/data/en/dataset/e7b145ce-b277-481e-818e-f7e5af48c5e8
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: e7b145ce-b277-481e-818e-f7e5af48c5e8
+  metadata_modified: '2026-10-08'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-anusplin-adjp
+  name: ANUSPLIN-Gridded Adjusted Precipitation (ANUSPLIN-AdjP) for Canada
+  name_fr: Ensemble de données ajustées de précipitations par maille ANUSPLIN (ANUSPLIN-AdjP) pour le Canada
+  description: Gridded daily (since 1900), pentad (since 1950) and monthly (since 1872) precipitation for Canada at about 10 km, interpolated from adjusted station data with ANUSPLIN.
+  url: https://open.canada.ca/data/en/dataset/779ea77a-0ad1-42f2-853e-833e1cbb9a13
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - TXT
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 779ea77a-0ad1-42f2-853e-833e1cbb9a13
+  metadata_modified: '2024-05-24'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-cangridp-mly-v2
+  name: Canadian Gridded Homogenized Monthly Precipitation - Version 2 (CanGridP mlyV2)
+  name_fr: Précipitations mensuelles homogénéisées et maillées au Canada – Version 2 (CanGridP mlyV2)
+  description: High-resolution gridded monthly precipitation for Canada built from homogenized station observations; for trend assessment, model validation and downscaling.
+  url: https://open.canada.ca/data/en/dataset/203cdcbf-19a8-4493-8ee9-c8a56ddb1783
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - NETCDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 203cdcbf-19a8-4493-8ee9-c8a56ddb1783
+  metadata_modified: '2026-08-18'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-canhomt-v4
+  name: Canadian Homogenized Surface Air Temperature, Version 4 (CanHomT V4)
+  name_fr: Températures homogénéisées de l’air à la surface au Canada (version 4)
+  description: Fourth-generation homogenized daily and monthly max/min/mean temperatures for 651 long-term Canadian stations, for climate trend analysis.
+  url: https://open.canada.ca/data/en/dataset/542b90f7-ab39-452c-be5c-2afebdc4724c
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 542b90f7-ab39-452c-be5c-2afebdc4724c
+  metadata_modified: '2026-08-11'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-canhomp-v2
+  name: Canadian Homogenized Precipitation, Version 2 (CanHomP V2)
+  name_fr: Données homogénéisées sur les précipitations canadiennes – Version 2 (CanHomP V2)
+  description: Long-term homogenized monthly and daily precipitation series for 425 Canadian stations, developed for climate trend analysis.
+  url: https://open.canada.ca/data/en/dataset/1108608d-5a35-4cbd-b3be-20929befddf7
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - ZIP
+    - DOCX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 1108608d-5a35-4cbd-b3be-20929befddf7
+  metadata_modified: '2026-08-04'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-canhomw-v2
+  name: Canadian Homogenized Wind Speed (CanHomW V2)
+  name_fr: Données homogénéisées sur la vitesse du vent au Canada (CanHomW)
+  description: Homogenized monthly and daily mean wind speed series for 154 long-term Canadian stations, 1953-2023, for wind climate and trend studies.
+  url: https://open.canada.ca/data/en/dataset/95aa709b-4a2b-4875-a7dd-87030dc65fdc
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - ZIP
+    - TXT
+    - DOCX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 95aa709b-4a2b-4875-a7dd-87030dc65fdc
+  metadata_modified: '2026-08-04'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-canbp-v0
+  name: Canadian Blended Precipitation version 0 (CanBPv0)
+  name_fr: Taux de précipitation mixtes au Canada – version 0 (TPMCanv0)
+  description: Blended gauge and satellite monthly mean precipitation rates for Canada, January 1979 to December 2007, at half-degree resolution.
+  url: https://open.canada.ca/data/en/dataset/5d49713a-fe56-48a8-887f-c0ca3e4aebfe
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - NETCDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 5d49713a-fe56-48a8-887f-c0ca3e4aebfe
+  metadata_modified: '2025-03-11'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-climate-indices-daily-t-p
+  name: Indices Based on Daily Temperature and Precipitation (homogenized stations)
+  name_fr: Indices basés sur la température et les précipitations quotidiennes
+  description: Climate extreme indices computed from homogenized daily temperatures at 338 locations and adjusted daily precipitation at 463 locations across Canada.
+  url: https://open.canada.ca/data/en/dataset/0baf6e3e-bd90-4893-8b54-4931e7c36ca5
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - TXT
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 0baf6e3e-bd90-4893-8b54-4931e7c36ca5
+  metadata_modified: '2021-07-28'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-historical-spei-12-month
+  name: Historical 12-month Standardized Precipitation Evapotranspiration Index (SPEI) across Canada
+  name_fr: Indice de précipitation et d’évapotranspiration normalisé sur une période de 12 mois au Canada
+  description: 50 km gridded 12-month SPEI drought index for Canada, 1900-2011, as CSV; for historical drought frequency and severity analysis.
+  url: https://open.canada.ca/data/en/dataset/55fa8f11-aa8c-4232-86da-2e370239e096
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 55fa8f11-aa8c-4232-86da-2e370239e096
+  metadata_modified: '2021-07-23'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-cesi-temperature-change
+  name: 'CESI indicator: Temperature change in Canada'
+  name_fr: Changements de la température au Canada
+  description: Yearly and seasonal surface air temperature departures from the reference period for Canada and its climate regions since 1948, with downloadable CSV data.
+  url: https://open.canada.ca/data/en/dataset/8b01db78-b825-4d38-a66c-1a1712c382ee
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8b01db78-b825-4d38-a66c-1a1712c382ee
+  metadata_modified: '2026-03-30'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-cesi-precipitation-change
+  name: 'CESI indicator: Precipitation change in Canada'
+  name_fr: Changements des précipitations au Canada
+  description: Annual and seasonal precipitation departures (anomalies) for Canada and its regions, Canadian Environmental Sustainability Indicators data tables.
+  url: https://open.canada.ca/data/en/dataset/673a23c2-cf52-48d6-93e3-46640752ba24
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 673a23c2-cf52-48d6-93e3-46640752ba24
+  metadata_modified: '2026-11-10'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-cesi-snow-cover
+  name: 'CESI indicator: Snow cover'
+  name_fr: Couverture de neige
+  description: Indicators of terrestrial snow cover over Canada and how it is changing over time, with CSV data from the Canadian Environmental Sustainability Indicators program.
+  url: https://open.canada.ca/data/en/dataset/58aed95e-e094-422f-a8de-a28e81a9d744
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 58aed95e-e094-422f-a8de-a28e81a9d744
+  metadata_modified: '2026-11-10'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-cesi-sea-ice
+  name: 'CESI indicator: Sea ice in Canada'
+  name_fr: Glace de mer au Canada
+  description: Area of Canadian waters covered by sea ice during the summer season, by region and over time, with CSV data from the CESI program.
+  url: https://open.canada.ca/data/en/dataset/8ca062f1-edef-48d8-91ac-7ff236ffd9e8
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 8ca062f1-edef-48d8-91ac-7ff236ffd9e8
+  metadata_modified: '2026-05-01'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-weong-hrdps
+  name: Weather Elements on Grid based on the HRDPS (WEonG-HRDPS)
+  name_fr: Éléments du temps sur grille dérivés du Système à haute résolution de prévision déterministe
+  description: Post-processed gridded weather elements derived from the 2.5 km HRDPS for public, marine, aviation and air quality forecast programs, as GRIB2 and WMS.
+  url: https://open.canada.ca/data/en/dataset/9eaf8b65-a734-432e-925c-7fbe8fc65670
+  docs_url: https://dd.weather.gc.ca/today/model_hrdps/continental/2.5km/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - GRIB2
+    - WMS
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9eaf8b65-a734-432e-925c-7fbe8fc65670
+  metadata_modified: '2025-10-15'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-gewps
+  name: Global Ensemble Wave Prediction System (GEWPS)
+  name_fr: Système global de prévision d'ensemble de vague
+  description: Probabilistic global wave forecasts out to 16 days from 20 WAVEWATCH III ensemble members plus control, as GRIB2 on the MSC Datamart.
+  url: https://open.canada.ca/data/en/dataset/214499e5-99c6-401f-9d7e-c16611680719
+  docs_url: https://dd.weather.gc.ca/today/model_gewps/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - GRIB2
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 214499e5-99c6-401f-9d7e-c16611680719
+  metadata_modified: '2025-10-09'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-rewps
+  name: Regional Ensemble Wave Prediction System (REWPS)
+  name_fr: Système régional de prévision d'ensemble de vague
+  description: Probabilistic regional wave forecasts out to 3 days from a 20-member WAVEWATCH III ensemble, as GRIB2 on the MSC Datamart; for marine safety planning.
+  url: https://open.canada.ca/data/en/dataset/a0e5c7a1-03df-413b-9b04-8e9d41099c19
+  docs_url: https://dd.weather.gc.ca/today/model_rewps/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - GRIB2
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a0e5c7a1-03df-413b-9b04-8e9d41099c19
+  metadata_modified: '2025-10-09'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-resps-storm-surge
+  name: Regional Ensemble Storm Surge Prediction System (RESPS)
+  name_fr: Système régional de prévision d'ensemble d'onde de tempête
+  description: Ensemble storm surge forecasts for Canada's east coast from the DalCoast ocean model, as NetCDF on the MSC Datamart; for coastal flood warning.
+  url: https://open.canada.ca/data/en/dataset/2c2cadd7-5248-4764-bf88-5042b73465c3
+  docs_url: https://dd.weather.gc.ca/today/model_resps/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - NETCDF
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 2c2cadd7-5248-4764-bf88-5042b73465c3
+  metadata_modified: '2025-10-09'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-giops
+  name: Global Ice-Ocean Prediction System (GIOPS)
+  name_fr: Système global de prévision océan-glace
+  description: Daily global sea ice and ocean analyses and 10-day forecasts on regular lat-lon and native grids, NetCDF on the Datamart and WMS layers on GeoMet.
+  url: https://open.canada.ca/data/en/dataset/dc3a7022-95e8-45a7-bf63-3d45b6cda0dc
+  docs_url: https://dd.weather.gc.ca/today/model_giops
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - NETCDF
+    - WMS
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: dc3a7022-95e8-45a7-bf63-3d45b6cda0dc
+  metadata_modified: '2025-10-16'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-riops
+  name: Regional Ice-Ocean Prediction System (RIOPS)
+  name_fr: Système régional de prévision océan-glace
+  description: Ice and ocean forecasts up to 84 hours, four times daily on a 1/12 degree (3-8 km) grid, initialized from GIOPS, as NetCDF on the Datamart and WMS layers.
+  url: https://open.canada.ca/data/en/dataset/66caa8cc-0e9c-4fdb-ae40-fab9c255b811
+  docs_url: https://dd.weather.gc.ca/today/model_riops/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - NETCDF
+    - WMS
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 66caa8cc-0e9c-4fdb-ae40-fab9c255b811
+  metadata_modified: '2025-10-15'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-ciops-salish-sea
+  name: Coastal Ice-Ocean Prediction System - Salish Sea (CIOPS-SalishSea)
+  name_fr: Système de prévision côtier océan-glace pour la région de la mer des Salish (SPCOG-MerDesSalish)
+  description: 48-hour ocean forecasts four times a day for the Salish Sea at 1/36 degree (500 m layers), as NetCDF and GeoMet WMS layers such as sea surface height.
+  url: https://open.canada.ca/data/en/dataset/cccb0064-5ab3-416a-a4f0-566b54f466f3
+  docs_url: https://dd.meteo.gc.ca/today/model_ciops/salish-sea
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - NETCDF
+    - WMS
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: cccb0064-5ab3-416a-a4f0-566b54f466f3
+  metadata_modified: '2025-10-15'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-ciops-west
+  name: Coastal Ice-Ocean Prediction System - West Coast (CIOPS-West)
+  name_fr: Système de prévision côtier océan-glace pour la Côte Ouest du Canada (SPCOG-Ouest)
+  description: 48-hour ocean and ice forecasts four times a day for the Canadian west coast at 1/36 degree resolution, as NetCDF on the Datamart and GeoMet WMS layers.
+  url: https://open.canada.ca/data/en/dataset/390abee6-4ba0-4d6e-ae79-25753d1c43f3
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - NETCDF
+    - WMS
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 390abee6-4ba0-4d6e-ae79-25753d1c43f3
+  metadata_modified: '2025-10-15'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-wcps-ocean-atmosphere
+  name: Water Cycle Prediction System - Ocean-Atmosphere (WCPS)
+  name_fr: Système de prévision du cycle de l'eau - Océan-Atmosphère
+  description: Coupled atmosphere-ocean-ice forecasts at 1 km over the Great Lakes, St. Lawrence River and Gulf of St. Lawrence, run four times daily, as NetCDF.
+  url: https://open.canada.ca/data/en/dataset/36129cbc-3997-4b8e-a8bf-5fb44492134d
+  docs_url: https://dd.weather.gc.ca/today/model_wcps/ocean-atmosphere/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - NETCDF
+    - XML
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 36129cbc-3997-4b8e-a8bf-5fb44492134d
+  metadata_modified: '2025-10-09'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-ohps-st-lawrence
+  name: Operational Hydrodynamic Prediction System (OHPS) - St. Lawrence
+  name_fr: Système de simulation hydrodynamique opérationnelle (SHOP)
+  description: 2D hydrodynamic forecasts of water levels and flows for the St. Lawrence River and fluvial estuary, as NetCDF; supports navigation and integrated river management.
+  url: https://open.canada.ca/data/en/dataset/6d9f3ee0-05b8-457e-8b58-38673760a1a9
+  docs_url: https://dd.weather.gc.ca/today/model_ohps/slfe/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - NETCDF
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 6d9f3ee0-05b8-457e-8b58-38673760a1a9
+  metadata_modified: '2025-10-15'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-cansips-hindcast
+  name: CanSIPS Hindcast (Canadian Seasonal to Inter-annual Prediction System)
+  name_fr: Rétro-prévision du Système de Prévision Interannuelle et Saisonnière Canadien (SPISCan)
+  description: Retrospective CanSIPS seasonal forecasts (hindcasts) as GRIB2, used to calibrate and verify monthly to 12-month seasonal forecasts.
+  url: https://open.canada.ca/data/en/dataset/0f4c5558-b51e-46e8-9e0c-b75545f217aa
+  docs_url: https://dd.weather.gc.ca/today/model_cansips/100km/hindcast/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - GRIB2
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 0f4c5558-b51e-46e8-9e0c-b75545f217aa
+  metadata_modified: '2025-10-09'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-hrdpa-watershed
+  name: High Resolution Deterministic Precipitation Analysis averaged by watershed
+  name_fr: Analyse à haute résolution déterministe de précipitation moyenné par bassin-versant
+  description: CaPA 6- and 24-hour precipitation analyses averaged over watersheds, as shapefiles and WMS; for hydrological monitoring and flood forecasting.
+  url: https://open.canada.ca/data/en/dataset/c7c9d726-c48a-49e3-98ab-78a1ab87cda8
+  docs_url: https://dd.weather.gc.ca/today/analysis/precip/hrdpa_watershed/shapefile/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - SHP
+    - WMS
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c7c9d726-c48a-49e3-98ab-78a1ab87cda8
+  metadata_modified: '2025-10-15'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-caldas-nsrps
+  name: Canadian Land Data Assimilation System in NSRPS (CaLDAS-NSRPS) [experimental]
+  name_fr: Système canadien d'assimilation de données de surface dans le Système national de prévision de surface et de rivières [expérimental]
+  description: Experimental offline land-surface data assimilation at 2.5 km (snow, soil moisture and other surface states) from the National Surface and River Prediction System.
+  url: https://open.canada.ca/data/en/dataset/3959c86b-b555-4ad8-9fcc-8fecfb79918c
+  docs_url: https://dd.alpha.weather.gc.ca/model_nsrps-caldas/2.5km/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - NETCDF
+    - WMS
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3959c86b-b555-4ad8-9fcc-8fecfb79918c
+  metadata_modified: '2024-04-10'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-surface-precipitation-type
+  name: Surface Precipitation Type Product (SPTP) - radar composite
+  name_fr: Produit radar de type de précipitation à la surface (SPTP)
+  description: 1 km North American radar-based composite showing occurrence, type and intensity of surface precipitation, as GeoTIFF and GeoMet WMS layer Radar_1km_SfcPrecipType.
+  url: https://open.canada.ca/data/en/dataset/37d76d67-0304-4e79-8a56-a839097ddd3d
+  docs_url: https://eccc-msc.github.io/open-data/msc-data/obs_radar/readme_radar_en/
+  type: api
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+    - government_and_politics
+  licence: ca-ogl-lgo
+  formats:
+    - GEOTIF
+    - XML
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 37d76d67-0304-4e79-8a56-a839097ddd3d
+  metadata_modified: '2025-05-13'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-radar-cappi
+  name: Weather Radar - CAPPI (single-site images)
+  name_fr: Radars météorologiques - CAPPI
+  description: Constant Altitude Plan Position Indicator images from each Canadian weather radar, updated every few minutes on the MSC Datamart.
+  url: https://open.canada.ca/data/en/dataset/aae10768-0c0c-4670-807e-8e893680887e
+  docs_url: https://dd.weather.gc.ca/today/radar/CAPPI/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - GIF
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: aae10768-0c0c-4670-807e-8e893680887e
+  metadata_modified: '2025-10-07'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-radar-dpqpe
+  name: Weather Radar - DPQPE (dual-polarization precipitation estimate)
+  name_fr: Radars météorologiques - EQPDP
+  description: Dual-polarization quantitative precipitation rate estimates from the lowest sweep of each S-band radar, published on the MSC Datamart.
+  url: https://open.canada.ca/data/en/dataset/6059da1d-e1da-4f2b-a420-b5c2a130eeaa
+  docs_url: https://dd.weather.gc.ca/today/radar/DPQPE/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - GIF
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 6059da1d-e1da-4f2b-a420-b5c2a130eeaa
+  metadata_modified: '2025-10-07'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-radar-24h-accumulation
+  name: Weather Radar - 24 Hour Accumulation
+  name_fr: Radars météorologiques - Accumulation sur 24 heures
+  description: Radar-estimated rainfall accumulation over the past 24 hours (mm) based on DPQPE, issued every 6 minutes per radar on the MSC Datamart.
+  url: https://open.canada.ca/data/en/dataset/ce9e475b-3e3b-4b15-9ac4-165549366b09
+  docs_url: https://dd.weather.gc.ca/today/radar/24_HR_ACCUM/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - GIF
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: ce9e475b-3e3b-4b15-9ac4-165549366b09
+  metadata_modified: '2025-10-09'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-radar-composite-coverage
+  name: Dynamic Radar Composite Coverage
+  name_fr: Couverture dynamique de la composite radar
+  description: WMS layer showing, every 6 minutes, the area covered by the radar composite, which radars are contributing and where coverage overlaps.
+  url: https://open.canada.ca/data/en/dataset/6b02c778-8eaa-46f5-8786-ae80b0ea0f72
+  docs_url: https://eccc-msc.github.io/open-data/msc-data/obs_radar/readme_radar_en/
+  type: api
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - WMS
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 6b02c778-8eaa-46f5-8786-ae80b0ea0f72
+  metadata_modified: '2024-04-10'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-goes-west-satellite-imagery
+  name: Satellite Imagery - GOES-West
+  name_fr: Image satellite - GOES-Ouest
+  description: RGB composite and channel imagery from the GOES-West geostationary satellite covering western Canada and the Pacific, as GeoTIFF on the Datamart and WMS layers.
+  url: https://open.canada.ca/data/en/dataset/bde9b113-ab40-4d7f-a501-5cbb0b55805c
+  docs_url: https://dd.weather.gc.ca/today/satellite/goes/west/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - GEOTIF
+    - WMS
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: bde9b113-ab40-4d7f-a501-5cbb0b55805c
+  metadata_modified: '2025-10-15'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-cis-ice-bulletins
+  name: Canadian Ice Service Ice Bulletins
+  name_fr: Bulletins sur les glaces
+  description: Daily ice forecasts describing the ice edge, total concentration and stage of development by marine area, with warnings, for Canadian waters including the Great Lakes.
+  url: https://open.canada.ca/data/en/dataset/4f59ef11-b2b8-47b7-95b4-392115ad7fe5
+  type: dataset
+  publisher: Environment and Climate Change Canada (Canadian Ice Service)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - transport
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - TXT
+    - XLSX
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4f59ef11-b2b8-47b7-95b4-392115ad7fe5
+  metadata_modified: '2022-02-21'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-cis-ice-thickness-program
+  name: Canadian Ice Service Ice Thickness Program Collection
+  name_fr: Collection du programme d'épaisseur de la glace
+  description: Ice thickness and snow depth measurements for 195 sites, some (e.g. Eureka, Resolute) going back to 1947; for Arctic and lake ice climatology.
+  url: https://open.canada.ca/data/en/dataset/9e63fd96-65d0-4e5e-817f-c400280cb319
+  type: dataset
+  publisher: Environment and Climate Change Canada (Canadian Ice Service)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - KML
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9e63fd96-65d0-4e5e-817f-c400280cb319
+  metadata_modified: '2022-02-21'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-cmip6-multi-model-ensembles
+  name: Multi-Model Ensembles of CMIP6 Global Climate Models
+  name_fr: Ensembles multimodèles des modèles climatiques mondiaux du CMIP6
+  description: Ensemble percentiles for a suite of variables from CMIP6 global climate models, 1850-2100 on a common 1x1 degree grid, as NetCDF and WMS.
+  url: https://open.canada.ca/data/en/dataset/7e7337b7-d36c-4486-a8df-16609a6b99bd
+  docs_url: https://climate-scenarios.canada.ca/?page=cmip6-technical-notes
+  type: dataset
+  publisher: Environment and Climate Change Canada (Canadian Centre for Climate Services)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - NETCDF
+    - WMS
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 7e7337b7-d36c-4486-a8df-16609a6b99bd
+  metadata_modified: '2025-10-21'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-cmip6-agroclimatic-indices
+  name: CMIP6 Statistically Downscaled Agroclimatic Indices
+  name_fr: Les indices agroclimatiques à échelle statistiquement réduite de la CMIP6
+  description: Agroclimatic indices (growing season, heat and frost measures) computed from PCIC CanDCS-U6/M6 downscaled CMIP6 scenarios, as NetCDF; for agricultural adaptation.
+  url: https://open.canada.ca/data/en/dataset/4c902988-6644-462c-84ba-b029454e7fe9
+  docs_url: https://climate-scenarios.canada.ca/?page=CanDCS6-indices
+  type: dataset
+  publisher: Environment and Climate Change Canada (Canadian Centre for Climate Services)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - agriculture
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - NETCDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4c902988-6644-462c-84ba-b029454e7fe9
+  metadata_modified: '2025-10-21'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-cmip6-drought-projections
+  name: CMIP6 Drought Projections for Canada
+  name_fr: Projections de sécheresse de la CMIP6 pour le Canada
+  description: Projected drought indices for Canada derived from CMIP6 climate models, as NetCDF; for assessing future drought risk to water supply and agriculture.
+  url: https://open.canada.ca/data/en/dataset/aecf72cf-17c0-4e33-9b1f-d871d3372e8e
+  docs_url: https://climate-scenarios.canada.ca/?page=cmip6-drought-data
+  type: dataset
+  publisher: Environment and Climate Change Canada (Canadian Centre for Climate Services)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - NETCDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: aecf72cf-17c0-4e33-9b1f-d871d3372e8e
+  metadata_modified: '2024-10-15'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-candcs-m6-snowfall-water-equivalent
+  name: Snowfall and Rainfall Water Equivalent Projections from CanDCS-M6
+  name_fr: Projections de l'équivalent en eau des chutes de neige et de la pluie à l'aide des scénarios climatiques à échelle statistiquement reduite tirés des modèles globaux du climat CMIP6 (CanDCS-M6)
+  description: Daily snowfall and rainfall water-equivalent projections derived by CCCS from the multivariate CanDCS-M6 downscaled CMIP6 scenarios, served via PAVICS THREDDS.
+  url: https://open.canada.ca/data/en/dataset/f8a8af92-3478-4653-8340-fcc0cd665e10
+  type: dataset
+  publisher: Environment and Climate Change Canada (Canadian Centre for Climate Services)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: f8a8af92-3478-4653-8340-fcc0cd665e10
+  metadata_modified: '2025-07-18'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-canesm5-wave-projections
+  name: CanESM5 Global Wave Projections
+  name_fr: CanESM5 - Projection des vagues mondiales
+  description: Monthly and annual global statistics of significant wave height, mean period and direction from WAVEWATCH III driven by CanESM5 historical and future runs.
+  url: https://open.canada.ca/data/en/dataset/9459a9e0-b836-4f92-9891-c54aeee17dc6
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - NETCDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 9459a9e0-b836-4f92-9891-c54aeee17dc6
+  metadata_modified: '2024-10-15'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-canlead-v1
+  name: Canadian Large Ensembles Adjusted Dataset version 1 (CanLEADv1)
+  name_fr: Jeu de données ajusté pour les grands ensembles canadiens, version 1 (CanLEADv1)
+  description: Bias-adjusted daily large-ensemble climate model output (temperature, precipitation, humidity, pressure, wind, radiation) on a 0.5 degree North American grid.
+  url: https://open.canada.ca/data/en/dataset/a97edbc1-7fda-4ebc-b135-691505d9a595
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - NETCDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a97edbc1-7fda-4ebc-b135-691505d9a595
+  metadata_modified: '2024-06-09'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-cmip6-downscaling-predictors
+  name: Ensemble of CMIP6 Daily Predictor Variables for Statistical Downscaling
+  name_fr: L’ensemble des variables prédictives quotidiennes du modèle CMIP6 de réduction d’échelle statistique
+  description: Daily circulation predictor variables from CMIP6 models prepared for regression-based statistical downscaling (e.g. SDSM) of local climate scenarios.
+  url: https://open.canada.ca/data/en/dataset/a6844511-e070-4bf1-867f-a87f09f94df1
+  docs_url: https://climate-scenarios.canada.ca/?page=pred-cmip6
+  type: dataset
+  publisher: Environment and Climate Change Canada (Canadian Centre for Climate Services)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - ZIP
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: a6844511-e070-4bf1-867f-a87f09f94df1
+  metadata_modified: '2022-02-14'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-cccr-supplemental-datasets
+  name: Canada's Changing Climate Report (CCCR 2019) Supplemental Datasets
+  name_fr: Ensembles de données supplémentaires du Rapport sur le climat changeant du Canada
+  description: NetCDF ensemble-percentile projections (e.g. temperature by RCP, season and period) behind the figures in Canada's Changing Climate Report.
+  url: https://open.canada.ca/data/en/dataset/332206d3-4876-4b7a-afa9-f0ed7c07f03b
+  type: dataset
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - NETCDF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 332206d3-4876-4b7a-afa9-f0ed7c07f03b
+  metadata_modified: '2022-02-21'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: aafc-growing-degree-days
+  name: Growing Degree Days (AAFC agroclimate monitoring)
+  name_fr: Degrés-jours de croissance
+  description: Accumulated growing degree days across Canadian agricultural land through the season, as GeoTIFF and ArcGIS REST; tracks crop and insect development.
+  url: https://open.canada.ca/data/en/dataset/c7b40829-bacb-4f67-a19b-e090b3d32992
+  type: dataset
+  publisher: Agriculture and Agri-Food Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - agriculture
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - ESRI REST
+    - GEOTIF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c7b40829-bacb-4f67-a19b-e090b3d32992
+  metadata_modified: '2025-07-21'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: aafc-crop-heat-units
+  name: Crop (Corn) Heat Units (AAFC agroclimate monitoring)
+  name_fr: Unités thermiques de croissance (maïs)
+  description: Daily-accumulated crop heat units for corn across Canadian farmland, as GeoTIFF and ArcGIS REST; current-season counterpart to the 30-year CHU normals.
+  url: https://open.canada.ca/data/en/dataset/07875f11-c342-4450-bdaa-0cdeaf43c0c9
+  type: dataset
+  publisher: Agriculture and Agri-Food Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - agriculture
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - ESRI REST
+    - GEOTIF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 07875f11-c342-4450-bdaa-0cdeaf43c0c9
+  metadata_modified: '2025-07-21'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: aafc-standardized-precipitation-index
+  name: Standardized Precipitation Index (SPI) - AAFC
+  name_fr: Indice normalisé des précipitations (INP)
+  description: AAFC national SPI rasters over several time scales for quantifying meteorological drought on agricultural land, as GeoTIFF and ArcGIS REST.
+  url: https://open.canada.ca/data/en/dataset/4ae5b0d1-b811-4238-9aed-ce97363f51eb
+  type: dataset
+  publisher: Agriculture and Agri-Food Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - agriculture
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - GEOTIF
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4ae5b0d1-b811-4238-9aed-ce97363f51eb
+  metadata_modified: '2026-04-29'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: aafc-spei
+  name: Standardized Precipitation Evapotranspiration Index (SPEI) - AAFC
+  name_fr: Indice normalisé précipitations moins évapotranspiration (INPE)
+  description: AAFC SPEI rasters combining precipitation and evapotranspiration demand to monitor drought on Canadian agricultural land, as GeoTIFF and ArcGIS REST.
+  url: https://open.canada.ca/data/en/dataset/d765cc41-8ee0-4aca-be4b-084448e52a58
+  type: dataset
+  publisher: Agriculture and Agri-Food Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - agriculture
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - GEOTIF
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d765cc41-8ee0-4aca-be4b-084448e52a58
+  metadata_modified: '2025-07-21'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: aafc-palmer-hydrological-drought-index
+  name: Palmer Hydrological Drought Index - AAFC
+  name_fr: Indice de sécheresse hydrologique de Palmer
+  description: Palmer water-balance hydrological drought index from precipitation and temperature across Canadian farmland, as GeoTIFF and ArcGIS REST.
+  url: https://open.canada.ca/data/en/dataset/35b4153e-593f-47aa-91c0-c2f706382079
+  type: dataset
+  publisher: Agriculture and Agri-Food Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - agriculture
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - GEOTIF
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 35b4153e-593f-47aa-91c0-c2f706382079
+  metadata_modified: '2025-07-21'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: aafc-palmer-modified-drought-index
+  name: Palmer Modified Drought Index - AAFC
+  name_fr: Indice modifié de sévérité de sécheresse de Palmer
+  description: Modified Palmer drought severity index for Canadian agricultural regions, as GeoTIFF and ArcGIS REST; used in drought monitoring.
+  url: https://open.canada.ca/data/en/dataset/719add0d-55f0-422f-928c-2092ab10f89b
+  type: dataset
+  publisher: Agriculture and Agri-Food Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - agriculture
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - GEOTIF
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 719add0d-55f0-422f-928c-2092ab10f89b
+  metadata_modified: '2025-07-22'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: aafc-precipitation-percentile
+  name: Precipitation Percentile - AAFC
+  name_fr: Centile des précipitations
+  description: Ranks accumulated precipitation for a period against the historical record for the same period and assigns a percentile, as GeoTIFF and ArcGIS REST.
+  url: https://open.canada.ca/data/en/dataset/78b65ae0-fe1e-40ac-9d1d-ed4c7aaa0684
+  type: dataset
+  publisher: Agriculture and Agri-Food Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - agriculture
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - ESRI REST
+    - GEOTIF
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 78b65ae0-fe1e-40ac-9d1d-ed4c7aaa0684
+  metadata_modified: '2025-07-21'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: aafc-heat-wave
+  name: Heat Wave (AAFC growing-season heat wave days)
+  name_fr: Vague de chaleur
+  description: Consecutive days from April 1 to October 31 with maximum temperature above 25 or 30 degrees C across Canadian farmland, as GeoTIFF and ArcGIS REST.
+  url: https://open.canada.ca/data/en/dataset/3e9cc0c9-7e59-478b-befb-a584674baa75
+  type: dataset
+  publisher: Agriculture and Agri-Food Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - agriculture
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - GEOTIF
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 3e9cc0c9-7e59-478b-befb-a584674baa75
+  metadata_modified: '2025-07-22'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: aafc-mean-temperature-difference-from-normal
+  name: Mean Temperature Difference From Normal - AAFC
+  name_fr: Écart de température moyen par rapport à la normale
+  description: Monthly mean temperature minus the normal monthly average across Canadian agricultural land, as GeoTIFF and ArcGIS REST.
+  url: https://open.canada.ca/data/en/dataset/da88316e-ec63-4b8b-a1fc-1f06545a8500
+  type: dataset
+  publisher: Agriculture and Agri-Food Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - agriculture
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - GEOTIF
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: da88316e-ec63-4b8b-a1fc-1f06545a8500
+  metadata_modified: '2025-07-21'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: aafc-30yr-first-fall-frost-0c
+  name: 30-year Average First Fall Frost (0 degrees C)
+  name_fr: Moyenne sur 30 ans du premier gel automnal (0 °C)
+  description: Average day of the first fall minimum temperature at or below 0 degrees C, on 10 km cells across Canada; sibling rasters exist for -2 and -4 degrees C.
+  url: https://open.canada.ca/data/en/dataset/4075eb76-af48-40fa-aedb-977fc863078d
+  type: dataset
+  publisher: Agriculture and Agri-Food Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - agriculture
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - GEOTIF
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4075eb76-af48-40fa-aedb-977fc863078d
+  metadata_modified: '2024-04-22'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: aafc-30yr-last-spring-frost-0c
+  name: 30-year Average Last Spring Frost (0 degrees C)
+  name_fr: Moyenne sur 30 ans du dernier gel printanier (0 °C)
+  description: Average day of the last spring minimum temperature at or below 0 degrees C, on 10 km cells across Canada; for planting-date and frost-risk planning.
+  url: https://open.canada.ca/data/en/dataset/d316cd06-04ae-4275-917d-788ae75c1b2b
+  type: dataset
+  publisher: Agriculture and Agri-Food Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - agriculture
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - ASCII GRID
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: d316cd06-04ae-4275-917d-788ae75c1b2b
+  metadata_modified: '2024-04-22'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: aafc-permafrost-by-ecozone
+  name: Permafrost by Ecozone (National Ecological Framework)
+  name_fr: Pergélisol par l'écozone
+  description: Permafrost codes and English/French descriptions for each ecozone of the National Ecological Framework for Canada, as FGDB, GeoJSON and ArcGIS REST.
+  url: https://open.canada.ca/data/en/dataset/c69fa081-82e4-45ec-8c1a-3c15c4cdac8d
+  type: dataset
+  publisher: Agriculture and Agri-Food Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - FGDB/GDB
+    - GEOJSON
+    - ESRI REST
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c69fa081-82e4-45ec-8c1a-3c15c4cdac8d
+  metadata_modified: '2025-10-15'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: pc-pei-nearshore-ice
+  name: Nearshore Ice - Prince Edward Island National Park
+  name_fr: Glace littorale – Île-du-Prince-Édouard
+  description: Parks Canada monitoring of winter nearshore ice along the PEI National Park north shore (2008-2025 CSV), indicating coastal protection from erosion and storm surge.
+  url: https://open.canada.ca/data/en/dataset/c1f9aadf-ea83-4a32-a04e-720b5cf0437d
+  type: dataset
+  publisher: Parks Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c1f9aadf-ea83-4a32-a04e-720b5cf0437d
+  metadata_modified: '2026-01-05'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-climate-change-by-drainage-region
+  name: Change in selected climate variables since 1971, by drainage region (Table 38-10-0198)
+  name_fr: Variation de certaines variables climatiques depuis 1971, par région de drainage
+  description: StatCan table of long-term change in air temperature (degrees C) and precipitation (mm) since 1971 by drainage region, at five-year intervals from 2000.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3810019801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - economics_and_industry
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P5Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 381c0ec2-3e01-4f74-8010-3e11e9285ac6
+  metadata_modified: '2026-03-30'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: msc-geomet-wms
+  name: MSC GeoMet-Weather WMS/WCS (geo.weather.gc.ca)
+  name_fr: GeoMet-Météo du SMC (WMS/WCS)
+  description: OGC WMS and WCS services serving thousands of real-time and archived MSC weather, radar, satellite, model and alert layers for web maps and GIS.
+  url: https://geo.weather.gc.ca/geomet?service=WMS&version=1.3.0&request=GetCapabilities
+  docs_url: https://eccc-msc.github.io/open-data/msc-geomet/readme_en/
+  type: api
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - WMS
+    - WCS
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: msc-geomet-climate
+  name: MSC GeoMet-Climate WMS/WCS
+  description: 'OGC WMS/WCS service for ECCC climate layers: CMIP5/CMIP6 projections, downscaled scenarios (DCS), temperature/precipitation anomalies, sea ice and snow depth.'
+  url: https://geo.weather.gc.ca/geomet-climate?service=WMS&version=1.3.0&request=GetCapabilities
+  docs_url: https://eccc-msc.github.io/open-data/msc-geomet/readme_en/
+  type: api
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - WMS
+    - WCS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: msc-animet
+  name: MSC AniMet weather animation tool
+  description: Web tool to combine and animate MSC GeoMet-Weather and GeoMet-Climate layers (over 17,550) for any area and share or download the animation.
+  url: https://eccc-msc.github.io/msc-animet/
+  docs_url: https://eccc-msc.github.io/open-data/msc-animet/readme_en/
+  type: portal
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - WMS
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: msc-wis2-global-discovery-catalogue
+  name: MSC WMO WIS2 Global Discovery Catalogue
+  description: 'MSC-hosted WMO WIS2 Global Discovery Catalogue: a JSON/HTML API (with OpenAPI definition) to search meteorological datasets shared through WIS2 by WMO members.'
+  url: https://wis2-gdc.weather.gc.ca/
+  docs_url: https://eccc-msc.github.io/open-data/wmo-wis2/readme_en/
+  type: api
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - JSON
+    - JSON-LD
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: msc-swob-ml-observations
+  name: Surface Weather Observations (SWOB-ML) on MSC Datamart
+  description: Real-time surface observations in SWOB-ML XML from ECCC, marine and some 30 partner networks (fire weather, road weather, hydro), plus provincial XML summaries.
+  url: https://dd.weather.gc.ca/today/observations/swob-ml/
+  docs_url: https://eccc-msc.github.io/open-data/msc-data/obs_station/readme_obs_insitu_en/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - XML
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: msc-marine-weather-forecasts
+  name: Marine Weather Forecasts (MSC Datamart XML)
+  description: ECCC marine forecasts and warnings in XML by region (Pacific, Atlantic, Great Lakes, St. Lawrence, Arctic, Hudson, Mackenzie, Prairies lakes).
+  url: https://dd.weather.gc.ca/today/marine_weather/
+  docs_url: https://eccc-msc.github.io/open-data/msc-data/marine-weather/readme_marine-weather_en/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - transport
+  licence: ca-ogl-lgo
+  formats:
+    - XML
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: msc-hurricane-tracks
+  name: Canadian Hurricane Centre Track Forecasts and Response Zone
+  description: Track forecasts for tropical and post-tropical cyclones threatening Canada (June-November) and the hurricane response zone, on Datamart and GeoMet WMS.
+  url: https://dd.weather.gc.ca/today/hurricanes/
+  docs_url: https://eccc-msc.github.io/open-data/msc-data/hurricanes/readme_hurricanes_en/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - WMS
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: timeout
+    code: null
+    via: http
+- id: msc-casr-surface-reanalysis
+  name: Canadian Surface Reanalysis (CaSR)
+  description: High-resolution hourly surface temperature, wind and precipitation reanalysis for North America over about 60 years, on the MSC Datamart.
+  url: https://dd.weather.gc.ca/today/reanalysis_casr/
+  docs_url: https://eccc-msc.github.io/open-data/msc-data/reanal_casr/readme_casr_en/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats: []
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: msc-naefs
+  name: North American Ensemble Forecast System (NAEFS)
+  description: Combined MSC and US NWS ensemble forecasts giving 1-14 day probabilistic guidance seamless across Canada, the US and Mexico, as GRIB2 on the Datamart.
+  url: https://dd.weather.gc.ca/today/ensemble/naefs/
+  docs_url: https://eccc-msc.github.io/open-data/msc-data/nwp_naefs/readme_naefs_en/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - GRIB2
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: msc-caps-arctic-prediction
+  name: Canadian Arctic Prediction System (CAPS) [experimental]
+  description: Experimental coupled atmosphere-ocean-ice forecasts over the Arctic basin at about 3 km (GEM with NEMO and CICE), on the MSC Datamart.
+  url: https://dd.weather.gc.ca/today/model_caps/
+  docs_url: https://eccc-msc.github.io/open-data/msc-data/nwp_caps/readme_caps_en/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - GRIB2
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: msc-metnotes
+  name: MSC MetNotes
+  description: Short geo- and time-referenced polygon notes from MSC meteorologists adding impact context to public forecasts, as GeoJSON on the Datamart and GeoMet.
+  url: https://dd.weather.gc.ca/today/metnotes/
+  docs_url: https://eccc-msc.github.io/open-data/msc-data/metnotes/readme_metnotes_en/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - GeoJSON
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: msc-aviation-iwxxm
+  name: Aviation Meteorological Data in IWXXM (MSC Datamart)
+  description: Canadian aviation weather reports and forecasts (ICAO Annex 3 products) in the XML/GML IWXXM format for machine-to-machine exchange.
+  url: https://dd.weather.gc.ca/today/aviation/iwxxm/
+  docs_url: https://eccc-msc.github.io/open-data/msc-data/aviation/iwxxm/readme_aviation-iwxxm_en/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - XML
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: timeout
+    code: null
+    via: http
+- id: msc-alphanumeric-bulletins
+  name: MSC Alphanumeric and Binary Weather Bulletins
+  description: WMO-format alphanumeric and binary bulletins (observations, forecasts, warnings) from MSC on the Datamart, also as non-georeferenced records in GeoMet-OGC-API.
+  url: https://dd.weather.gc.ca/today/bulletins/alphanumeric/
+  docs_url: https://eccc-msc.github.io/open-data/msc-data/bulletins/readme_bulletins_en/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - TXT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: msc-meteocode-forecasts
+  name: Meteocode Terrestrial Forecast Data (Scribe)
+  description: Public forecast content encoded in the Scribe meteocode standard by region, as XML and CSV, plus forecast-region geodata; for building automated forecasts.
+  url: https://dd.weather.gc.ca/today/meteocode/
+  docs_url: https://eccc-msc.github.io/open-data/msc-data/meteocode/readme_meteocode_en/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - XML
+    - CSV
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: timeout
+    code: null
+    via: http
+- id: msc-scribe-nowcasting-matrices
+  name: Scribe Nowcasting Matrices (Integrated Nowcasting System)
+  description: Hourly-updated 0-12 hour forecasts of weather elements for over 500 Canadian forecast points blending observations, radar, lightning and models.
+  url: https://dd.weather.gc.ca/today/nowcasting/matrices/
+  docs_url: https://eccc-msc.github.io/open-data/msc-data/nwp_nowcasting/readme_nowcasting_en/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - TXT
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: msc-thunderstorm-outlooks
+  name: MSC Thunderstorm Outlooks
+  description: Daily (May-October) GeoJSON and graphical forecasts of expected thunderstorm areas issued by Canada's storm prediction centres; access via MSC GeoMet.
+  url: https://eccc-msc.github.io/open-data/msc-data/thunderstorm-outlooks/readme_thunderstorm-outlooks_en/
+  type: dataset
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - GeoJSON
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: msc-forecast-regions
+  name: MSC Public and Marine Standard Forecast Zones (GIS package)
+  description: Shapefiles and OGC API collections of ECCC public and marine standard forecast zones and forecast locations, for mapping forecasts and alerts.
+  url: https://api.weather.gc.ca/collections/public-standard-forecast-zones
+  docs_url: https://eccc-msc.github.io/open-data/msc-data/forecast-regions/readme_forecast-regions_en/
+  type: api
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - SHP
+    - GeoJSON
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: msc-vertical-profile-observations
+  name: Vertical Profile Observations (upper-air soundings)
+  description: Observed upper-air sounding data with all levels received, as CSV on the MSC Datamart; for atmospheric research and forecast verification.
+  url: https://dd.weather.gc.ca/today/vertical_profile/observation/
+  docs_url: https://eccc-msc.github.io/open-data/msc-data/vertical-profiles/readme_vertical-profiles-obs_en/
+  type: bulk
+  publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: cccs-climate-data-extraction-tool
+  name: Canadian Centre for Climate Services Climate Data Extraction Tool
+  description: CCCS map-based tool for selecting stations and downloading ECCC historical climate data (e.g. hourly climate data) in bulk; front end to the GeoMet OGC API.
+  url: https://climate-change.canada.ca/climate-data/
+  type: portal
+  publisher: Environment and Climate Change Canada (Canadian Centre for Climate Services)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - GeoJSON
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-cwfis-national-fire-database
+  name: Canadian National Fire Database (NFDB) - fire points and polygons
+  name_fr: Base nationale de données sur les feux de forêt du Canada (BNDFFC)
+  description: Agency-reported wildfire ignition points and burned-area polygons for Canada compiled by CFS from provincial, territorial and Parks Canada records; for fire history and regime analysis.
+  url: https://cwfis.cfs.nrcan.gc.ca/en/catalogue/results/668421c2-4477-410b-9dd0-aea980c5b4f0
+  docs_url: https://cwfis.cfs.nrcan.gc.ca/downloads/nfdb/
+  type: bulk
+  publisher: Natural Resources Canada (Canadian Forest Service)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - SHP
+    - TXT
+    - XLSX
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-cwfis-national-burned-area-composite
+  name: National Burned Area Composite (NBAC)
+  name_fr: Composite national des superficies brûlées (CNSB)
+  description: Annual satellite-derived burned-area polygons for Canada from 1972 onward with a 30 m multi-year raster; the reference record of area burned by wildfire.
+  url: https://cwfis.cfs.nrcan.gc.ca/en/catalogue/results/537a1fd0-698e-4a7b-85a1-e02581ae78b2
+  docs_url: https://cwfis.cfs.nrcan.gc.ca/downloads/nbac/
+  type: bulk
+  publisher: Natural Resources Canada (Canadian Forest Service)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - SHP
+    - GeoTIFF
+    - XLSX
+    - WMS
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-cwfis-fire-evacuations-database
+  name: Canadian Wildland Fire Evacuation Database (CWFEDB)
+  name_fr: Base de données canadienne sur les évacuations dues aux feux de forêt
+  description: Records of wildfire-caused community evacuations in Canada since 1980 with summary statistics; for studying evacuation frequency, scale and affected communities.
+  url: https://cwfis.cfs.nrcan.gc.ca/en/catalogue/results/00dd27ec-5561-431e-8865-cd54da4d3184
+  docs_url: https://cwfis.cfs.nrcan.gc.ca/downloads/evacs/
+  type: dataset
+  publisher: Natural Resources Canada (Canadian Forest Service)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+    - PDF
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-cwfis-active-reported-fires
+  name: CWFIS Active Fires and Reported Fires datasets
+  name_fr: SCIFV - Feux actifs et feux signalés
+  description: In-season locations, size and status of wildfires reported by Canadian fire management agencies, published by CWFIS; for near-real-time national wildfire tracking.
+  url: https://cwfis.cfs.nrcan.gc.ca/en/catalogue/results/bd641635-d30d-4b77-abc0-d6b59b1e8a00
+  docs_url: https://cwfis.cfs.nrcan.gc.ca/downloads/reportedfires/
+  type: dataset
+  publisher: Natural Resources Canada (Canadian Forest Service)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - SHP
+    - WMS
+    - WFS
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-cwfis-geoserver
+  name: CWFIS GeoServer web services (WMS/WFS) - hotspots, fire perimeters, fire danger, fire weather
+  description: OGC WMS/WFS endpoints for CWFIS layers such as satellite hotspots, M3 fire perimeters, current fire danger and fire weather stations; now replaces the decommissioned CIFFC GeoServer.
+  url: https://cwfis.cfs.nrcan.gc.ca/geoserver/ows?service=WMS&request=GetCapabilities
+  docs_url: https://cwfis.cfs.nrcan.gc.ca/downloads/CWFIS_DataServices_HowtoAccessDailyMaps%26DataLayers.pdf
+  type: api
+  publisher: Natural Resources Canada (Canadian Forest Service)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - WMS
+    - WFS
+    - GeoJSON
+    - SHP
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-canada-forest-wildfires-2023
+  name: Canada Forest Wildfires (2023) - 30 m burned area map
+  name_fr: Incendies de 2023 au Canada
+  description: 30 m map of area burned in Canada's forests in the record 2023 fire season, derived from Sentinel-2 and Landsat time series (TIIC algorithm).
+  url: https://open.canada.ca/data/en/dataset/104934e9-9102-480f-b355-6d50403bc4e1
+  type: dataset
+  publisher: Natural Resources Canada (Canadian Forest Service)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+    - form_descriptors
+  licence: ca-ogl-lgo
+  formats:
+    - WMS
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 104934e9-9102-480f-b355-6d50403bc4e1
+  metadata_modified: '2026-03-16'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-large-fires-number-projections
+  name: Number of large fires (>200 ha) across Canada - reference period and climate projections
+  name_fr: Nombre de grands feux (>200 ha) au Canada
+  description: Gridded number of large fires (>200 ha) for 1981-2010 and projected future periods under RCP scenarios; for climate-change wildfire risk planning.
+  url: https://open.canada.ca/data/en/dataset/ed8aa69f-8580-4c10-a8d9-eb2dea487d96
+  type: dataset
+  publisher: Natural Resources Canada (Canadian Forest Service)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - FGDB/GDB
+    - MXD
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: ed8aa69f-8580-4c10-a8d9-eb2dea487d96
+  metadata_modified: '2022-02-07'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-large-fires-area-burned-projections
+  name: Annual area burned by large fires (>200 ha) across Canada - reference period and climate projections
+  name_fr: Superficie annuelle brûlée par des grands feux (>200 ha) au Canada
+  description: Gridded mean annual area burned by large fires for 1981-2010 and projected periods under RCP 2.6/8.5; for long-range wildfire and forest risk assessment.
+  url: https://open.canada.ca/data/en/dataset/779f9b2d-d010-4ddc-b3b3-57a9ac7631b2
+  type: dataset
+  publisher: Natural Resources Canada (Canadian Forest Service)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - SHP
+    - FGDB/GDB
+    - MXD
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 779f9b2d-d010-4ddc-b3b3-57a9ac7631b2
+  metadata_modified: '2022-02-07'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-cffdrs-fbp-fuel-types-2024
+  name: CFFDRS Fire Behaviour Prediction (FBP) Fuel Types 2024, 30 m
+  name_fr: MCEDIF - Types de combustibles pour la prévision du comportement des incendies (PCI) 2024, 30 m
+  description: National 30 m raster of FBP fuel types built from SCANFI, ecozones and NBAC; input for fire behaviour and spread modelling.
+  url: https://open.canada.ca/data/en/dataset/4e66dd2f-5cd0-42fd-b82c-a430044b31de
+  type: dataset
+  publisher: Natural Resources Canada (Canadian Forest Service)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - WMS
+    - GEOTIF
+    - PNG
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4e66dd2f-5cd0-42fd-b82c-a430044b31de
+  metadata_modified: '2024-07-10'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: eccc-wildfire-hotspots-cumulative-effects
+  name: Wildfire hotspots Cumulative Effects products (GeoMet WMS)
+  name_fr: Produits d'Effets Cumulatifs des points chauds de feux de forêts
+  description: WMS layers of CWFIS satellite-detected wildfire hotspots used in ECCC's FireWork smoke forecasts; for mapping active fires alongside air-quality products.
+  url: https://open.canada.ca/data/en/dataset/574c32db-aba7-4919-9c9f-c58398754173
+  type: api
+  publisher: Environment and Climate Change Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - WMS
+  frequency: continual
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 574c32db-aba7-4919-9c9f-c58398754173
+  metadata_modified: '2022-09-27'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nrcan-future-flood-susceptibility
+  name: Future Flood Susceptibility Mapping (2050, 2070, 2100; SSP2-4.5 and SSP5-8.5)
+  name_fr: Future - Cartographie de la susceptibilité aux inondations
+  description: Projected national flood susceptibility maps from an XGBoost model trained on 2005-2023 floods, for 2050/2070/2100 under two SSP scenarios; served via STAC and WMS.
+  url: https://open.canada.ca/data/en/dataset/c00f95a3-7bab-4d28-b9cc-b30f06b5afd2
+  type: dataset
+  publisher: Natural Resources Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+    - form_descriptors
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - JSON
+    - WMS
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: c00f95a3-7bab-4d28-b9cc-b30f06b5afd2
+  metadata_modified: '2026-04-24'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-drinking-water-advisories-public-owners
+  name: Public owners of potable water assets by drinking water advisories issued
+  name_fr: Propriétaires publics d'actifs relatifs à l'eau potable selon le nombre d'avis concernant la qualité de l'eau potable
+  description: Counts of regional and municipal owners of drinking water systems by number of drinking water advisories issued (Canada's Core Public Infrastructure Survey), 2016-2020.
+  url: https://open.canada.ca/data/en/dataset/969b9309-7512-4e4c-8bab-63872abf24dd
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - economics_and_industry
+    - nature_and_environment
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P2Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 969b9309-7512-4e4c-8bab-63872abf24dd
+  metadata_modified: '2023-11-08'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-perception-flood-risk
+  name: Perception of risk from flooding (Households and the Environment Survey)
+  name_fr: Perception du risque d'inondation
+  description: Share of Canadian households by perceived level of flood risk, from the Households and the Environment Survey, 2023-2025.
+  url: https://open.canada.ca/data/en/dataset/391a3e7c-b47f-4dbe-a39a-a61e010c9dbd
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - society_and_culture
+    - nature_and_environment
+  licence: statcan-ol
+  formats:
+    - CSV
+    - XML
+  frequency: P2Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 391a3e7c-b47f-4dbe-a39a-a61e010c9dbd
+  metadata_modified: '2026-11-16'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: aafc-sk-infrastructure-flood-mapping
+  name: AAFC Infrastructure Flood Mapping in Saskatchewan
+  name_fr: Cartographie des risques d'inondation des infrastructures d'AAC en Saskatchewan
+  description: LiDAR-based DEMs and flood inundation mapping for AAFC-owned water control structures in southwest Saskatchewan (Pheasant Creek, Cypress, Maple Creek and others).
+  url: https://open.canada.ca/data/en/dataset/7ca9fbd2-f3b9-4589-b3ed-0aac545b54bd
+  type: dataset
+  publisher: Agriculture and Agri-Food Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - nature_and_environment
+    - agriculture
+    - form_descriptors
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+    - FGDB/GDB
+    - GEOJSON
+    - GEOTIF
+    - LAS
+    - TXT
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 7ca9fbd2-f3b9-4589-b3ed-0aac545b54bd
+  metadata_modified: '2023-02-15'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: ciffc-national-situation-report
+  name: CIFFC National Wildland Fire Situation Report (sitrep) and dashboard data
+  description: Daily national wildfire situation reports from CIFFC - preparedness level, fires and area burned by agency, year-to-date totals - exposed as JSON behind ciffc.net.
+  url: https://ciffc.net/situation/
+  docs_url: https://api.ciffc.net/v1/sitrep
+  type: api
+  publisher: Canadian Interagency Forest Fire Centre (CIFFC)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: terms-of-use
+  licence_url: https://ciffc.ca/
+  openness_note: Public situation reports; the JSON API (api.ciffc.net/v1/sitrep, /v1/dashboard/summary) is undocumented and no open licence is stated. Reports pause between seasons.
+  formats:
+    - JSON
+    - HTML
+  frequency: P1D
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: canadian-landslide-database-preliminary
+  name: Preliminary Canadian Landslide Database
+  description: National compilation of about 28,000+ landslide events and features with locations, types and dates, released as CSV/KMZ versions on Zenodo; for hazard screening and research.
+  url: https://doi.org/10.5281/zenodo.7089351
+  docs_url: https://zenodo.org/records/24750942
+  type: bulk
+  publisher: Brideau, Brayshaw, Hancock, Lipovsky, Cronmiller et al. (Simon Fraser University and contributors)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: cc-by-4.0
+  openness_note: Authors state it suits research and initial desktop review, not formal landslide hazard assessments.
+  formats:
+    - CSV
+    - KMZ
+    - XLSX
+    - PDF
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: redirected
+    code: 200
+    via: http
+    final_url: https://zenodo.org/records/24750942
+- id: catiq-insured-catastrophe-loss-indices
+  name: CatIQ Canadian insured catastrophe loss and exposure indices
+  description: Subscription database of insured losses from Canadian natural and human-made catastrophes (events over CAD 30M); public press releases give event loss estimates.
+  url: https://public.catiq.com/
+  type: portal
+  publisher: Catastrophe Indices and Quantification Inc. (CatIQ)
+  jurisdiction:
+    level: public-institution
+    region: CA
+  subjects:
+    - economics_and_industry
+    - health_and_safety
+  licence: restricted
+  openness_note: Full indices require a paid subscription login; only press releases and event estimates are public. IBC republishes yearly totals under licence from CatIQ.
+  formats:
+    - HTML
+    - PDF
+  frequency: irregular
+  auth: account
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: statcan-police-personnel-gender-municipal
+  name: Police personnel by gender, municipal police services (35-10-0079-01)
+  name_fr: Personnel policier selon le genre, services de police municipaux
+  description: Police personnel by gender for each municipal police service, annual from 2000 (Police Administration Survey).
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510007901
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - labour
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-homicide-rate-indigenous-gender
+  name: Number and rate (per 100,000 population) of homicide victims, by Indigenous identity and gender (35-10-0125-01)
+  name_fr: Nombre et taux (pour 100 000 habitants) de victimes d'homicide, selon l'identité autochtone et le genre
+  description: Number and rate per 100,000 of homicide victims by Indigenous identity and gender, Canada, provinces and territories, annual from 2014.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510012501
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-homicide-indigenous-location
+  name: Number of homicide victims, by Indigenous identity and location of homicide (35-10-0127-01)
+  name_fr: Nombre de victimes d'homicide, selon l'identité autochtone et lieu de l’homicide
+  description: Homicide victims by Indigenous identity and location of the homicide, annual from 2014, Homicide Survey.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510012701
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-homicide-victims-gender-indigenous
+  name: Number, percentage and rate of homicide victims, by gender and Indigenous identity (35-10-0156-01)
+  name_fr: Nombre, pourcentage et taux de victimes d'homicide, selon le genre et l'identité autochtone
+  description: Number, percentage and rate of homicide victims by gender and Indigenous identity, Canada, provinces and territories, from 2014.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510015601
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-homicide-accused-gender-indigenous
+  name: Number, percentage and rate of persons accused of homicide, by gender and Indigenous identity (35-10-0157-01)
+  name_fr: Nombre, pourcentage et taux de personnes accusées d'homicide, selon le genre et l'identité autochtone
+  description: Number, percentage and rate of persons accused of homicide by gender and Indigenous identity, Canada, provinces and territories, from 2014.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510015701
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-homicide-accused-racialized
+  name: Number, percentage and rate of persons accused of homicide, by racialized identity group, gender and region (35-10-0207-01)
+  name_fr: Nombre, pourcentage et taux de personnes accusées d'homicide, selon le groupe d'identité racisée, le genre et la région
+  description: Number, percentage and rate of persons accused of homicide by racialized identity group, gender and region, annual from 2019.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510020701
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-solved-homicide-racialized-relationship
+  name: Number and rate of victims of solved homicides, by racialized identity group, gender and type of accused-victim relationship (35-10-0208-01)
+  name_fr: Nombre et taux de victimes d'homicides résolus, selon le groupe d'identité racisée, le genre et le type de relation entre la personne accusé d'homicide et la victime
+  description: Victims of solved homicides by racialized identity group, gender and accused-victim relationship, from 2019.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510020801
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-solved-homicide-indigenous-relationship
+  name: Number and rate of victims of solved homicides, by gender, Indigenous identity and type of accused-victim relationship (35-10-0119-01)
+  name_fr: Nombre et taux de victimes d'homicide, selon le genre, l'identité autochtone et le type de relation entre la personne accusée d'homicide et la victime
+  description: Victims of solved homicides by gender, Indigenous identity and type of accused-victim relationship, numbers and rates from 2014.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510011901
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-gss-perception-police-enforcing-law
+  name: Perception of job being done by local police in regard to enforcing the law, by sex, population aged 15 and over (35-10-0158-01)
+  name_fr: Perception du travail de la police locale quant à faire respecter la loi, selon le sexe, personnes âgées de 15 ans et plus
+  description: 'GSS on Victimization 2014: perception of local police job in enforcing the law, by sex, provinces and territories.'
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510015801
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-gss-perception-police-response
+  name: Perception of job being done by local police in regard to responding quickly to calls, by sex, population aged 15 and over (35-10-0159-01)
+  name_fr: Perception du travail de la police locale quant à répondre rapidement aux appels, selon le sexe, personnes âgées de 15 ans et plus
+  description: 'GSS on Victimization 2014: perception of local police job in responding quickly to calls, by sex, provinces and territories.'
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510015901
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-gss-perception-police-neighbourhood-safety
+  name: Perception of job being done by local police in regard to ensuring neighbourhood safety, by sex, population aged 15 and over (35-10-0162-01)
+  name_fr: Perception du travail de la police locale quant à assurer la sécurité dans le voisinage, selon le sexe, personnes âgées de 15 ans et plus
+  description: 'GSS on Victimization 2014: perception of local police job in ensuring neighbourhood safety, by sex, provinces and territories.'
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510016201
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-gss-perception-police-fairness
+  name: Perception of job being done by local police in regard to treating people fairly, by sex, population aged 15 and over (35-10-0163-01)
+  name_fr: Perception du travail de la police locale quantde traiter les personnes équitablement, selon le sexe, personnes âgées de 15 ans et plus
+  description: 'GSS on Victimization 2014: perception of local police job in treating people fairly, by sex, provinces and territories.'
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510016301
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-sspps-sexual-assault-since-15
+  name: Self-reported sexual assault since age 15 (35-10-0166-01)
+  name_fr: Agressions sexuelles autodéclarées depuis l'âge de 15 ans
+  description: 'Survey of Safety in Public and Private Spaces 2018: self-reported sexual assault since age 15 by gender and demographic characteristics.'
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510016601
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - law
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-sspps-childhood-abuse
+  name: Self-reported physical and sexual abuse during childhood (35-10-0167-01)
+  name_fr: Agressions physiques ou sexuelles autodéclarées survenues pendant l'enfance
+  description: 'Survey of Safety in Public and Private Spaces 2018: self-reported physical and sexual abuse during childhood by gender and characteristics.'
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510016701
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - law
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-sspps-indigenous-victimization
+  name: Self-reported violent victimization among Indigenous people (35-10-0168-01)
+  name_fr: Victimisation avec violence autodéclarée chez les Autochtones
+  description: 'Survey of Safety in Public and Private Spaces 2018: self-reported violent victimization among Indigenous people by type and gender.'
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510016801
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - law
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P5Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-covid-crime-calls-for-service
+  name: Selected police-reported crime and calls for service during the COVID-19 pandemic (35-10-0169-01)
+  name_fr: Certains crimes déclarés par la police et demandes d’intervention pendant la pandémie de COVID-19
+  description: Monthly selected police-reported crimes and calls for service during the COVID-19 pandemic, 2019-2022.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510016901
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-nfid-fire-ignition-source
+  name: Incident-based fire statistics, by source of ignition and act or omission (35-10-0193-01)
+  name_fr: Statistiques sur les incendies fondées sur l'affaire, selon la source d'inflammation et l'action ou l'omission
+  description: 'National Fire Information Database: fire incidents by source of ignition and act or omission, provinces, 2005-2021.'
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510019301
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-nfid-fire-casualties-cause
+  name: Fire-related deaths and persons injured, by cause of death or injury and reason for non-evacuation (35-10-0194-01)
+  name_fr: Décès attribuables à un incendie et personnes blessées, selon la cause de décès ou blessure et non-évacuation des lieux et motifs
+  description: 'National Fire Information Database: fire deaths and injuries by cause of death or injury and reason for non-evacuation, 2005-2021.'
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510019401
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-nfid-fire-casualties-structure
+  name: Fire-related deaths and persons injured, by type of structure (35-10-0195-01)
+  name_fr: Décès attribuables à un incendie et personnes blessées, selon le type de structure
+  description: 'National Fire Information Database: fire-related deaths and persons injured by type of structure and age group, 2005-2021.'
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510019501
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-nfid-smoke-alarm-performance
+  name: Incident-based fire statistics, by performance of smoke alarm device, residential fires (35-10-0196-01)
+  name_fr: Statistiques sur les incendies fondées sur l'affaire, selon la performance des détecteurs de fumée, incendies résidentiels
+  description: 'National Fire Information Database: residential fire incidents and casualties by smoke alarm performance, 2005-2021.'
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510019601
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-nfid-sprinkler-performance
+  name: Incident-based fire statistics, by performance of sprinkler system, structural fires (35-10-0197-01)
+  name_fr: Statistiques sur les incendies fondées sur l'affaire, selon la performance des réseaux de gicleurs, incendies de structure
+  description: 'National Fire Information Database: structural fire incidents and casualties by sprinkler system performance, 2005-2021.'
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510019701
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-violent-crime-victims-gender-violation
+  name: Victims of police-reported violent crime, by gender of victim, type of violation, province or territory and census metropolitan area (35-10-0212-01)
+  name_fr: Victimes de crimes violents, affaires déclarées par la police, selon le genre de la victime, le type d’infraction, la province ou le territoire et la région métropolitaine de recensement
+  description: Victims of police-reported violent crime by gender and type of violation, provinces, territories and CMAs, annual from 2009 (UCR).
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510021201
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-violent-crime-victims-age-violation
+  name: Victims of police-reported violent crime, by age group of victim, type of violation, province or territory and census metropolitan area (35-10-0213-01)
+  name_fr: Victimes de crimes violents, affaires déclarées par la police, selon le groupe d’âge de la victime, le type d’infraction et la province ou le territoire et la région métropolitaine de recensement
+  description: Victims of police-reported violent crime by age group and type of violation, provinces, territories and CMAs, annual from 2009 (UCR).
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510021301
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-family-violence-victims-age
+  name: Victims of police-reported family and non-family violence, by age group of victim, province or territory and census metropolitan area (35-10-0215-01)
+  name_fr: Victimes de violence familiale et non familiale, affaires déclarées par la police, selon le groupe d’âge de la victime, la province ou le territoire et la région métropolitaine de recensement
+  description: Victims of police-reported family and non-family violence by age group, provinces, territories and CMAs, annual from 2009.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510021501
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-family-violence-relationship
+  name: Victims of police-reported family and non-family violence, by gender and age group of victim, and detailed relationship of accused to victim, C… (35-10-0216-01)
+  name_fr: Victimes de violence familiale et non familiale, affaires déclarées par la police, selon le genre et le groupe d’âge de la victime et le lien précis de l’auteur présumé avec celle-ci, Canada
+  description: Victims of police-reported family violence by gender, age and detailed relationship of accused to victim, Canada, from 2009.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510021601
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-family-violence-violation
+  name: Victims of police-reported family and non-family violence, by gender and age group of victim, and type of violation, Canada (35-10-0217-01)
+  name_fr: Victimes de violence familiale et non familiale, affaires déclarées par la police, selon le genre et le groupe d’âge de la victime et le type d’infraction, Canada
+  description: Victims of police-reported family and non-family violence by gender, age group and type of violation, Canada, from 2009.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510021701
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-ipv-victims-age
+  name: Victims of police-reported intimate partner and non-intimate partner violence, by age group of victim, province or territory and census metropo… (35-10-0219-01)
+  name_fr: Victimes de violence commise par des partenaires intimes et de violence commise par des personnes autres que des partenaires intimes, affaires déclarées par la police, selon le groupe d’âge de la vic…
+  description: Victims of police-reported intimate partner and non-intimate partner violence by age group, provinces, territories and CMAs, from 2009.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510021901
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-ipv-relationship
+  name: Victims of police-reported intimate partner and non-intimate partner violence, by gender and age group of victim, and detailed relationship of… (35-10-0220-01)
+  name_fr: Victimes de violence commise par des partenaires intimes et de violence commise par des personnes autres que des partenaires intimes, affaires déclarées par la police, selon le genre et le groupe d’â…
+  description: Victims of police-reported intimate partner violence by gender, age group and detailed relationship of accused to victim, Canada, from 2009.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510022001
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-ipv-violation
+  name: Victims of police-reported intimate partner and non-intimate partner violence, by gender and age group of victim, and type of violation, Canada (35-10-0221-01)
+  name_fr: Victimes de violence commise par des partenaires intimes et de violence commise par des personnes autres que des partenaires intimes, affaires déclarées par la police, selon le genre et le groupe d’â…
+  description: Victims of police-reported intimate partner violence by gender, age group and type of violation, Canada, from 2009.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510022101
+  type: dataset
+  publisher: Statistics Canada (Canadian Centre for Justice and Community Safety Statistics)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - persons
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-gss-police-perception-visible-minority
+  name: Perceptions of police performance and personal safety satisfaction, by visible minority and selected characteristics (43-10-0059-01)
+  name_fr: Perceptions du rendement de la police et satisfaction à l’égard de sa sécurité personnelle, selon la minorité visible et certaines caractéristiques
+  description: Perceptions of police performance and personal safety satisfaction by visible minority group and characteristics, GSS 2019.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4310005901
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - society_and_culture
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: statcan-neighbourhood-safety-visible-minority
+  name: Feeling part of the community and neighbourhood satisfaction, safety feeling and economic hardship, by visible minority and selected characteri… (43-10-0058-01)
+  name_fr: Satisfaction à l’égard du sentiment d’appartenance à la communauté et du quartier, sentiment de sécurité et difficultés économiques, selon la minorité visible et certaines caractéristiques
+  description: Feeling of safety, neighbourhood satisfaction and community belonging by visible minority group and characteristics, 2021-2022.
+  url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4310005801
+  type: dataset
+  publisher: Statistics Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - society_and_culture
+    - health_and_safety
+  licence: statcan-ol
+  formats:
+    - CSV
+    - SDMX
+    - API (WDS)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: statcan-wds
+- id: hc-consumer-product-recalls
+  name: Consumer Product Recalls (Health Canada)
+  name_fr: Les rappels de produits de consommation
+  description: Health Canada records of voluntary recalls of consumer products and cosmetics found non-compliant with the Canada Consumer Product Safety Act, with data dictionary.
+  url: https://open.canada.ca/data/en/dataset/46a8e02d-6d47-49f6-a28b-3663e35ef896
+  type: dataset
+  publisher: Health Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - economics_and_industry
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - TXT
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 46a8e02d-6d47-49f6-a28b-3663e35ef896
+  metadata_modified: '2025-10-28'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: hc-cpsp-annual-surveillance-report
+  name: Consumer Product Safety Program Annual Surveillance Report
+  name_fr: Rapport de surveillance annuel du Programme de la sécurité des produits de consommation
+  description: Health Canada Consumer Product Safety Program annual surveillance findings under the Canada Consumer Product Safety Act and cosmetic rules; 2017-2022 editions plus a 2013-2017 report.
+  url: https://open.canada.ca/data/en/dataset/4b3e01a9-043f-43cc-9faf-25515f4c60f0
+  type: dataset
+  publisher: Health Canada (Consumer Product Safety Program)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 4b3e01a9-043f-43cc-9faf-25515f4c60f0
+  metadata_modified: '2024-02-28'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: ps-cyberbullying-supplementary-tables
+  name: 'Public Safety supplementary tables: cyberbullying and cybervictimization of youth and young adults'
+  name_fr: Demande de tableau supplémentaire pour Sécurité publique - cyberintimidation
+  description: Custom tables on cyberbullying and cybervictimization among youth 12-17 and young adults 18-29, fraud and online protective measures, by province, gender and other traits.
+  url: https://open.canada.ca/data/en/dataset/be2eae2e-27ad-4ba0-a9f8-6b69bad61d91
+  type: dataset
+  publisher: Public Safety Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - health_and_safety
+    - information_and_communications
+    - persons
+    - law
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - XLSX
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: be2eae2e-27ad-4ba0-a9f8-6b69bad61d91
+  metadata_modified: '2024-12-24'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: ps-firearms-buyback-progress
+  name: 'Assault-Style Firearms Compensation Program: progress update and firearms declared by province'
+  name_fr: 'Programme d’indemnisation pour les armes à feu de style arme d’assaut : mise à jour'
+  description: 'Public Safety Canada figures on the firearms buyback: firearms claimed and compensation paid to businesses, and assault-style firearms declared by individuals by province/territory.'
+  url: https://www.canada.ca/en/public-safety-canada/campaigns/firearms-buyback/public-data-reporting.html
+  docs_url: https://www.canada.ca/en/public-safety-canada/campaigns/firearms-buyback/number-firearms-declared-province-territory.html
+  type: dataset
+  publisher: Public Safety Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://www.canada.ca/en/transparency/terms.html
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: ps-listed-terrorist-entities
+  name: Currently listed terrorist entities (Criminal Code)
+  name_fr: Entités inscrites actuellement
+  description: Public Safety Canada list of terrorist entities listed under the Criminal Code, with descriptions, aliases and listing dates; also offered as an XML file.
+  url: https://www.publicsafety.gc.ca/cnt/ntnl-scrt/cntr-trrrsm/lstd-ntts/crrnt-lstd-ntts-en.aspx
+  docs_url: https://www.publicsafety.gc.ca/cnt/_xml/lstd-ntts-eng.xml
+  type: dataset
+  publisher: Public Safety Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - military
+  licence: terms-of-use
+  licence_url: https://www.publicsafety.gc.ca/cnt/ntcs/trms-en.aspx
+  formats:
+    - HTML
+    - XML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: ps-crime-prevention-inventory
+  name: Crime Prevention Inventory (National Crime Prevention Strategy programs)
+  name_fr: Répertoire des programmes de prévention du crime
+  description: Searchable inventory of crime prevention programs funded under the National Crime Prevention Strategy, by provinces/territories or NGOs, filterable by age, population and topic.
+  url: https://www.publicsafety.gc.ca/cnt/cntrng-crm/crm-prvntn/nvntr/index-en.aspx
+  type: dataset
+  publisher: Public Safety Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - society_and_culture
+  licence: terms-of-use
+  licence_url: https://www.publicsafety.gc.ca/cnt/ntcs/trms-en.aspx
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: ps-canadian-policing-research-catalogue
+  name: Canadian Policing Research Catalogue
+  name_fr: Catalogue de la recherche policière canadienne
+  description: Public Safety Canada searchable repository of policing research by academics, police services and governments, searchable by keyword, author, subject, year and jurisdiction.
+  url: https://www.publicsafety.gc.ca/cnt/cntrng-crm/plcng/cnmcs-plcng/rsrch-prtl/index-en.aspx
+  type: portal
+  publisher: Public Safety Canada
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - science_and_technology
+  licence: terms-of-use
+  licence_url: https://www.publicsafety.gc.ca/cnt/ntcs/trms-en.aspx
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: rcmp-canadas-missing-case-profiles
+  name: 'Canada''s Missing: missing persons and unidentified remains case profiles'
+  name_fr: 'Disparus-Canada : profils de personnes disparues et de restes non identifiés'
+  description: RCMP NCMPUR public site with searchable profiles of missing persons and unidentified remains published at the request of police, coroners or medical examiners.
+  url: https://www.canadasmissing.ca/index-eng.htm
+  type: dataset
+  publisher: Royal Canadian Mounted Police (National Centre for Missing Persons and Unidentified Remains)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - persons
+  licence: terms-of-use
+  licence_url: https://rcmp.ca/en/terms-and-conditions
+  openness_note: Case profiles are published for investigative awareness, not as open data; no bulk download.
+  formats:
+    - HTML
+  frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://canadasmissing.ca/index-eng.htm
+- id: rcmp-nddb-annual-reports
+  name: National DNA Data Bank annual reports
+  name_fr: Rapports annuels de la Banque nationale de données génétiques
+  description: Annual reports of the RCMP National DNA Data Bank, the central collection of DNA profiles that helps investigators across Canada solve crimes; 2021-22 to 2025-26 editions.
+  url: https://open.canada.ca/data/en/dataset/b64d42f7-4d88-404b-89c8-4ca8264840c0
+  type: dataset
+  publisher: Royal Canadian Mounted Police
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - science_and_technology
+  licence: ca-ogl-lgo
+  formats:
+    - HTML (links to files)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: b64d42f7-4d88-404b-89c8-4ca8264840c0
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: rcmp-cafc-annual-reports
+  name: Canadian Anti-Fraud Centre annual reports
+  name_fr: Rapports annuels du Centre antifraude du Canada
+  description: Annual overviews of fraud in Canada and of Canadian Anti-Fraud Centre activities, PDF and HTML.
+  url: https://open.canada.ca/data/en/dataset/69c68f22-8a2a-43d1-8f4e-4017e3ffebba
+  type: dataset
+  publisher: Royal Canadian Mounted Police (Canadian Anti-Fraud Centre)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - law
+    - economics_and_industry
+    - information_and_communications
+  licence: ca-ogl-lgo
+  formats:
+    - PDF
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 69c68f22-8a2a-43d1-8f4e-4017e3ffebba
+  metadata_modified: '2025-10-24'
   verified:
     date: '2026-12-04'
     status: ok

@@ -458,3 +458,117 @@
     status: ok
     code: 200
     via: http
+- id: sk-regina-emergency-services
+  name: Regina emergency services locations
+  description: Locations of major emergency services (fire, police, EMS) within the City of Regina.
+  url: https://openregina.ca/dataset/emergency-services
+  type: dataset
+  publisher: City of Regina
+  jurisdiction:
+    level: municipal
+    region: SK
+    place: Regina
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.regina.ca/city-government/open-data/open-government-licence/
+  formats:
+    - KML
+    - SHP
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://openregina.ca/api/3/action
+    id: a9e5852e-cf36-43a7-85b3-14506d5386d2
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: sk-regina-fire-annual-statistics
+  name: Regina Fire and Protective Services annual statistical reports (FOI release)
+  description: Regina Fire and Protective Services annual reports and statistical summaries from 2013 on, released through an information request.
+  url: https://openregina.ca/dataset/fire-annual-statistical-reports-foi-2021-042-i
+  type: dataset
+  publisher: City of Regina (Regina Fire and Protective Services)
+  jurisdiction:
+    level: municipal
+    region: SK
+    place: Regina
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.regina.ca/city-government/open-data/open-government-licence/
+  formats:
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://openregina.ca/api/3/action
+    id: 3706beaa-ad89-4d3b-b577-68d74a4cc813
+  metadata_modified: '2024-09-16'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: sk-regina-emergency-management-plan
+  name: City of Regina Emergency Management Plan (FOI release)
+  description: The City of Regina municipal Emergency Management Plan as released through an access to information request (2017).
+  url: https://openregina.ca/dataset/emergency-management-plan-foi-2017-093
+  type: dataset
+  publisher: City of Regina
+  jurisdiction:
+    level: municipal
+    region: SK
+    place: Regina
+  subjects:
+    - health_and_safety
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://www.regina.ca/city-government/open-data/open-government-licence/
+  formats:
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://openregina.ca/api/3/action
+    id: 45d5dfd8-c8a6-4561-9b70-a51b83ba4a73
+  metadata_modified: '2017-11-09'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: sk-regina-careless-cooking-fires-study
+  name: Regina residential careless cooking fires study
+  description: Research report on incidence, circumstances and risk factors of residential careless-cooking fires in Regina, to fill gaps in fire data.
+  url: https://openregina.ca/dataset/incidence-circumstances-and-risk-factors-of-residential-careless-cooking-fires-in-the-city-of-regina
+  type: dataset
+  publisher: City of Regina (Regina Fire and Protective Services)
+  jurisdiction:
+    level: municipal
+    region: SK
+    place: Regina
+  subjects:
+    - health_and_safety
+    - science_and_technology
+  licence: municipal-ogl
+  licence_url: https://www.regina.ca/city-government/open-data/open-government-licence/
+  formats:
+    - PDF
+  frequency: not_planned
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://openregina.ca/api/3/action
+    id: 33c4e71d-ea8d-4d43-aa21-989f04e3fd9e
+  metadata_modified: '2017-10-24'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http

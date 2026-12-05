@@ -2511,7 +2511,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: traffic-volumes-at-intersections-for-all-modes
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -2668,7 +2668,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: toronto-centreline-tcl
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -2899,7 +2899,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: street-tree-data
-  metadata_modified: '2026-11-24'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -3272,7 +3272,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: lobbyist-registry
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -6191,7 +6191,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: parks-drinking-fountains
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -6223,7 +6223,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: washroom-facilities
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -11241,7 +11241,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: catalogue-quality-scores
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -15210,8 +15210,8 @@
   metadata_modified: '2026-12-02'
   verified:
     date: '2026-12-04'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: on-niagara-falls-places-of-worship
   name: Niagara Falls Places of Worship
@@ -15247,8 +15247,8 @@
   metadata_modified: '2026-11-28'
   verified:
     date: '2026-12-04'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: on-peel-places-of-worship
   name: Peel Region Places of Worship
@@ -22185,6 +22185,1433 @@
     - SHP
     - Esri REST
   frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-ambulance-stations
+  name: Toronto ambulance station locations
+  description: Locations of Toronto Paramedic Services ambulance stations and district offices, for EMS coverage and response-time analysis.
+  url: https://open.toronto.ca/dataset/ambulance-station-locations/
+  type: dataset
+  publisher: City of Toronto (Toronto Paramedic Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: bb8e12a7-edf4-456f-ba77-43be57885a45
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-fire-stations
+  name: Toronto fire station (facility) locations
+  description: Point locations and station numbers of all Toronto Fire Services stations and facilities.
+  url: https://open.toronto.ca/dataset/fire-station-locations/
+  type: dataset
+  publisher: City of Toronto (Toronto Fire Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+    - ZIP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: a6ce5495-8e2b-421a-ab11-964569416f31
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-fire-run-areas
+  name: Toronto Fire Services run areas
+  description: Polygons of each Toronto fire station first-response (run) area, for coverage and incident-response analysis.
+  url: https://open.toronto.ca/dataset/toronto-fire-services-run-areas/
+  type: dataset
+  publisher: City of Toronto (Toronto Fire Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - SHP
+    - XLSX
+    - GEOJSON
+    - CSV
+    - GPKG
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 800dc3a3-3ffd-4de7-a3a6-5064104cdf88
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-residential-fire-inspections
+  name: Toronto highrise residential fire inspection results
+  description: Daily-updated closed Toronto Fire Prevention inspections of highrise residential properties since 2017, listing Ontario Fire Code violations found.
+  url: https://open.toronto.ca/dataset/residential-fire-inspection-results/
+  type: dataset
+  publisher: City of Toronto (Toronto Fire Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - SHP
+    - GPKG
+    - GEOJSON
+  frequency: P1D
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: aa9c965b-6cf4-4650-a97c-16d2169eaec4
+  metadata_modified: '2026-12-04'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-paramedic-response-time-standard
+  name: Toronto land ambulance response time standard performance
+  description: Toronto Paramedic Services land ambulance response time standard plans and performance data submitted under Ontario Regulation 257/00.
+  url: https://open.toronto.ca/dataset/land-ambulance-response-time-standard/
+  type: dataset
+  publisher: City of Toronto (Toronto Paramedic Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 8b068db1-95b8-4ea9-b942-8a7ce3a5fbd6
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-paramedic-community-referrals
+  name: Toronto Paramedic Services community referrals (CREMS)
+  description: Yearly counts of referrals by Toronto paramedics of patients to community health and support services (CREMS programme).
+  url: https://open.toronto.ca/dataset/community-referrals-by-ems-crems/
+  type: dataset
+  publisher: City of Toronto (Toronto Paramedic Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 741ebd0a-374c-49f8-888b-27730b9c2795
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-paramedic-911-language-interpretation
+  name: Toronto Paramedic Services 911 language interpretation
+  description: Yearly counts by language of 911 medical calls where Toronto Paramedic Services used a language interpretation service.
+  url: https://open.toronto.ca/dataset/paramedic-services-911-language-interpretation/
+  type: dataset
+  publisher: City of Toronto (Toronto Paramedic Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+    - language_and_linguistics
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 42315239-36a8-4b7f-b2ab-6ab60fb0b935
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-paramedic-specialized-transports
+  name: Toronto paramedic specialized patient transports (stroke, STEMI, trauma)
+  description: Yearly counts of Toronto Paramedic Services emergency transports of stroke, STEMI and trauma patients to specialized centres.
+  url: https://open.toronto.ca/dataset/specialized-patient-transports-by-paramedics/
+  type: dataset
+  publisher: City of Toronto (Toronto Paramedic Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - XLSX
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: be7fe6d9-8c39-454b-bd70-cb8614d1e86a
+  metadata_modified: '2026-10-29'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-police-shooting-occurrences-asr
+  name: 'Toronto Police annual statistical report: shooting occurrences'
+  description: Toronto Police shooting occurrences 2014-2019 by occurrence date aggregated by police division (Annual Statistical Report).
+  url: https://open.toronto.ca/dataset/police-annual-statistical-report-shooting-occurrences/
+  type: dataset
+  publisher: Toronto Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: f29feb49-ceb1-44bf-a2b6-5fc6a0e6147a
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-police-firearm-seizure-offences
+  name: 'Toronto Police annual statistical report: top 20 offences in firearm seizures'
+  description: Top 20 offences by volume for Toronto Police occurrences linked to a firearm seizure, by year.
+  url: https://open.toronto.ca/dataset/police-annual-statistical-report-top-20-offences-of-firearms-seizures/
+  type: dataset
+  publisher: Toronto Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: c72036cf-8f59-4072-b9b8-0123f7e35754
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-police-firearms-seized-stolen
+  name: 'Toronto Police annual statistical report: firearms seized and stolen'
+  description: Counts of firearms seized and stolen in Toronto by type and year from the Toronto Police Annual Statistical Report.
+  url: https://open.toronto.ca/dataset/police-annual-statistical-report-miscellaneous-firearms/
+  type: dataset
+  publisher: Toronto Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 32842636-8a4a-45ae-ae26-351c25e7ef81
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-police-staffing-by-command
+  name: Toronto Police staffing by command
+  description: Toronto Police Service approved and actual staffing levels summarized by command and year.
+  url: https://open.toronto.ca/dataset/toronto-police-staffing-by-command/
+  type: dataset
+  publisher: Toronto Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - law
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: a6c63920-58d5-4183-912b-5b9c490b681b
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-police-budget-by-command
+  name: Toronto Police budget and expenditures by command
+  description: Toronto Police Service approved budget and actual expenditures summarized by command and year.
+  url: https://open.toronto.ca/dataset/toronto-police-budget-by-command/
+  type: dataset
+  publisher: Toronto Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - law
+    - government_and_politics
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 21669291-90d8-4b7f-ab4a-ae9c02eaab7e
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-police-personnel-by-rank
+  name: 'Toronto Police annual statistical report: personnel by rank'
+  description: Toronto Police personnel counts by rank classification for uniform, civilian and other staff, by year.
+  url: https://open.toronto.ca/dataset/police-annual-statistical-report-personnel-by-rank/
+  type: dataset
+  publisher: Toronto Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - law
+    - labour
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 7a49eead-1152-4218-999b-cb8143f443fb
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-police-complaint-dispositions
+  name: 'Toronto Police annual statistical report: complaint dispositions'
+  description: Investigated public complaints against Toronto Police broken down by disposition (e.g. unsubstantiated, misconduct) and year.
+  url: https://open.toronto.ca/dataset/police-annual-statistical-report-complaint-dispositions/
+  type: dataset
+  publisher: Toronto Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 630aa07a-223a-453f-b5d0-d94f1c4a9302
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-police-alleged-misconduct
+  name: 'Toronto Police annual statistical report: investigated alleged misconduct'
+  description: Investigated public complaints against Toronto Police broken down by type of alleged misconduct and year.
+  url: https://open.toronto.ca/dataset/police-annual-statistical-report-investigated-alleged-misconduct/
+  type: dataset
+  publisher: Toronto Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 9cf4d5b9-56dc-429b-b8e2-730aa66bcdb2
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-police-dispatched-calls-by-division
+  name: Toronto Police dispatched calls by division
+  description: Yearly counts of Toronto Police dispatched calls for service by police division.
+  url: https://open.toronto.ca/dataset/police-annual-statistical-report-dispatched-calls-by-division/
+  type: dataset
+  publisher: Toronto Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 88ce5762-1981-40de-a487-0003abb71222
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-police-misc-calls-for-service
+  name: 'Toronto Police annual statistical report: 911 calls received, alarms and response time'
+  description: 'Toronto Police call centre data by year: calls received (911 and non-emergency), languages, alarm calls and response times.'
+  url: https://open.toronto.ca/dataset/police-annual-statistical-report-miscellaneous-calls-for-service/
+  type: dataset
+  publisher: Toronto Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: af57383b-f898-4e61-b6f3-7bea9516ed45
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-theft-from-motor-vehicle
+  name: Toronto theft from motor vehicle occurrences
+  description: All Toronto Police theft-from-motor-vehicle (under and over) occurrences since 2014 by reported date, updated quarterly.
+  url: https://open.toronto.ca/dataset/theft-from-motor-vehicle/
+  type: dataset
+  publisher: Toronto Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - SHP
+    - CSV
+  frequency: P3M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 1fc65d1e-7dae-4766-98dd-3b172e40a089
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-police-facilities
+  name: Toronto Police facility locations
+  description: Point locations of Toronto Police Service facilities including divisional stations and headquarters.
+  url: https://open.toronto.ca/dataset/police-facility-locations/
+  type: dataset
+  publisher: Toronto Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 9aeefa17-27e8-4dd9-b74d-80f7f9eb85ac
+  metadata_modified: '2026-11-23'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-police-patrol-zones
+  name: Toronto Police patrol zones
+  description: Boundaries of Toronto Police Service patrol zones, the sub-divisional units used to deploy officers.
+  url: https://open.toronto.ca/dataset/patrol-zones/
+  type: dataset
+  publisher: Toronto Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - GPKG
+    - CSV
+    - SHP
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: a8180d03-d7f2-4069-935c-ea84c7c9b881
+  metadata_modified: '2026-11-24'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-police-division-boundaries
+  name: Toronto Police division boundaries
+  description: Toronto Police Service divisional boundary polygons, for mapping and joining police statistics by division.
+  url: https://open.toronto.ca/dataset/police-boundaries/
+  type: dataset
+  publisher: Toronto Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - GEOJSON
+    - CSV
+    - SHP
+    - GPKG
+  frequency: P1Y
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: 6ff875e3-7c26-4abe-8fb2-afe7b2519ba2
+  metadata_modified: '2026-12-01'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-toronto-dangerous-dog-orders
+  name: Toronto registry of dogs subject to dangerous dog orders
+  description: Monthly-updated list of Toronto dogs with an active Dangerous Dog Order, issued after a severe or repeat bite, attack or menacing act.
+  url: https://open.toronto.ca/dataset/dogs-issued-dangerous-dog-orders/
+  type: dataset
+  publisher: City of Toronto (Municipal Licensing and Standards)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Toronto
+  subjects:
+    - health_and_safety
+    - law
+  licence: municipal-ogl
+  licence_url: https://open.toronto.ca/open-data-licence/
+  formats:
+    - CSV
+    - XML
+    - JSON
+  frequency: P1M
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
+    id: f93cf6b8-a35f-4f86-996d-1302d858eed2
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-fire-incident-volume
+  name: Ottawa Fire Services total fire incident volume
+  description: Yearly volume of incidents responded to by Ottawa Fire Services, by incident category.
+  url: https://open.ottawa.ca/datasets/ottawa::total-fire-incident-volume
+  type: dataset
+  publisher: City of Ottawa (Ottawa Fire Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-paramedic-daily-response-volume
+  name: Ottawa Paramedic Service daily response volume
+  description: Daily counts of Ottawa Paramedic Service responses (2021-2023 release), for EMS demand and seasonal analysis.
+  url: https://open.ottawa.ca/datasets/ottawa::ottawa-paramedic-service-daily-response-volume
+  type: dataset
+  publisher: City of Ottawa (Ottawa Paramedic Service)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-community-police-centres
+  name: Ottawa Police community police centres
+  description: Locations of Ottawa Police Service community police centres, updated as needed.
+  url: https://open.ottawa.ca/datasets/ottawa::community-police-centres-1
+  type: dataset
+  publisher: Ottawa Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - law
+  licence: municipal-ogl
+  licence_url: https://data.ottawapolice.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-police-traffic-stops
+  name: Ottawa Police traffic stops (race-based data collection)
+  description: Record-level Ottawa Police traffic stops with perceived race, sex, age, reason and outcome, from the Traffic Stop Race Data Collection Project.
+  url: https://open.ottawa.ca/datasets/ottawa::traffic-stops-by-the-ottawa-police-service
+  type: dataset
+  publisher: Ottawa Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - law
+    - persons
+  licence: municipal-ogl
+  licence_url: https://data.ottawapolice.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-police-hate-crime
+  name: Ottawa Police hate crime occurrences
+  description: Ottawa Police hate-motivated crime and incident occurrences by bias type and offence, located only to neighbourhood, sector and division.
+  url: https://open.ottawa.ca/datasets/ottawa::hate-crime
+  type: dataset
+  publisher: Ottawa Police Service
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - law
+    - society_and_culture
+  licence: municipal-ogl
+  licence_url: https://data.ottawapolice.ca/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-london-emergency-services
+  name: London fire, EMS and police station locations
+  description: Locations, addresses and names of fire stations, emergency medical service stations and police stations in London, Ontario.
+  url: https://opendata.london.ca/datasets/174ed0d5be31424dab612268db1fc460_1
+  type: dataset
+  publisher: City of London
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: London
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://opendata.london.ca/pages/terms-of-use
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-brampton-fire-stations
+  name: Brampton fire stations
+  description: Brampton Fire and Emergency Services stations with station number, address and access road.
+  url: https://geohub.brampton.ca/datasets/brampton::fire-stations
+  type: dataset
+  publisher: City of Brampton (Brampton Fire and Emergency Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Brampton
+  subjects:
+    - health_and_safety
+  licence: cc-by-4.0
+  licence_url: https://geohub.brampton.ca/pages/terms-of-use
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-brampton-residential-fire-incidents
+  name: Brampton residential fire incidents 2012-2016
+  description: Points of Brampton Fire and Emergency Services residential fire incidents 2012-2016 with nature, area of origin, cause, date and time.
+  url: https://geohub.brampton.ca/datasets/brampton::bfes-residential-fire-incidents-2012-to-2016
+  type: dataset
+  publisher: City of Brampton (Brampton Fire and Emergency Services)
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Brampton
+  subjects:
+    - health_and_safety
+  licence: cc-by-4.0
+  licence_url: https://geohub.brampton.ca/pages/terms-of-use
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-kitchener-emergency-services
+  name: Kitchener emergency services locations
+  description: Inventory of emergency service facilities (fire, police, EMS) in Kitchener with create and update dates.
+  url: https://open-kitchenergis.opendata.arcgis.com/datasets/KitchenerGIS::emergency-services
+  type: dataset
+  publisher: City of Kitchener
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kitchener
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.kitchener.ca/en/council-and-city-administration/open-data-licence.aspx
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-cambridge-emergency-services
+  name: Cambridge emergency services locations
+  description: Locations of Cambridge Memorial Hospital, fire stations, ambulance stations and police services in Cambridge, Ontario.
+  url: https://rowopendata-rmw.opendata.arcgis.com/datasets/cityofcambridge::emergency-services
+  type: dataset
+  publisher: City of Cambridge
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Cambridge
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-waterloo-bylaw-parking-infractions
+  name: City of Waterloo bylaw parking infractions
+  description: Parking infractions issued by City of Waterloo bylaw enforcement, with date, street and fine.
+  url: https://data.waterloo.ca/datasets/City-of-Waterloo::city-of-waterloo-bylaw-parking-infractions
+  type: dataset
+  publisher: City of Waterloo
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Waterloo
+  subjects:
+    - law
+    - transport
+  licence: municipal-ogl
+  licence_url: https://opendata-city-of-waterloo.opendata.arcgis.com/pages/open-data-licence
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-durham-paramedic-stations
+  name: Region of Durham Paramedic Services station locations
+  description: Current locations of Region of Durham Paramedic Services (RDPS) facilities.
+  url: https://opendata.durham.ca/datasets/DurhamRegion::paramedic-services-rdps-locations
+  type: dataset
+  publisher: Regional Municipality of Durham
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Durham Region
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://durham.ca/en/regional-government/open-data.aspx
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-markham-fire-stations
+  name: Markham fire stations
+  description: Locations of Markham Fire and Emergency Services stations.
+  url: https://data-markham.opendata.arcgis.com/datasets/markham::fire-stations
+  type: dataset
+  publisher: City of Markham
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Markham
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-york-police-stations
+  name: York Regional Police stations
+  description: District stations, sub-stations and community centre of York Regional Police.
+  url: https://insights-york.opendata.arcgis.com/datasets/datayrp::police-station
+  type: dataset
+  publisher: York Regional Police
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - law
+  licence: terms-of-use
+  openness_note: Item carries York Regional Police terms and conditions rather than an open licence.
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-fire-incidents-by-station
+  name: Kingston Fire and Rescue incidents by station
+  description: Incidents attended by Kingston Fire and Rescue since 2016 with call type, incident type, anonymized location and date.
+  url: https://opendatakingston.cityofkingston.ca/datasets/cityofkingston::fire-incidents-by-station
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-fire-station-response-areas
+  name: Kingston fire station response areas
+  description: Polygons of the geographic area assigned to each Kingston fire station, with fire zone and station number.
+  url: https://opendatakingston.cityofkingston.ca/datasets/cityofkingston::fire-station-response-areas
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-fire-inspection-areas
+  name: Kingston fire inspection areas
+  description: Fire prevention inspection areas of Kingston Fire and Rescue, each assigned to a Fire Prevention Officer.
+  url: https://opendatakingston.cityofkingston.ca/datasets/cityofkingston::fire-inspection-areas
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-fire-ban-zones
+  name: Kingston open-air fire ban zones
+  description: The two Kingston zones where different open-air burning restrictions apply, as set by Kingston Fire and Rescue.
+  url: https://opendatakingston.cityofkingston.ca/datasets/cityofkingston::kingston-fire-ban-zones
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - health_and_safety
+    - law
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-ambulance-stations
+  name: Kingston ambulance stations
+  description: Locations of Frontenac Paramedic Services ambulance stations in Kingston.
+  url: https://opendatakingston.cityofkingston.ca/datasets/cityofkingston::ambulance-stations
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-kingston-sharps-kiosks
+  name: Kingston used sharps disposal kiosks
+  description: Locations of public used-sharps (needle) disposal kiosks across Kingston.
+  url: https://opendatakingston.cityofkingston.ca/datasets/cityofkingston::sharp-kiosk-locations
+  type: dataset
+  publisher: City of Kingston
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Kingston
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: as_needed
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-sudbury-public-aeds
+  name: Greater Sudbury public AED locations
+  description: Locations of automated external defibrillators (AEDs) registered with the City of Greater Sudbury.
+  url: https://opendata.greatersudbury.ca/datasets/Sudbury::aed-public
+  type: dataset
+  publisher: City of Greater Sudbury
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Greater Sudbury
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://www.greatersudbury.ca/city-hall/open-government/open-data/licence/
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-thunder-bay-fire-stations
+  name: Thunder Bay fire stations
+  description: Locations of Thunder Bay Fire Rescue stations from the City emergency services layers.
+  url: https://opendata.thunderbay.ca/datasets/0d4b1b8a09ea492bba9815d958d11438_2
+  type: dataset
+  publisher: City of Thunder Bay
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Thunder Bay
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  openness_note: No licence stated on the item; reuse under City of Thunder Bay open data terms.
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-thunder-bay-police-beats
+  name: Thunder Bay police beats
+  description: Thunder Bay Police Service patrol beat boundaries from the City emergency services layers.
+  url: https://opendata.thunderbay.ca/datasets/ec31841791ad4773b6aa47f07c84c0c6_0
+  type: dataset
+  publisher: City of Thunder Bay
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Thunder Bay
+  subjects:
+    - law
+  licence: terms-of-use
+  openness_note: No licence stated on the item; reuse under City of Thunder Bay open data terms.
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - API (ArcGIS REST)
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-niagara-falls-fire-stations
+  name: Niagara Falls fire stations
+  description: Locations of fire stations and fire administration buildings in the City of Niagara Falls.
+  url: https://niagaraopendata.ca/dataset/niagara-falls-fire-services
+  type: dataset
+  publisher: City of Niagara Falls
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Niagara Falls
+  subjects:
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://niagaraopendata.ca/pages/open-government-license-2-0-niagara-region
+  formats:
+    - WEB PAGE
+    - ARCGIS GEOSERVICES REST API
+    - CSV
+    - ZIP
+    - GEOJSON
+    - KML
+    - TXT
+    - XLSX
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://niagaraopendata.ca/api/3/action
+    id: 70644bf7-c087-4f86-981a-745e7f266f03
+  metadata_modified: '2026-11-28'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-niagara-falls-police-stations
+  name: Niagara Falls police stations
+  description: Existing and future police station locations in the City of Niagara Falls.
+  url: https://niagaraopendata.ca/dataset/niagara-falls-police-services
+  type: dataset
+  publisher: City of Niagara Falls
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Niagara Falls
+  subjects:
+    - law
+  licence: municipal-ogl
+  licence_url: https://niagaraopendata.ca/pages/open-government-license-2-0-niagara-region
+  formats:
+    - WEB PAGE
+    - ARCGIS GEOSERVICES REST API
+    - CSV
+    - ZIP
+    - GEOJSON
+    - KML
+    - TXT
+    - XLSX
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://niagaraopendata.ca/api/3/action
+    id: f2590f4d-b553-4830-ba3e-33a74c6cc399
+  metadata_modified: '2026-11-28'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-niagara-falls-firearms-bylaw-area
+  name: Niagara Falls firearms discharge by-law area
+  description: Area of the City of Niagara Falls in which the firearms by-law regulates the discharge of firearms.
+  url: https://niagaraopendata.ca/dataset/niagara-falls-firearms-bylaw
+  type: dataset
+  publisher: City of Niagara Falls
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Niagara Falls
+  subjects:
+    - law
+    - health_and_safety
+  licence: municipal-ogl
+  licence_url: https://niagaraopendata.ca/pages/open-government-license-2-0-niagara-region
+  formats:
+    - WEB PAGE
+    - ARCGIS GEOSERVICES REST API
+    - CSV
+    - ZIP
+    - GEOJSON
+    - KML
+    - TXT
+    - XLSX
+  frequency: irregular
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://niagaraopendata.ca/api/3/action
+    id: d54f08c2-8e33-4b2e-b89a-013544d7ecda
+  metadata_modified: '2026-11-28'
+  verified:
+    date: '2026-12-04'
+    status: timeout
+    code: null
+    via: http
+- id: on-niagara-police-crime-reports
+  name: Niagara Regional Police crime reports map
+  description: NRPS public crime mapping of recent reported incidents across Niagara Region, released with a 2-3 day delay.
+  url: https://www.niagarapolice.ca/what-we-do/community-safety/crime-reports/
+  type: dataset
+  publisher: Niagara Regional Police Service
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Niagara Region
+  subjects:
+    - law
+  licence: terms-of-use
+  openness_note: Viewer access after accepting a disclaimer; no open licence.
+  formats:
+    - HTML
+  frequency: continual
   auth: none
   verified:
     date: '2026-12-04'

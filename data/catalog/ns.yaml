@@ -7984,3 +7984,238 @@
     status: ok
     code: 200
     via: http
+- id: ns-coastal-hazard-map
+  name: Nova Scotia Coastal Hazard Map
+  description: Web map of worst-case 2100 sea level rise plus storm surge at high tide along Nova Scotia's coast, supporting the Coastal Protection Act.
+  url: https://nsgi.novascotia.ca/chm
+  docs_url: https://novascotia.ca/coastal-climate-change/docs/coastal-hazard-map-user-guide.pdf
+  type: portal
+  publisher: Government of Nova Scotia
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://nsgi.novascotia.ca/chm
+  openness_note: Viewer requires accepting a disclaimer; no open licence or bulk download confirmed.
+  formats:
+    - HTML
+  frequency: irregular
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: ns-suicide-fatalities-by-zone
+  name: Numbers and rates of suicide fatalities in Nova Scotia by year, sex and zone of residence
+  description: Medical Examiner Service counts and rates of suicide deaths in Nova Scotia by year, month, sex and health zone of residence.
+  url: https://data.novascotia.ca/d/n3dv-9n4b
+  type: dataset
+  publisher: Nova Scotia Department of Justice (Medical Examiner Service)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+    - persons
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1M
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: n3dv-9n4b
+  metadata_modified: '2026-10-02'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Population-and-Demographics/Numbers-and-Rates-of-Suicide-Fatalities-in-NS-by-Y/n3dv-9n4b
+- id: ns-suicide-fatalities-by-age-sex
+  name: Average annual numbers and rates of suicide fatalities in Nova Scotia by age group and sex
+  description: Average annual numbers and rates of suicide deaths in Nova Scotia by age group and sex, from Medical Examiner Service data.
+  url: https://data.novascotia.ca/d/55ax-8cpp
+  type: dataset
+  publisher: Nova Scotia Department of Justice (Medical Examiner Service)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+    - persons
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 55ax-8cpp
+  metadata_modified: '2026-06-08'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Population-and-Demographics/Average-Annual-Numbers-and-Rates-of-Suicide-Fatali/55ax-8cpp
+- id: ns-accident-fatalities-by-age-sex
+  name: Average annual numbers and rates of accident fatalities in Nova Scotia by sex and age group
+  description: Average annual numbers and rates of accidental deaths in Nova Scotia by sex and age group for 2009-2012, 2013-2016 and 2017-2018.
+  url: https://data.novascotia.ca/d/nivu-3en3
+  type: dataset
+  publisher: Nova Scotia Department of Justice (Medical Examiner Service)
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+    - persons
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: nivu-3en3
+  metadata_modified: '2019-10-07'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Health-and-Wellness/Average-Annual-Numbers-and-Rates-of-Accident-Fatal/nivu-3en3
+- id: ns-911-municipal-grants
+  name: Nova Scotia 911 municipal grants
+  description: Annual 911 grant funding received by each Nova Scotia municipality.
+  url: https://data.novascotia.ca/d/4hyt-4nhy
+  type: dataset
+  publisher: Nova Scotia Emergency Management Office
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 4hyt-4nhy
+  metadata_modified: '2025-12-22'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Municipalities/911-Municipal-Grants/4hyt-4nhy
+- id: ns-emergency-services-provider-fund
+  name: Nova Scotia Emergency Services Provider Fund grants
+  description: Grants to Nova Scotia first responder organizations for equipment used in responding to fires and emergencies (up to 75 percent of cost).
+  url: https://data.novascotia.ca/d/m64k-6mnd
+  type: dataset
+  publisher: Nova Scotia Emergency Management Office
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+    - government_and_politics
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: m64k-6mnd
+  metadata_modified: '2021-01-15'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Municipalities/Emergency-Services-Provider-Fund/m64k-6mnd
+- id: ns-perceived-safety-walking-after-dark
+  name: Nova Scotia perceived safety from crime when walking alone after dark
+  description: Share of Nova Scotians feeling safe from crime walking alone in their area after dark, from the Atlantic Quarterly survey, with a companion home-alone-at-night set.
+  url: https://data.novascotia.ca/d/67q8-cgd8
+  type: dataset
+  publisher: Nova Scotia Department of Justice
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - law
+    - society_and_culture
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: not_planned
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 67q8-cgd8
+  metadata_modified: '2018-12-05'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Public-Opinion-Research/Nova-Scotia-Department-of-Justice-Perceived-Safety/67q8-cgd8
+- id: ns-portable-fire-extinguisher-licences
+  name: Nova Scotia portable fire extinguisher licences
+  description: Companies licensed in Nova Scotia for annual servicing, recharge and/or hydrostatic testing of portable fire extinguishers, by calendar year.
+  url: https://data.novascotia.ca/d/47ii-q4sj
+  type: dataset
+  publisher: Nova Scotia Department of Municipal Affairs
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - health_and_safety
+    - economics_and_industry
+  licence: ns-oglns
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: P1Y
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.novascotia.ca
+    id: 47ii-q4sj
+  metadata_modified: '2026-02-26'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.novascotia.ca/Permits-and-Licensing/Portable-Fire-Extinguisher-License/47ii-q4sj

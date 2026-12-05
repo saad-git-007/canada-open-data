@@ -2156,3 +2156,145 @@
     status: ok
     code: 200
     via: http
+- id: mb-fire-weather-network
+  name: Manitoba Fire Weather Network
+  name_fr: Manitoba – Ministère du Ressources naturelles et Futurités autochtones, Réseau de stations de météorologie forestière
+  description: Manitoba wildfire-service weather stations with hourly current weather and last-48-hour CSV/TXT files and a web viewer, for fire danger monitoring.
+  url: https://open.canada.ca/data/en/dataset/42c54491-ed1b-4689-8c36-7f7d624cbeee
+  docs_url: https://www.gov.mb.ca/conservation_fire/Wx-Display/weatherview/weatherview.html
+  type: dataset
+  publisher: Manitoba Natural Resources and Indigenous Futures (record by ECCC Meteorological Service of Canada)
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: ca-ogl-lgo
+  formats:
+    - CSV
+    - TXT
+  frequency: as_needed
+  auth: none
+  source:
+    platform: ckan
+    endpoint: https://open.canada.ca/data/api/action
+    id: 42c54491-ed1b-4689-8c36-7f7d624cbeee
+  metadata_modified: '2026-05-19'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: mb-dikes
+  name: Manitoba Dikes
+  name_fr: Digues du Manitoba
+  description: Locations and elevations of provincial and municipal dikes built to protect Manitoba communities during runoff and flood events.
+  url: https://geoportal.gov.mb.ca/datasets/aa427b5d02bb4231a7b5a7eda34858ec_0
+  type: dataset
+  publisher: Government of Manitoba
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - nature_and_environment
+    - health_and_safety
+  licence: mb-omb
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - FGDB
+    - ESRI REST
+  frequency: unknown
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/fe176034-2f6b-b0e5-3efe-beb12df7049b
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: mb-municipal-burning-restrictions
+  name: Manitoba Current Municipal Burning Restrictions
+  name_fr: Niveau municipal actuel de restrictions en matière de brûlage au Manitoba
+  description: Feature layer of current burning restriction levels by Manitoba municipality, for fire-ban lookups and wildfire prevention.
+  url: https://geoportal.gov.mb.ca/datasets/1f308d1b5fa24df1aef424f3b7dfdd5f_0
+  type: dataset
+  publisher: Government of Manitoba
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - health_and_safety
+    - nature_and_environment
+  licence: mb-omb
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - ESRI REST
+  frequency: as_needed
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/1c18c748-8704-1180-c91e-434a5627f09c
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: mb-red-river-flood-extents
+  name: Red River Flood extents (1997, 2009, 2011)
+  name_fr: Inondation de la rivière Rouge - 1997
+  description: Mapped extent of the 1997 Red River "flood of the century" in Manitoba; companion layers exist for the 2009 and 2011 floods.
+  url: https://geoportal.gov.mb.ca/datasets/f3714aadc0e74ed78bf222c9beed8f0c_0
+  type: dataset
+  publisher: Government of Manitoba
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - nature_and_environment
+    - history_and_archaeology
+  licence: mb-omb
+  formats:
+    - CSV
+    - GeoJSON
+    - SHP
+    - KML
+    - FGDB
+    - ESRI REST
+  frequency: not_planned
+  auth: none
+  also_listed_at:
+    - https://open.canada.ca/data/en/dataset/71bd61d9-d021-6350-352a-dc99ba5689bc
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: mb-ofc-fire-statistics
+  name: Manitoba fire statistics (Office of the Fire Commissioner)
+  description: Manitoba fire loss figures reported in Office of the Fire Commissioner annual reports 2000-2014, with a 2014 statistics report by area, occupancy, cause, smoke alarms and casualties.
+  url: https://firecomm.gov.mb.ca/investigations_stats.html
+  type: dataset
+  publisher: Manitoba Office of the Fire Commissioner
+  jurisdiction:
+    level: provincial
+    region: MB
+  subjects:
+    - health_and_safety
+  licence: terms-of-use
+  licence_url: https://www.gov.mb.ca/legal/copyright.html
+  formats:
+    - HTML
+    - PDF
+  frequency: not_planned
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
