@@ -748,8 +748,8 @@
     endpoint: https://niagaraopendata.ca/api/3/action
   verified:
     date: '2026-12-04'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: markham-open-data
   name: City of Markham Open Data
@@ -1770,7 +1770,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: fe104145-55ca-4c50-87fd-1436d55074f7
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -4589,7 +4589,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: open-data-web-analytics
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -5107,7 +5107,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: property-boundaries
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -6289,7 +6289,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: park-and-recreation-facility-projects
-  metadata_modified: '2026-11-28'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -11753,7 +11753,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: traffic-signals-tabular
-  metadata_modified: '2026-11-28'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -15847,7 +15847,7 @@
     platform: ckan
     endpoint: https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action
     id: toronto-s-dashboard-key-indicators
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -23595,8 +23595,8 @@
   metadata_modified: '2026-11-28'
   verified:
     date: '2026-12-04'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: on-niagara-police-crime-reports
   name: Niagara Regional Police crime reports map
@@ -23615,6 +23615,93 @@
   formats:
     - HTML
   frequency: continual
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-ottawa-traffic-cameras
+  name: City of Ottawa traffic camera list and webcam image API
+  description: JSON list of 432 Ottawa city and MTO traffic cameras (number, bilingual name, lat/lon) plus a JPEG image endpoint per camera; documented images refresh every 60 s.
+  url: https://open.ottawa.ca/documents/7567f27085814487ae6df41170ea2ebf
+  docs_url: https://traffic.ottawa.ca/opendata_info
+  type: api
+  publisher: City of Ottawa
+  jurisdiction:
+    level: municipal
+    region: 'ON'
+    place: Ottawa
+  subjects:
+    - transport
+  keywords:
+    - traffic cameras
+    - caméras de circulation
+  licence: municipal-ogl
+  licence_url: https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0
+  openness_note: The camera list JSON is keyless; the documented image API (/opendata/camera) needs a free certificate from a registration form and limits each user id to one request per 60 seconds.
+  formats:
+    - JSON
+    - JPEG
+  frequency: realtime
+  auth: free-key
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-york-region-traffic-cameras
+  name: York Region traffic cameras and camera image feed
+  description: ArcGIS layer of 394 York Region traffic cameras on regional roads, each with a direct JPEG snapshot URL (ww5.yorkmaps.ca/webtrafficimages/locNN.jpg) for live conditions.
+  url: https://insights-york.opendata.arcgis.com/datasets/a30c307c24524130845a7c6095e58997_0
+  docs_url: https://insights-york.opendata.arcgis.com/documents/e24962903b8b4677aa939d7d356603fb
+  type: api
+  publisher: Regional Municipality of York
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: York Region
+  subjects:
+    - transport
+  keywords:
+    - traffic cameras
+    - caméras de circulation
+  licence: municipal-ogl
+  licence_url: https://insights-york.opendata.arcgis.com/pages/open-data-licence
+  formats:
+    - ArcGIS REST
+    - GeoJSON
+    - CSV
+    - JPEG
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: on-nittec-niagara-cameras-border-delays
+  name: NITTEC Niagara Frontier cameras and border crossing delays (JSON)
+  description: 'JSON behind the NITTEC map: 209 cameras (MTO, Peace Bridge, Niagara Falls bridges, NY) with snapshot URLs, plus live car/truck delays both ways at Peace, Rainbow and Lewiston-Queenston.'
+  url: https://www.nittec.org/cameras/
+  docs_url: https://www.nittec.org/content/json/nittec.js
+  type: api
+  publisher: Niagara International Transportation Technology Coalition (NITTEC)
+  jurisdiction:
+    level: regional
+    region: 'ON'
+    place: Niagara Region (with Buffalo-Niagara, New York)
+  subjects:
+    - transport
+  keywords:
+    - traffic cameras
+    - caméras de circulation
+  licence: restricted
+  licence_url: https://www.nittec.org/terms-of-service/
+  openness_note: Undocumented JSON used by the NITTEC web map. Terms grant no licence to copy, distribute or republish content without written permission; viewing for traveller information only.
+  formats:
+    - JSON
+  frequency: realtime
   auth: none
   verified:
     date: '2026-12-04'

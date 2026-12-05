@@ -1707,7 +1707,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 0032ce54-c5dd-4b66-99a0-320a7b5e99f2
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -2346,7 +2346,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 2916fad5-ebcc-4c86-b0f3-4f619b29f412
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -5475,8 +5475,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: ogp-cbsa-traveller-volumes
   name: CBSA Traveller Volumes by Port of Entry
@@ -5544,8 +5544,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: gac-project-browser
   name: Global Affairs Canada Project Browser (International Assistance)
@@ -6051,7 +6051,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: hc-noc-api
   name: Health Canada Notice of Compliance (NOC) Database API
   description: Drug approvals (Notices of Compliance) for human and veterinary drugs since 1994 via JSON/XML API and bulk extract; for tracking market authorizations.
@@ -6408,8 +6407,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: aafc-drought-monitor
   name: Canadian Drought Monitor
@@ -6507,8 +6506,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: ogp-ingenium-artifacts
   name: Ingenium Artifact Collection Open Data
@@ -6628,7 +6627,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: ogp-cafc-fraud-reports
   name: Canadian Anti-Fraud Centre Fraud Reporting System Data
   description: Fraud and identity-crime reports to the CAFC by fraud type, solicitation method, victim age/province and dollar loss; for fraud trend analysis.
@@ -7421,8 +7419,8 @@
     - https://open.canada.ca/data/en/dataset/60fcbe6c-b3eb-4c2d-a4f3-da9ab6679880
   verified:
     date: '2026-12-04'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: space-weather-canada-data
   name: Space Weather Canada data
@@ -7444,8 +7442,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: error
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: dfo-meds-wave-data
   name: DFO MEDS wave data (buoys)
@@ -9328,8 +9326,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: cnsc-radionuclide-release-datasets
   name: CNSC Radionuclide Release Datasets
@@ -11184,8 +11182,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: nrcan-passive-control-networks
   name: Canadian passive geodetic control networks
@@ -14991,8 +14989,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: hc-mdel-listing
   name: Medical Devices Establishment Licence (MDEL) Listing
@@ -17390,7 +17388,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: nrcan-national-forest-inventory
   name: National Forest Inventory (NFI)
   name_fr: Inventaire forestier national (IFN)
@@ -17414,8 +17411,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: kba-canada
   name: Key Biodiversity Areas of Canada
@@ -18389,8 +18386,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: cfi-funded-projects-dashboard
   name: CFI funded projects dashboard and dataset
@@ -19826,8 +19823,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: cbsa-sima-measures-in-force
   name: CBSA anti-dumping and countervailing duty measures in force (SIMA)
@@ -19851,8 +19848,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: gac-trade-investment-agreements
   name: Canada's international trade and investment agreements (Global Affairs Canada)
@@ -19900,8 +19897,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: ised-key-small-business-statistics
   name: Key Small Business Statistics (ISED SME Research and Statistics)
@@ -21879,8 +21876,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: irb-statistics
   name: Immigration and Refugee Board statistics
@@ -29047,8 +29044,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: cirnac-modern-treaties
   name: Modern treaties (comprehensive land claim and self-government agreement boundaries)
@@ -33750,7 +33747,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: ircc-cuaet-key-figures
   name: 'Canada-Ukraine authorization for emergency travel (CUAET): key figures'
   description: IRCC figures on CUAET applications received and approved and Ukrainian arrivals to Canada; page no longer updated, kept for reference.
@@ -33775,7 +33771,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: ircc-welcome-afghans-key-figures
   name: '#WelcomeAfghans: key figures'
   description: IRCC key figures on Afghan refugees and vulnerable Afghans resettled by program (special immigration measures, humanitarian, extended family).
@@ -33800,7 +33795,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: pch-nso-sport-funding
   name: National Sport Organizations funding (Sport Support Program, Athlete Assistance Program, Hosting Program)
   name_fr: Organismes nationaux de sport - financement (Programme de soutien au sport, Programme d'aide aux athlètes, Programme d'accueil)
@@ -33826,7 +33820,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: sic-canadian-anti-doping-registry
   name: Canadian Anti-Doping Registry (sanctioned athletes and support personnel)
   name_fr: Registre canadien antidopage
@@ -37738,7 +37731,7 @@
     platform: ckan
     endpoint: https://open.canada.ca/data/api/action
     id: 98abeb62-7c76-4dfb-a134-1551f55ede55
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -42730,8 +42723,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: vanier-cgs-results
   name: Vanier Canada Graduate Scholarships results (scholar lists by year)
@@ -47543,8 +47536,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: edc-reporting-on-transactions
   name: Export Development Canada reporting on transactions (individual and aggregate)
@@ -50781,7 +50774,7 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: blocked
+    status: ok
     code: 200
     via: http
 - id: csa-national-registration-search
@@ -54630,7 +54623,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: cfia-registered-livestock-feeds
   name: List of Registered Livestock Feeds in Canada
   description: CFIA searchable list of livestock feeds registered under the Feeds Regulations by product name; companion to CFIA's list of approved feed ingredients.
@@ -56149,8 +56141,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: rsf-grants-awarded
   name: Research Support Fund grants awarded by institution
@@ -59274,7 +59266,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: cmi-pier21-ship-arrival-database
   name: Pier 21 Ship Arrival Database (Halifax, 1928-1971)
   description: Searchable scheduled arrivals of passenger ships at Pier 21 in Halifax, 1928-1971, for immigration and family history research.
@@ -59573,8 +59564,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: error
+    code: null
     via: http
 - id: ipums-napp-historical-census-microdata
   name: North Atlantic Population Project (NAPP) historical census microdata incl. Canada
@@ -65570,8 +65561,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: esdc-employment-equity-act-annual-report-tables
   name: Employment Equity Act annual report supplementary tables (federally regulated private sector)
@@ -66104,7 +66095,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: ircc-annual-report-parliament-immigration-2026
   name: 2026 Annual Report to Parliament on Immigration
   name_fr: Rapport annuel au Parlement sur l’immigration 2026
@@ -66202,8 +66192,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: timeout
+    code: null
     via: http
 - id: irb-national-documentation-packages
   name: IRB National Documentation Packages (country of origin information)
@@ -69583,7 +69573,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: pch-multisport-service-organizations-directory
   name: National Multisport Service Organizations funded by Sport Canada (directory)
   name_fr: Organismes nationaux de services multisports (répertoire)
@@ -69608,7 +69597,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: nrcan-atlas-ice-skating-participation
   name: 'Winter Sports Participation: Ice Skating Participation Rates (Atlas of Canada map)'
   name_fr: Pratique des sports d'hiver - Patinage (taux de participation)
@@ -70817,7 +70805,6 @@
     status: ok
     code: 200
     via: http
-    final_url: https://www.canada.ca/errors/404.html
 - id: gc-news-api
   name: Government of Canada news API (Canada.ca news centre feed)
   name_fr: API des nouvelles du gouvernement du Canada
@@ -73338,8 +73325,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: msc-casr-surface-reanalysis
   name: Canadian Surface Reanalysis (CaSR)
@@ -73366,8 +73353,7 @@
 - id: msc-naefs
   name: North American Ensemble Forecast System (NAEFS)
   description: Combined MSC and US NWS ensemble forecasts giving 1-14 day probabilistic guidance seamless across Canada, the US and Mexico, as GRIB2 on the Datamart.
-  url: https://dd.weather.gc.ca/today/ensemble/naefs/
-  docs_url: https://eccc-msc.github.io/open-data/msc-data/nwp_naefs/readme_naefs_en/
+  url: https://eccc-msc.github.io/open-data/msc-data/nwp_naefs/readme_naefs_en/
   type: bulk
   publisher: Environment and Climate Change Canada (Meteorological Service of Canada)
   jurisdiction:
@@ -73383,8 +73369,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: ok
-    code: 200
+    status: broken
+    code: 404
     via: http
 - id: msc-caps-arctic-prediction
   name: Canadian Arctic Prediction System (CAPS) [experimental]
@@ -73497,8 +73483,8 @@
   auth: none
   verified:
     date: '2026-12-04'
-    status: timeout
-    code: null
+    status: ok
+    code: 200
     via: http
 - id: msc-scribe-nowcasting-matrices
   name: Scribe Nowcasting Matrices (Integrated Nowcasting System)
@@ -75133,6 +75119,59 @@
     endpoint: https://open.canada.ca/data/api/action
     id: 69c68f22-8a2a-43d1-8f4e-4017e3ffebba
   metadata_modified: '2025-10-24'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: sibc-seaway-international-bridge-cameras
+  name: Seaway International Bridge cameras (Cornwall-Massena)
+  name_fr: Caméras du pont international de la Voie maritime (Cornwall-Massena)
+  description: Live JPEG snapshots from the North and South Seaway International Bridge cameras at fixed URLs (cameras.sibc.ca/north|south/snap_c1.jpg); viewer reloads every 5 s.
+  url: https://cameras.sibc.ca/
+  docs_url: https://sibc.ca/bridge-cameras/
+  type: dataset
+  publisher: Seaway International Bridge Corporation (Federal Bridge Corporation joint venture)
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  keywords:
+    - traffic cameras
+    - caméras de circulation
+  licence: terms-of-use
+  openness_note: No licence or reuse terms published on sibc.ca; copyright presumed reserved. Parent Federal Bridge Corporation terms allow personal non-commercial viewing only.
+  formats:
+    - JPEG
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: slsmc-seaway-bridge-status
+  name: St. Lawrence Seaway lift bridge status (Welland Canal and Montréal area)
+  name_fr: État des ponts levants de la Voie maritime du Saint-Laurent
+  description: Live HTML status of Seaway lift bridges carrying roads (available, raising soon, up) with next-lift times for Welland Canal, Montréal South Shore, Kahnawake and Salaberry-Beauharnois; no API.
+  url: https://greatlakes-seaway.com/en/recreational-boating/bridge-status/
+  type: dataset
+  publisher: St. Lawrence Seaway Management Corporation
+  jurisdiction:
+    level: federal
+    region: CA
+  subjects:
+    - transport
+  keywords:
+    - bridge status
+  licence: terms-of-use
+  licence_url: https://greatlakes-seaway.com/en/terms-and-conditions/
+  openness_note: Server-rendered HTML only (also in an Android app); no feed, API or open licence. Not camera imagery.
+  formats:
+    - HTML
+  frequency: realtime
+  auth: none
   verified:
     date: '2026-12-04'
     status: ok

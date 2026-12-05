@@ -115,8 +115,8 @@
    "used_by": [
     "nrcan-national-forestry-database:docs_url"
    ],
-   "status": "timeout",
-   "code": null,
+   "status": "ok",
+   "code": 200,
    "final_url": "http://nfdp.ccfm.org/"
   },
   {
@@ -187,11 +187,48 @@
   {
    "url": "https://511.gnb.ca/developers/doc",
    "used_by": [
-    "nb-511:url"
+    "nb-511:url",
+    "nb-511-cameras-endpoint:docs_url"
    ],
    "status": "ok",
    "code": 200,
    "final_url": "https://511.gnb.ca/developers/doc"
+  },
+  {
+   "url": "https://511.gnb.ca/help/endpoint/cameras",
+   "used_by": [
+    "nb-511-cameras-endpoint:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://511.gnb.ca/help/endpoint/cameras"
+  },
+  {
+   "url": "https://511.gov.pe.ca/",
+   "used_by": [
+    "pe-511-highway-cameras:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://511.gov.pe.ca/"
+  },
+  {
+   "url": "https://511.gov.pe.ca/List/Cameras",
+   "used_by": [
+    "pe-511-highway-cameras:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://511.gov.pe.ca/List/Cameras"
+  },
+  {
+   "url": "https://511.gov.pe.ca/about/disclaimer",
+   "used_by": [
+    "pe-511-highway-cameras:licence_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://511.gov.pe.ca/about/disclaimer"
   },
   {
    "url": "https://511.novascotia.ca/",
@@ -205,11 +242,30 @@
   {
    "url": "https://511nl.ca/developers/doc",
    "used_by": [
-    "nl-511:url"
+    "nl-511:url",
+    "nl-511-cameras-endpoint:docs_url"
    ],
    "status": "ok",
    "code": 200,
    "final_url": "https://511nl.ca/developers/doc"
+  },
+  {
+   "url": "https://511nl.ca/help/endpoint/cameras",
+   "used_by": [
+    "nl-511-cameras-endpoint:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://511nl.ca/help/endpoint/cameras"
+  },
+  {
+   "url": "https://511nl.ca/terms",
+   "used_by": [
+    "nl-511-cameras-endpoint:licence_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://511nl.ca/terms"
   },
   {
    "url": "https://511on.ca/developers/doc",
@@ -221,13 +277,32 @@
    "final_url": "https://511on.ca/developers/doc"
   },
   {
+   "url": "https://511yukon.ca/about/disclaimer",
+   "used_by": [
+    "yt-511-cameras-endpoint:licence_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://511yukon.ca/about/disclaimer"
+  },
+  {
    "url": "https://511yukon.ca/developers/doc",
    "used_by": [
-    "yt-511:url"
+    "yt-511:url",
+    "yt-511-cameras-endpoint:docs_url"
    ],
    "status": "ok",
    "code": 200,
    "final_url": "https://511yukon.ca/developers/doc"
+  },
+  {
+   "url": "https://511yukon.ca/help/endpoint/cameras",
+   "used_by": [
+    "yt-511-cameras-endpoint:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://511yukon.ca/help/endpoint/cameras"
   },
   {
    "url": "https://a100.gov.bc.ca/pub/eswp/",
@@ -1415,8 +1490,8 @@
    "used_by": [
     "cer-pipeline-profiles:url"
    ],
-   "status": "timeout",
-   "code": null,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://apps.cer-rec.gc.ca/PPS/en/pipeline-profiles"
   },
   {
@@ -1656,6 +1731,24 @@
    "final_url": "https://bixi.com/en/open-data/"
   },
   {
+   "url": "https://bluewaterbridge.ca/terms-and-conditions/",
+   "used_by": [
+    "on-blue-water-bridge-traffic-cameras:licence_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://bluewaterbridge.ca/terms-and-conditions/"
+  },
+  {
+   "url": "https://bluewaterbridge.ca/traffic/",
+   "used_by": [
+    "on-blue-water-bridge-traffic-cameras:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://bluewaterbridge.ca/traffic/"
+  },
+  {
    "url": "https://borealisdata.ca/",
    "used_by": [
     "borealis-dataverse:url"
@@ -1845,9 +1938,10 @@
     "odesi-census-1901-national-sample:url",
     "odesi-census-1901-national-sample:licence_url"
    ],
-   "status": "ok",
-   "code": 200,
-   "final_url": "https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/RL4ROU"
+   "status": "error",
+   "code": null,
+   "final_url": "https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/RL4ROU",
+   "detail": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
    "url": "https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/RTXRZA",
@@ -2008,13 +2102,22 @@
    "final_url": "https://cado.eservices.gov.nl.ca/"
   },
   {
+   "url": "https://cameras.sibc.ca/",
+   "used_by": [
+    "sibc-seaway-international-bridge-cameras:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://cameras.sibc.ca/"
+  },
+  {
    "url": "https://campbellcloud.io/map_index.php",
    "used_by": [
     "pe-agricultural-weather-network:docs_url"
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://auth.campbellcloud.io/realms/campbell-cloud/protocol/openid-connect/auth?client_id=legacy-login&state=733946fb-83dd-4821-8074-c2e497f183a0&redirect_uri=https%3A%2F%2Flogin.campbellcloud.io%2F%3Fredirect%3Dhttp%253A%252F%252Fcampbellcloud.io%252Fmap_index.php%26auth_callback%3D1&scope=openid&response_type=code"
+   "final_url": "https://auth.campbellcloud.io/realms/campbell-cloud/protocol/openid-connect/auth?client_id=legacy-login&state=36a7864b-8cef-4a38-a66d-71765af2122d&redirect_uri=https%3A%2F%2Flogin.campbellcloud.io%2F%3Fredirect%3Dhttp%253A%252F%252Fcampbellcloud.io%252Fmap_index.php%26auth_callback%3D1&scope=openid&response_type=code"
   },
   {
    "url": "https://canadacouncil.ca/research/data-tables",
@@ -10737,8 +10840,8 @@
    "used_by": [
     "gac-travel-advisories:url"
    ],
-   "status": "timeout",
-   "code": null,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json"
   },
   {
@@ -18165,6 +18268,15 @@
    "final_url": "https://data.winnipeg.ca/dataset/Plow-Zones/39ur-higg"
   },
   {
+   "url": "https://data.winnipeg.ca/d/42pk-2u2c",
+   "used_by": [
+    "mb-winnipeg-tmc-traffic-cameras:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://data.winnipeg.ca/Transportation-Planning-Traffic-Management/Traffic-Signal-Inventory-Cameras-Detail/42pk-2u2c"
+  },
+  {
    "url": "https://data.winnipeg.ca/d/46sc-6jrs",
    "used_by": [
     "mb-winnipeg-traffic-counts:url"
@@ -19138,6 +19250,7 @@
     "mb-winnipeg-vacant-property-fires:licence_url",
     "mb-winnipeg-vacant-building-orders:licence_url",
     "mb-winnipeg-covid-bylaw-enforcement:licence_url",
+    "mb-winnipeg-tmc-traffic-cameras:licence_url",
     "mb-school-enrolments-winnipeg-portal:licence_url"
    ],
    "status": "ok",
@@ -19257,8 +19370,8 @@
    "used_by": [
     "eccc-citypage-weather:docs_url"
    ],
-   "status": "timeout",
-   "code": null,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://dd.weather.gc.ca/today/citypage_weather/"
   },
   {
@@ -19266,8 +19379,8 @@
    "used_by": [
     "msc-naefs:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "broken",
+   "code": 404,
    "final_url": "https://dd.weather.gc.ca/today/ensemble/naefs/"
   },
   {
@@ -19275,8 +19388,8 @@
    "used_by": [
     "msc-hurricane-tracks:url"
    ],
-   "status": "timeout",
-   "code": null,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://dd.weather.gc.ca/today/hurricanes/"
   },
   {
@@ -19293,8 +19406,8 @@
    "used_by": [
     "msc-meteocode-forecasts:url"
    ],
-   "status": "timeout",
-   "code": null,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://dd.weather.gc.ca/today/meteocode/"
   },
   {
@@ -19311,8 +19424,8 @@
    "used_by": [
     "eccc-cansips-hindcast:docs_url"
    ],
-   "status": "timeout",
-   "code": null,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://dd.weather.gc.ca/today/model_cansips/100km/hindcast/"
   },
   {
@@ -19329,8 +19442,8 @@
    "used_by": [
     "eccc-gdsps-storm-surge:docs_url"
    ],
-   "status": "timeout",
-   "code": null,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://dd.weather.gc.ca/today/model_gdsps/"
   },
   {
@@ -19392,8 +19505,8 @@
    "used_by": [
     "eccc-ohps-st-lawrence:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "broken",
+   "code": 404,
    "final_url": "https://dd.weather.gc.ca/today/model_ohps/slfe/"
   },
   {
@@ -19491,8 +19604,8 @@
    "used_by": [
     "nb-fire-weather-network:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "broken",
+   "code": 404,
    "final_url": "https://dd.weather.gc.ca/today/observations/swob-ml/partners/nb-firewx/"
   },
   {
@@ -19743,8 +19856,8 @@
    "used_by": [
     "hc-drug-health-products-portal:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://dhpp.hpfb-dgpsa.ca/"
   },
   {
@@ -21737,6 +21850,15 @@
    "final_url": "https://economicdashboard.alberta.ca/"
   },
   {
+   "url": "https://edmontontrafficcam.com/",
+   "used_by": [
+    "ab-edmonton-traffic-cameras:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://edmontontrafficcam.com/"
+  },
+  {
    "url": "https://efis.fma.csc.gov.on.ca/fir/index.php/en/open-data/",
    "used_by": [
     "on-financial-information-return:url"
@@ -22962,8 +23084,8 @@
    "used_by": [
     "nrcan-geomagnetic-data:url"
    ],
-   "status": "timeout",
-   "code": null,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://geomag.nrcan.gc.ca/data-donnee/sd-en.php"
   },
   {
@@ -24239,6 +24361,24 @@
    "final_url": "https://gpt.mapstrat.com/current/google_transit.zip"
   },
   {
+   "url": "https://greatlakes-seaway.com/en/recreational-boating/bridge-status/",
+   "used_by": [
+    "slsmc-seaway-bridge-status:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://greatlakes-seaway.com/en/recreational-boating/bridge-status/"
+  },
+  {
+   "url": "https://greatlakes-seaway.com/en/terms-and-conditions/",
+   "used_by": [
+    "slsmc-seaway-bridge-status:licence_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://greatlakes-seaway.com/en/terms-and-conditions/"
+  },
+  {
    "url": "https://greatlakes-seaway.com/en/the-seaway/facts-figures/traffic-reports/",
    "used_by": [
     "slsmc-seaway-traffic-reports:url"
@@ -24332,6 +24472,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://guides.dataverse.org/en/latest/api/"
+  },
+  {
+   "url": "https://halifaxharbourbridges.ca/traffic/",
+   "used_by": [
+    "ns-halifax-harbour-bridges-traffic-cams:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://halifaxharbourbridges.ca/traffic/"
   },
   {
    "url": "https://halloffamers.sportshall.ca/",
@@ -24875,6 +25024,15 @@
    "final_url": "https://hotline.gov.sk.ca/"
   },
   {
+   "url": "https://hotline.gov.sk.ca/cctv",
+   "used_by": [
+    "sk-highway-hotline-cameras:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://hotline.gov.sk.ca/cctv"
+  },
+  {
    "url": "https://hpr-rps.hres.ca/",
    "used_by": [
     "hc-drug-health-product-register:url"
@@ -25100,6 +25258,15 @@
    "final_url": "https://insights-york.opendata.arcgis.com/datasets/969d881843d54eac98531b7db9386cf7"
   },
   {
+   "url": "https://insights-york.opendata.arcgis.com/datasets/a30c307c24524130845a7c6095e58997_0",
+   "used_by": [
+    "on-york-region-traffic-cameras:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://insights-york.opendata.arcgis.com/datasets/a30c307c24524130845a7c6095e58997_0"
+  },
+  {
    "url": "https://insights-york.opendata.arcgis.com/datasets/a94a1fdce44f4bc391ec4dfb693e1a95_1",
    "used_by": [
     "on-york-region-red-light-cameras:url"
@@ -25199,6 +25366,15 @@
    "final_url": "https://insights-york.opendata.arcgis.com/datasets/york-region-food-network-community-food-asset-locations-data"
   },
   {
+   "url": "https://insights-york.opendata.arcgis.com/documents/e24962903b8b4677aa939d7d356603fb",
+   "used_by": [
+    "on-york-region-traffic-cameras:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://insights-york.opendata.arcgis.com/documents/e24962903b8b4677aa939d7d356603fb"
+  },
+  {
    "url": "https://insights-york.opendata.arcgis.com/pages/open-data-licence",
    "used_by": [
     "on-york-region-waste-diversion-statistics:licence_url",
@@ -25213,7 +25389,8 @@
     "on-york-seniors-vulnerability:licence_url",
     "on-york-active-development-applications:licence_url",
     "on-york-vision-zero-countermeasures:licence_url",
-    "on-york-senior-safety-zones:licence_url"
+    "on-york-senior-safety-zones:licence_url",
+    "on-york-region-traffic-cameras:licence_url"
    ],
    "status": "ok",
    "code": 200,
@@ -25415,8 +25592,8 @@
    "used_by": [
     "ised-canadian-industry-statistics:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://ised-isde.canada.ca/app/ixb/cis/search-recherche?lang=eng"
   },
   {
@@ -25626,6 +25803,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://legacy.winnipeg.ca/cao/reports/2024-Compensation-Disclosure.pdf"
+  },
+  {
+   "url": "https://legacy.winnipeg.ca/publicworks/transportation/TMC/cameras.stm",
+   "used_by": [
+    "mb-winnipeg-tmc-traffic-cameras:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://legacy.winnipeg.ca/publicworks/transportation/TMC/cameras.stm"
   },
   {
    "url": "https://legacy.winnipeg.ca/waterandwaste/drainageflooding/rainfallReports/default.stm",
@@ -26731,17 +26917,17 @@
    "used_by": [
     "nrcan-national-forest-inventory:url"
    ],
-   "status": "timeout",
-   "code": null,
-   "final_url": "https://nfi.nfis.org/en/"
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://nfi.nfis.org/en"
   },
   {
    "url": "https://nfi.nfis.org/en/standardreports",
    "used_by": [
     "nrcan-national-forest-inventory:docs_url"
    ],
-   "status": "timeout",
-   "code": null,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://nfi.nfis.org/en/standardreports"
   },
   {
@@ -26749,8 +26935,8 @@
    "used_by": [
     "on-niagara-open-data:url"
    ],
-   "status": "timeout",
-   "code": null,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://niagaraopendata.ca/"
   },
   {
@@ -26767,8 +26953,8 @@
    "used_by": [
     "on-niagara-falls-firearms-bylaw-area:url"
    ],
-   "status": "timeout",
-   "code": null,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://niagaraopendata.ca/dataset/niagara-falls-firearms-bylaw"
   },
   {
@@ -26963,6 +27149,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://www.novascotia.ca/terms"
+  },
+  {
+   "url": "https://novascotia.ca/tran/cameras/all.asp",
+   "used_by": [
+    "ns-highway-webcams:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://novascotia.ca/tran/cameras/all.asp"
   },
   {
    "url": "https://novascotia.ca/water-resources-data-portal/",
@@ -49274,6 +49469,15 @@
    "final_url": "https://open.ottawa.ca/documents/69a9c427b4334d53864eb437ac677afa/about"
   },
   {
+   "url": "https://open.ottawa.ca/documents/7567f27085814487ae6df41170ea2ebf",
+   "used_by": [
+    "on-ottawa-traffic-cameras:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://open.ottawa.ca/documents/7567f27085814487ae6df41170ea2ebf"
+  },
+  {
    "url": "https://open.ottawa.ca/documents/84bf22a59087417e96873534337fc049",
    "used_by": [
     "on-ottawa-cultural-experiences-inventory:url"
@@ -54337,6 +54541,15 @@
    "final_url": "https://opendata.vancouver.ca/explore/assets/water-distribution-mains/"
   },
   {
+   "url": "https://opendata.vancouver.ca/explore/dataset/web-cam-url-links/",
+   "used_by": [
+    "bc-vancouver-web-cams:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://opendata.vancouver.ca/explore/assets/web-cam-url-links/"
+  },
+  {
    "url": "https://opendata.vancouver.ca/explore/dataset/zoning-districts-and-labels/",
    "used_by": [
     "vancouver-zoning:url"
@@ -54410,7 +54623,8 @@
     "bc-vancouver-libraries:licence_url",
     "bc-vancouver-film-office-work-areas:licence_url",
     "bc-vancouver-fire-halls:licence_url",
-    "bc-vancouver-dfps-water-mains:licence_url"
+    "bc-vancouver-dfps-water-mains:licence_url",
+    "bc-vancouver-web-cams:licence_url"
    ],
    "status": "ok",
    "code": 200,
@@ -55683,7 +55897,8 @@
     "on-ottawa-dogs-in-parks-designations:licence_url",
     "on-ottawa-recreational-camp-inspections:licence_url",
     "on-ottawa-fire-incident-volume:licence_url",
-    "on-ottawa-paramedic-daily-response-volume:licence_url"
+    "on-ottawa-paramedic-daily-response-volume:licence_url",
+    "on-ottawa-traffic-cameras:licence_url"
    ],
    "status": "blocked",
    "code": 403,
@@ -57146,6 +57361,15 @@
    "final_url": "https://sgi.sk.ca/documents/37148/3755838/5087%20-%20SGI%202023%20TSP%20TAIS%20Report_FINAL_SECURED.pdf"
   },
   {
+   "url": "https://sibc.ca/bridge-cameras/",
+   "used_by": [
+    "sibc-seaway-international-bridge-cameras:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://sibc.ca/bridge-cameras/"
+  },
+  {
    "url": "https://sidait-atris.rcaanc-cirnac.gc.ca/SIDAIT-GEO-ATRIS/",
    "used_by": [
     "cirnac-atris:url"
@@ -57264,10 +57488,9 @@
    "used_by": [
     "space-weather-canada-data:url"
    ],
-   "status": "error",
-   "code": null,
-   "final_url": "https://spaceweather.gc.ca/data-donnee/index-en.php",
-   "detail": "HTTPSConnectionPool(host='spaceweather.gc.ca', port=443): Max retries exceeded with url: /data-donnee/index-en.php (Caused by NewConnectionError(\"HTTPSConnectio"
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://spaceweather.gc.ca/data-donnee/index-en.php"
   },
   {
    "url": "https://species-registry.canada.ca/index-en.html",
@@ -57539,6 +57762,15 @@
    "final_url": "https://tradesecrets.alberta.ca/regulation-resources/data/"
   },
   {
+   "url": "https://traffic.ottawa.ca/opendata_info",
+   "used_by": [
+    "on-ottawa-traffic-cameras:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://traffic.ottawa.ca/opendata_info"
+  },
+  {
    "url": "https://traffic.ottawa.ca/service/events",
    "used_by": [
     "on-ottawa-traffic-events:docs_url"
@@ -57555,6 +57787,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://traffic.ottawa.ca/traffic-map-data-lists-and-resources"
+  },
+  {
+   "url": "https://trafficcams.vancouver.ca/",
+   "used_by": [
+    "bc-vancouver-web-cams:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://trafficcams.vancouver.ca/"
   },
   {
    "url": "https://tso.nbpower.com/Public/en/SystemInformation_realtime.asp",
@@ -57759,8 +58000,8 @@
    "used_by": [
     "nrcan-gpsh-trx-tools:url"
    ],
-   "status": "timeout",
-   "code": null,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://webapp.csrs-scrs.nrcan-rncan.gc.ca/geod/tools-outils/gpsh.php"
   },
   {
@@ -57909,13 +58150,31 @@
    "final_url": "https://wscc.nt.ca/employer-services/employer-rates"
   },
   {
+   "url": "https://www.abbotsford.ca/city-services/transportation-roads/roads/road-cameras",
+   "used_by": [
+    "bc-abbotsford-road-cameras:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.abbotsford.ca/city-services/transportation-roads/roads/road-cameras"
+  },
+  {
+   "url": "https://www.abbotsford.ca/disclaimer",
+   "used_by": [
+    "bc-abbotsford-road-cameras:licence_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.abbotsford.ca/disclaimer"
+  },
+  {
    "url": "https://www.accessenvironment.ene.gov.on.ca/",
    "used_by": [
     "on-access-environment:url"
    ],
    "status": "blocked",
    "code": 200,
-   "final_url": "https://validate.perfdrive.com/93ef4a4a4d78a81dd47b71ab834364b0/?ssa=935bf156-7cd5-4f13-b03b-dbdef5ccf441&ssb=69612250982&ssc=https%3A%2F%2Fwww.accessenvironment.ene.gov.on.ca%2F&ssi=6450fde2-diwa-4666-ac7f-801d1ec21016&ssk=botmanager_support@radware.com&ssm=55546720016064990133728318864874&ssn=1a7db57a3c8c6437797e9a200da0bb8e331a158ba6cb-afd5-4ebc-872a9d&sso=2e365673-a31436da505c443775c84236534d73ab3426b6162185cfa2&ssp=58960687971796412748179642982840943&ssq=54300782941557089413629414170631483350216&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAxNThiYTZjYi1hZmQ1LTRlYmMtODY3My1hMzE0MzZkYTUwNWMxLTE3OTY0Mjk0MTQ4MTkyMzgtMDA0OTM5ODVlNWMzYWNhNGE5ZTEzIn0="
+   "final_url": "https://validate.perfdrive.com/93ef4a4a4d78a81dd47b71ab834364b0/?ssa=7689bc26-6fed-413d-92bc-d8c5e3c34c90&ssb=50679202537&ssc=https%3A%2F%2Fwww.accessenvironment.ene.gov.on.ca%2F&ssi=94e18d62-diwa-4fda-98c5-08f1e8990dc2&ssk=botmanager_support@radware.com&ssm=22074775920660874137929448954911&ssn=f228f378f010cdd46816e4f8fe516963d7cb33a8c032-3b7b-4c84-b7a326&sso=e622ad30-870698398698dd73e16ac4fdebc777fe703f9176e05378aa&ssp=72606514571796446644179646941751858&ssq=13026104875396589684648753861522678429486&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAzM2E4YzAzMi0zYjdiLTRjODQtYmQzMC04NzA2OTgzOTg2OTgxLTE3OTY0NDg3NTM2NTIyNjMtMDA0MGFkNTZhNGUzNDQ5NGFjNTEzIn0="
   },
   {
    "url": "https://www.aer.ca/copyright-and-disclaimer",
@@ -58454,7 +58713,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.albertalobbyistregistry.ca/apex/f?p=171:CMS:17465756940009::::CMS_SITE%2CCMS_PAGE:ABLBY%2CHOME"
+   "final_url": "https://www.albertalobbyistregistry.ca/apex/f?p=171:CMS:11203309824834::::CMS_SITE%2CCMS_PAGE:ABLBY%2CHOME"
   },
   {
    "url": "https://www.alrb.gov.ab.ca/",
@@ -59545,6 +59804,24 @@
    "final_url": "https://www.bcest.bc.ca/decisions/"
   },
   {
+   "url": "https://www.bcferries.com/current-conditions/webcams",
+   "used_by": [
+    "bc-ferries-terminal-webcams:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.bcferries.com/current-conditions/webcams"
+  },
+  {
+   "url": "https://www.bcferries.com/terms-and-conditions",
+   "used_by": [
+    "bc-ferries-terminal-webcams:licence_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.bcferries.com/terms-and-conditions"
+  },
+  {
    "url": "https://www.bchousing.org/research-centre/housing-data/homeless-counts",
    "used_by": [
     "bc-housing-homeless-counts:url"
@@ -59632,8 +59909,8 @@
    "used_by": [
     "dfo-ocean-data-inventory:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.bio.gc.ca/science/data-donnees/base/data-donnees/odi-en.php"
   },
   {
@@ -59697,8 +59974,8 @@
    "used_by": [
     "nrc-cadc:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/"
   },
   {
@@ -59706,8 +59983,8 @@
    "used_by": [
     "csa-blast:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/blast/"
   },
   {
@@ -59715,8 +59992,8 @@
    "used_by": [
     "nrc-cadc-cfht-archive:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/cfht/"
   },
   {
@@ -59724,8 +60001,8 @@
    "used_by": [
     "nrc-cadc-cfhtls:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/cfht/cfhtls.html"
   },
   {
@@ -59734,8 +60011,8 @@
     "nrc-cadc-cgps:docs_url",
     "nrc-cadc-vgps:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/cgps/"
   },
   {
@@ -59744,8 +60021,8 @@
     "nrc-cadc-dao-plate-archive:docs_url",
     "nrc-cadc-dao-science-archive:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/dao/"
   },
   {
@@ -59753,8 +60030,8 @@
    "used_by": [
     "nrc-cadc:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/doc/tap/"
   },
   {
@@ -59762,8 +60039,8 @@
    "used_by": [
     "csa-fuse:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/fuse/"
   },
   {
@@ -59771,8 +60048,8 @@
    "used_by": [
     "nrc-cadc-gemini-archive:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/gemini/"
   },
   {
@@ -59780,8 +60057,8 @@
    "used_by": [
     "nrc-cadc-hst:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/hst/"
   },
   {
@@ -59798,8 +60075,8 @@
    "used_by": [
     "nrc-cadc-iris:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/iris/"
   },
   {
@@ -59807,8 +60084,8 @@
    "used_by": [
     "nrc-cadc-jcmt-archive:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/jcmt/"
   },
   {
@@ -59816,8 +60093,8 @@
    "used_by": [
     "nrc-cadc-macho:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/macho/"
   },
   {
@@ -59825,8 +60102,8 @@
    "used_by": [
     "nrc-cadc-megapipe:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/megapipe/"
   },
   {
@@ -59834,8 +60111,8 @@
    "used_by": [
     "csa-most-science-archive:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/most/"
   },
   {
@@ -59843,8 +60120,8 @@
    "used_by": [
     "nrc-cadc-mont-megantic:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/omm/"
   },
   {
@@ -59861,8 +60138,8 @@
    "used_by": [
     "nrc-cadc-wirwolf:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/wirwolf/"
   },
   {
@@ -59955,7 +60232,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.canada.ca/errors/404.html"
+   "final_url": "https://www.canada.ca/en/canadian-heritage/services/funding/cavco-tax-credits/canadian-film-video-production/performance-results.html"
   },
   {
    "url": "https://www.canada.ca/en/canadian-heritage/services/sport-organizations/national-multisport-service.html",
@@ -59964,7 +60241,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.canada.ca/errors/404.html"
+   "final_url": "https://www.canada.ca/en/canadian-heritage/services/sport-organizations/national-multisport-service.html"
   },
   {
    "url": "https://www.canada.ca/en/canadian-heritage/services/sport-organizations/national.html",
@@ -59973,7 +60250,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.canada.ca/errors/404.html"
+   "final_url": "https://www.canada.ca/en/canadian-heritage/services/sport-organizations/national.html"
   },
   {
    "url": "https://www.canada.ca/en/canadian-heritage/services/sport-organizations/national/funding.html",
@@ -59982,7 +60259,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.canada.ca/errors/404.html"
+   "final_url": "https://www.canada.ca/en/canadian-heritage/services/sport-organizations/national/funding.html"
   },
   {
    "url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables.html",
@@ -60000,7 +60277,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.canada.ca/errors/404.html"
+   "final_url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/official-military-history-lineages/lineages.html"
   },
   {
    "url": "https://www.canada.ca/en/employment-social-development/corporate/portfolio/labour/programs/employment-equity/reports.html",
@@ -60009,7 +60286,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.canada.ca/errors/404.html"
+   "final_url": "https://www.canada.ca/en/employment-social-development/corporate/portfolio/labour/programs/employment-equity/reports.html"
   },
   {
    "url": "https://www.canada.ca/en/employment-social-development/corporate/portfolio/labour/programs/employment-equity/reports/2025-annual/supplementary-tables.html",
@@ -60036,7 +60313,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.canada.ca/errors/404.html"
+   "final_url": "https://www.canada.ca/en/environment-climate-change/services/environmental-enforcement/notifications.html"
   },
   {
    "url": "https://www.canada.ca/en/environment-climate-change/services/environmental-indicators.html",
@@ -60054,7 +60331,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.canada.ca/errors/404.html"
+   "final_url": "https://www.canada.ca/en/environment-climate-change/services/environmental-indicators/global-trends-conserved-areas.html"
   },
   {
    "url": "https://www.canada.ca/en/environment-climate-change/services/water-overview/quantity/monitoring/survey/data-products-services/national-archive-hydat.html",
@@ -60072,7 +60349,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.canada.ca/errors/404.html"
+   "final_url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/automated-decision-making/algorithmic-impact-assessment.html"
   },
   {
    "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/pesticides-pest-management/corporate-plans-reports/pest-control-products-sales-report.html",
@@ -60081,7 +60358,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.canada.ca/errors/404.html"
+   "final_url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/pesticides-pest-management/corporate-plans-reports/pest-control-products-sales-report.html"
   },
   {
    "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/medeffect-canada/adverse-reaction-database/canada-vigilance-online-database-data-extract.html",
@@ -60090,7 +60367,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.canada.ca/errors/404.html"
+   "final_url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/medeffect-canada/adverse-reaction-database/canada-vigilance-online-database-data-extract.html"
   },
   {
    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2027-2029.html",
@@ -60135,7 +60412,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.canada.ca/errors/404.html"
+   "final_url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/reports-statistics/statistics-open-data/immigration-stats.html"
   },
   {
    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html",
@@ -60153,7 +60430,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.canada.ca/errors/404.html"
+   "final_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/ukraine-measures/key-figures.html"
   },
   {
    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/refugees/afghanistan/key-figures.html",
@@ -60162,7 +60439,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.canada.ca/errors/404.html"
+   "final_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/refugees/afghanistan/key-figures.html"
   },
   {
    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/refugees/asylum-claims.html",
@@ -60171,7 +60448,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.canada.ca/errors/404.html"
+   "final_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/refugees/asylum-claims.html"
   },
   {
    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/designated-learning-institutions-list.html",
@@ -60243,7 +60520,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.canada.ca/errors/404.html"
+   "final_url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/income-statistics-gst-hst-statistics.html"
   },
   {
    "url": "https://www.canada.ca/en/revenue-agency/services/charities-giving/other-organizations-that-issue-donation-receipts-qualified-donees/other-qualified-donees-listings/list-registered-journalism-organizations.html",
@@ -60261,7 +60538,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.canada.ca/errors/404.html"
+   "final_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/deductions-credits-expenses/digital-news-subscription/list-qualifying-digital-news-subscriptions.html"
   },
   {
    "url": "https://www.canada.ca/en/transparency/terms.html",
@@ -60469,6 +60746,16 @@
    "final_url": "https://www.carte-igo.donneesquebec.ca/"
   },
   {
+   "url": "https://www.cascadegatewaydata.com/Api",
+   "used_by": [
+    "bc-cascade-gateway-border-data-api:url",
+    "bc-cascade-gateway-border-data-api:licence_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.cascadegatewaydata.com/Api"
+  },
+  {
    "url": "https://www.cbc.ca/aboutcbc/discover/termsofuse.html",
    "used_by": [
     "cbc-beyond-94:licence_url"
@@ -60491,8 +60778,8 @@
    "used_by": [
     "cbsa-removal-statistics:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cbsa-asfc.gc.ca/agency-agence/reports-rapports/security-securite/removals-renvois-eng.html"
   },
   {
@@ -60500,8 +60787,8 @@
    "used_by": [
     "cbsa-border-wait-times:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cbsa-asfc.gc.ca/bwt-taf/bwt-eng.csv"
   },
   {
@@ -60509,8 +60796,8 @@
    "used_by": [
     "cbsa-stolen-vehicle-interceptions:licence_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cbsa-asfc.gc.ca/help-aide/in-ai-eng.html"
   },
   {
@@ -60518,8 +60805,8 @@
    "used_by": [
     "cbsa-detention-statistics:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cbsa-asfc.gc.ca/security-securite/detent/qstat-eng.html"
   },
   {
@@ -60527,8 +60814,8 @@
    "used_by": [
     "cbsa-stolen-vehicle-interceptions:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cbsa-asfc.gc.ca/security-securite/seizure-saisie-eng.html"
   },
   {
@@ -60536,8 +60823,8 @@
    "used_by": [
     "cbsa-sima-measures-in-force:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cbsa-asfc.gc.ca/sima-lmsi/mif-mev/menu-eng.html"
   },
   {
@@ -60545,8 +60832,8 @@
    "used_by": [
     "cbsa-sima-import-statistics:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cbsa-asfc.gc.ca/sima-lmsi/mif-mev/mif-mev-stats-eng.html"
   },
   {
@@ -60554,8 +60841,8 @@
    "used_by": [
     "cbsa-customs-tariff:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/menu-eng.html"
   },
   {
@@ -60691,8 +60978,8 @@
    "used_by": [
     "cerc-chairholders:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cerc.gc.ca/chairholders-titulaires/index-eng.aspx"
   },
   {
@@ -60700,8 +60987,8 @@
    "used_by": [
     "cfref-competition-results:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cfref-apogee.gc.ca/results-resultats/index-eng.aspx"
   },
   {
@@ -60709,8 +60996,8 @@
    "used_by": [
     "crc-chairholders-database:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.chairs-chaires.gc.ca/chairholders-titulaires/index-eng.aspx"
   },
   {
@@ -60896,8 +61183,8 @@
    "used_by": [
     "cirb-status-of-artist-certification-register:licence_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cirb-ccri.gc.ca/en"
   },
   {
@@ -60905,8 +61192,8 @@
    "used_by": [
     "cirb-status-of-artist-certification-register:url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cirb-ccri.gc.ca/en/decisions/certification-register-under-status"
   },
   {
@@ -60914,8 +61201,8 @@
    "used_by": [
     "cirb-decisions:docs_url"
    ],
-   "status": "ok",
-   "code": 200,
+   "status": "timeout",
+   "code": null,
    "final_url": "https://www.cirb-ccri.gc.ca/en/decisions/decisions"
   },
   {
@@ -66338,6 +66625,24 @@
    "final_url": "https://www.edc.ca/en/about-us/corporate/disclosure/reporting-transactions.html"
   },
   {
+   "url": "https://www.edmonton.ca/conditionsofuse",
+   "used_by": [
+    "ab-edmonton-traffic-cameras:licence_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.edmonton.ca/conditionsofuse"
+  },
+  {
+   "url": "https://www.edmonton.ca/transportation/current-traffic-disruptions",
+   "used_by": [
+    "ab-edmonton-traffic-cameras:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.edmonton.ca/transportation/current-traffic-disruptions"
+  },
+  {
    "url": "https://www.elections.ab.ca/resources/maps/",
    "used_by": [
     "ab-elections-alberta:docs_url"
@@ -67182,7 +67487,8 @@
     "nl-water-resources-portal:licence_url",
     "nl-realtime-water-monitoring:licence_url",
     "nl-land-use-atlas:licence_url",
-    "nl-pnp-aip-invitations-to-apply:licence_url"
+    "nl-pnp-aip-invitations-to-apply:licence_url",
+    "nl-highway-cameras:licence_url"
    ],
    "status": "ok",
    "code": 200,
@@ -67297,22 +67603,31 @@
    "final_url": "https://www.gov.nl.ca/tcar/tourism-division/visitor-and-market-insights/"
   },
   {
+   "url": "https://www.gov.nl.ca/ti/roads/cameras/",
+   "used_by": [
+    "nl-highway-cameras:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.gov.nl.ca/ti/roads/cameras/"
+  },
+  {
    "url": "https://www.gov.nt.ca/en/open-government-licence-northwest-territories",
    "used_by": [
     "licence:nwt-tno"
    ],
-   "status": "timeout",
-   "code": null,
-   "final_url": "https://www.gov.nt.ca/en/open-government-licence-northwest-territories"
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.gov.nt.ca/en/licence-de-gouvernement-ouvert-des-territoires-du-nord-ouest"
   },
   {
    "url": "https://www.gov.nt.ca/en/terms-use",
    "used_by": [
     "nt-tourism-research:licence_url"
    ],
-   "status": "broken",
-   "code": 504,
-   "final_url": "https://www.gov.nt.ca/en/terms-use"
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.gov.nt.ca/en/terms"
   },
   {
    "url": "https://www.gov.nu.ca/copyright",
@@ -67871,6 +68186,33 @@
    "final_url": "https://www.kitchener.ca/council-and-city-administration/data-and-maps/open-data-licence/"
   },
   {
+   "url": "https://www.lethbridge.ca/news-notices-stories/privacy-policy/legal-disclaimers/",
+   "used_by": [
+    "ab-lethbridge-traffic-cameras:licence_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.lethbridge.ca/news-notices-stories/privacy-policy/legal-disclaimers/"
+  },
+  {
+   "url": "https://www.lethbridge.ca/news/posts/a-new-traffic-camera-snaps-to-action-for-smoother-commutes/",
+   "used_by": [
+    "ab-lethbridge-traffic-cameras:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.lethbridge.ca/news/posts/a-new-traffic-camera-snaps-to-action-for-smoother-commutes/"
+  },
+  {
+   "url": "https://www.lethbridge.ca/news/posts/closures-repairs-and-improvements/",
+   "used_by": [
+    "ab-lethbridge-traffic-cameras:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.lethbridge.ca/news/posts/closures-repairs-and-improvements/"
+  },
+  {
    "url": "https://www.li.me/gbfs-terms",
    "used_by": [
     "bc-lime-vancouver-gbfs:licence_url",
@@ -68228,12 +68570,39 @@
    "final_url": "https://www.niagarapolice.ca/what-we-do/community-safety/crime-reports/"
   },
   {
+   "url": "https://www.nittec.org/cameras/",
+   "used_by": [
+    "on-nittec-niagara-cameras-border-delays:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.nittec.org/cameras/"
+  },
+  {
+   "url": "https://www.nittec.org/content/json/nittec.js",
+   "used_by": [
+    "on-nittec-niagara-cameras-border-delays:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.nittec.org/content/json/nittec.js"
+  },
+  {
+   "url": "https://www.nittec.org/terms-of-service/",
+   "used_by": [
+    "on-nittec-niagara-cameras-border-delays:licence_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.nittec.org/terms-of-service/"
+  },
+  {
    "url": "https://www.notmar.gc.ca/index-en.php",
    "used_by": [
     "ccg-notmar:url"
    ],
-   "status": "timeout",
-   "code": null,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://www.notmar.gc.ca/index-en.php"
   },
   {
@@ -68253,6 +68622,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://www.novascotia.ca/search-business-or-non-profit-information-filed-registry-joint-stock-companies"
+  },
+  {
+   "url": "https://www.novascotia.ca/terms",
+   "used_by": [
+    "ns-highway-webcams:licence_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.novascotia.ca/terms"
   },
   {
    "url": "https://www.ntpc.com/customer-service/residential-service/residential-electrical-rates",
@@ -68645,8 +69023,8 @@
    "used_by": [
     "nt-orogo-well-data:docs_url"
    ],
-   "status": "broken",
-   "code": 504,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://www.orogo.gov.nt.ca/en/registry"
   },
   {
@@ -68654,8 +69032,8 @@
    "used_by": [
     "nt-orogo-well-data:licence_url"
    ],
-   "status": "broken",
-   "code": 504,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://www.orogo.gov.nt.ca/en/terms-use"
   },
   {
@@ -68663,8 +69041,8 @@
    "used_by": [
     "nt-orogo-well-data:url"
    ],
-   "status": "broken",
-   "code": 504,
+   "status": "ok",
+   "code": 200,
    "final_url": "https://www.orogo.gov.nt.ca/en/well-data"
   },
   {
@@ -68792,7 +69170,7 @@
    ],
    "status": "ok",
    "code": 200,
-   "final_url": "https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do?methode=afficher"
+   "final_url": "https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do;jsessionid=60D03021B5305EDFC1F5E36C62F402E4?methode=afficher"
   },
   {
    "url": "https://www.pbo-dpb.ca/en/research--recherches/tools--outils",
@@ -68900,7 +69278,7 @@
    ],
    "status": "blocked",
    "code": 200,
-   "final_url": "https://validate.perfdrive.com/?ssa=3727f039-ca56-46e3-be82-647d5447a2f5&ssb=39049200942&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Ffeature%2Fpei-wind-energy&ssi=fa992d51-cbnf-4613-9b87-011898311c2e&ssk=botmanager_support@radware.com&ssm=56153251017521549104476485349276&ssn=17b2ca3106cc95395e4f6fc71f619c42790df2294449-3564-4b3f-9cc67e&sso=cacbcda5-86c1f18e704f4b08dda1f8f05e33d2e275f9e0f050fc7563&ssp=14751676021796492460179649927905603&ssq=50518453038804491230030388608340913969495&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwYmI5NDRlYTMtM2QzNC00NTAyLThmOGUtOGJkMGRkNDI5NmM1MS0xNzk2NDMwMzg4ODcxMC0wMTA4MGNhZmIzYTA1MTIzMjg4MTAiLCJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsIl9fdXptZiI6IjdmOTAwMGYyMjk0NDQ5LTM1NjQtNGIzZi05ZGE1LTg2YzFmMThlNzA0ZjEtMTc5NjQzMDM4ODg3MTAtMDA1OTJhNTFhYTdmYmYzMzdjZTEwIn0="
+   "final_url": "https://validate.perfdrive.com/?ssa=089021dc-8f91-461d-ad74-52feccd8fef2&ssb=17608263768&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Ffeature%2Fpei-wind-energy&ssi=8f1c0428-cbnf-4e21-bea7-4a65c8683508&ssk=botmanager_support@radware.com&ssm=28494084567876807107819205300309&ssn=8bf0dd24115ce24b20e67111dada9e2f03dba5e465e7-94cc-4794-8641b0&sso=ca18160a-64352bc5bee33260aba8e518801a7c5932c7dcef0e9bc11b&ssp=80557036961796460511179646586868118&ssq=61274735026784492674750267149627023159578&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMGVkN2I2ODMtMmVkZS00OTQwLTllMmMtMmNiOTVmYjA5OTlkMS0xNzk2NDUwMjY3NTcyMC0wMTBlMDI5ODViOWMxZDg4NWRkMTAiLCJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsIl9fdXptZiI6IjdmOTAwMGE1ZTQ2NWU3LTk0Y2MtNDc5NC04NjBhLTY0MzUyYmM1YmVlMzEtMTc5NjQ1MDI2NzU3MjAtMDA1NDkzZGQ4OTE4ZWRhYmE5NTEwIn0="
   },
   {
    "url": "https://www.princeedwardisland.ca/en/information/copyright-notice",
@@ -68909,7 +69287,7 @@
    ],
    "status": "blocked",
    "code": 200,
-   "final_url": "https://validate.perfdrive.com/?ssa=51066404-4568-43fd-b3f0-48e917dd9334&ssb=76477222271&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Finformation%2Fcopyright-notice&ssi=a6740502-cbnf-49ff-89e9-380fa5446f51&ssk=botmanager_support@radware.com&ssm=31339656737071906104329075982404&ssn=f81b06d727e9cd7f0004ea31970f5688ea7737f74e35-9e3b-44dc-b45040&sso=b1d35fa1-1be74c130fb0e33ddd86f0b03125c49bb48a30cefcc7fbdb&ssp=91936280801796454127179643674307343&ssq=87709773038927443246330389026885216010563&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsIl9fdXptZiI6IjdmOTAwMDM3Zjc0ZTM1LTllM2ItNDRkYy1iZmExLTFiZTc0YzEzMGZiMDEtMTc5NjQzMDM4OTg2ODAtMDA1MDVmZGQ0OGM0YTU5ODc0ZDEwIiwidXpteCI6IjdmYzAwMGI5ZWU2M2NkLTczNjItNDJlOC1hODdkLTI3M2E1YjI1NWM5YjEtMTc5NjQzMDM4OTg2ODAtMDEwZTU3YjU1OGNlZjllMjYxZTEwIn0="
+   "final_url": "https://validate.perfdrive.com/?ssa=3cb5ec8a-8c5a-4723-8636-ce937b17714f&ssb=28464270466&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Finformation%2Fcopyright-notice&ssi=4d3227a2-cbnf-4ac8-829a-b2c58c8e1740&ssk=botmanager_support@radware.com&ssm=99659014366453894107612152302162&ssn=d2a5ae5ea38f9e8e4c6ac6ca29d4b2005b5b39673932-93aa-4594-8c5c37&sso=501bc56b-0ca850196d8ad302e6f98ec93fe63b5d5a98099822515552&ssp=08241289901796438173179645619620883&ssq=93423625026826936748150268093453186634916&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsIl9fdXptZiI6IjdmOTAwMDM5NjczOTMyLTkzYWEtNDU5NC04NTZiLTBjYTg1MDE5NmQ4YTEtMTc5NjQ1MDI2ODU2MDAtMDA1ZjhmMWI4ODdkMjRmYzJjZTEwIiwidXpteCI6IjdmYzAwMDdjMGM5MGM4LTc3NGQtNGJhMy1hMjQ3LTRmYTU2YTY0OGM0YjEtMTc5NjQ1MDI2ODU2MDAtMDEwYzU0MjEwZDBjYzhmYTQ3NTEwIn0="
   },
   {
    "url": "https://www.princeedwardisland.ca/en/information/economic-development-and-tourism/tourism-statistics",
@@ -68918,7 +69296,7 @@
    ],
    "status": "blocked",
    "code": 200,
-   "final_url": "https://validate.perfdrive.com/?ssa=a2ed27c3-b81a-4e79-8918-b0f1c408586e&ssb=25642280661&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Finformation%2Feconomic-development-and-tourism%2Ftourism-statistics&ssi=3e96557a-cbnf-4fbf-a872-ed13028606b4&ssk=botmanager_support@radware.com&ssm=81219536573571139105225376570612&ssn=2312c8fcca3413da992aa6e5c80845b558f0126fb9a4-7a21-4ab9-97b168&sso=2f82c4f6-ae1f52901f8c2fabd5a514cfb142f8c551b958fa186ece74&ssp=70812176321796457866179647123446026&ssq=57674823039008514029330390963196299454195&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZTUwZmQxYjAtMzQ4Yy00ZTc4LTk3ZjAtZDUxNmZjZjEyYzU2MS0xNzk2NDMwMzkwODM0MC0wMTAxMjk4OTcxZjNiZjUyMGRjMTAiLCJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsIl9fdXptZiI6IjdmOTAwMDEyNmZiOWE0LTdhMjEtNGFiOS05NGY2LWFlMWY1MjkwMWY4YzEtMTc5NjQzMDM5MDgzNDAtMDA1ODNkNTkzZTlhMzgwMTI1MTEwIn0="
+   "final_url": "https://validate.perfdrive.com/?ssa=e81d713a-24ae-4feb-aa9b-2ec2cdc73b45&ssb=37031217575&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Finformation%2Feconomic-development-and-tourism%2Ftourism-statistics&ssi=b55570b2-cbnf-45a3-859b-3196ce619e27&ssk=botmanager_support@radware.com&ssm=18503939237349020106616643929046&ssn=3eff4116d5fb03ceee482bdbfbdd290a8559d3e5d574-d6be-4f52-888ab7&sso=3a626711-9e710cfaca99d41ed9204a37cc9c510a226231d0ed63f36e&ssp=19125011021796466617179643336140417&ssq=08214015026907914320050269192396083267113&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwYmIwMjAzZGEtM2Y2YS00ZGQ2LTgxMzgtYjhkYWU1ZWUyYTczMS0xNzk2NDUwMjY5NTQzMC0wMTA2YjNmZGNiNGEyYmZkY2Y3MTAiLCJfX3V6bWYiOiI3ZjkwMDBkM2U1ZDU3NC1kNmJlLTRmNTItODcxMS05ZTcxMGNmYWNhOTkxLTE3OTY0NTAyNjk1NDMwLTAwNTgwODljMWFjZWQ0YzYwZDUxMCIsInJkIjoicHJpbmNlZWR3YXJkaXNsYW5kLmNhIn0="
   },
   {
    "url": "https://www.princeedwardisland.ca/en/information/finance/geographic-information-systems",
@@ -68927,7 +69305,7 @@
    ],
    "status": "blocked",
    "code": 200,
-   "final_url": "https://validate.perfdrive.com/?ssa=af403165-2d32-41ae-bb98-b798f3e6576e&ssb=79905263965&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Finformation%2Ffinance%2Fgeographic-information-systems&ssi=cbd46ebc-cbnf-4e48-989d-2fae43d10dcf&ssk=botmanager_support@radware.com&ssm=83193754542893485107656226699478&ssn=a32cc019de9eeb7cd6f816ff6ed622828af2679830c3-42d0-451a-9539e0&sso=9559eacd-6904069e9f7542d46eec92a776447deb91c2fe7c77457d2c&ssp=08143206981796455941179641908653243&ssq=31321073039192156348930391656075856084077&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA2Nzk4MzBjMy00MmQwLTQ1MWEtOWFjZC02OTA0MDY5ZTlmNzUxLTE3OTY0MzAzOTE3NzAwLTAwNTAxOTJlYmNjYzc3OTY0ZTIxMCIsInJkIjoicHJpbmNlZWR3YXJkaXNsYW5kLmNhIiwidXpteCI6IjdmYzAwMGNkNDI1OTUwLWQ3MGItNGNlZS1iYTI5LWY4ZjBiZWMzMmUwMzEtMTc5NjQzMDM5MTc3MDAtMDEwNGM5OTE3YTRlYjBmMTE3NDEwIn0="
+   "final_url": "https://validate.perfdrive.com/?ssa=9ac5efc8-97ae-44d8-8d85-e5709e1be944&ssb=42651244696&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Finformation%2Ffinance%2Fgeographic-information-systems&ssi=b11392d3-cbnf-4d7c-a58e-d66ff99ba7ef&ssk=botmanager_support@radware.com&ssm=28506185689917315107685728457186&ssn=d86bec708f7c59d6c681d3dda72bd63d79bffe6755a4-7466-42ca-9ce651&sso=29d0229a-effccb1e1cfcafcac4e5c9eba56a4cda4ab4020979fe726f&ssp=51701007661796452486179642622373638&ssq=24761415027012522777950270621344723802580&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZTk0MGJiNTAtNDFmMC00MDY2LTg4MmEtMDI5YWIwMGE1YWU2MS0xNzk2NDUwMjcwNDk3MC0wMTA3YTk1MmE3M2JmOGQ1MmE3MTAiLCJfX3V6bWYiOiI3ZjkwMDBmZTY3NTVhNC03NDY2LTQyY2EtOTI5YS1lZmZjY2IxZTFjZmMxLTE3OTY0NTAyNzA0OTcwLTAwNWY2YzA3OTRlNjE4YTFmZGMxMCIsInJkIjoicHJpbmNlZWR3YXJkaXNsYW5kLmNhIn0="
   },
   {
    "url": "https://www.princeedwardisland.ca/en/information/finance/gis-products-and-price-list",
@@ -68936,7 +69314,7 @@
    ],
    "status": "blocked",
    "code": 200,
-   "final_url": "https://validate.perfdrive.com/?ssa=dc843df2-fc03-4101-bb3d-2ab50dd103fa&ssb=29946229692&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Finformation%2Ffinance%2Fgis-products-and-price-list&ssi=e5c51c7e-cbnf-422c-bbfe-cb3bf0d2337e&ssk=botmanager_support@radware.com&ssm=92847578256977385108421706060868&ssn=40095ad3082cfb5ce8c1d3c6a7c545f53d76ab10d1fb-6231-4221-9e9450&sso=b5edb3f2-277f3624cfd84376279aa3582af87ccd0b81cf0bd081d395&ssp=43153099041796476087179642216673765&ssq=44427723039227106406330392919737089621233&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsIl9fdXptZiI6IjdmOTAwMGFiMTBkMWZiLTYyMzEtNDIyMS05M2YyLTI3N2YzNjI0Y2ZkODEtMTc5NjQzMDM5MjY4NjAtMDA1YWMyOGJiNDVhMTMwYzk4MzEwIiwidXpteCI6IjdmYzAwMDMzYzhlOGMyLWQ3ZjgtNGIzYS1hYjJhLWVhMDk4M2E5MzM3YzEtMTc5NjQzMDM5MjY4NjAtMDEwYWU0NDAyNzcyNTMyNWE3MTEwIn0="
+   "final_url": "https://validate.perfdrive.com/?ssa=78061c4d-0a93-4e4b-b380-7c98c45c5bd7&ssb=36233214399&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Finformation%2Ffinance%2Fgis-products-and-price-list&ssi=e9ea9c92-cbnf-4692-85a9-1bebd104af64&ssk=botmanager_support@radware.com&ssm=96328819496644011107144824172064&ssn=427235a9a734fbb00a43cd5e904357a03290fdf1dd01-7b94-4116-86dd93&sso=7b080057-516d268ec1c4ed6ae58faeb3eb75b17c6a10ddd90280ac60&ssp=33703859061796449590179645947079092&ssq=84336555027137760622850271143544148533184&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMGNkNmE1NDAtZDg2My00ZWFiLWFhNTktNGQyMjQ3OWI1NmVmMS0xNzk2NDUwMjcxNDM1MC0wMTBmNjc1Zjc2YzY1NzFjNzkwMTAiLCJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsIl9fdXptZiI6IjdmOTAwMGZkZjFkZDAxLTdiOTQtNDExNi04MDU3LTUxNmQyNjhlYzFjNDEtMTc5NjQ1MDI3MTQzNTAtMDA1NTBlNTYzNjE5ZjA1OGRkNzEwIn0="
   },
   {
    "url": "https://www.princeedwardisland.ca/en/information/finance/open-government-licence-prince-edward-island",
@@ -68945,7 +69323,7 @@
    ],
    "status": "blocked",
    "code": 200,
-   "final_url": "https://validate.perfdrive.com/?ssa=f85bf2fd-2bb5-4d83-9d73-9eff03a42887&ssb=92412292991&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Finformation%2Ffinance%2Fopen-government-licence-prince-edward-island&ssi=6bb872e1-cbnf-4aea-8a76-3a4da35e8926&ssk=botmanager_support@radware.com&ssm=82397904099180842101851375064397&ssn=284a95c6712bc4273345226f06c3f82ce764bd238641-19c6-46a1-a37262&sso=a18c8415-5df056c2c8b185a31537b31d80ac64813b7c89f3aeb66945&ssp=36405313181796469718179645114865700&ssq=66730343039377534440730393755890639106965&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMDAyY2JlZDYtMzBkYi00ZGI1LThiNTktMGJjMzcyODEyNWU0MS0xNzk2NDMwMzkzNjI5MC0wMTBjZGU2YjVmMjE5ZWZlMWNlMTAiLCJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsIl9fdXptZiI6IjdmOTAwMGJkMjM4NjQxLTE5YzYtNDZhMS1hNDE1LTVkZjA1NmMyYzhiMTEtMTc5NjQzMDM5MzYyOTAtMDA1MTNmYTBkOWQ2M2NiN2I2NzEwIn0="
+   "final_url": "https://validate.perfdrive.com/?ssa=737ac48a-ba46-4854-842f-e28d7d02dcff&ssb=25865275846&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Finformation%2Ffinance%2Fopen-government-licence-prince-edward-island&ssi=cc0b10cd-cbnf-4ed3-9369-5c17de505d74&ssk=botmanager_support@radware.com&ssm=68442688133025177105418532611770&ssn=f28bbedfbfa7ee9e38638d5e3aa0a2d79804ad7f91fd-0268-4921-8fb1cf&sso=82911a51-03eafe0d5d157173345c22c866fb5fbcf3aab4b37c2b823f&ssp=96418945291796438102179644317732047&ssq=77566805027276240687950272311631068416634&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMzIyOGZlNGItMmY4My00ZDJjLTkzMTUtMmEyZThmMzQ2OTIxMS0xNzk2NDUwMjcyMzcwMC0wMTA5NGZkZjE5MGI1Mjc3YmQxMTAiLCJfX3V6bWYiOiI3ZjkwMDBhZDdmOTFmZC0wMjY4LTQ5MjEtOGE1MS0wM2VhZmUwZDVkMTUxLTE3OTY0NTAyNzIzNzAwLTAwNWRlMWU4ZGEyZGViNmIzZDUxMCIsInJkIjoicHJpbmNlZWR3YXJkaXNsYW5kLmNhIn0="
   },
   {
    "url": "https://www.princeedwardisland.ca/en/legislation",
@@ -68954,7 +69332,7 @@
    ],
    "status": "blocked",
    "code": 200,
-   "final_url": "https://validate.perfdrive.com/?ssa=f6f2547a-5b1f-4b3a-8533-40451c86fd80&ssb=32896223206&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Flegislation&ssi=ae69b849-cbnf-4f84-bd35-6c616e4d347b&ssk=botmanager_support@radware.com&ssm=25426603131067337108361780724491&ssn=0cf70e4527bf03d7a17db2ee453359505fd12ae064a5-3ac5-42bd-b14e93&sso=0fbbd315-3774df3cdc21265cf853597d9a91b940a60ffc8a4db15ddd&ssp=66665632831796431213179644967509548&ssq=52029303039440818657630394459186836765858&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsInV6bXgiOiI3ZmMwMDA2MTc1OTY5Yy1jNjZiLTQyNjUtYmZiNS0wYTFjMTc3MWUwNjAxLTE3OTY0MzAzOTQ1ODUwLTAxMGEwNzBiZmU5MDBmYjI3MGMxMCIsIl9fdXptZiI6IjdmOTAwMDJhZTA2NGE1LTNhYzUtNDJiZC1iMzE1LTM3NzRkZjNjZGMyMTEtMTc5NjQzMDM5NDU4NTAtMDA1MDIxZTliNjZlMWM3ODczMzEwIn0="
+   "final_url": "https://validate.perfdrive.com/?ssa=95cb3445-1eda-46b5-a3ec-9bcd9ecaced0&ssb=37587290715&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Flegislation&ssi=12978dfd-cbnf-4f71-95f8-4f6497f49e86&ssk=botmanager_support@radware.com&ssm=92520047168646001107826975211874&ssn=d21821797be026e1aa35d33bff873f4d76acb40880ac-f39d-4fd8-94caa3&sso=975b6928-88fda10bdcebc987fef5fc205969dfbf1a004402e136e8ad&ssp=48480469081796404676179644896025272&ssq=99872625027389735052650273300314950024308&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMGY0NTYyOTUtMjA2Mi00OThmLTg0ZDMtODdjN2NlYTgyNTQ2MS0xNzk2NDUwMjczMzE0MC0wMTBkZTYxY2NhYTEyMjY3MWEzMTAiLCJfX3V6bWYiOiI3ZjkwMDBiNDA4ODBhYy1mMzlkLTRmZDgtOTkyOC04OGZkYTEwYmRjZWIxLTE3OTY0NTAyNzMzMTQwLTAwNTRkMTg5NThkMDllYzViM2UxMCIsInJkIjoicHJpbmNlZWR3YXJkaXNsYW5kLmNhIn0="
   },
   {
    "url": "https://www.princeedwardisland.ca/en/topic/statistics",
@@ -68963,7 +69341,7 @@
    ],
    "status": "blocked",
    "code": 200,
-   "final_url": "https://validate.perfdrive.com/?ssa=e89c3a7b-25c4-4ea8-80da-cf7e07468d88&ssb=86040232853&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Ftopic%2Fstatistics&ssi=ec6e5ceb-cbnf-48ea-8515-2e25b7d2562c&ssk=botmanager_support@radware.com&ssm=05701639149812984103125587205119&ssn=5379499eaa22e738c2a4214803dec283a9d674c16f27-0f47-49da-a48221&sso=05d90187-4954c3c7d611a46c01b5057cad1a8a2fc339242502c8a602&ssp=96305869511796432648179644675692956&ssq=46792473039503968284630395468954785459112&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA3NGMxNmYyNy0wZjQ3LTQ5ZGEtYTE4Ny00OTU0YzNjN2Q2MTExLTE3OTY0MzAzOTU1MzUwLTAwNTA0OTcxMTY0MDRiMzkxNDkxMCIsInJkIjoicHJpbmNlZWR3YXJkaXNsYW5kLmNhIiwidXpteCI6IjdmYzAwMDY1MzYyNjRmLWFkZWUtNDEyZS1hM2QzLWFmYTE1NzdhMzA5MTEtMTc5NjQzMDM5NTUzNTAtMDEwMDc0ZGRhMjA4MzU0NjQ4MjEwIn0="
+   "final_url": "https://validate.perfdrive.com/?ssa=231a86a1-09a3-410d-b4b2-49311b1e9814&ssb=79188206769&ssc=https%3A%2F%2Fwww.princeedwardisland.ca%2Fen%2Ftopic%2Fstatistics&ssi=6ab689b3-cbnf-4e27-9868-7aadb8c92cb0&ssk=botmanager_support@radware.com&ssm=40595470773327833100188533247672&ssn=41a0af3ac1681ebe7a770780f7f12832ddac403ea9c9-24a7-4efd-ac4e05&sso=5f6491c7-af54f1e4316da5ec331aa58a8a33e001625f5f495754f4a3&ssp=47281273251796413767179646571728675&ssq=57890005027486881147150274045494936966492&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJyZCI6InByaW5jZWVkd2FyZGlzbGFuZC5jYSIsInV6bXgiOiI3ZmMwMDA1YzJjOWU2Ny03MjliLTRkMWItYmEwMy02OGQyZDJkZGQ0NDYxLTE3OTY0NTAyNzQyMzgwLTAxMGVmZDNkZGU2NWU4MjRlZDIxMCIsIl9fdXptZiI6IjdmOTAwMDQwM2VhOWM5LTI0YTctNGVmZC1hMWM3LWFmNTRmMWU0MzE2ZDEtMTc5NjQ1MDI3NDIzODAtMDA1YTZmZWIzODU4NjQyYTIzYzEwIn0="
   },
   {
    "url": "https://www.publichealthontario.ca/-/media/Data-Files/respiratory-virus-tool-technical-notes.pdf",
@@ -69306,6 +69684,24 @@
    "final_url": "https://www.registres.environnement.gouv.qc.ca/"
   },
   {
+   "url": "https://www.richmond.ca/city-hall/privacydisclaimers.htm",
+   "used_by": [
+    "bc-richmond-intersection-traffic-cameras:licence_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.richmond.ca/city-hall/privacydisclaimers.htm"
+  },
+  {
+   "url": "https://www.richmond.ca/services/transportation/trafficcameras/",
+   "used_by": [
+    "bc-richmond-intersection-traffic-cameras:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.richmond.ca/services/transportation/trafficcameras/"
+  },
+  {
    "url": "https://www.rsf-fsr.gc.ca/apply-demande/grants-subventions/index-eng.aspx",
    "used_by": [
     "rsf-grants-awarded:url"
@@ -69536,7 +69932,8 @@
     "sk-wsa-water-well-information-database:licence_url",
     "sk-heritage-property-search:licence_url",
     "sk-sinp-processing-statistics:licence_url",
-    "sk-news-releases-rss:licence_url"
+    "sk-news-releases-rss:licence_url",
+    "sk-highway-hotline-cameras:licence_url"
    ],
    "status": "ok",
    "code": 200,
@@ -69708,9 +70105,27 @@
     "csa-sedar-plus:url",
     "csa-sedar-plus:licence_url"
    ],
-   "status": "blocked",
+   "status": "ok",
    "code": 200,
-   "final_url": "http://validate.perfdrive.com/?ssa=5d011a13-b064-49d7-ae84-9b1d0e2ff4f6&ssb=75750387682&ssc=https%3A%2F%2Fwww.sedarplus.ca%2Fhome%2F&ssi=0135d6be-brc7-49c6-8839-2156db43383b&ssk=support@shieldsquare.com&ssm=40033416769165618139034640538664&ssn=7a2ce277f93a6e7c244a34a61bf9340d6020758d1b99-7d06-4197-b3cfc4&sso=34547c17-bedee6889f36c26cb4241f7ba57932d136846812a62799a6&ssp=64787964841796465196179647512991829&ssq=88517083040340221491730403332519022692293&ssr=NzAuNzIuMjE2Ljkz&sst=canada-open-data-catalogue/1.0%20(+https://github.com/saad-git-007/canada-open-data)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA3NThkMWI5OS03ZDA2LTQxOTctYmMxNy1iZWRlZTY4ODlmMzYxLTE3OTY0MzA0MDM2MzExMTYtMDA1MTJkNTc4MWQxZDMyZmE4ZjEzIiwidXpteCI6IjdmYzAwMGQxMmQ3YjVmLWQ5ZWUtNGRhMS1hZGFiLTFkM2VkZTFjMmFjNTEtMTc5NjQzMDQwMzYzMTExNi0wMTAyYTZiM2EwMzM0YWRjZTAyMTMiLCJyZCI6InNlZGFycGx1cy5jYSJ9"
+   "final_url": "https://www.sedarplus.ca/"
+  },
+  {
+   "url": "https://www.sfu.ca/contact/terms-conditions.html",
+   "used_by": [
+    "bc-sfu-burnaby-road-cameras:licence_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.sfu.ca/contact/terms-conditions.html"
+  },
+  {
+   "url": "https://www.sfu.ca/information-systems/services/webcam/live-burnaby-campus-webcams.html",
+   "used_by": [
+    "bc-sfu-burnaby-road-cameras:docs_url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.sfu.ca/information-systems/services/webcam/live-burnaby-campus-webcams.html"
   },
   {
    "url": "https://www.sfu.ca/outlines/help/api.html",
@@ -69720,6 +70135,15 @@
    "status": "ok",
    "code": 200,
    "final_url": "https://www.sfu.ca/outlines/help/api.html"
+  },
+  {
+   "url": "https://www.sfu.ca/srs/campus-safety-security/traffic-safety/road-report.html",
+   "used_by": [
+    "bc-sfu-burnaby-road-cameras:url"
+   ],
+   "status": "ok",
+   "code": 200,
+   "final_url": "https://www.sfu.ca/srs/campus-safety-security/traffic-safety/road-report.html"
   },
   {
    "url": "https://www.siu.on.ca/en/directors_reports.php",

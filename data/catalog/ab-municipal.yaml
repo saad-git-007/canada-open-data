@@ -83,7 +83,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: 35ra-9556
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -391,7 +391,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: 7hsn-idqi
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -1058,7 +1058,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: k7p9-kppz
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -1120,7 +1120,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: aeb8-fh2w
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -3006,7 +3006,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: gkc9-wx88
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -3037,7 +3037,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: u7r4-acwa
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -3657,7 +3657,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: 6zvc-wgqp
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -3815,7 +3815,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: k4mi-dkvi
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -4739,7 +4739,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: w2gh-mefg
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -5052,7 +5052,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: bjnf-zrh8
-  metadata_modified: '2026-11-30'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -5365,7 +5365,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: tcwg-fcae
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -5865,7 +5865,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: 8mci-3bzr
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -6020,7 +6020,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: vq44-ni9f
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -6113,7 +6113,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: k4tx-5k8p
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -7737,7 +7737,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: 8ced-xbvn
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -7865,7 +7865,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: tdhd-tsk6
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -7897,7 +7897,7 @@
     platform: socrata
     endpoint: https://data.edmonton.ca
     id: 7kmt-35ac
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -9254,7 +9254,7 @@
     platform: socrata
     endpoint: https://data.calgary.ca
     id: cfrr-izv5
-  metadata_modified: '2026-12-03'
+  metadata_modified: '2026-12-04'
   verified:
     date: '2026-12-04'
     status: ok
@@ -9552,6 +9552,63 @@
   formats:
     - PDF
   frequency: P3M
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: ab-edmonton-traffic-cameras
+  name: Edmonton traffic cameras (live streams)
+  description: City of Edmonton map and list of traffic cameras with live HLS video streams; web viewer only, no documented or open camera feed or inventory dataset.
+  url: https://edmontontrafficcam.com/
+  docs_url: https://www.edmonton.ca/transportation/current-traffic-disruptions
+  type: dataset
+  publisher: City of Edmonton
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Edmonton
+  subjects:
+    - transport
+  keywords:
+    - traffic cameras
+    - caméras de circulation
+  licence: terms-of-use
+  licence_url: https://www.edmonton.ca/conditionsofuse
+  openness_note: Live video viewer under City of Edmonton conditions of use; camera list is loaded by page scripts, not a published API. No camera dataset found on data.edmonton.ca (catalog search for "camera" returns only enforcement/other items).
+  formats:
+    - HTML
+    - HLS
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: ab-lethbridge-traffic-cameras
+  name: Lethbridge traffic cameras (Whoop-Up Drive and Highway 3)
+  description: City of Lethbridge still images from five traffic cameras at stable trafficcam.lethbridge.ca JPEG URLs, taken every 2 minutes with the last 20 minutes kept.
+  url: https://www.lethbridge.ca/news/posts/closures-repairs-and-improvements/
+  docs_url: https://www.lethbridge.ca/news/posts/a-new-traffic-camera-snaps-to-action-for-smoother-commutes/
+  type: dataset
+  publisher: City of Lethbridge (Infrastructure Services)
+  jurisdiction:
+    level: municipal
+    region: AB
+    place: Lethbridge
+  subjects:
+    - transport
+  keywords:
+    - traffic cameras
+    - caméras de circulation
+  licence: terms-of-use
+  licence_url: https://www.lethbridge.ca/news-notices-stories/privacy-policy/legal-disclaimers/
+  openness_note: Images shown on a city web page under the site's legal disclaimers; no open licence or JSON feed. Five camera folders (wudw2, wudw3, wude3, wude4, hwy3_1), images 0.jpg to 9.jpg.
+  formats:
+    - JPEG
+  frequency: realtime
   auth: none
   verified:
     date: '2026-12-04'

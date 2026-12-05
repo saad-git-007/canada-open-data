@@ -2297,3 +2297,32 @@
     status: ok
     code: 200
     via: http
+- id: yt-511-cameras-endpoint
+  name: 511 Yukon cameras API endpoint
+  description: JSON/XML list of 511 Yukon highway cameras (roadway, direction, lat/long) with view URLs that return live JPEG images; free key, 10 calls per 60 s.
+  url: https://511yukon.ca/help/endpoint/cameras
+  docs_url: https://511yukon.ca/developers/doc
+  type: api
+  publisher: Yukon Highways and Public Works
+  jurisdiction:
+    level: territorial
+    region: YT
+  subjects:
+    - transport
+  keywords:
+    - traffic cameras
+    - caméras de circulation
+  licence: terms-of-use
+  licence_url: https://511yukon.ca/about/disclaimer
+  openness_note: Free developer key needs a registered 511 account; site disclaimer applies, no open licence.
+  formats:
+    - JSON
+    - XML
+    - JPEG
+  frequency: realtime
+  auth: free-key
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "portals": [
   {
    "id": "calgary-open-data",
@@ -117,7 +117,7 @@
    "platform": "opendatasoft",
    "api": "https://opendata.vancouver.ca",
    "filter": "",
-   "featured": 62,
+   "featured": 63,
    "datasets": 200,
    "publishers": 2
   },
@@ -130,8 +130,8 @@
    "api": "https://data.burnaby.ca",
    "filter": "",
    "featured": 9,
-   "datasets": 66,
-   "publishers": 3
+   "datasets": null,
+   "publishers": null
   },
   {
    "id": "coquitlam-open-data",
@@ -321,7 +321,7 @@
    "platform": "socrata",
    "api": "https://data.winnipeg.ca",
    "filter": "",
-   "featured": 98,
+   "featured": 99,
    "datasets": 237,
    "publishers": null
   },
@@ -335,7 +335,7 @@
    "filter": "",
    "featured": 33,
    "datasets": 122,
-   "publishers": 26
+   "publishers": 27
   },
   {
    "id": "moncton-open-data",
@@ -406,8 +406,8 @@
    "api": "https://petroleum-development-mapping-application-hub-dem-gis.hub.arcgis.com",
    "filter": "",
    "featured": 0,
-   "datasets": 58,
-   "publishers": 2
+   "datasets": null,
+   "publishers": null
   },
   {
    "id": "halifax-open-data",
@@ -489,7 +489,7 @@
    "platform": "arcgis-hub",
    "api": "https://open.ottawa.ca",
    "filter": "",
-   "featured": 109,
+   "featured": 110,
    "datasets": 304,
    "publishers": 1
   },
@@ -1923,8 +1923,8 @@
    },
    {
     "rank": 2,
-    "id": "eodms-sentinel-1",
-    "title": "Collection - Sentinel-1",
+    "id": "eodms-rcm-ard",
+    "title": "Collection - RADARSAT Constellation Mission, CEOS-ARD",
     "popularity": 1500000,
     "publisher": "Government of Canada",
     "entry": "eodms",
@@ -1932,8 +1932,8 @@
    },
    {
     "rank": 3,
-    "id": "eodms-rcm-ard",
-    "title": "Collection - RADARSAT Constellation Mission, CEOS-ARD",
+    "id": "eodms-sentinel-1",
+    "title": "Collection - Sentinel-1",
     "popularity": 1500000,
     "publisher": "Government of Canada",
     "entry": "eodms",

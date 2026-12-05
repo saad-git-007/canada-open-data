@@ -5466,3 +5466,123 @@
     status: ok
     code: 200
     via: http
+- id: bc-vancouver-web-cams
+  name: Vancouver web cams (traffic camera URL links)
+  description: Locations of 221 City of Vancouver web cams (mostly traffic) as JSON/CSV/GeoJSON via ODS API, with links to camera pages; images refresh about every 5 minutes.
+  url: https://opendata.vancouver.ca/explore/dataset/web-cam-url-links/
+  docs_url: https://trafficcams.vancouver.ca/
+  type: dataset
+  publisher: City of Vancouver
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Vancouver
+  subjects:
+    - transport
+  keywords:
+    - traffic cameras
+    - caméras de circulation
+  licence: municipal-ogl
+  licence_url: https://opendata.vancouver.ca/pages/licence/
+  formats:
+    - CSV
+    - JSON
+    - GEOJSON
+    - API (ODS)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: opendatasoft
+    endpoint: https://opendata.vancouver.ca
+    id: web-cam-url-links
+  metadata_modified: '2026-11-30'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://opendata.vancouver.ca/explore/assets/web-cam-url-links/
+- id: bc-richmond-intersection-traffic-cameras
+  name: Richmond intersection traffic camera map
+  description: City of Richmond map of about 160 intersections with live JPEG images per direction at stable richmond.ca/trafficcam URLs; HTML pages only, no JSON feed or stated refresh rate.
+  url: https://www.richmond.ca/services/transportation/trafficcameras/
+  type: dataset
+  publisher: City of Richmond (Traffic Management Centre)
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Richmond
+  subjects:
+    - transport
+  keywords:
+    - traffic cameras
+    - caméras de circulation
+  licence: terms-of-use
+  licence_url: https://www.richmond.ca/city-hall/privacydisclaimers.htm
+  openness_note: Images published on a city web page under the site's disclaimers; no open licence or documented API. Camera list and coordinates are embedded in the map page.
+  formats:
+    - HTML
+    - JPEG
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-abbotsford-road-cameras
+  name: Abbotsford road cameras (RWIS)
+  description: City of Abbotsford road weather cameras with direct JPEG image URLs and RWIS pavement data pages; the city says they are live and update every 5 minutes.
+  url: https://www.abbotsford.ca/city-services/transportation-roads/roads/road-cameras
+  type: dataset
+  publisher: City of Abbotsford
+  jurisdiction:
+    level: municipal
+    region: BC
+    place: Abbotsford
+  subjects:
+    - transport
+    - nature_and_environment
+  keywords:
+    - traffic cameras
+    - caméras de circulation
+  licence: terms-of-use
+  licence_url: https://www.abbotsford.ca/disclaimer
+  openness_note: Images on a city web page under the site disclaimer; no open licence or feed.
+  formats:
+    - HTML
+    - JPEG
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-cascade-gateway-border-data-api
+  name: Cascade Gateway Border Data Warehouse API (BC-Washington crossings)
+  description: API (JSON/CSV, free key) for current and archived delay, queue, volume and service rate at Peace Arch, Pacific Highway, Lynden/Aldergrove and other BC-WA crossings, both directions.
+  url: https://www.cascadegatewaydata.com/Api
+  type: api
+  publisher: Whatcom Council of Governments (with BC Ministry of Transportation and Transit and WSDOT)
+  jurisdiction:
+    level: regional
+    region: BC
+    place: Lower Mainland - Whatcom County border crossings
+  subjects:
+    - transport
+  keywords:
+    - border crossings
+  licence: terms-of-use
+  licence_url: https://www.cascadegatewaydata.com/Api
+  openness_note: No open licence stated (site is (c) Whatcom Council of Governments); API key needs a free account. Delay data, not camera images; BC border cameras are in DriveBC HighwayCams.
+  formats:
+    - JSON
+    - CSV
+  frequency: realtime
+  auth: free-key
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http

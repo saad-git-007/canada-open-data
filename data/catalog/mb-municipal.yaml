@@ -114,7 +114,7 @@
     platform: socrata
     endpoint: https://data.winnipeg.ca
     id: yg42-q284
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -207,7 +207,7 @@
     platform: socrata
     endpoint: https://data.winnipeg.ca
     id: vrzk-mj7v
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -1519,7 +1519,7 @@
     platform: socrata
     endpoint: https://data.winnipeg.ca
     id: u7f6-5326
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -1795,7 +1795,7 @@
     platform: socrata
     endpoint: https://data.winnipeg.ca
     id: f9mn-vti8
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -2014,7 +2014,7 @@
     platform: socrata
     endpoint: https://data.winnipeg.ca
     id: fxq5-ign2
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -3223,3 +3223,38 @@
     status: ok
     code: 200
     via: http
+- id: mb-winnipeg-tmc-traffic-cameras
+  name: Winnipeg traffic signal inventory - TMC cameras detail
+  description: Inventory of City of Winnipeg Transportation Management Centre traffic cameras (location, type, coordinates) via Socrata API; no image URLs, feeds are not public.
+  url: https://data.winnipeg.ca/d/42pk-2u2c
+  docs_url: https://legacy.winnipeg.ca/publicworks/transportation/TMC/cameras.stm
+  type: dataset
+  publisher: City of Winnipeg (Public Works)
+  jurisdiction:
+    level: municipal
+    region: MB
+    place: Winnipeg
+  subjects:
+    - transport
+  keywords:
+    - traffic cameras
+    - caméras de circulation
+  licence: municipal-ogl
+  licence_url: https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi
+  formats:
+    - CSV
+    - JSON
+    - API (SODA)
+  frequency: as_needed
+  auth: none
+  source:
+    platform: socrata
+    endpoint: https://data.winnipeg.ca
+    id: 42pk-2u2c
+  metadata_modified: '2019-03-01'
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+    final_url: https://data.winnipeg.ca/Transportation-Planning-Traffic-Management/Traffic-Signal-Inventory-Cameras-Detail/42pk-2u2c

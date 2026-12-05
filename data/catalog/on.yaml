@@ -13536,3 +13536,30 @@
     status: ok
     code: 200
     via: http
+- id: on-blue-water-bridge-traffic-cameras
+  name: Blue Water Bridge (Sarnia) traffic camera images
+  description: Official Blue Water Bridge traffic page with a direct JPEG snapshot of bridge approach traffic (wtbwb.ca/approach.jpg) that the page reloads every 60 seconds.
+  url: https://bluewaterbridge.ca/traffic/
+  type: api
+  publisher: Blue Water Bridge Canada (The Federal Bridge Corporation Limited)
+  jurisdiction:
+    level: public-institution
+    region: 'ON'
+    place: Point Edward
+  subjects:
+    - transport
+  keywords:
+    - traffic cameras
+    - caméras de circulation
+  licence: terms-of-use
+  licence_url: https://bluewaterbridge.ca/terms-and-conditions/
+  openness_note: Site terms allow free personal and public non-commercial reproduction; no open licence and no documented API, just stable image URLs.
+  formats:
+    - JPEG
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http

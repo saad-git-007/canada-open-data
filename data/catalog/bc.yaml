@@ -198,7 +198,7 @@
     platform: ckan
     endpoint: https://catalogue.data.gov.bc.ca/api/3/action
     id: bc-wildfire-fire-perimeters-current
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -586,7 +586,7 @@
     platform: ckan
     endpoint: https://catalogue.data.gov.bc.ca/api/3/action
     id: bc-wildfire-fire-locations-current
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -2580,7 +2580,7 @@
     platform: ckan
     endpoint: https://catalogue.data.gov.bc.ca/api/3/action
     id: 1b30f3bd-0ad0-4128-916b-66c6dd91dea4
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -5271,7 +5271,7 @@
     platform: ckan
     endpoint: https://catalogue.data.gov.bc.ca/api/3/action
     id: protected-lands-access-restrictions
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -5302,7 +5302,7 @@
     platform: ckan
     endpoint: https://catalogue.data.gov.bc.ca/api/3/action
     id: recreation-sites-and-trails-rstbc-status
-  metadata_modified: '2026-12-04'
+  metadata_modified: '2026-12-05'
   verified:
     date: '2026-12-04'
     status: ok
@@ -12819,6 +12819,62 @@
   formats:
     - PDF
   frequency: P1Y
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-sfu-burnaby-road-cameras
+  name: SFU Burnaby campus road and traffic cameras
+  description: Simon Fraser University cameras on Burnaby Mountain roads (Gaglardi Way, University Drive) with direct JPEG URLs, updated every 15 seconds, shown on the SFU Road Report.
+  url: https://www.sfu.ca/srs/campus-safety-security/traffic-safety/road-report.html
+  docs_url: https://www.sfu.ca/information-systems/services/webcam/live-burnaby-campus-webcams.html
+  type: dataset
+  publisher: Simon Fraser University (Campus Safety and Security)
+  jurisdiction:
+    level: public-institution
+    region: BC
+    place: Burnaby
+  subjects:
+    - transport
+  keywords:
+    - traffic cameras
+    - caméras de circulation
+  licence: terms-of-use
+  licence_url: https://www.sfu.ca/contact/terms-conditions.html
+  openness_note: University web images under SFU terms and conditions; no open licence or feed. Campus cameras, not City of Burnaby.
+  formats:
+    - HTML
+    - JPEG
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: bc-ferries-terminal-webcams
+  name: BC Ferries terminal webcams
+  description: Live JPEG snapshots of traffic at major BC Ferries terminals (Tsawwassen, Swartz Bay, Departure Bay, Duke Point, Langdale) at stable URLs; no listing feed or API.
+  url: https://www.bcferries.com/current-conditions/webcams
+  type: dataset
+  publisher: BC Ferries (British Columbia Ferry Services Inc.)
+  jurisdiction:
+    level: public-institution
+    region: BC
+    place: Coastal British Columbia
+  subjects:
+    - transport
+  keywords:
+    - traffic cameras
+    - caméras de circulation
+  licence: terms-of-use
+  licence_url: https://www.bcferries.com/terms-and-conditions
+  openness_note: No open licence; page and images are Copyright British Columbia Ferry Services Inc. Image URLs are public but no reuse terms or API are published.
+  formats:
+    - JPEG
+  frequency: realtime
   auth: none
   verified:
     date: '2026-12-04'

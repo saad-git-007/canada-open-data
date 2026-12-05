@@ -2442,7 +2442,6 @@
   name_fr: Nouveau-Brunswick – Ministère des Ressources naturelles, Réseau de stations de météorologie forestière
   description: New Brunswick Department of Natural Resources forest fire weather stations, shared in real time as SWOB-ML on the MSC Datamart partner feed.
   url: https://open.canada.ca/data/en/dataset/f4d593bd-546d-4d1c-9851-0f052844b0a6
-  docs_url: https://dd.weather.gc.ca/today/observations/swob-ml/partners/nb-firewx/
   type: dataset
   publisher: New Brunswick Department of Natural Resources (record by ECCC Meteorological Service of Canada)
   jurisdiction:
@@ -2584,3 +2583,31 @@
     code: 200
     via: http
     final_url: https://gnb.socrata.com/GeoNB/Flood-Risk-Areas-and-Historical-Floods-Zones-inond/9fna-z6ae
+- id: nb-511-cameras-endpoint
+  name: New Brunswick 511 cameras API endpoint
+  description: JSON/XML list of NB 511 highway cameras (roadway, direction, lat/long) with view URLs that return live JPEG images; free key, 10 calls per 60 s.
+  url: https://511.gnb.ca/help/endpoint/cameras
+  docs_url: https://511.gnb.ca/developers/doc
+  type: api
+  publisher: New Brunswick Transportation and Infrastructure
+  jurisdiction:
+    level: provincial
+    region: NB
+  subjects:
+    - transport
+  keywords:
+    - traffic cameras
+    - caméras de circulation
+  licence: terms-of-use
+  openness_note: Free developer key needs a registered 511 account; no open licence is stated on the documentation pages.
+  formats:
+    - JSON
+    - XML
+    - JPEG
+  frequency: realtime
+  auth: free-key
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http

@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "links_checked": "2026-12-04",
- "count": 7279,
+ "count": 7302,
  "subjects": {
   "arts_music_literature": {
    "code": "arts_music_literature",
@@ -380,7 +380,7 @@
   }
  ],
  "coverage": {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "portals": [
    {
     "id": "calgary-open-data",
@@ -498,7 +498,7 @@
     "platform": "opendatasoft",
     "api": "https://opendata.vancouver.ca",
     "filter": "",
-    "featured": 62,
+    "featured": 63,
     "datasets": 200,
     "publishers": 2
    },
@@ -511,8 +511,8 @@
     "api": "https://data.burnaby.ca",
     "filter": "",
     "featured": 9,
-    "datasets": 66,
-    "publishers": 3
+    "datasets": null,
+    "publishers": null
    },
    {
     "id": "coquitlam-open-data",
@@ -702,7 +702,7 @@
     "platform": "socrata",
     "api": "https://data.winnipeg.ca",
     "filter": "",
-    "featured": 98,
+    "featured": 99,
     "datasets": 237,
     "publishers": null
    },
@@ -716,7 +716,7 @@
     "filter": "",
     "featured": 33,
     "datasets": 122,
-    "publishers": 26
+    "publishers": 27
    },
    {
     "id": "moncton-open-data",
@@ -787,8 +787,8 @@
     "api": "https://petroleum-development-mapping-application-hub-dem-gis.hub.arcgis.com",
     "filter": "",
     "featured": 0,
-    "datasets": 58,
-    "publishers": 2
+    "datasets": null,
+    "publishers": null
    },
    {
     "id": "halifax-open-data",
@@ -870,7 +870,7 @@
     "platform": "arcgis-hub",
     "api": "https://open.ottawa.ca",
     "filter": "",
-    "featured": 109,
+    "featured": 110,
     "datasets": 304,
     "publishers": 1
    },
@@ -2304,8 +2304,8 @@
     },
     {
      "rank": 2,
-     "id": "eodms-sentinel-1",
-     "title": "Collection - Sentinel-1",
+     "id": "eodms-rcm-ard",
+     "title": "Collection - RADARSAT Constellation Mission, CEOS-ARD",
      "popularity": 1500000,
      "publisher": "Government of Canada",
      "entry": "eodms",
@@ -2313,8 +2313,8 @@
     },
     {
      "rank": 3,
-     "id": "eodms-rcm-ard",
-     "title": "Collection - RADARSAT Constellation Mission, CEOS-ARD",
+     "id": "eodms-sentinel-1",
+     "title": "Collection - Sentinel-1",
      "popularity": 1500000,
      "publisher": "Government of Canada",
      "entry": "eodms",
@@ -3710,8 +3710,7 @@
     "date": "2026-12-04",
     "status": "ok",
     "code": 200,
-    "via": "http",
-    "final_url": "https://www.canada.ca/errors/404.html"
+    "via": "http"
    },
    "primary_subject": "persons",
    "open_licence": false,
@@ -9302,8 +9301,7 @@
     "date": "2026-12-04",
     "status": "ok",
     "code": 200,
-    "via": "http",
-    "final_url": "https://www.canada.ca/errors/404.html"
+    "via": "http"
    },
    "primary_subject": "persons",
    "open_licence": false,
@@ -14014,8 +14012,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "ok",
-    "code": 200,
+    "status": "timeout",
+    "code": null,
     "via": "http"
    },
    "primary_subject": "education_and_training",
@@ -14051,8 +14049,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "ok",
-    "code": 200,
+    "status": "timeout",
+    "code": null,
     "via": "http"
    },
    "primary_subject": "science_and_technology",
@@ -15001,8 +14999,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "ok",
-    "code": 200,
+    "status": "timeout",
+    "code": null,
     "via": "http"
    },
    "primary_subject": "science_and_technology",
@@ -15185,8 +15183,7 @@
     "date": "2026-12-04",
     "status": "ok",
     "code": 200,
-    "via": "http",
-    "final_url": "https://www.canada.ca/errors/404.html"
+    "via": "http"
    },
    "primary_subject": "health_and_safety",
    "open_licence": true,
@@ -15930,8 +15927,7 @@
     "date": "2026-12-04",
     "status": "ok",
     "code": 200,
-    "via": "http",
-    "final_url": "https://www.canada.ca/errors/404.html"
+    "via": "http"
    },
    "primary_subject": "persons",
    "open_licence": false,
@@ -16884,8 +16880,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "ok",
-    "code": 200,
+    "status": "timeout",
+    "code": null,
     "via": "http"
    },
    "primary_subject": "science_and_technology",
@@ -17796,8 +17792,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "timeout",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "via": "http"
    },
    "primary_subject": "transport",
@@ -17981,8 +17977,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "ok",
-    "code": 200,
+    "status": "timeout",
+    "code": null,
     "via": "http"
    },
    "primary_subject": "economics_and_industry",
@@ -19689,8 +19685,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "timeout",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "via": "http"
    },
    "primary_subject": "nature_and_environment",
@@ -19990,8 +19986,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "ok",
-    "code": 200,
+    "status": "timeout",
+    "code": null,
     "via": "http"
    },
    "primary_subject": "economics_and_industry",
@@ -23428,8 +23424,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "ok",
-    "code": 200,
+    "status": "timeout",
+    "code": null,
     "via": "http"
    },
    "primary_subject": "economics_and_industry",
@@ -23462,8 +23458,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "ok",
-    "code": 200,
+    "status": "timeout",
+    "code": null,
     "via": "http"
    },
    "primary_subject": "transport",
@@ -23498,8 +23494,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "ok",
-    "code": 200,
+    "status": "timeout",
+    "code": null,
     "via": "http"
    },
    "primary_subject": "law",
@@ -23535,8 +23531,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "ok",
-    "code": 200,
+    "status": "timeout",
+    "code": null,
     "via": "http"
    },
    "primary_subject": "law",
@@ -23608,8 +23604,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "ok",
-    "code": 200,
+    "status": "timeout",
+    "code": null,
     "via": "http"
    },
    "primary_subject": "law",
@@ -24371,8 +24367,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "timeout",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "via": "http"
    },
    "primary_subject": "economics_and_industry",
@@ -25355,8 +25351,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "timeout",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "via": "http"
    },
    "primary_subject": "science_and_technology",
@@ -26170,8 +26166,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "ok",
-    "code": 200,
+    "status": "timeout",
+    "code": null,
     "via": "http"
    },
    "primary_subject": "labour",
@@ -29425,8 +29421,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "timeout",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "via": "http"
    },
    "primary_subject": "government_and_politics",
@@ -29647,8 +29643,7 @@
     "date": "2026-12-04",
     "status": "ok",
     "code": 200,
-    "via": "http",
-    "final_url": "https://www.canada.ca/errors/404.html"
+    "via": "http"
    },
    "primary_subject": "economics_and_industry",
    "open_licence": true,
@@ -29685,8 +29680,7 @@
     "date": "2026-12-04",
     "status": "ok",
     "code": 200,
-    "via": "http",
-    "final_url": "https://www.canada.ca/errors/404.html"
+    "via": "http"
    },
    "primary_subject": "information_and_communications",
    "open_licence": false,
@@ -34749,8 +34743,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "ok",
-    "code": 200,
+    "status": "timeout",
+    "code": null,
     "via": "http"
    },
    "primary_subject": "health_and_safety",
@@ -35311,8 +35305,7 @@
     "date": "2026-12-04",
     "status": "ok",
     "code": 200,
-    "via": "http",
-    "final_url": "https://www.canada.ca/errors/404.html"
+    "via": "http"
    },
    "primary_subject": "nature_and_environment",
    "open_licence": false,
@@ -40326,7 +40319,7 @@
    ],
    "frequency": "P1D",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -51081,8 +51074,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "ok",
-    "code": 200,
+    "status": "timeout",
+    "code": null,
     "via": "http"
    },
    "primary_subject": "economics_and_industry",
@@ -56217,8 +56210,7 @@
     "date": "2026-12-04",
     "status": "ok",
     "code": 200,
-    "via": "http",
-    "final_url": "https://www.canada.ca/errors/404.html"
+    "via": "http"
    },
    "primary_subject": "persons",
    "open_licence": false,
@@ -61247,8 +61239,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "timeout",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "via": "http"
    },
    "primary_subject": "nature_and_environment",
@@ -64165,8 +64157,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "timeout",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "via": "http"
    },
    "primary_subject": "nature_and_environment",
@@ -64544,8 +64536,7 @@
     "date": "2026-12-04",
     "status": "ok",
     "code": 200,
-    "via": "http",
-    "final_url": "https://www.canada.ca/errors/404.html"
+    "via": "http"
    },
    "primary_subject": "society_and_culture",
    "open_licence": false,
@@ -64856,8 +64847,7 @@
     "date": "2026-12-04",
     "status": "ok",
     "code": 200,
-    "via": "http",
-    "final_url": "https://www.canada.ca/errors/404.html"
+    "via": "http"
    },
    "primary_subject": "society_and_culture",
    "open_licence": false,
@@ -64894,8 +64884,7 @@
     "date": "2026-12-04",
     "status": "ok",
     "code": 200,
-    "via": "http",
-    "final_url": "https://www.canada.ca/errors/404.html"
+    "via": "http"
    },
    "primary_subject": "society_and_culture",
    "open_licence": false,
@@ -66401,8 +66390,7 @@
    "id": "msc-naefs",
    "name": "North American Ensemble Forecast System (NAEFS)",
    "description": "Combined MSC and US NWS ensemble forecasts giving 1-14 day probabilistic guidance seamless across Canada, the US and Mexico, as GRIB2 on the Datamart.",
-   "url": "https://dd.weather.gc.ca/today/ensemble/naefs/",
-   "docs_url": "https://eccc-msc.github.io/open-data/msc-data/nwp_naefs/readme_naefs_en/",
+   "url": "https://eccc-msc.github.io/open-data/msc-data/nwp_naefs/readme_naefs_en/",
    "type": "bulk",
    "publisher": "Environment and Climate Change Canada (Meteorological Service of Canada)",
    "jurisdiction": {
@@ -66421,8 +66409,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "ok",
-    "code": 200,
+    "status": "broken",
+    "code": 404,
     "via": "http"
    },
    "primary_subject": "nature_and_environment",
@@ -66989,8 +66977,8 @@
    ],
    "verified": {
     "date": "2026-12-04",
-    "status": "timeout",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "via": "http"
    },
    "primary_subject": "science_and_technology",
@@ -69388,8 +69376,7 @@
     "date": "2026-12-04",
     "status": "ok",
     "code": 200,
-    "via": "http",
-    "final_url": "https://www.canada.ca/errors/404.html"
+    "via": "http"
    },
    "primary_subject": "military",
    "open_licence": false,
@@ -69940,7 +69927,7 @@
    ],
    "frequency": "P1M",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -74226,8 +74213,7 @@
     "date": "2026-12-04",
     "status": "ok",
     "code": 200,
-    "via": "http",
-    "final_url": "https://www.canada.ca/errors/404.html"
+    "via": "http"
    },
    "primary_subject": "agriculture",
    "open_licence": false,
@@ -78029,7 +78015,7 @@
    ],
    "frequency": "continual",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -85146,6 +85132,46 @@
    "update_group": "as-needed"
   },
   {
+   "id": "sibc-seaway-international-bridge-cameras",
+   "name": "Seaway International Bridge cameras (Cornwall-Massena)",
+   "name_fr": "Caméras du pont international de la Voie maritime (Cornwall-Massena)",
+   "description": "Live JPEG snapshots from the North and South Seaway International Bridge cameras at fixed URLs (cameras.sibc.ca/north|south/snap_c1.jpg); viewer reloads every 5 s.",
+   "url": "https://cameras.sibc.ca/",
+   "docs_url": "https://sibc.ca/bridge-cameras/",
+   "type": "dataset",
+   "publisher": "Seaway International Bridge Corporation (Federal Bridge Corporation joint venture)",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "keywords": [
+    "traffic cameras",
+    "caméras de circulation"
+   ],
+   "licence": "terms-of-use",
+   "openness_note": "No licence or reuse terms published on sibc.ca; copyright presumed reserved. Parent Federal Bridge Corporation terms allow personal non-commercial viewing only.",
+   "formats": [
+    "JPEG"
+   ],
+   "frequency": "realtime",
+   "auth": "none",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": false,
+   "licence_name": "Publisher terms of use (public access; not an open licence)",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Real time",
+   "update_group": "live"
+  },
+  {
    "id": "pch-second-language-immersion-schools",
    "name": "Second Language Immersion Schools in Canada",
    "name_fr": "Écoles d'immersion en langue seconde au Canada",
@@ -87301,8 +87327,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "error",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "via": "http"
    },
    "primary_subject": "science_and_technology",
@@ -87941,6 +87967,45 @@
    "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
    "frequency_label": "Annually",
    "update_group": "yearly"
+  },
+  {
+   "id": "slsmc-seaway-bridge-status",
+   "name": "St. Lawrence Seaway lift bridge status (Welland Canal and Montréal area)",
+   "name_fr": "État des ponts levants de la Voie maritime du Saint-Laurent",
+   "description": "Live HTML status of Seaway lift bridges carrying roads (available, raising soon, up) with next-lift times for Welland Canal, Montréal South Shore, Kahnawake and Salaberry-Beauharnois; no API.",
+   "url": "https://greatlakes-seaway.com/en/recreational-boating/bridge-status/",
+   "type": "dataset",
+   "publisher": "St. Lawrence Seaway Management Corporation",
+   "jurisdiction": {
+    "level": "federal",
+    "region": "CA"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "keywords": [
+    "bridge status"
+   ],
+   "licence": "terms-of-use",
+   "licence_url": "https://greatlakes-seaway.com/en/terms-and-conditions/",
+   "openness_note": "Server-rendered HTML only (also in an Android app); no feed, API or open licence. Not camera imagery.",
+   "formats": [
+    "HTML"
+   ],
+   "frequency": "realtime",
+   "auth": "none",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": false,
+   "licence_name": "Publisher terms of use (public access; not an open licence)",
+   "licence_link": "https://greatlakes-seaway.com/en/terms-and-conditions/",
+   "frequency_label": "Real time",
+   "update_group": "live"
   },
   {
    "id": "slsmc-seaway-traffic-reports",
@@ -102545,6 +102610,88 @@
    "update_group": "yearly"
   },
   {
+   "id": "bc-sfu-burnaby-road-cameras",
+   "name": "SFU Burnaby campus road and traffic cameras",
+   "description": "Simon Fraser University cameras on Burnaby Mountain roads (Gaglardi Way, University Drive) with direct JPEG URLs, updated every 15 seconds, shown on the SFU Road Report.",
+   "url": "https://www.sfu.ca/srs/campus-safety-security/traffic-safety/road-report.html",
+   "docs_url": "https://www.sfu.ca/information-systems/services/webcam/live-burnaby-campus-webcams.html",
+   "type": "dataset",
+   "publisher": "Simon Fraser University (Campus Safety and Security)",
+   "jurisdiction": {
+    "level": "public-institution",
+    "region": "BC",
+    "place": "Burnaby"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "keywords": [
+    "traffic cameras",
+    "caméras de circulation"
+   ],
+   "licence": "terms-of-use",
+   "licence_url": "https://www.sfu.ca/contact/terms-conditions.html",
+   "openness_note": "University web images under SFU terms and conditions; no open licence or feed. Campus cameras, not City of Burnaby.",
+   "formats": [
+    "HTML",
+    "JPEG"
+   ],
+   "frequency": "realtime",
+   "auth": "none",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": false,
+   "licence_name": "Publisher terms of use (public access; not an open licence)",
+   "licence_link": "https://www.sfu.ca/contact/terms-conditions.html",
+   "frequency_label": "Real time",
+   "update_group": "live"
+  },
+  {
+   "id": "bc-ferries-terminal-webcams",
+   "name": "BC Ferries terminal webcams",
+   "description": "Live JPEG snapshots of traffic at major BC Ferries terminals (Tsawwassen, Swartz Bay, Departure Bay, Duke Point, Langdale) at stable URLs; no listing feed or API.",
+   "url": "https://www.bcferries.com/current-conditions/webcams",
+   "type": "dataset",
+   "publisher": "BC Ferries (British Columbia Ferry Services Inc.)",
+   "jurisdiction": {
+    "level": "public-institution",
+    "region": "BC",
+    "place": "Coastal British Columbia"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "keywords": [
+    "traffic cameras",
+    "caméras de circulation"
+   ],
+   "licence": "terms-of-use",
+   "licence_url": "https://www.bcferries.com/terms-and-conditions",
+   "openness_note": "No open licence; page and images are Copyright British Columbia Ferry Services Inc. Image URLs are public but no reuse terms or API are published.",
+   "formats": [
+    "JPEG"
+   ],
+   "frequency": "realtime",
+   "auth": "none",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": false,
+   "licence_name": "Publisher terms of use (public access; not an open licence)",
+   "licence_link": "https://www.bcferries.com/terms-and-conditions",
+   "frequency_label": "Real time",
+   "update_group": "live"
+  },
+  {
    "id": "ca-211-canada-needs-data",
    "name": "211 Canada Needs Data Dashboard and data requests",
    "description": "Dashboard of needs identified and referrals made by 211 services across Canada, with a data dictionary and a request form for the underlying raw data.",
@@ -105831,8 +105978,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "ok",
-    "code": 200,
+    "status": "error",
+    "code": null,
     "via": "http"
    },
    "primary_subject": "history_and_archaeology",
@@ -106364,7 +106511,7 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "blocked",
+    "status": "ok",
     "code": 200,
     "via": "http"
    },
@@ -107417,6 +107564,46 @@
    "licence_name": "Varies by dataset (portal hosts several licences)",
    "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
    "frequency_label": "Continual",
+   "update_group": "live"
+  },
+  {
+   "id": "ns-halifax-harbour-bridges-traffic-cams",
+   "name": "Halifax Harbour Bridges traffic cameras",
+   "description": "Four live traffic camera images (Macdonald and MacKay bridges, each direction) at fixed PNG URLs; the site script reloads them every 10 seconds.",
+   "url": "https://halifaxharbourbridges.ca/traffic/",
+   "type": "dataset",
+   "publisher": "Halifax Harbour Bridges (Halifax-Dartmouth Bridge Commission)",
+   "jurisdiction": {
+    "level": "public-institution",
+    "region": "NS",
+    "place": "Halifax"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "keywords": [
+    "traffic cameras",
+    "caméras de circulation"
+   ],
+   "licence": "terms-of-use",
+   "openness_note": "No licence is stated for the images; website terms only. Fixed image URLs, no camera list or API.",
+   "formats": [
+    "HTML",
+    "PNG"
+   ],
+   "frequency": "realtime",
+   "auth": "none",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": false,
+   "licence_name": "Publisher terms of use (public access; not an open licence)",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Real time",
    "update_group": "live"
   },
   {
@@ -109504,6 +109691,46 @@
    "update_group": "yearly"
   },
   {
+   "id": "on-blue-water-bridge-traffic-cameras",
+   "name": "Blue Water Bridge (Sarnia) traffic camera images",
+   "description": "Official Blue Water Bridge traffic page with a direct JPEG snapshot of bridge approach traffic (wtbwb.ca/approach.jpg) that the page reloads every 60 seconds.",
+   "url": "https://bluewaterbridge.ca/traffic/",
+   "type": "api",
+   "publisher": "Blue Water Bridge Canada (The Federal Bridge Corporation Limited)",
+   "jurisdiction": {
+    "level": "public-institution",
+    "region": "ON",
+    "place": "Point Edward"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "keywords": [
+    "traffic cameras",
+    "caméras de circulation"
+   ],
+   "licence": "terms-of-use",
+   "licence_url": "https://bluewaterbridge.ca/terms-and-conditions/",
+   "openness_note": "Site terms allow free personal and public non-commercial reproduction; no open licence and no documented API, just stable image URLs.",
+   "formats": [
+    "JPEG"
+   ],
+   "frequency": "realtime",
+   "auth": "none",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": false,
+   "licence_name": "Publisher terms of use (public access; not an open licence)",
+   "licence_link": "https://bluewaterbridge.ca/terms-and-conditions/",
+   "frequency_label": "Real time",
+   "update_group": "live"
+  },
+  {
    "id": "pe-elections-results",
    "name": "Elections PEI results",
    "description": "Official PEI provincial election and by-election results by district and poll, with district maps; for electoral analysis.",
@@ -111035,7 +111262,7 @@
    ],
    "frequency": "irregular",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -115386,7 +115613,7 @@
     "status": "ok",
     "code": 200,
     "via": "http",
-    "final_url": "https://www.albertalobbyistregistry.ca/apex/f?p=171:CMS:17465756940009::::CMS_SITE%2CCMS_PAGE:ABLBY%2CHOME"
+    "final_url": "https://www.albertalobbyistregistry.ca/apex/f?p=171:CMS:11203309824834::::CMS_SITE%2CCMS_PAGE:ABLBY%2CHOME"
    },
    "primary_subject": "government_and_politics",
    "open_licence": false,
@@ -115672,7 +115899,7 @@
    ],
    "frequency": "P1M",
    "auth": "none",
-   "metadata_modified": "2026-11-03",
+   "metadata_modified": "2026-12-04",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -129053,7 +129280,7 @@
    ],
    "frequency": "as_needed",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -132175,7 +132402,7 @@
    ],
    "frequency": "P1D",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -132214,7 +132441,7 @@
    ],
    "frequency": "unknown",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -136380,7 +136607,7 @@
    ],
    "frequency": "as_needed",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -137043,7 +137270,7 @@
    ],
    "frequency": "as_needed",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -142289,6 +142516,47 @@
    "update_group": "static"
   },
   {
+   "id": "nb-511-cameras-endpoint",
+   "name": "New Brunswick 511 cameras API endpoint",
+   "description": "JSON/XML list of NB 511 highway cameras (roadway, direction, lat/long) with view URLs that return live JPEG images; free key, 10 calls per 60 s.",
+   "url": "https://511.gnb.ca/help/endpoint/cameras",
+   "docs_url": "https://511.gnb.ca/developers/doc",
+   "type": "api",
+   "publisher": "New Brunswick Transportation and Infrastructure",
+   "jurisdiction": {
+    "level": "provincial",
+    "region": "NB"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "keywords": [
+    "traffic cameras",
+    "caméras de circulation"
+   ],
+   "licence": "terms-of-use",
+   "openness_note": "Free developer key needs a registered 511 account; no open licence is stated on the documentation pages.",
+   "formats": [
+    "JSON",
+    "XML",
+    "JPEG"
+   ],
+   "frequency": "realtime",
+   "auth": "free-key",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": false,
+   "licence_name": "Publisher terms of use (public access; not an open licence)",
+   "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Real time",
+   "update_group": "live"
+  },
+  {
    "id": "nb-511",
    "name": "New Brunswick 511 developer API",
    "description": "Live highway events, road conditions and cameras for New Brunswick.",
@@ -142910,7 +143178,6 @@
    "name_fr": "Nouveau-Brunswick – Ministère des Ressources naturelles, Réseau de stations de météorologie forestière",
    "description": "New Brunswick Department of Natural Resources forest fire weather stations, shared in real time as SWOB-ML on the MSC Datamart partner feed.",
    "url": "https://open.canada.ca/data/en/dataset/f4d593bd-546d-4d1c-9851-0f052844b0a6",
-   "docs_url": "https://dd.weather.gc.ca/today/observations/swob-ml/partners/nb-firewx/",
    "type": "dataset",
    "publisher": "New Brunswick Department of Natural Resources (record by ECCC Meteorological Service of Canada)",
    "jurisdiction": {
@@ -145259,6 +145526,48 @@
    "update_group": "unknown"
   },
   {
+   "id": "nl-511-cameras-endpoint",
+   "name": "Newfoundland and Labrador 511 cameras API endpoint",
+   "description": "JSON/XML list of 511 NL highway cameras (roadway, direction, lat/long) with view URLs that return live JPEG images; free key, 10 calls per 60 s.",
+   "url": "https://511nl.ca/help/endpoint/cameras",
+   "docs_url": "https://511nl.ca/developers/doc",
+   "type": "api",
+   "publisher": "Newfoundland and Labrador Transportation and Infrastructure",
+   "jurisdiction": {
+    "level": "provincial",
+    "region": "NL"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "keywords": [
+    "traffic cameras",
+    "caméras de circulation"
+   ],
+   "licence": "terms-of-use",
+   "licence_url": "https://511nl.ca/terms",
+   "openness_note": "Free developer key needs a registered 511 account; site terms of use and release of liability apply, no open licence.",
+   "formats": [
+    "JSON",
+    "XML",
+    "JPEG"
+   ],
+   "frequency": "realtime",
+   "auth": "free-key",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": false,
+   "licence_name": "Publisher terms of use (public access; not an open licence)",
+   "licence_link": "https://511nl.ca/terms",
+   "frequency_label": "Real time",
+   "update_group": "live"
+  },
+  {
    "id": "nl-511",
    "name": "Newfoundland and Labrador 511 developer API",
    "description": "Live road conditions, events and cameras for Newfoundland and Labrador highways.",
@@ -145504,6 +145813,46 @@
    "licence_link": "https://opendata.gov.nl.ca/public/opendata/page/?page-id=licence",
    "frequency_label": "Unknown",
    "update_group": "unknown"
+  },
+  {
+   "id": "nl-highway-cameras",
+   "name": "Newfoundland and Labrador highway cameras (gov.nl.ca)",
+   "description": "Provincial highway camera pages with fixed JPEG URLs (current.jpg plus last-hour and last-day images) per site; images update about every 20 to 30 minutes.",
+   "url": "https://www.gov.nl.ca/ti/roads/cameras/",
+   "type": "dataset",
+   "publisher": "Newfoundland and Labrador Transportation and Infrastructure",
+   "jurisdiction": {
+    "level": "provincial",
+    "region": "NL"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "keywords": [
+    "traffic cameras",
+    "caméras de circulation"
+   ],
+   "licence": "terms-of-use",
+   "licence_url": "https://www.gov.nl.ca/disclaimer/",
+   "openness_note": "Government of NL website disclaimer applies; images only, no machine-readable camera list.",
+   "formats": [
+    "HTML",
+    "JPEG"
+   ],
+   "frequency": "realtime",
+   "auth": "none",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": false,
+   "licence_name": "Publisher terms of use (public access; not an open licence)",
+   "licence_link": "https://www.gov.nl.ca/disclaimer/",
+   "frequency_label": "Real time",
+   "update_group": "live"
   },
   {
    "id": "nl-labour-market-dashboard",
@@ -152573,6 +152922,46 @@
    "licence_link": "https://novascotia.ca/opendata/licence.asp",
    "frequency_label": "Unknown",
    "update_group": "unknown"
+  },
+  {
+   "id": "ns-highway-webcams",
+   "name": "Nova Scotia highway webcams (RWIS cameras)",
+   "description": "Provincial highway webcam pages (55 sites) whose images are static JPEG URLs under novascotia.ca/tran/webcam/secure/images/rwis_cam/, overwritten with new shots.",
+   "url": "https://novascotia.ca/tran/cameras/all.asp",
+   "type": "dataset",
+   "publisher": "Nova Scotia Public Works",
+   "jurisdiction": {
+    "level": "provincial",
+    "region": "NS"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "keywords": [
+    "traffic cameras",
+    "caméras de circulation"
+   ],
+   "licence": "terms-of-use",
+   "licence_url": "https://www.novascotia.ca/terms",
+   "openness_note": "Crown copyright under the novascotia.ca terms; images only, no machine-readable camera list or coordinates.",
+   "formats": [
+    "HTML",
+    "JPEG"
+   ],
+   "frequency": "realtime",
+   "auth": "none",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": false,
+   "licence_name": "Publisher terms of use (public access; not an open licence)",
+   "licence_link": "https://www.novascotia.ca/terms",
+   "frequency_label": "Real time",
+   "update_group": "live"
   },
   {
    "id": "ns-honey-bee-imports",
@@ -175572,6 +175961,47 @@
    "update_group": "unknown"
   },
   {
+   "id": "pe-511-highway-cameras",
+   "name": "Prince Edward Island 511 highway cameras",
+   "description": "PEI 511 map and list of highway cameras; each view is a live JPEG at 511.gov.pe.ca/map/Cctv/{id}. No public developer API is documented.",
+   "url": "https://511.gov.pe.ca/List/Cameras",
+   "docs_url": "https://511.gov.pe.ca/",
+   "type": "dataset",
+   "publisher": "Prince Edward Island Department of Transportation",
+   "jurisdiction": {
+    "level": "provincial",
+    "region": "PE"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "keywords": [
+    "traffic cameras",
+    "caméras de circulation"
+   ],
+   "licence": "terms-of-use",
+   "licence_url": "https://511.gov.pe.ca/about/disclaimer",
+   "openness_note": "Website terms of use (disclaimer) only; /developers/doc returns 404 and /api/v2/get/cameras answers \"Invalid Key\" with no published key process.",
+   "formats": [
+    "HTML",
+    "JPEG"
+   ],
+   "frequency": "realtime",
+   "auth": "none",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": false,
+   "licence_name": "Publisher terms of use (public access; not an open licence)",
+   "licence_link": "https://511.gov.pe.ca/about/disclaimer",
+   "frequency_label": "Real time",
+   "update_group": "live"
+  },
+  {
    "id": "pe-agricultural-weather-network",
    "name": "Prince Edward Island Agricultural Weather Network",
    "name_fr": "Île-du-Prince-Édouard – Ministère de l’Agriculture, Réseau météorologique agricole",
@@ -178425,7 +178855,7 @@
    ],
    "frequency": "as_needed",
    "auth": "none",
-   "metadata_modified": "2025-09-18",
+   "metadata_modified": "2026-12-04",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -183468,7 +183898,7 @@
    ],
    "frequency": "realtime",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -187124,7 +187554,7 @@
    ],
    "frequency": "continual",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -187197,7 +187627,7 @@
    ],
    "frequency": "realtime",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -187311,7 +187741,7 @@
     "status": "ok",
     "code": 200,
     "via": "http",
-    "final_url": "https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do?methode=afficher"
+    "final_url": "https://www.patrimoine-culturel.gouv.qc.ca/rpcq/accueil.do;jsessionid=60D03021B5305EDFC1F5E36C62F402E4?methode=afficher"
    },
    "primary_subject": "history_and_archaeology",
    "open_licence": false,
@@ -189014,7 +189444,7 @@
    ],
    "frequency": "continual",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -190281,6 +190711,46 @@
    "open_licence": false,
    "licence_name": "Publisher terms of use (public access; not an open licence)",
    "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
+   "frequency_label": "Real time",
+   "update_group": "live"
+  },
+  {
+   "id": "sk-highway-hotline-cameras",
+   "name": "Saskatchewan Highway Hotline highway cameras",
+   "description": "Ministry of Highways highway camera list and map (54 cameras on check) on the Highway Hotline; images refresh about every 5 minutes. No public camera API docs.",
+   "url": "https://hotline.gov.sk.ca/cctv",
+   "type": "dataset",
+   "publisher": "Saskatchewan Ministry of Highways",
+   "jurisdiction": {
+    "level": "provincial",
+    "region": "SK"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "keywords": [
+    "traffic cameras",
+    "caméras de circulation"
+   ],
+   "licence": "terms-of-use",
+   "licence_url": "https://www.saskatchewan.ca/terms-of-use",
+   "openness_note": "Government of Saskatchewan terms of use. The site's /api/v2/get/cameras endpoint exists but returns \"Invalid Key\" and no developer documentation or key sign-up is published (/developers/doc is 404), so only the web list and map are usable.",
+   "formats": [
+    "HTML",
+    "JPEG"
+   ],
+   "frequency": "realtime",
+   "auth": "none",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": false,
+   "licence_name": "Publisher terms of use (public access; not an open licence)",
+   "licence_link": "https://www.saskatchewan.ca/terms-of-use",
    "frequency_label": "Real time",
    "update_group": "live"
   },
@@ -193271,8 +193741,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "broken",
-    "code": 504,
+    "status": "ok",
+    "code": 200,
     "via": "http"
    },
    "primary_subject": "economics_and_industry",
@@ -193388,6 +193858,48 @@
    "licence_name": "Publisher terms of use (public access; not an open licence)",
    "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
    "frequency_label": "Continual",
+   "update_group": "live"
+  },
+  {
+   "id": "yt-511-cameras-endpoint",
+   "name": "511 Yukon cameras API endpoint",
+   "description": "JSON/XML list of 511 Yukon highway cameras (roadway, direction, lat/long) with view URLs that return live JPEG images; free key, 10 calls per 60 s.",
+   "url": "https://511yukon.ca/help/endpoint/cameras",
+   "docs_url": "https://511yukon.ca/developers/doc",
+   "type": "api",
+   "publisher": "Yukon Highways and Public Works",
+   "jurisdiction": {
+    "level": "territorial",
+    "region": "YT"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "keywords": [
+    "traffic cameras",
+    "caméras de circulation"
+   ],
+   "licence": "terms-of-use",
+   "licence_url": "https://511yukon.ca/about/disclaimer",
+   "openness_note": "Free developer key needs a registered 511 account; site disclaimer applies, no open licence.",
+   "formats": [
+    "JSON",
+    "XML",
+    "JPEG"
+   ],
+   "frequency": "realtime",
+   "auth": "free-key",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": false,
+   "licence_name": "Publisher terms of use (public access; not an open licence)",
+   "licence_link": "https://511yukon.ca/about/disclaimer",
+   "frequency_label": "Real time",
    "update_group": "live"
   },
   {
@@ -196483,6 +196995,46 @@
    "update_group": "live"
   },
   {
+   "id": "bc-cascade-gateway-border-data-api",
+   "name": "Cascade Gateway Border Data Warehouse API (BC-Washington crossings)",
+   "description": "API (JSON/CSV, free key) for current and archived delay, queue, volume and service rate at Peace Arch, Pacific Highway, Lynden/Aldergrove and other BC-WA crossings, both directions.",
+   "url": "https://www.cascadegatewaydata.com/Api",
+   "type": "api",
+   "publisher": "Whatcom Council of Governments (with BC Ministry of Transportation and Transit and WSDOT)",
+   "jurisdiction": {
+    "level": "regional",
+    "region": "BC",
+    "place": "Lower Mainland - Whatcom County border crossings"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "keywords": [
+    "border crossings"
+   ],
+   "licence": "terms-of-use",
+   "licence_url": "https://www.cascadegatewaydata.com/Api",
+   "openness_note": "No open licence stated (site is (c) Whatcom Council of Governments); API key needs a free account. Delay data, not camera images; BC border cameras are in DriveBC HighwayCams.",
+   "formats": [
+    "JSON",
+    "CSV"
+   ],
+   "frequency": "realtime",
+   "auth": "free-key",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": false,
+   "licence_name": "Publisher terms of use (public access; not an open licence)",
+   "licence_link": "https://www.cascadegatewaydata.com/Api",
+   "frequency_label": "Real time",
+   "update_group": "live"
+  },
+  {
    "id": "bc-metro-vancouver-housing-data-dashboard",
    "name": "Metro Vancouver Housing Data Dashboard",
    "description": "Regional housing indicators for Metro Vancouver: household profile, housing stock, core need, rental market, non-market and co-op housing, ownership.",
@@ -197509,8 +198061,8 @@
    "auth": "none",
    "verified": {
     "date": "2026-12-04",
-    "status": "timeout",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "via": "http"
    },
    "primary_subject": "government_and_politics",
@@ -197671,6 +198223,47 @@
    "licence_name": "Publisher terms of use (public access; not an open licence)",
    "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
    "frequency_label": "Continual",
+   "update_group": "live"
+  },
+  {
+   "id": "on-nittec-niagara-cameras-border-delays",
+   "name": "NITTEC Niagara Frontier cameras and border crossing delays (JSON)",
+   "description": "JSON behind the NITTEC map: 209 cameras (MTO, Peace Bridge, Niagara Falls bridges, NY) with snapshot URLs, plus live car/truck delays both ways at Peace, Rainbow and Lewiston-Queenston.",
+   "url": "https://www.nittec.org/cameras/",
+   "docs_url": "https://www.nittec.org/content/json/nittec.js",
+   "type": "api",
+   "publisher": "Niagara International Transportation Technology Coalition (NITTEC)",
+   "jurisdiction": {
+    "level": "regional",
+    "region": "ON",
+    "place": "Niagara Region (with Buffalo-Niagara, New York)"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "keywords": [
+    "traffic cameras",
+    "caméras de circulation"
+   ],
+   "licence": "restricted",
+   "licence_url": "https://www.nittec.org/terms-of-service/",
+   "openness_note": "Undocumented JSON used by the NITTEC web map. Terms grant no licence to copy, distribute or republish content without written permission; viewing for traveller information only.",
+   "formats": [
+    "JSON"
+   ],
+   "frequency": "realtime",
+   "auth": "none",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": false,
+   "licence_name": "Restricted access (application or agreement required)",
+   "licence_link": "https://www.nittec.org/terms-of-service/",
+   "frequency_label": "Real time",
    "update_group": "live"
   },
   {
@@ -199625,6 +200218,49 @@
    "update_group": "unknown"
   },
   {
+   "id": "on-york-region-traffic-cameras",
+   "name": "York Region traffic cameras and camera image feed",
+   "description": "ArcGIS layer of 394 York Region traffic cameras on regional roads, each with a direct JPEG snapshot URL (ww5.yorkmaps.ca/webtrafficimages/locNN.jpg) for live conditions.",
+   "url": "https://insights-york.opendata.arcgis.com/datasets/a30c307c24524130845a7c6095e58997_0",
+   "docs_url": "https://insights-york.opendata.arcgis.com/documents/e24962903b8b4677aa939d7d356603fb",
+   "type": "api",
+   "publisher": "Regional Municipality of York",
+   "jurisdiction": {
+    "level": "regional",
+    "region": "ON",
+    "place": "York Region"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "keywords": [
+    "traffic cameras",
+    "caméras de circulation"
+   ],
+   "licence": "municipal-ogl",
+   "licence_url": "https://insights-york.opendata.arcgis.com/pages/open-data-licence",
+   "formats": [
+    "ArcGIS REST",
+    "GeoJSON",
+    "CSV",
+    "JPEG"
+   ],
+   "frequency": "realtime",
+   "auth": "none",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": true,
+   "licence_name": "Municipal Open Government Licence (city-specific; see licence_url on the entry)",
+   "licence_link": "https://insights-york.opendata.arcgis.com/pages/open-data-licence",
+   "frequency_label": "Real time",
+   "update_group": "live"
+  },
+  {
    "id": "yrt-open-data",
    "name": "York Region Transit GTFS",
    "description": "Static GTFS schedules plus GTFS-realtime trip updates, vehicle positions and alerts for York Region Transit and Viva.",
@@ -201175,7 +201811,7 @@
    ],
    "frequency": "P1D",
    "auth": "none",
-   "metadata_modified": "2026-12-03",
+   "metadata_modified": "2026-12-04",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -201375,7 +202011,7 @@
    ],
    "frequency": "as_needed",
    "auth": "none",
-   "metadata_modified": "2026-12-03",
+   "metadata_modified": "2026-12-04",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -201493,7 +202129,7 @@
    ],
    "frequency": "P1D",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -202160,7 +202796,7 @@
    ],
    "frequency": "P1D",
    "auth": "none",
-   "metadata_modified": "2026-12-03",
+   "metadata_modified": "2026-12-04",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -203411,7 +204047,7 @@
    ],
    "frequency": "realtime",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -203570,7 +204206,7 @@
    ],
    "frequency": "P1D",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -203876,7 +204512,7 @@
    ],
    "frequency": "continual",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -205641,7 +206277,7 @@
    ],
    "frequency": "continual",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -206115,7 +206751,7 @@
    ],
    "frequency": "continual",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -206506,7 +207142,7 @@
    ],
    "frequency": "P1D",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -207369,7 +208005,7 @@
    ],
    "frequency": "P1D",
    "auth": "none",
-   "metadata_modified": "2026-11-30",
+   "metadata_modified": "2026-12-04",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -209090,7 +209726,7 @@
    ],
    "frequency": "realtime",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -209287,7 +209923,7 @@
    ],
    "frequency": "realtime",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -209503,6 +210139,48 @@
    "update_group": "monthly"
   },
   {
+   "id": "ab-edmonton-traffic-cameras",
+   "name": "Edmonton traffic cameras (live streams)",
+   "description": "City of Edmonton map and list of traffic cameras with live HLS video streams; web viewer only, no documented or open camera feed or inventory dataset.",
+   "url": "https://edmontontrafficcam.com/",
+   "docs_url": "https://www.edmonton.ca/transportation/current-traffic-disruptions",
+   "type": "dataset",
+   "publisher": "City of Edmonton",
+   "jurisdiction": {
+    "level": "municipal",
+    "region": "AB",
+    "place": "Edmonton"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "keywords": [
+    "traffic cameras",
+    "caméras de circulation"
+   ],
+   "licence": "terms-of-use",
+   "licence_url": "https://www.edmonton.ca/conditionsofuse",
+   "openness_note": "Live video viewer under City of Edmonton conditions of use; camera list is loaded by page scripts, not a published API. No camera dataset found on data.edmonton.ca (catalog search for \"camera\" returns only enforcement/other items).",
+   "formats": [
+    "HTML",
+    "HLS"
+   ],
+   "frequency": "realtime",
+   "auth": "none",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": false,
+   "licence_name": "Publisher terms of use (public access; not an open licence)",
+   "licence_link": "https://www.edmonton.ca/conditionsofuse",
+   "frequency_label": "Real time",
+   "update_group": "live"
+  },
+  {
    "id": "ab-edmonton-traffic-disruptions",
    "name": "Edmonton traffic disruptions",
    "description": "Major road closures and detours, construction, travel delays and special events affecting Edmonton roads, refreshed several times a day.",
@@ -209526,7 +210204,7 @@
    ],
    "frequency": "P1D",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -209915,7 +210593,7 @@
    ],
    "frequency": "continual",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -209955,7 +210633,7 @@
    ],
    "frequency": "realtime",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -209994,7 +210672,7 @@
    ],
    "frequency": "P1D",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -210944,7 +211622,7 @@
    ],
    "frequency": "as_needed",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -211995,6 +212673,47 @@
    "licence_link": "https://opendata.lethbridge.ca/pages/open-data-license",
    "frequency_label": "As Needed",
    "update_group": "as-needed"
+  },
+  {
+   "id": "ab-lethbridge-traffic-cameras",
+   "name": "Lethbridge traffic cameras (Whoop-Up Drive and Highway 3)",
+   "description": "City of Lethbridge still images from five traffic cameras at stable trafficcam.lethbridge.ca JPEG URLs, taken every 2 minutes with the last 20 minutes kept.",
+   "url": "https://www.lethbridge.ca/news/posts/closures-repairs-and-improvements/",
+   "docs_url": "https://www.lethbridge.ca/news/posts/a-new-traffic-camera-snaps-to-action-for-smoother-commutes/",
+   "type": "dataset",
+   "publisher": "City of Lethbridge (Infrastructure Services)",
+   "jurisdiction": {
+    "level": "municipal",
+    "region": "AB",
+    "place": "Lethbridge"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "keywords": [
+    "traffic cameras",
+    "caméras de circulation"
+   ],
+   "licence": "terms-of-use",
+   "licence_url": "https://www.lethbridge.ca/news-notices-stories/privacy-policy/legal-disclaimers/",
+   "openness_note": "Images shown on a city web page under the site's legal disclaimers; no open licence or JSON feed. Five camera folders (wudw2, wudw3, wude3, wude4, hwy3_1), images 0.jpg to 9.jpg.",
+   "formats": [
+    "JPEG"
+   ],
+   "frequency": "realtime",
+   "auth": "none",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": false,
+   "licence_name": "Publisher terms of use (public access; not an open licence)",
+   "licence_link": "https://www.lethbridge.ca/news-notices-stories/privacy-policy/legal-disclaimers/",
+   "frequency_label": "Real time",
+   "update_group": "live"
   },
   {
    "id": "ab-lethbridge-traffic-counts",
@@ -213124,6 +213843,48 @@
    "licence_link": "https://opendata-strathconacounty.hub.arcgis.com/pages/licence",
    "frequency_label": "Quarterly",
    "update_group": "quarterly"
+  },
+  {
+   "id": "bc-abbotsford-road-cameras",
+   "name": "Abbotsford road cameras (RWIS)",
+   "description": "City of Abbotsford road weather cameras with direct JPEG image URLs and RWIS pavement data pages; the city says they are live and update every 5 minutes.",
+   "url": "https://www.abbotsford.ca/city-services/transportation-roads/roads/road-cameras",
+   "type": "dataset",
+   "publisher": "City of Abbotsford",
+   "jurisdiction": {
+    "level": "municipal",
+    "region": "BC",
+    "place": "Abbotsford"
+   },
+   "subjects": [
+    "transport",
+    "nature_and_environment"
+   ],
+   "keywords": [
+    "traffic cameras",
+    "caméras de circulation"
+   ],
+   "licence": "terms-of-use",
+   "licence_url": "https://www.abbotsford.ca/disclaimer",
+   "openness_note": "Images on a city web page under the site disclaimer; no open licence or feed.",
+   "formats": [
+    "HTML",
+    "JPEG"
+   ],
+   "frequency": "realtime",
+   "auth": "none",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": false,
+   "licence_name": "Publisher terms of use (public access; not an open licence)",
+   "licence_link": "https://www.abbotsford.ca/disclaimer",
+   "frequency_label": "Real time",
+   "update_group": "live"
   },
   {
    "id": "abbotsford-open-data",
@@ -214934,6 +215695,47 @@
    "licence_link": "https://pgmapinfo.princegeorge.ca/opendata/CityofPrinceGeorge_Open_Government_License_Open_Data.pdf",
    "frequency_label": "Unknown",
    "update_group": "unknown"
+  },
+  {
+   "id": "bc-richmond-intersection-traffic-cameras",
+   "name": "Richmond intersection traffic camera map",
+   "description": "City of Richmond map of about 160 intersections with live JPEG images per direction at stable richmond.ca/trafficcam URLs; HTML pages only, no JSON feed or stated refresh rate.",
+   "url": "https://www.richmond.ca/services/transportation/trafficcameras/",
+   "type": "dataset",
+   "publisher": "City of Richmond (Traffic Management Centre)",
+   "jurisdiction": {
+    "level": "municipal",
+    "region": "BC",
+    "place": "Richmond"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "keywords": [
+    "traffic cameras",
+    "caméras de circulation"
+   ],
+   "licence": "terms-of-use",
+   "licence_url": "https://www.richmond.ca/city-hall/privacydisclaimers.htm",
+   "openness_note": "Images published on a city web page under the site's disclaimers; no open licence or documented API. Camera list and coordinates are embedded in the map page.",
+   "formats": [
+    "HTML",
+    "JPEG"
+   ],
+   "frequency": "realtime",
+   "auth": "none",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": false,
+   "licence_name": "Publisher terms of use (public access; not an open licence)",
+   "licence_link": "https://www.richmond.ca/city-hall/privacydisclaimers.htm",
+   "frequency_label": "Real time",
+   "update_group": "live"
   },
   {
    "id": "saanich-open-data",
@@ -218602,6 +219404,51 @@
    "update_group": "as-needed"
   },
   {
+   "id": "bc-vancouver-web-cams",
+   "name": "Vancouver web cams (traffic camera URL links)",
+   "description": "Locations of 221 City of Vancouver web cams (mostly traffic) as JSON/CSV/GeoJSON via ODS API, with links to camera pages; images refresh about every 5 minutes.",
+   "url": "https://opendata.vancouver.ca/explore/dataset/web-cam-url-links/",
+   "docs_url": "https://trafficcams.vancouver.ca/",
+   "type": "dataset",
+   "publisher": "City of Vancouver",
+   "jurisdiction": {
+    "level": "municipal",
+    "region": "BC",
+    "place": "Vancouver"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "keywords": [
+    "traffic cameras",
+    "caméras de circulation"
+   ],
+   "licence": "municipal-ogl",
+   "licence_url": "https://opendata.vancouver.ca/pages/licence/",
+   "formats": [
+    "CSV",
+    "JSON",
+    "GEOJSON",
+    "API (ODS)"
+   ],
+   "frequency": "as_needed",
+   "auth": "none",
+   "metadata_modified": "2026-11-30",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http",
+    "final_url": "https://opendata.vancouver.ca/explore/assets/web-cam-url-links/"
+   },
+   "primary_subject": "transport",
+   "open_licence": true,
+   "licence_name": "Municipal Open Government Licence (city-specific; see licence_url on the entry)",
+   "licence_link": "https://opendata.vancouver.ca/pages/licence/",
+   "frequency_label": "As Needed",
+   "update_group": "as-needed"
+  },
+  {
    "id": "bc-vancouver-dashboard-indicator-data",
    "name": "VanDashboard and Healthy City Dashboard indicator data (Vancouver)",
    "description": "History of City of Vancouver dashboard indicators and targets (e.g. people experiencing homelessness, housing cost burden, belonging), some by local area.",
@@ -220420,7 +221267,7 @@
    ],
    "frequency": "realtime",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -220459,7 +221306,7 @@
    ],
    "frequency": "P1D",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -222112,7 +222959,7 @@
    ],
    "frequency": "realtime",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -222583,7 +223430,7 @@
    ],
    "frequency": "as_needed",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -223981,7 +224828,7 @@
    ],
    "frequency": "P1D",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -224073,6 +224920,50 @@
    "licence_link": "https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi",
    "frequency_label": "Not Planned",
    "update_group": "static"
+  },
+  {
+   "id": "mb-winnipeg-tmc-traffic-cameras",
+   "name": "Winnipeg traffic signal inventory - TMC cameras detail",
+   "description": "Inventory of City of Winnipeg Transportation Management Centre traffic cameras (location, type, coordinates) via Socrata API; no image URLs, feeds are not public.",
+   "url": "https://data.winnipeg.ca/d/42pk-2u2c",
+   "docs_url": "https://legacy.winnipeg.ca/publicworks/transportation/TMC/cameras.stm",
+   "type": "dataset",
+   "publisher": "City of Winnipeg (Public Works)",
+   "jurisdiction": {
+    "level": "municipal",
+    "region": "MB",
+    "place": "Winnipeg"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "keywords": [
+    "traffic cameras",
+    "caméras de circulation"
+   ],
+   "licence": "municipal-ogl",
+   "licence_url": "https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi",
+   "formats": [
+    "CSV",
+    "JSON",
+    "API (SODA)"
+   ],
+   "frequency": "as_needed",
+   "auth": "none",
+   "metadata_modified": "2019-03-01",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http",
+    "final_url": "https://data.winnipeg.ca/Transportation-Planning-Traffic-Management/Traffic-Signal-Inventory-Cameras-Detail/42pk-2u2c"
+   },
+   "primary_subject": "transport",
+   "open_licence": true,
+   "licence_name": "Municipal Open Government Licence (city-specific; see licence_url on the entry)",
+   "licence_link": "https://data.winnipeg.ca/stories/s/Open-Data-Licence/5a9n-ppgi",
+   "frequency_label": "As Needed",
+   "update_group": "as-needed"
   },
   {
    "id": "mb-winnipeg-traffic-signal-locations",
@@ -241512,8 +242403,8 @@
    "metadata_modified": "2026-11-28",
    "verified": {
     "date": "2026-12-04",
-    "status": "timeout",
-    "code": null,
+    "status": "ok",
+    "code": 200,
     "via": "http"
    },
    "primary_subject": "law",
@@ -243033,6 +243924,48 @@
    "licence_name": "Varies by dataset (portal hosts several licences)",
    "licence_link": "https://open.canada.ca/en/open-government-licence-canada",
    "frequency_label": "Continual",
+   "update_group": "live"
+  },
+  {
+   "id": "on-ottawa-traffic-cameras",
+   "name": "City of Ottawa traffic camera list and webcam image API",
+   "description": "JSON list of 432 Ottawa city and MTO traffic cameras (number, bilingual name, lat/lon) plus a JPEG image endpoint per camera; documented images refresh every 60 s.",
+   "url": "https://open.ottawa.ca/documents/7567f27085814487ae6df41170ea2ebf",
+   "docs_url": "https://traffic.ottawa.ca/opendata_info",
+   "type": "api",
+   "publisher": "City of Ottawa",
+   "jurisdiction": {
+    "level": "municipal",
+    "region": "ON",
+    "place": "Ottawa"
+   },
+   "subjects": [
+    "transport"
+   ],
+   "keywords": [
+    "traffic cameras",
+    "caméras de circulation"
+   ],
+   "licence": "municipal-ogl",
+   "licence_url": "https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0",
+   "openness_note": "The camera list JSON is keyless; the documented image API (/opendata/camera) needs a free certificate from a registration form and limits each user id to one request per 60 seconds.",
+   "formats": [
+    "JSON",
+    "JPEG"
+   ],
+   "frequency": "realtime",
+   "auth": "free-key",
+   "verified": {
+    "date": "2026-12-04",
+    "status": "ok",
+    "code": 200,
+    "via": "http"
+   },
+   "primary_subject": "transport",
+   "open_licence": true,
+   "licence_name": "Municipal Open Government Licence (city-specific; see licence_url on the entry)",
+   "licence_link": "https://ottawa.ca/en/city-hall/get-know-your-city/open-data#open-data-licence-version-2-0",
+   "frequency_label": "Real time",
    "update_group": "live"
   },
   {
@@ -248871,7 +249804,7 @@
    ],
    "frequency": "P1D",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -249026,7 +249959,7 @@
    ],
    "frequency": "P1M",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -251113,7 +252046,7 @@
    ],
    "frequency": "P1D",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -254201,7 +255134,7 @@
    ],
    "frequency": "P1W",
    "auth": "none",
-   "metadata_modified": "2026-11-28",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -257356,7 +258289,7 @@
    ],
    "frequency": "as_needed",
    "auth": "none",
-   "metadata_modified": "2026-11-28",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -257591,7 +258524,7 @@
    ],
    "frequency": "P1D",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -264258,7 +265191,7 @@
    ],
    "frequency": "P1D",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -264299,7 +265232,7 @@
    "also_listed_at": [
     "https://www.donneesquebec.ca/recherche/dataset/vmtl-lieux-publics-climatises"
    ],
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -264793,7 +265726,7 @@
    "also_listed_at": [
     "https://open.canada.ca/data/en/dataset/556c84af-aebf-4ca9-9a9c-2f246601674c"
    ],
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -266512,7 +267445,7 @@
    ],
    "frequency": "P1D",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -266702,7 +267635,7 @@
    ],
    "frequency": "irregular",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -267123,7 +268056,7 @@
    ],
    "frequency": "P1D",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -267456,7 +268389,7 @@
    ],
    "frequency": "P1D",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -269021,7 +269954,7 @@
    "also_listed_at": [
     "https://open.canada.ca/data/en/dataset/69282c2b-52da-4e63-97d8-7890cdf5c217"
    ],
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -269096,7 +270029,7 @@
    ],
    "frequency": "P1D",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -269633,7 +270566,7 @@
    ],
    "frequency": "P1M",
    "auth": "none",
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -269944,7 +270877,7 @@
    "also_listed_at": [
     "https://www.donneesquebec.ca/recherche/dataset/vmtl-communique-presse"
    ],
-   "metadata_modified": "2026-12-04",
+   "metadata_modified": "2026-12-05",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",
@@ -274060,6 +274993,7 @@
    ],
    "frequency": "not_planned",
    "auth": "none",
+   "metadata_modified": "2021-03-29",
    "verified": {
     "date": "2026-12-04",
     "status": "ok",

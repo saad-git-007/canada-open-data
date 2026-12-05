@@ -8222,3 +8222,57 @@
     code: 200
     via: http
     final_url: https://data.novascotia.ca/Permits-and-Licensing/Portable-Fire-Extinguisher-License/47ii-q4sj
+- id: ns-highway-webcams
+  name: Nova Scotia highway webcams (RWIS cameras)
+  description: Provincial highway webcam pages (55 sites) whose images are static JPEG URLs under novascotia.ca/tran/webcam/secure/images/rwis_cam/, overwritten with new shots.
+  url: https://novascotia.ca/tran/cameras/all.asp
+  type: dataset
+  publisher: Nova Scotia Public Works
+  jurisdiction:
+    level: provincial
+    region: NS
+  subjects:
+    - transport
+  keywords:
+    - traffic cameras
+    - caméras de circulation
+  licence: terms-of-use
+  licence_url: https://www.novascotia.ca/terms
+  openness_note: Crown copyright under the novascotia.ca terms; images only, no machine-readable camera list or coordinates.
+  formats:
+    - HTML
+    - JPEG
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: ns-halifax-harbour-bridges-traffic-cams
+  name: Halifax Harbour Bridges traffic cameras
+  description: Four live traffic camera images (Macdonald and MacKay bridges, each direction) at fixed PNG URLs; the site script reloads them every 10 seconds.
+  url: https://halifaxharbourbridges.ca/traffic/
+  type: dataset
+  publisher: Halifax Harbour Bridges (Halifax-Dartmouth Bridge Commission)
+  jurisdiction:
+    level: public-institution
+    region: NS
+    place: Halifax
+  subjects:
+    - transport
+  keywords:
+    - traffic cameras
+    - caméras de circulation
+  licence: terms-of-use
+  openness_note: No licence is stated for the images; website terms only. Fixed image URLs, no camera list or API.
+  formats:
+    - HTML
+    - PNG
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http

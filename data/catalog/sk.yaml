@@ -1943,3 +1943,30 @@
     status: ok
     code: 200
     via: http
+- id: sk-highway-hotline-cameras
+  name: Saskatchewan Highway Hotline highway cameras
+  description: Ministry of Highways highway camera list and map (54 cameras on check) on the Highway Hotline; images refresh about every 5 minutes. No public camera API docs.
+  url: https://hotline.gov.sk.ca/cctv
+  type: dataset
+  publisher: Saskatchewan Ministry of Highways
+  jurisdiction:
+    level: provincial
+    region: SK
+  subjects:
+    - transport
+  keywords:
+    - traffic cameras
+    - caméras de circulation
+  licence: terms-of-use
+  licence_url: https://www.saskatchewan.ca/terms-of-use
+  openness_note: Government of Saskatchewan terms of use. The site's /api/v2/get/cameras endpoint exists but returns "Invalid Key" and no developer documentation or key sign-up is published (/developers/doc is 404), so only the web list and map are usable.
+  formats:
+    - HTML
+    - JPEG
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http

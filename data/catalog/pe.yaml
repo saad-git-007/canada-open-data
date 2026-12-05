@@ -1460,3 +1460,31 @@
     status: ok
     code: 200
     via: http
+- id: pe-511-highway-cameras
+  name: Prince Edward Island 511 highway cameras
+  description: PEI 511 map and list of highway cameras; each view is a live JPEG at 511.gov.pe.ca/map/Cctv/{id}. No public developer API is documented.
+  url: https://511.gov.pe.ca/List/Cameras
+  docs_url: https://511.gov.pe.ca/
+  type: dataset
+  publisher: Prince Edward Island Department of Transportation
+  jurisdiction:
+    level: provincial
+    region: PE
+  subjects:
+    - transport
+  keywords:
+    - traffic cameras
+    - caméras de circulation
+  licence: terms-of-use
+  licence_url: https://511.gov.pe.ca/about/disclaimer
+  openness_note: Website terms of use (disclaimer) only; /developers/doc returns 404 and /api/v2/get/cameras answers "Invalid Key" with no published key process.
+  formats:
+    - HTML
+    - JPEG
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http

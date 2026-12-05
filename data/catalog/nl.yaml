@@ -1133,3 +1133,59 @@
     status: ok
     code: 200
     via: http
+- id: nl-511-cameras-endpoint
+  name: Newfoundland and Labrador 511 cameras API endpoint
+  description: JSON/XML list of 511 NL highway cameras (roadway, direction, lat/long) with view URLs that return live JPEG images; free key, 10 calls per 60 s.
+  url: https://511nl.ca/help/endpoint/cameras
+  docs_url: https://511nl.ca/developers/doc
+  type: api
+  publisher: Newfoundland and Labrador Transportation and Infrastructure
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - transport
+  keywords:
+    - traffic cameras
+    - caméras de circulation
+  licence: terms-of-use
+  licence_url: https://511nl.ca/terms
+  openness_note: Free developer key needs a registered 511 account; site terms of use and release of liability apply, no open licence.
+  formats:
+    - JSON
+    - XML
+    - JPEG
+  frequency: realtime
+  auth: free-key
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
+- id: nl-highway-cameras
+  name: Newfoundland and Labrador highway cameras (gov.nl.ca)
+  description: Provincial highway camera pages with fixed JPEG URLs (current.jpg plus last-hour and last-day images) per site; images update about every 20 to 30 minutes.
+  url: https://www.gov.nl.ca/ti/roads/cameras/
+  type: dataset
+  publisher: Newfoundland and Labrador Transportation and Infrastructure
+  jurisdiction:
+    level: provincial
+    region: NL
+  subjects:
+    - transport
+  keywords:
+    - traffic cameras
+    - caméras de circulation
+  licence: terms-of-use
+  licence_url: https://www.gov.nl.ca/disclaimer/
+  openness_note: Government of NL website disclaimer applies; images only, no machine-readable camera list.
+  formats:
+    - HTML
+    - JPEG
+  frequency: realtime
+  auth: none
+  verified:
+    date: '2026-12-04'
+    status: ok
+    code: 200
+    via: http
