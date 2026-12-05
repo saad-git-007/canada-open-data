@@ -51,6 +51,12 @@
       "pattern": "^https?://",
       "description": "Developer documentation, if separate from url"
     },
+    "keywords": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"type": "string", "minLength": 2, "maxLength": 40},
+      "description": "Extra search terms, e.g. 'traffic cameras', so the search page finds the source under the words people use"
+    },
     "type": {
       "enum": [
         "portal",

@@ -8,6 +8,8 @@ This catalogue is a set of structured records in `data/catalog/`. The README, th
 - **Portals, APIs, bulk downloads and high-value datasets.** For a single dataset, show it is widely used, for example by its download or view count on its own portal, or by being the authoritative source for its subject.
 - **Not open, but public?** Still welcome. Use `licence: terms-of-use` or `restricted` and explain the conditions in `openness_note`. Indigenous data governed by OCAP® or similar principles must be labelled as such.
 
+- **Help people find it.** If people would search for a source with words its name and description don't use, add them as `keywords`. For example, every live traffic camera source carries `keywords: [traffic cameras, caméras de circulation]`, so a search for "cameras" lists those sources first.
+
 Out of scope: commercial data products, scraped mirrors, and copies of a dataset already listed at its original publisher. Add the copy's URL to the original's `also_listed_at` instead.
 
 Geospatial records indexed by [GEO.ca](https://geo.ca/home/) usually share their ID with open.canada.ca. List them at open.canada.ca (with a `source` block) and add the GEO.ca record page, `https://app.geo.ca/en-ca/map-browser/record/<id>`, to `also_listed_at`. `scripts/harvest.py` measures coverage against GEO.ca's 100 most-viewed records.

@@ -138,13 +138,21 @@ footer { color: var(--muted); font-size: 13px; text-align: center; padding: 0 16
     for (const b of $("groups").querySelectorAll("button")) b.setAttribute("aria-pressed", String(b.dataset.key === key));
   }
 
+  // Match "cameras" to "camera"/"caméras", "libraries" to "library", and a few synonyms.
+  const SYN = { webcam: "camera", webcams: "camera", cam: "camera", cams: "camera" };
+  function stem(t) {
+    t = SYN[t] || t;
+    if (t.length >= 5 && t.endsWith("ies")) return t.slice(0, -3);
+    if (t.length >= 5 && t.endsWith("s") && !/(ss|us|is)$/.test(t)) return t.slice(0, -1);
+    return t;
+  }
   function score(e, terms) {
     if (!terms.length) return 1;
     let s = 0;
-    for (const t of terms) {
-      const inName = e._name.includes(t), inText = e._text.includes(t);
-      if (!inName && !inText) return 0;
-      s += inName ? 5 : 1;
+    for (const t of terms.map(stem)) {
+      const inName = e._name.includes(t), inKey = e._keys.includes(t), inText = e._text.includes(t);
+      if (!inName && !inKey && !inText) return 0;
+      s += (inName || inKey ? 5 : 1) + (inKey ? 1 : 0);
       if (e._name.startsWith(t)) s += 2;
     }
     return s;
@@ -155,7 +163,7 @@ footer { color: var(--muted); font-size: 13px; text-align: center; padding: 0 16
     if (!terms.length) return out;
     const n = norm(text);
     const marks = [];
-    for (const t of terms) { let i = n.indexOf(t); while (i >= 0) { marks.push([i, i + t.length]); i = n.indexOf(t, i + t.length); } }
+    for (const t of terms.map(stem)) { let i = n.indexOf(t); while (i >= 0) { marks.push([i, i + t.length]); i = n.indexOf(t, i + t.length); } }
     if (!marks.length) return out;
     marks.sort((a, b) => a[0] - b[0]);
     let res = "", pos = 0;
@@ -230,8 +238,13 @@ footer { color: var(--muted); font-size: 13px; text-align: center; padding: 0 16
     }
     for (const e of DATA.entries) {
       e._name = norm(e.name + " " + (e.name_fr || ""));
+      e._keys = norm((e.keywords || []).join(" "));
+      // "webcam" and "HighwayCams" also count as "camera", so a search for cameras finds them.
+      const cams = t => t.replace(/(web|highway)cams?/g, m => m + " camera");
+      e._name = cams(e._name); e._keys = cams(e._keys);
       e._text = norm([e.description, e.publisher, e.jurisdiction.place, e.id, (e.formats || []).join(" "),
         DATA.regions[e.jurisdiction.region].en, (e.subjects || []).map(s => DATA.subjects[s] ? DATA.subjects[s].en : s).join(" ")].join(" "));
+      e._text = cams(e._text);
     }
     $("total").textContent = DATA.entries.length.toLocaleString();
     $("checked").textContent = `Links checked ${DATA.links_checked}.`;

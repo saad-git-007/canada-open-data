@@ -62,7 +62,7 @@ def load_file(path: pathlib.Path) -> list[dict]:
 
 
 KEY_ORDER = ["id", "name", "name_fr", "description", "url", "docs_url", "type", "publisher", "jurisdiction",
-             "subjects", "licence", "licence_url", "openness_note", "formats", "frequency", "auth",
+             "subjects", "keywords", "licence", "licence_url", "openness_note", "formats", "frequency", "auth",
              "also_listed_at", "harvest", "source", "metadata_modified", "verified"]
 
 
